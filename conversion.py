@@ -107,11 +107,27 @@ def move_article_to_unfiled(article_path: Path, journal_slug: str, article_slug:
 
 
 def write_issue_yaml(journal_slug: str, issue_slug: str, payload: dict):
-    """Persist issue-level metadata to `_issue.yaml` alongside the issue directory."""
+    """Persist issue-level metadata to `_issue.yaml` alongside the issue directory.
+
+    Merged over what the file already holds, so keys the issue form does
+    not manage survive a save: `contents`, `cover` and `cover-alt`, which
+    set a volume's front matter as a book's, were otherwise dropped the
+    first time an editor saved the issue's settings.
+    """
     import yaml
     d = issue_dir(journal_slug, issue_slug)
-    (d / "_issue.yaml").write_text(
-        yaml.safe_dump(payload, sort_keys=False, allow_unicode=True, width=10_000),
+    target = d / "_issue.yaml"
+    merged = {}
+    if target.exists():
+        try:
+            merged = yaml.safe_load(target.read_text(encoding="utf-8")) or {}
+        except yaml.YAMLError:
+            merged = {}
+        if not isinstance(merged, dict):
+            merged = {}
+    merged.update(payload)
+    target.write_text(
+        yaml.safe_dump(merged, sort_keys=False, allow_unicode=True, width=10_000),
         encoding="utf-8",
     )
 
@@ -2499,6 +2515,152 @@ def _toc_section_order(journal: dict) -> list[str]:
     return ["ARTICLES"]
 
 
+def _book_front_matter(out_dir: Path) -> dict:
+    """The issue's own front matter choices, from its `_issue.yaml`.
+
+    `contents: book` sets the front matter as a book's rather than a
+    journal issue's: the issue's own cover art as page one and a contents
+    page in the book's style, and nothing else. `cover` names the cover
+    image beside `_issue.yaml`, `cover-alt` describes it, and
+    `contents-numbered: false` leaves the chapter numbers off, for a
+    volume that printed none, and `contents-heading: small-caps` sets the
+    heading in small capitals, as the later volumes print it.
+    """
+    import yaml
+
+    meta_file = out_dir / "_issue.yaml"
+    if not meta_file.exists():
+        return {}
+    try:
+        meta = yaml.safe_load(meta_file.read_text(encoding="utf-8")) or {}
+    except yaml.YAMLError:
+        return {}
+    if str(meta.get("contents") or "").strip().lower() != "book":
+        return {}
+    return meta
+
+
+def _names_inline(authors) -> str:
+    names = []
+    for a in authors or []:
+        name = a.get("name") if isinstance(a, dict) else str(a)
+        if name and str(name).strip():
+            names.append(str(name).strip())
+    if len(names) <= 1:
+        return "".join(names)
+    if len(names) == 2:
+        return f"{names[0]} and {names[1]}"
+    return ", ".join(names[:-1]) + f", and {names[-1]}"
+
+
+def _render_book_front_matter(issue: dict, journal: dict, articles: list,
+                              meta: dict, out_dir: Path) -> Path:
+    """A book's cover and contents page, for a series published as volumes.
+
+    The journal front matter above suits an issue: a masthead cover reading
+    "Volume 6, Number 1", an editorial team, contents under a ruled ARTICLES
+    head. Writing Spaces is a book series, and its editors found every bound
+    volume's cover and contents looked wrong beside the printed books. This
+    puts the volume's own cover art on page one, with a description for a
+    reader who cannot see it, and sets the contents the way the books do:
+    a serif "Contents", each entry its number, title and page run together
+    with the authors in italic beneath, and the turn lines of a long title
+    hung under its first word.
+
+    The page numbers are the bound volume's, not the print book's. The
+    rebuilt chapters run to different lengths, so the printed numbers would
+    send a reader to the wrong page.
+    """
+    vol = issue["volume"]
+    num = issue["issue_number"]
+    title = issue.get("title") or ""
+    journal_name = journal.get("name") or issue.get("journal_name") or ""
+    numbered = meta.get("contents-numbered", True) is not False
+    # The numbered books hang a title's turn lines deeper than the authors
+    # beneath it, who sit just in from the number; the unnumbered volumes
+    # indent turn lines a little and the authors further. Their measure is narrower
+    # than the page, so long titles turn the way the printed ones do.
+    hang = "2.0em" if numbered else "0.6em"
+    under = "-0.85em" if numbered else "1.2em"
+    measure = "4.1in" if numbered else "3.5in"
+    heading = ("#smallcaps[Contents]"
+               if str(meta.get("contents-heading") or "").strip().lower()
+               == "small-caps" else "Contents")
+
+    cover_block = ""
+    cover = str(meta.get("cover") or "").strip()
+    if cover and (out_dir / cover).exists():
+        alt = " ".join(str(meta.get("cover-alt") or
+                           f"Cover of {title or journal_name}.").split())
+        cover_block = (
+            "#set page(margin: 0pt, numbering: none)\n"
+            f"#image({_typst_str(cover)}, width: 100%, height: 100%, "
+            f"fit: \"cover\", alt: {_typst_str(alt)})\n"
+            "#pagebreak()\n")
+
+    entries = []
+    for art in articles:
+        if (art.get("kind") or "article") == "editorial":
+            continue
+        fm = {}
+        try:
+            fm, _ = read_article_metadata(Path(art["project_path"]))
+        except Exception:
+            fm = {}
+        title_text = plain_text(fm.get("title") or art["title"]) or ""
+        names = _names_inline(fm.get("author"))
+        number = fm.get("chapter-number") if numbered else None
+        start = art.get("start_page") or ""
+        lead = (f"#text({_typst_str(str(number))})#h(0.35em)"
+                if number not in (None, "") else "")
+        page = (f"#h(1.2em)#text(size: 8.5pt, style: \"italic\", "
+                f"{_typst_str(str(start))})" if start else "")
+        # The page number never stands alone on a turn line: it is boxed
+        # with the title's last word, so a long title turns before both.
+        head, _, last = title_text.rpartition(" ")
+        title_typ = (f"#text({_typst_str(head + ' ')})" if head else "") + (
+            f"#box[#text({_typst_str(last)}){page}]" if page
+            else f"#text({_typst_str(last)})")
+        # The authors close the entry's own paragraph, a line under the
+        # title, so they read as its byline and not the next entry's.
+        authors = (f" \\\n    #h({under})#text(size: 9pt, style: \"italic\", "
+                   f"{_typst_str(names)})"
+                   if names and fm.get("chapter-number") is not None else "")
+        entries.append(
+            f"#block(width: {measure}, above: 1.05em, below: 0pt)[\n"
+            f"  #par(hanging-indent: {hang})[{lead}{title_typ}{authors}]\n"
+            f"]\n")
+
+    front_title = f"{journal_name} {vol}.{num}".strip()
+    if title:
+        front_title = f"{front_title}: {title}"
+    front_title = f"{front_title} (front matter)"
+
+    heading_size = "16pt"
+    typst_doc = f"""
+#set document(title: {_typst_str(front_title)})
+#set text(lang: "en", font: ("EB Garamond", "Garamond", "Georgia"), size: 10.5pt,
+          fill: rgb("#1a1612"), hyphenate: false)
+#set page(width: 6in, height: 9in)
+{cover_block}
+#set page(margin: (top: 0.9in, bottom: 0.9in, left: 0.85in, right: 0.75in),
+          numbering: "i", number-align: right + bottom)
+#counter(page).update({2 if cover_block else 1})
+#set par(justify: false, leading: 0.45em, first-line-indent: 0pt)
+#show heading.where(level: 1): it => block(below: 1.6em,
+  text(size: {heading_size}, weight: "regular", it.body))
+#v(0.9in)
+= {heading}
+
+{"".join(entries)}
+"""
+    out_path = out_dir / "_front_matter.typ"
+    out_pdf = out_dir / "_front_matter.pdf"
+    out_path.write_text(typst_doc, encoding="utf-8")
+    _compile_typst(out_path, out_pdf, log_to=out_dir)
+    return out_pdf
+
+
 def render_front_matter(issue: dict, journal: dict, articles: list, editor_intro: Optional[dict], out_dir: Path) -> Path:
     """Render the issue's full front matter (cover, editorial team,
     board + credits, mission statement, editor's introduction, ToC) as
@@ -2507,7 +2669,13 @@ def render_front_matter(issue: dict, journal: dict, articles: list, editor_intro
     Articles with kind=editorial are excluded from the ToC. The editor's
     intro itself comes in via the `editor_intro` argument (the article
     record). Returns the path to front_matter.pdf.
+
+    An issue whose `_issue.yaml` says `contents: book` gets a book's front
+    matter instead; see `_render_book_front_matter`.
     """
+    book = _book_front_matter(out_dir)
+    if book:
+        return _render_book_front_matter(issue, journal, articles, book, out_dir)
     vol = issue["volume"]
     num = issue["issue_number"]
     year = issue["year"]

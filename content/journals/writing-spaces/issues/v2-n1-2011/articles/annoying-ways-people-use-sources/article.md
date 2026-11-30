@@ -6,7 +6,7 @@ short-title: Annoying Ways People Use Sources
 short-authors: Stedman
 volume: 2
 year: 2011
-start-page: 239
+start-page: 237
 reading-order:
   descents: 25
   worst: 637

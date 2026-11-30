@@ -5,3 +5,8 @@ title: Technical Writing Spaces 6
 journal: Writing Spaces
 issn: null
 status: draft
+contents: book
+contents-numbered: true
+contents-heading: small-caps
+cover: cover.jpg
+cover-alt: 'Cover of Writing Spaces, Volume 6. White background. A ribbon of fine grey lines sweeps across the middle of the page, its lower edge traced in blue. Above it, in large grey lowercase letters, the title technical writing spaces; below it, readings on writing, volume 6. At the top right, four squares in grey, white and blue, one broken into a scatter of pixels. At the bottom: edited by Kirk St.Amant and Pavel Zemliansky.'

@@ -7,7 +7,7 @@ short-title: Writing with Force and Flair
 short-authors: FitzGerald
 volume: 3
 year: 2020
-start-page: 44
+start-page: 43
 chapter-number: 4
 source-file: fitzgerald.pdf
 volume-title: Writing Spaces 3

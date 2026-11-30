@@ -7,7 +7,7 @@ short-title: Reading in Conversation
 short-authors: Sprouse
 volume: 5
 year: 2023
-start-page: 146
+start-page: 142
 chapter-number: 10
 source-file: 10Sprouse.pdf
 volume-title: Writing Spaces 5

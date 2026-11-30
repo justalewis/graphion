@@ -8,7 +8,7 @@ short-title: Beyond Black on White
 short-authors: Klein and Shackelford
 volume: 2
 year: 2011
-start-page: 332
+start-page: 329
 images-of-text:
 - figure-p008-1.png
 source-file: klein-and-shackelford--beyond-black-on-white.pdf

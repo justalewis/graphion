@@ -8,7 +8,7 @@ short-title: A Student’s Guide to Collaborative Writing Technologies
 short-authors: Barton and Klint
 volume: 2
 year: 2011
-start-page: 319
+start-page: 316
 images-of-text:
 - figure-p003-1.jpg
 - figure-p005-1.png

@@ -7,7 +7,7 @@ short-title: Exigency
 short-authors: Vieregge
 volume: 3
 year: 2020
-start-page: 160
+start-page: 156
 chapter-number: 12
 source-file: vieregge.pdf
 volume-title: Writing Spaces 3

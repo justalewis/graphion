@@ -7,7 +7,7 @@ short-title: Writing in Global Contexts
 short-authors: St.Amant
 volume: 3
 year: 2020
-start-page: 132
+start-page: 129
 chapter-number: 10
 source-file: stamant.pdf
 volume-title: Writing Spaces 3

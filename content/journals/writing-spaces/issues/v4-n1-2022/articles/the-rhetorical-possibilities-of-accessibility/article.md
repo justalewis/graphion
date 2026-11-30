@@ -7,7 +7,7 @@ short-title: The Rhetorical Possibilities of Accessibility
 short-authors: Donegan
 volume: 4
 year: 2022
-start-page: 90
+start-page: 88
 chapter-number: 7
 source-file: donegan.pdf
 volume-title: Writing Spaces 4

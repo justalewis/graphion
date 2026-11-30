@@ -4,7 +4,7 @@ abstract: Three years ago, in the spring of 2020, Writing Spaces put out a call
 short-title: Acknowledgments
 volume: 5
 year: 2023
-start-page: 1
+start-page: 363
 source-file: Acknowledgments.pdf
 volume-title: Writing Spaces 5
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).

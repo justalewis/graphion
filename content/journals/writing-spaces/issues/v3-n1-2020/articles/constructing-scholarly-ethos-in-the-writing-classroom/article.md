@@ -7,7 +7,7 @@ short-title: Constructing Scholarly Ethos in the Writing Classroom
 short-authors: Ryan
 volume: 3
 year: 2020
-start-page: 117
+start-page: 115
 chapter-number: 9
 source-file: ryan.pdf
 volume-title: Writing Spaces 3

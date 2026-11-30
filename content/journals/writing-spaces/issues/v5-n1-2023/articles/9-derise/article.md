@@ -7,7 +7,7 @@ short-title: Everything’s Biased
 short-authors: DeRise
 volume: 5
 year: 2023
-start-page: 135
+start-page: 130
 chapter-number: 9
 source-file: 9DeRise.pdf
 volume-title: Writing Spaces 5

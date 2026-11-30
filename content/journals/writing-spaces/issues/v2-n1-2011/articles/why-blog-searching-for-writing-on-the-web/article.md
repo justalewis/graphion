@@ -7,7 +7,7 @@ short-title: Why Blog? Searching for Writing on the Web
 short-authors: Reid
 volume: 2
 year: 2011
-start-page: 301
+start-page: 298
 images-of-text:
 - figure-p016-1.jpg
 - figure-p016-2.jpg

@@ -6,7 +6,7 @@ short-title: From Topic to Presentation
 short-authors: Hewett
 volume: 1
 year: 2010
-start-page: 61
+start-page: 60
 source-file: hewett--from-topic-to-presentation.pdf
 volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivs 3.0 United States License (CC BY-NC-ND 3.0 US).

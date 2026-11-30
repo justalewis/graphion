@@ -7,7 +7,7 @@ short-title: The Complexity of Simplicity
 short-authors: Charlton
 volume: 2
 year: 2011
-start-page: 100
+start-page: 99
 images-of-text:
 - figure-p003-1.png
 - figure-p010-1.jpg

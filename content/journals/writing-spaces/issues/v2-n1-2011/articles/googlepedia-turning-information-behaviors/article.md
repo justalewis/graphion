@@ -6,7 +6,7 @@ short-title: Googlepedia
 short-authors: McClure
 volume: 2
 year: 2011
-start-page: 218
+start-page: 217
 images-of-text:
 - figure-p012-1.png
 source-file: mcclure--googlepedia.pdf

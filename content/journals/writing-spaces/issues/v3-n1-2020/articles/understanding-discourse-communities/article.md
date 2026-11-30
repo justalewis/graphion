@@ -7,7 +7,7 @@ short-title: Understanding Discourse Communities
 short-authors: Melzer
 volume: 3
 year: 2020
-start-page: 92
+start-page: 91
 chapter-number: 7
 source-file: melzer.pdf
 volume-title: Writing Spaces 3

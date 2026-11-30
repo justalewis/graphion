@@ -7,7 +7,7 @@ short-title: Strategies for Analyzing and Composing Data Stories
 short-authors: Laflen
 volume: 5
 year: 2023
-start-page: 179
+start-page: 174
 chapter-number: 12
 source-file: 12Laflen.pdf
 volume-title: Writing Spaces 5

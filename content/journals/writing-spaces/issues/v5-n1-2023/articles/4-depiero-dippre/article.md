@@ -8,7 +8,7 @@ short-title: How Writing Happens
 short-authors: DePiero and Dippre
 volume: 5
 year: 2023
-start-page: 46
+start-page: 41
 chapter-number: 4
 source-file: 4DePiero-Dippre.pdf
 volume-title: Writing Spaces 5

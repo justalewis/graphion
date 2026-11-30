@@ -7,7 +7,7 @@ short-title: Grammar, Rhetoric, and Style
 short-authors: Hulst
 volume: 3
 year: 2020
-start-page: 79
+start-page: 78
 chapter-number: 6
 source-file: hulst.pdf
 volume-title: Writing Spaces 3

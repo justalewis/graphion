@@ -7,7 +7,7 @@ short-title: Environmental Justice
 short-authors: Rischard
 volume: 5
 year: 2023
-start-page: 101
+start-page: 96
 chapter-number: 7
 source-file: 7Rischard.pdf
 volume-title: Writing Spaces 5

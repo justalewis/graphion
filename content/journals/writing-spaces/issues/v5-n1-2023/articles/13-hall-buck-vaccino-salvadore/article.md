@@ -8,7 +8,7 @@ short-title: “Doing Research Is Fun; Citing Sources Is Not”
 short-authors: Buck and Vaccino-Salvadore
 volume: 5
 year: 2023
-start-page: 206
+start-page: 201
 chapter-number: 13
 source-file: 13Hall-Buck-Vaccino-Salvadore.pdf
 volume-title: Writing Spaces 5

@@ -7,7 +7,7 @@ short-title: An Introduction to and Strategies for Multimodal Composing
 short-authors: Gagich
 volume: 3
 year: 2020
-start-page: 56
+start-page: 55
 chapter-number: 5
 source-file: gagich.pdf
 volume-title: Writing Spaces 3

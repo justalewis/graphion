@@ -9,7 +9,7 @@ short-title: What Color Is My Voice? Academic Writing and the Myth of
 short-authors: Bailey, Ha, and Outlar
 volume: 5
 year: 2023
-start-page: 67
+start-page: 62
 chapter-number: 5
 source-file: 5DeMint-Bailey-Ha-Outlar.pdf
 volume-title: Writing Spaces 5

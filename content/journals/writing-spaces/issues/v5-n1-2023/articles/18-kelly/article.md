@@ -7,7 +7,7 @@ short-title: The Good, the Bad, and the Ugly of Peer Review
 short-authors: Kelly
 volume: 5
 year: 2023
-start-page: 284
+start-page: 278
 chapter-number: 18
 source-file: 18Kelly.pdf
 volume-title: Writing Spaces 5

@@ -4,7 +4,7 @@ abstract: 'Sara P. Alvarez is Assistant Professor of English at Queens College, 
 short-title: Contributors
 volume: 4
 year: 2022
-start-page: 282
+start-page: 278
 source-file: contributors.pdf
 volume-title: Writing Spaces 4
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).

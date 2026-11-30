@@ -7,7 +7,7 @@ short-title: Public Writing for Social Change
 short-authors: Holmes
 volume: 4
 year: 2022
-start-page: 168
+start-page: 164
 chapter-number: 12
 source-file: holmes.pdf
 volume-title: Writing Spaces 4
