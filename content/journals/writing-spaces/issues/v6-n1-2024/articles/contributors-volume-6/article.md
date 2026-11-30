@@ -1,6 +1,5 @@
 ---
 title: Contributors
-abstract: Keshab Raj Acharya is affiliated with the University at Buffalo---the State University of New York---where he teaches courses related to technical communication in the Department of Engineering Education. His research spans a range of technical and professional communication topics, including usability studies, user localization, information design, cross-cultural technical communication, international technical communication, and social justice. His publications have appeared in the journals *Technical Communication, Journal* *of Technical Writing and Communication, Technical Communication and Social* *Justice, Communication Design Quarterly*, and *Present Tense*, among others.
 short-title: Contributors
 volume: 6
 year: 2024
@@ -10,6 +9,8 @@ volume-title: Technical Writing Spaces 6
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 ---
+
+Keshab Raj Acharya is affiliated with the University at Buffalo---the State University of New York---where he teaches courses related to technical communication in the Department of Engineering Education. His research spans a range of technical and professional communication topics, including usability studies, user localization, information design, cross-cultural technical communication, international technical communication, and social justice. His publications have appeared in the journals *Technical Communication, Journal* *of Technical Writing and Communication, Technical Communication and Social* *Justice, Communication Design Quarterly*, and *Present Tense*, among others.
 
 Audrey G. Bennett is University of Michigan inaugural University Diversity and Social Transformation Professor. She is also a former Andrew W. Mellon Distinguished Scholar of the University of Pretoria, South Africa. She studies the design of transformative images that, through interactive aesthetics, can permeate cultural boundaries and impact how we think and behave towards good social change. Awarded with the 2022 AIGA Steve Heller Prize for Cultural Commentary, her research publications include “How Design Education Can Use Generative Play to Innovate for Social Change,” *International Journal of Design; Engendering Interaction* *with Images*; “The Rise of Research in Graphic Design,” *Design Studies:* *Theory and Research in Design*; “Interactive Aesthetics,” *Design Issues*; and “Good Design is Good Social Change,” *Visible Language*.
 

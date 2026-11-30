@@ -9,7 +9,7 @@ short-title: Writing with Your Peers
 short-authors: Corona, Day, and Eodice
 volume: 4
 year: 2022
-start-page: 46
+start-page: 47
 chapter-number: 4
 source-file: corona.pdf
 volume-title: Writing Spaces 4

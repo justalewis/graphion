@@ -104,6 +104,35 @@ def test_the_cover_is_described_and_the_front_matter_conforms(tmp_path):
         "Writing Spaces 3.1: Readings on Writing (front matter)")
 
 
+def test_grouped_chapters_get_their_group_heads(tmp_path):
+    """Writing Spaces 7 prints each group's name above its chapters, and
+    none above the back matter."""
+    issue = _issue_folder(tmp_path)
+    arts = [
+        _article(issue, "a", {"title": "First", "chapter-number": 1,
+                              "toc-section": "Rhetoric and Reading",
+                              "author": [{"name": "Ana Ruiz"}]}, 1),
+        _article(issue, "b", {"title": "Second", "chapter-number": 2,
+                              "toc-section": "Rhetoric and Reading",
+                              "author": [{"name": "Ben Ott"}]}, 9),
+        _article(issue, "c", {"title": "Third", "chapter-number": 3,
+                              "toc-section": "Algorithms and AI",
+                              "author": [{"name": "Cy Ng"}]}, 17),
+        _article(issue, "d", {"title": "Contributors",
+                              "toc-section": "Back Matter"}, 25),
+    ]
+
+    out = conversion.render_front_matter(ISSUE, JOURNAL, arts, None, issue)
+
+    contents = " ".join(_text(out)[1].split())
+    assert contents.count("Rhetoric and Reading") == 1
+    assert contents.index("Rhetoric and Reading") < contents.index("1 First")
+    assert contents.index("2 Second") < contents.index("Algorithms and AI") < contents.index("3 Third")
+    assert "Back Matter" not in contents
+    assert "Contributors 25" in contents
+    assert _markers(out)["ua_part"] == "1"
+
+
 def test_contents_numbered_false_leaves_the_numbers_off(tmp_path):
     issue = _issue_folder(tmp_path, **{"contents-numbered": False})
 

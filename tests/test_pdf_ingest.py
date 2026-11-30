@@ -2232,3 +2232,42 @@ def test_small_type_with_only_a_caption_below_it_stays_in_place():
     ]
     blocks = pdf_ingest.assemble(lines, LAYOUT, set(), set())
     assert ("inset", "Grady, J. S. (2019). Emotions in storybooks.") in blocks
+
+
+# ---------- text block on a short document ----------
+
+
+def _page_of_body(page, top, n=3):
+    return [_line(f"Body line {i} on page {page}.", top=top + i * 13.2, page=page)
+            for i in range(n)]
+
+
+def test_a_short_document_learns_its_text_block_from_the_later_pages():
+    """Writing Spaces 3's contributors list runs three pages. Its opening page
+    sets the text under the title, and no two pages started at quite the same
+    height, so the plain mode answered with the opening page's: the first
+    three lines of pages two and three were dropped as running heads."""
+    lines = (_page_of_body(1, 108.4) + _page_of_body(2, 67.6)
+             + _page_of_body(3, 68.4)
+             + [_line("206 Contributors", size=9.0, top=36.6, page=2)])
+
+    layout = pdf_ingest.learn_layout(lines, 432.0)
+    kept, dropped = pdf_ingest.strip_furniture(lines, layout)
+
+    assert layout.body_top == 67.6
+    assert [l.plain for l in dropped] == ["206 Contributors"]
+    assert len(kept) == 9
+
+
+def test_a_one_page_document_takes_its_own_text_block():
+    lines = _page_of_body(1, 108.4)
+    assert pdf_ingest.learn_layout(lines, 432.0).body_top == 108.4
+
+
+def test_a_chapter_s_text_block_is_where_most_pages_start():
+    """A continuation page that opens below the block, after space left
+    above a section, does not move it."""
+    lines = (_page_of_body(1, 140.0) + _page_of_body(2, 59.4)
+             + _page_of_body(3, 59.2) + _page_of_body(4, 59.4)
+             + _page_of_body(5, 85.0))
+    assert pdf_ingest.learn_layout(lines, 432.0).body_top == 59.2

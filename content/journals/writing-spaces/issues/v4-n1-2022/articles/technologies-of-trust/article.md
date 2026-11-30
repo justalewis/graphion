@@ -9,7 +9,7 @@ short-title: Technologies of Trust
 short-authors: Cummings, Jackson, and Yancey
 volume: 4
 year: 2022
-start-page: 56
+start-page: 57
 chapter-number: 5
 source-file: cummings.pdf
 volume-title: Writing Spaces 4

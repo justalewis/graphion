@@ -8,7 +8,7 @@ short-title: How to Analyze Data in a Primary Research Study
 short-authors: Denny and Clark
 volume: 4
 year: 2022
-start-page: 71
+start-page: 72
 chapter-number: 6
 source-file: denny.pdf
 volume-title: Writing Spaces 4

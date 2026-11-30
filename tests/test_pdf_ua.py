@@ -256,3 +256,18 @@ def test_standard_can_be_switched_off(tmp_path, monkeypatch):
 
     assert conversion._compile_typst(typ, out, root=tmp_path) is False
     assert _markers(out)["ua_part"] is None
+
+
+def test_typst_font_paths_come_from_the_environment(tmp_path, monkeypatch):
+    """A machine whose EB Garamond is the variable font renders every
+    semibold head regular unless static weights are named here."""
+    import os
+
+    real = tmp_path / "fonts"
+    real.mkdir()
+    monkeypatch.setenv("TYPST_FONT_PATHS",
+                       os.pathsep.join([str(real), str(tmp_path / "missing"), ""]))
+    assert conversion._typst_font_paths() == [str(real)]
+
+    monkeypatch.delenv("TYPST_FONT_PATHS")
+    assert conversion._typst_font_paths() == []

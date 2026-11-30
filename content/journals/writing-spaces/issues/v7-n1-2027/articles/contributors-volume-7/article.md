@@ -68,7 +68,7 @@ Krystia Nora works at Milwaukee Area Technical College, has a PhD in English Com
 
 J Palmeri (they / any) is Professor of English and Director of the Writing Program at Georgetown University
 
-Enrique Paz is an assistant professor in the School of Literature, Writing, and Digital Humanities and the writing center director at Southern Illinois University Carbondale. His research explores how students develop their conceptions of writing and what kinds of experiences change those beliefs. Rich Rice is Professor of English in the Technical Communication & Rhetoric program at Texas Tech University where he teaches and publishes in grant writing, rhetoric, intercultural communication, new media, and online pedagogy. He directs TTU’s Center for Global Communication. For more information see https://richrice.com.
+Enrique Paz is an assistant professor in the School of Literature, Writing, and Digital Humanities and the writing center director at Southern Illinois University Carbondale. His research explores how students develop their conceptions of writing and what kinds of experiences change those beliefs.
 
 Rich Rice is Professor of English in the Technical Communication & Rhetoric program at Texas Tech University where he teaches and publishes in grant writing, rhetoric, intercultural communication, new media, and online pedagogy. He directs TTU’s Center for Global Communication. For more information see https://richrice.com.
 
@@ -96,7 +96,7 @@ An international student Vanshika, who landed in Canada in 2023, shares her live
 
 Laura Vernon is a professor at Radford University where she teaches professional and business writing courses and produces scholarship in environmental rhetoric and in teaching and learning. Before earning her PhD in professional communication, she had a successful career as a newspaper editor, public relations practitioner, and environmental health writer.
 
-Massimo Verzella is Associate Professor of English Composition at Penn State Behrend. His main areas of interests are in virtual exchange, translation, and international professional communication. As a member of Penn State’s EDGE (Experiential Digital Global Engagement), he promotes globally networked learning. Brandon Westfall is a graduate student in Composition and Rhetoric at the University of Central Oklahoma, where he also serves as Instructor of Record. As a queer Afrolatino first-generation college student, Brandon is passionate about advancing his academic career and exploring the intersections of culture and rhetoric. His research primarily focuses on cultural rhetorics, with particular interests in queer theory and rhetoric, digital rhetoric, gender theory and rhetoric, and race theory and rhetoric.
+Massimo Verzella is Associate Professor of English Composition at Penn State Behrend. His main areas of interests are in virtual exchange, translation, and international professional communication. As a member of Penn State’s EDGE (Experiential Digital Global Engagement), he promotes globally networked learning.
 
 Brandon Westfall is a graduate student in Composition and Rhetoric at the University of Central Oklahoma, where he also serves as Instructor of Record. As a queer Afrolatino first-generation college student, Brandon is passionate about advancing his academic career and exploring the intersections of culture and rhetoric. His research primarily focuses on cultural rhetorics, with particular interests in queer theory and rhetoric, digital rhetoric, gender theory and rhetoric, and race theory and rhetoric.
 

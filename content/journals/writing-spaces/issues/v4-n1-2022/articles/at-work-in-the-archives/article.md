@@ -8,7 +8,7 @@ short-title: At Work in the Archives
 short-authors: Gaillet and Rose
 volume: 4
 year: 2022
-start-page: 100
+start-page: 101
 chapter-number: 8
 source-file: gaillet.pdf
 volume-title: Writing Spaces 4

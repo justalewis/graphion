@@ -5,6 +5,7 @@ Stage 2 (cleanups) is in `cleanups.py` and called from here.
 from __future__ import annotations
 
 import json
+import os
 import re
 import shutil
 import time
@@ -1674,6 +1675,7 @@ def _compile_typst(
     import typst as typst_lib
 
     typst_root = str(root or CONTENT_DIR)
+    fonts = _typst_font_paths()
     if PDF_UA_STANDARD:
         try:
             typst_lib.compile(
@@ -1681,6 +1683,7 @@ def _compile_typst(
                 output=str(out_pdf),
                 root=typst_root,
                 pdf_standards=PDF_UA_STANDARD,
+                font_paths=fonts,
             )
             return True
         except Exception as exc:
@@ -1696,8 +1699,23 @@ def _compile_typst(
   audit; fix the item above and render again.
 """,
                 )
-    typst_lib.compile(str(typ_path), output=str(out_pdf), root=typst_root)
+    typst_lib.compile(str(typ_path), output=str(out_pdf), root=typst_root,
+                      font_paths=fonts)
     return False
+
+
+def _typst_font_paths() -> list:
+    """Font folders from TYPST_FONT_PATHS, the variable the Typst CLI reads.
+
+    typst-py reads only the system fonts unless told otherwise, and a
+    machine whose EB Garamond is the variable font has no weight but the
+    default: Typst does not read a variable font's weight axis, so the
+    template's semibold heads and any bold came out regular. Static
+    weights in a folder named here fill the gap. The container installs
+    static fonts and needs none of this.
+    """
+    raw = os.environ.get("TYPST_FONT_PATHS", "")
+    return [p for p in raw.split(os.pathsep) if p and os.path.isdir(p)]
 
 
 def render_pdf(article_path: Path, journal_slug: str, part: str = "chapter") -> Path:
@@ -2553,6 +2571,10 @@ def _names_inline(authors) -> str:
     return ", ".join(names[:-1]) + f", and {names[-1]}"
 
 
+# Sections that group no chapters, so a book's contents gives them no head.
+_UNHEADED_SECTIONS = {"", "articles", "back matter", "front matter"}
+
+
 def _render_book_front_matter(issue: dict, journal: dict, articles: list,
                               meta: dict, out_dir: Path) -> Path:
     """A book's cover and contents page, for a series published as volumes.
@@ -2599,6 +2621,7 @@ def _render_book_front_matter(issue: dict, journal: dict, articles: list,
             "#pagebreak()\n")
 
     entries = []
+    section = None
     for art in articles:
         if (art.get("kind") or "article") == "editorial":
             continue
@@ -2607,6 +2630,17 @@ def _render_book_front_matter(issue: dict, journal: dict, articles: list,
             fm, _ = read_article_metadata(Path(art["project_path"]))
         except Exception:
             fm = {}
+        # A volume that groups its chapters (Writing Spaces 7) prints each
+        # group's name centred in bold above it. Back matter follows the
+        # last group with no head of its own, as the books set it.
+        here = str(fm.get("toc-section") or "").strip()
+        if here.lower() in _UNHEADED_SECTIONS:
+            here = ""
+        if here and here != section:
+            entries.append(
+                f"#block(width: {measure}, above: 1.5em, below: 0.2em, sticky: true)"
+                f"[#heading(level: 2, bookmarked: false, {_typst_str(here)})]\n")
+        section = here or section
         title_text = plain_text(fm.get("title") or art["title"]) or ""
         names = _names_inline(fm.get("author"))
         number = fm.get("chapter-number") if numbered else None
@@ -2649,6 +2683,8 @@ def _render_book_front_matter(issue: dict, journal: dict, articles: list,
 #set par(justify: false, leading: 0.45em, first-line-indent: 0pt)
 #show heading.where(level: 1): it => block(below: 1.6em,
   text(size: {heading_size}, weight: "regular", it.body))
+#show heading.where(level: 2): it => align(center,
+  text(size: 10.5pt, weight: "bold", it.body))
 #v(0.9in)
 = {heading}
 

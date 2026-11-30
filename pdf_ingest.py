@@ -827,6 +827,38 @@ def _modal(values: Iterable, ndigits: int = 1) -> float:
         return statistics.median(vals)
 
 
+def _text_block_top(body: list) -> float:
+    """Where the text block starts, from where each page's body text does.
+
+    The opening page votes only when it is the only page, since it sets its
+    text under the title. The rest vote to the nearest point, because one
+    page's first line sits a fraction lower than the next's. With no two
+    pages agreeing the highest start wins: a page whose first line is
+    lower has space above it, while nothing in body type is set above the
+    block.
+
+    Taking the plain mode got short documents wrong, where it matters most
+    and is seen least. `statistics.mode` answers with the first value when
+    none repeats, so on Writing Spaces 3's three-page contributors list the
+    opening page decided, and the first three lines of pages two and three
+    went out with the running heads: half of Cindy King's biography and of
+    Kirk St.Amant's.
+    """
+    pages = sorted({l.page for l in body})
+    if not pages:
+        return 0.0
+    tops = [min(l.top for l in body if l.page == p) for p in pages]
+    later = tops[1:] or tops
+    counts: dict = {}
+    for top in later:
+        counts[round(top)] = counts.get(round(top), 0) + 1
+    best = max(counts.values())
+    if best == 1:
+        return round(min(later), 1)
+    modal = min(v for v, c in counts.items() if c == best)
+    return round(min(t for t in later if round(t) == modal), 1)
+
+
 def learn_layout(lines: list, page_width: float) -> Layout:
     """Work out the body size and text block from the lines themselves."""
     body_size = _modal(l.size for l in lines)
@@ -852,8 +884,7 @@ def learn_layout(lines: list, page_width: float) -> Layout:
         body_size=body_size,
         body_left=_modal(l.x0 for l in body),
         body_right=max((l.x1 for l in body), default=page_width),
-        body_top=_modal(min(l.top for l in body if l.page == p)
-                        for p in sorted({l.page for l in body})),
+        body_top=_text_block_top(body),
         body_bottom=max((l.top for l in body), default=0.0),
         page_centre=page_width / 2,
         line_pitch=pitch,

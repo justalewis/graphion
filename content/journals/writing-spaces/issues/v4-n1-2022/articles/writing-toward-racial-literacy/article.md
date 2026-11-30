@@ -7,7 +7,7 @@ short-title: Writing toward Racial Literacy
 short-authors: Grayson
 volume: 4
 year: 2022
-start-page: 135
+start-page: 136
 chapter-number: 10
 source-file: grayson.pdf
 volume-title: Writing Spaces 4
