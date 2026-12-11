@@ -14,26 +14,31 @@ What we extract, and where it lands:
   <abstract>                   → YAML abstract:
   <body>/<div>/<head @n>       → # / ## / ### headings (level from @n)
   <body>/<div>/<p>             → paragraphs (with light inline markup)
-  <body>/<figure>              → figure caption as a paragraph
-                                 prefixed with FIGURE N. (no image yet)
+  <body>/<figure>              → either a cropped PNG + caption, or a
+                                 caption-only placeholder paragraph —
+                                 see `extract_figures` below.
   <listBibl>/<biblStruct>      → formatted MLA-ish Works Cited entry
 
 What this deliberately skips:
 
-  * Figure images. GROBID identifies regions but doesn't export them;
-    the editor uploads figures separately via the Assets form, same
-    as the HTML ingest path.
   * Formulas. GROBID can emit MathML but the downstream Typst
     template doesn't render it today. Rendered as literal text.
   * Footnotes. GROBID carries them in <note> elements; left to a
     follow-up because their position in the body is lossy.
+
+Figure images used to be skipped. They are extracted now when the
+caller passes an `extract_figures` callback to `convert`: that callback
+is invoked once per `<figure>` and returns the relative path of a
+cropped PNG, which this module then splices into the Markdown as a
+real image reference. When no callback is passed the module keeps its
+old caption-only placeholder behaviour, so it stays usable standalone.
 
 The output intentionally mirrors what the DOCX path produces, so the
 Stage 2 cleanups run unchanged.
 """
 from __future__ import annotations
 
-from typing import List, Optional, Tuple
+from typing import Callable, List, Optional, Tuple
 
 
 TEI_NS = "http://www.tei-c.org/ns/1.0"
@@ -184,12 +189,51 @@ def _format_reference(bibl) -> str:
     return entry.rstrip(",") + ("" if entry.endswith(".") else ".")
 
 
-def convert(tei_xml: str) -> Tuple[dict, str]:
+#: Callback type: given a <figure> element and its 1-indexed order in
+#: the document, return the relative asset path of a written PNG, or
+#: None to signal "could not extract this one; fall back to placeholder."
+FigureExtractor = Callable[[object, int], Optional[str]]
+
+
+def _figure_markdown(fig, caption_text: str, image_rel: Optional[str], number: int) -> str:
+    """Render one <figure>'s Markdown line.
+
+    With an image path → `![caption](path){#fig:N}` so `figures-filter.lua`
+    can auto-number and cross-reference it. Without one → the legacy
+    italic-placeholder form, so a standalone caller still gets readable
+    output.
+
+    The identifier prefix is `fig:` because that is what the downstream
+    Lua filter keys off; the integer after it is just a per-document
+    unique disambiguator — the Lua filter re-numbers on registration
+    order, which is document order, which is also this order.
+    """
+    cap = (caption_text or "").strip()
+    if image_rel:
+        # Pipe `|` would open an attribute list without braces; we use
+        # the `{#fig:N}` form unconditionally so the filter picks it up.
+        return f"![{cap}]({image_rel}){{#fig:{number}}}"
+    if cap:
+        return f"*Figure caption (image not extracted): {cap}*"
+    return ""
+
+
+def convert(
+    tei_xml: str,
+    extract_figures: Optional[FigureExtractor] = None,
+) -> Tuple[dict, str]:
     """Parse a GROBID TEI string → (front_matter dict, body markdown str).
 
     front_matter is a dict suitable to `yaml.safe_dump` as the YAML block
     at the top of article-raw.md. body is plain markdown; headings use
     ATX form so it matches what the DOCX path produces.
+
+    `extract_figures`, when passed, is called once for each <figure> in
+    document order with `(figure_element, figure_number)`. It returns a
+    relative image path to splice into the Markdown, or None to fall
+    back to the caption-only placeholder for that figure. When no
+    callback is passed every figure gets the placeholder — this keeps
+    the module usable without a PDF alongside.
     """
     from lxml import etree
 
@@ -225,6 +269,7 @@ def convert(tei_xml: str) -> Tuple[dict, str]:
 
     # Body
     body_lines: List[str] = []
+    figure_counter = 0
     body = root.find(f".//{_q('text')}/{_q('body')}")
     if body is not None:
         # GROBID nests sections as <div> siblings under <body>, each with
@@ -239,16 +284,30 @@ def convert(tei_xml: str) -> Tuple[dict, str]:
                 txt = _inline_text(p).strip()
                 if txt:
                     body_lines.append(txt)
-            # Figure captions — image stays in the PDF, caption is the
-            # only text GROBID preserves. Mark it so the editor can swap
-            # in the real image later.
-            for i, fig in enumerate(div.findall(_q("figure")), start=1):
-                cap = fig.find(_q("figDesc")) or fig.find(_q("head"))
-                if cap is not None and (_inline_text(cap) or "").strip():
-                    body_lines.append(
-                        f"*Figure caption (image not extracted): "
-                        f"{_inline_text(cap).strip()}*"
-                    )
+            # Figures. Each gets a doc-wide 1-indexed number so the
+            # cropped PNG is named consistently with the Markdown
+            # reference the Lua filter later numbers.
+            for fig in div.findall(_q("figure")):
+                figure_counter += 1
+                # `figDesc` is GROBID's preferred caption element; `head`
+                # is the fallback. lxml makes element truth-testing a
+                # FutureWarning (an empty-child element reads as falsy
+                # today, always-True tomorrow), so the fallback is
+                # explicit rather than a short-circuit `or`.
+                cap = fig.find(_q("figDesc"))
+                if cap is None:
+                    cap = fig.find(_q("head"))
+                caption_text = _inline_text(cap) if cap is not None else ""
+                image_rel: Optional[str] = None
+                if extract_figures is not None:
+                    try:
+                        image_rel = extract_figures(fig, figure_counter)
+                    except Exception:
+                        image_rel = None
+                line = _figure_markdown(fig, caption_text, image_rel,
+                                        figure_counter)
+                if line:
+                    body_lines.append(line)
 
     # References
     ref_lines: List[str] = []

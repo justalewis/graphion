@@ -59,6 +59,7 @@ def extract_tei(
     url: Optional[str] = None,
     consolidate_header: int = 1,
     consolidate_citations: int = 0,
+    tei_coordinates: Optional[list] = None,
     timeout: float = 600.0,
 ) -> str:
     """POST a PDF to /api/processFulltextDocument, return the TEI string.
@@ -69,19 +70,37 @@ def extract_tei(
     the references as-parsed; set to 1 if you want each reference reconciled
     to its Crossref record (slow).
 
+    `tei_coordinates` is a list of element names that GROBID should stamp
+    with `coords="page,x,y,w,h;..."` attributes on the returned TEI, so the
+    caller can crop figures (or other regions) out of the page raster at
+    those coordinates. Defaults to `["figure"]`, which is what the figure
+    extraction path needs; pass `[]` (NOT `None`) to opt out, or a longer
+    list — e.g. `["figure", "formula", "biblStruct"]` — if you need more.
+
+    `coordsPrintFigure` in GROBID's standard docker image has the
+    coordinate flag enabled by default, so this should just work. A
+    stripped-down GROBID that starts with the flag off will quietly omit
+    the attribute: nothing errors, you just get no coords. If figures
+    stop extracting, that is the first thing to check.
+
     Raises RuntimeError on any non-200 so the caller can fall back cleanly.
     """
     base = (url or grobid_url()).rstrip("/")
+    data = {
+        "consolidateHeader": str(consolidate_header),
+        "consolidateCitations": str(consolidate_citations),
+        "segmentSentences": "0",
+        "includeRawAffiliations": "1",
+    }
+    coords_list = ["figure"] if tei_coordinates is None else list(tei_coordinates)
+    if coords_list:
+        # GROBID's form accepts a comma-joined list under `teiCoordinates`.
+        data["teiCoordinates"] = ",".join(coords_list)
     with open(pdf_path, "rb") as fh:
         r = _requests().post(
             f"{base}/api/processFulltextDocument",
             files={"input": (Path(pdf_path).name, fh, "application/pdf")},
-            data={
-                "consolidateHeader": str(consolidate_header),
-                "consolidateCitations": str(consolidate_citations),
-                "segmentSentences": "0",
-                "includeRawAffiliations": "1",
-            },
+            data=data,
             timeout=timeout,
         )
     if r.status_code != 200:

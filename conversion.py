@@ -588,24 +588,53 @@ def ingest_pdf_grobid(
     is expected to fall back to pdfplumber-based `ingest_pdf`.
     """
     import grobid_client
+    import pdf_figure_crop
     import tei_to_markdown
     import yaml
 
     article_path.mkdir(parents=True, exist_ok=True)
-    (article_path / "assets").mkdir(exist_ok=True)
+    assets_dir = article_path / "assets"
+    assets_dir.mkdir(exist_ok=True)
 
     source_copy = article_path / "source.pdf"
     if Path(pdf_path).resolve() != source_copy.resolve():
         shutil.copy2(pdf_path, source_copy)
 
     t0 = time.time()
+    # `teiCoordinates=figure` is what the GROBID client defaults to; it
+    # requires GROBID to have been started with the coordinate module
+    # enabled (it IS on by default in the standard docker image, so this
+    # just works there — a stripped-down build that turned it off will
+    # quietly return figures with no `coords=` attribute, and the figure
+    # crop callback will fall back to caption-only placeholders).
     tei_xml = grobid_client.extract_tei(source_copy, url=grobid_url)
     tei_elapsed = time.time() - t0
 
     tei_path = article_path / "source.tei.xml"
     tei_path.write_text(tei_xml, encoding="utf-8")
 
-    fm, body_md = tei_to_markdown.convert(tei_xml)
+    # Callback: crop each <figure> to assets/figure-N.png. Numbering is
+    # document-order (1-indexed), matched to the Lua filter's convention
+    # downstream — content/journals/lics/template/figures-filter.lua
+    # registers labels in walk order and reassigns the printed number.
+    fig_ok = 0
+    fig_fail = 0
+
+    def _extract(fig_el, n):
+        nonlocal fig_ok, fig_fail
+        coords = (fig_el.get("coords") or "").strip()
+        if not coords:
+            fig_fail += 1
+            return None
+        rel = f"assets/figure-{n}.png"
+        out = article_path / rel
+        if pdf_figure_crop.crop_figure(source_copy, coords, out):
+            fig_ok += 1
+            return rel
+        fig_fail += 1
+        return None
+
+    fm, body_md = tei_to_markdown.convert(tei_xml, extract_figures=_extract)
 
     raw_md = article_path / "article-raw.md"
     if fm:
@@ -625,6 +654,7 @@ def ingest_pdf_grobid(
         f"tei cached at: {tei_path.name}\n"
         f"grobid elapsed: {tei_elapsed:.2f}s\n"
         f"front matter fields: {', '.join(fm.keys()) if fm else '(none)'}\n"
+        f"figures cropped: {fig_ok} ok, {fig_fail} fallback-to-placeholder\n"
     )
     _append_log(article_path, "Stage 1: PDF ingest (GROBID)", body)
 
