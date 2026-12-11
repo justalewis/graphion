@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Start a new layout from HTML / CSS{% endblock %}
+{% block content %}
+<section class="card" style="max-width: 46rem;">
+  <h1>Start a new layout from HTML / CSS</h1>
+  <p class="help-text">
+    Upload one or more <code>.css</code> files and/or <code>.html</code> files with
+    inline <code>&lt;style&gt;</code> blocks, and Graphion will read the semantic
+    selectors (<code>body</code>, <code>h1</code>–<code>h3</code>, <code>a</code>,
+    <code>@page</code>, <code>.abstract</code>) and produce a draft TemplateSpec.
+    Like the IDML path, you can edit the extracted values on the next screen and
+    preview against a canary article before saving as a new journal.
+  </p>
+  <p class="help-text">
+    Linked stylesheets (<code>&lt;link href="..."&gt;</code>) are <strong>not</strong>
+    fetched — only the files you upload are read. If an HTML file depends on an
+    external stylesheet, include it in the upload.
+  </p>
+
+  <form method="post" enctype="multipart/form-data" class="stack">
+    <label>Layout / journal name
+      <input type="text" name="name" placeholder="e.g. Rhetoric Review" />
+      <span class="help-text">Optional — you can set this on save too.</span>
+    </label>
+
+    <label>CSS / HTML files <span style="color:#b54e2c">*</span>
+      <input type="file" name="sources" accept=".css,.html,.htm" multiple required />
+      <span class="help-text">
+        Select one or more. Rules are walked in upload order so a later file's
+        <code>body { color: … }</code> overrides an earlier one's. Inline
+        <code>&lt;style&gt;</code> blocks in HTML files are extracted and parsed
+        the same way as a separate CSS file.
+      </span>
+    </label>
+
+    <label>Reference PDF (optional)
+      <input type="file" name="reference_pdf" accept=".pdf" />
+      <span class="help-text">If you have the designer's PDF export of the same document, upload it here — the preview will show the generated galley side by side with it.</span>
+    </label>
+
+    <div>
+      <button type="submit">Extract styles</button>
+      <a class="button ghost" href="{{ url_for('dashboard') }}">Cancel</a>
+    </div>
+  </form>
+</section>
+{% endblock %}

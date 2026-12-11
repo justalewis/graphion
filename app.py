@@ -366,6 +366,60 @@ def register_routes(app: Flask):
             idml_new_layout.write_name(staging, journal_name)
         return redirect(url_for("idml_review", token=token))
 
+    @app.route("/journals/new-from-html", methods=["GET", "POST"])
+    @login_required
+    def html_upload_start():
+        """HTML + CSS variant of /journals/new-from-idml. Accepts one or more
+        .css and/or .html files, parses them with css_extractor, produces a
+        draft spec, and hands off to the same review → preview → save flow."""
+        import css_extractor, idml_new_layout
+        from config import CONTENT_DIR as _CD
+
+        if request.method == "GET":
+            return render_template("html_upload.html")
+
+        files = request.files.getlist("sources")
+        reference_pdf = request.files.get("reference_pdf")
+        journal_name = (request.form.get("name") or "").strip()
+
+        files = [f for f in files if f and f.filename]
+        if not files:
+            flash("Pick at least one .css or .html file.", "error")
+            return redirect(request.url)
+        allowed_exts = {".css", ".html", ".htm"}
+        for f in files:
+            ext = Path(f.filename).suffix.lower()
+            if ext not in allowed_exts:
+                flash(f"{f.filename}: only .css, .html, and .htm are supported.", "error")
+                return redirect(request.url)
+
+        token = idml_new_layout.new_token(_CD)
+        staging = idml_new_layout.staging_dir(_CD, token)
+        sources_dir = staging / "html_sources"
+        sources_dir.mkdir()
+        paths = []
+        for f in files:
+            dest = sources_dir / secure_filename(f.filename)
+            f.save(dest)
+            paths.append(dest)
+
+        if reference_pdf and reference_pdf.filename:
+            if not reference_pdf.filename.lower().endswith(".pdf"):
+                flash("Reference file must be a PDF; ignored.", "warning")
+            else:
+                reference_pdf.save(staging / "reference.pdf")
+
+        try:
+            spec = css_extractor.extract_spec(paths, name=journal_name or None)
+        except Exception as exc:
+            flash(f"Could not parse the uploaded files: {exc}", "error")
+            return redirect(request.url)
+
+        idml_new_layout.write_draft_spec(staging, spec)
+        if journal_name:
+            idml_new_layout.write_name(staging, journal_name)
+        return redirect(url_for("idml_review", token=token))
+
     @app.route("/journals/new-from-idml/<token>/review", methods=["GET", "POST"])
     @login_required
     def idml_review(token):
