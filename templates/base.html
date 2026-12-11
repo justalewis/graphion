@@ -10,10 +10,10 @@
 </head>
 <body>
   <header class="topbar">
-    <div class="brand"><a href="{{ url_for('dashboard') }}">Graphion</a></div>
+    <div class="brand"><a href="{{ url_for('landing') }}">Graphion</a></div>
     {% if current_user.is_authenticated %}
     <nav>
-      <a href="{{ url_for('dashboard') }}">Dashboard</a>
+      <a href="{{ url_for('dashboard') }}">Layout</a>
       <a href="{{ url_for('issues_list') }}">Issues</a>
       <a href="{{ url_for('accessibility_home') }}">Accessibility</a>
       <a href="{{ url_for('assess_archive') }}">Assess</a>

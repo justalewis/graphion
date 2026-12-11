@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Graphion{% endblock %}
+{% block content %}
+<section class="landing" style="max-width: 48rem; margin: 2rem auto; text-align: center;">
+  <header style="margin-bottom: 2.5rem;">
+    <h1 style="font-size: 2.25rem; margin-bottom: 0.4rem;">Graphion</h1>
+    <p class="dim" style="font-size: 1.05rem;">What are you here to do?</p>
+  </header>
+
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem;">
+    <a class="card" href="{{ url_for('dashboard') }}"
+       style="display: block; text-align: left; text-decoration: none; color: inherit; padding: 1.5rem; border: 1px solid var(--rule); border-radius: 8px; background: #fff; transition: border-color 0.15s, transform 0.15s;"
+       onmouseover="this.style.borderColor='#5a3a1f'; this.style.transform='translateY(-1px)';"
+       onmouseout="this.style.borderColor=''; this.style.transform='';">
+      <h2 style="margin: 0 0 0.5rem; font-size: 1.35rem;">Layout</h2>
+      <p class="dim" style="margin: 0;">Take a manuscript from draft to publication-grade galley — ingest a DOCX, set metadata, render HTML, PDF, EPUB, and the CrossRef deposit.</p>
+    </a>
+    <a class="card" href="{{ url_for('accessibility_home') }}"
+       style="display: block; text-align: left; text-decoration: none; color: inherit; padding: 1.5rem; border: 1px solid var(--rule); border-radius: 8px; background: #fff; transition: border-color 0.15s, transform 0.15s;"
+       onmouseover="this.style.borderColor='#5a3a1f'; this.style.transform='translateY(-1px)';"
+       onmouseout="this.style.borderColor=''; this.style.transform='';">
+      <h2 style="margin: 0 0 0.5rem; font-size: 1.35rem;">Accessibility</h2>
+      <p class="dim" style="margin: 0;">Audit and remediate for PDF/UA, HTML a11y, alt text, and reading-order — issue-by-issue, with an ACR at the end.</p>
+    </a>
+  </div>
+
+  <p class="dim" style="margin-top: 2rem; font-size: 0.9rem;">
+    Each workspace lists LiCS, Writing Spaces, and any other journal or collection you have set up, with a "Start a journal or collection" option for new work.
+  </p>
+</section>
+{% endblock %}

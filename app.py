@@ -224,9 +224,22 @@ def register_routes(app: Flask):
         logout_user()
         return redirect(url_for("login"))
 
-    # ---------- dashboard ----------
+    # ---------- landing ----------
 
+    # The root is a two-card picker (Layout | Accessibility) so visitors who
+    # arrive without context pick a mode first. Left public — visitors
+    # should see what the tool does before they are sent to a login form.
+    # The mode pages themselves keep their own @login_required.
     @app.route("/")
+    def landing():
+        return render_template("landing.html")
+
+    # ---------- dashboard (the Layout mode's workspace) ----------
+
+    # URL moved from "/" to "/layout" to make room for the landing page.
+    # Endpoint name stays "dashboard" so the ~9 internal url_for("dashboard")
+    # call sites still resolve without edits — they now resolve to /layout.
+    @app.route("/layout")
     @login_required
     def dashboard():
         journals = db.query_all("SELECT * FROM journals ORDER BY name")
