@@ -122,7 +122,7 @@
       <p class="help-text">Determines how in-text citations and the Works Cited list are formatted when an article has a <code>references.bib</code>. Selecting a style here copies the corresponding CSL file into the journal template (replacing any prior one). To use a style not in this list, drop a <code>.csl</code> file directly into the journal's template directory and select <em>Custom</em>.</p>
     </div>
     <label>Style
-      <select name="citation_style">
+      <select name="citation_style" id="citation-style-select">
         {% set current_style = journal['citation_style'] or '' %}
         {% for key, label in bundled_styles %}
         <option value="{{ key }}" {% if current_style == key %}selected{% endif %}>{{ label }}</option>
@@ -130,6 +130,60 @@
         <option value="custom" {% if not current_style %}selected{% endif %}>Custom (managed by file in template/)</option>
       </select>
     </label>
+
+    <details style="margin-top: 0.5rem;">
+      <summary style="cursor: pointer; font-size: 0.9rem;">Detect from a sample</summary>
+      <p class="help-text" style="margin-top: 0.5rem;">
+        Paste the Works Cited section from an article you want this style to match,
+        then <em>Detect</em>. The dropdown above will pre-select whichever bundled
+        CSL most resembles what you pasted. Save the form to apply.
+      </p>
+      <textarea id="csl-sample" rows="8" style="width: 100%; font: 0.85rem/1.4 ui-monospace, Menlo, Consolas, monospace;"
+        placeholder="Berger, Dan, Mariame Kaba, and David Stein. &quot;What Abolitionists Do.&quot; Jacobin, 24 Aug. 2017.&#10;&#10;Davis, Angela. An Autobiography. International Publishers, 1974."></textarea>
+      <div style="margin-top: 0.5rem;">
+        <button type="button" id="csl-detect-btn">Detect</button>
+        <span id="csl-detect-status" class="help-text" style="margin-left: 0.5rem;"></span>
+      </div>
+    </details>
+
+    <script>
+      (function () {
+        const btn = document.getElementById("csl-detect-btn");
+        const sel = document.getElementById("citation-style-select");
+        const ta  = document.getElementById("csl-sample");
+        const status = document.getElementById("csl-detect-status");
+        if (!btn || !sel || !ta) return;
+        btn.addEventListener("click", async () => {
+          const text = (ta.value || "").trim();
+          if (!text) { status.textContent = "Paste some references first."; return; }
+          status.textContent = "Detecting…";
+          try {
+            const r = await fetch({{ url_for('api_detect_csl')|tojson }}, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ sample: text }),
+            });
+            if (!r.ok) throw new Error("HTTP " + r.status);
+            const data = await r.json();
+            const top = data.ranked && data.ranked[0];
+            if (!top || !top.is_confident) {
+              status.textContent = "No confident match — pick manually.";
+              return;
+            }
+            const opt = Array.from(sel.options).find(o => o.value === top.style_key);
+            if (opt) {
+              sel.value = top.style_key;
+              status.textContent = "Selected " + top.display_name +
+                " (score " + top.score.toFixed(2) + "). Save to apply.";
+            } else {
+              status.textContent = top.display_name + " isn't in the dropdown; score " + top.score.toFixed(2) + ".";
+            }
+          } catch (e) {
+            status.textContent = "Error: " + e.message;
+          }
+        });
+      })();
+    </script>
 
     <div class="section-divider">
       <h2>Table of contents</h2>

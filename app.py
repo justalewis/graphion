@@ -366,6 +366,41 @@ def register_routes(app: Flask):
             idml_new_layout.write_name(staging, journal_name)
         return redirect(url_for("idml_review", token=token))
 
+    @app.route("/api/detect-csl", methods=["POST"])
+    @login_required
+    def api_detect_csl():
+        """Score the bundled CSLs against a pasted Works-Cited sample.
+
+        Request body: JSON `{"sample": "<raw text>"}`. Returns a ranked
+        list of candidates with scores + a `best` field set when the top
+        candidate crosses the confidence threshold. Used by the Journal
+        Settings "Detect from a sample" widget; also callable directly.
+        """
+        import csl_detector
+
+        payload = request.get_json(silent=True) or {}
+        sample = payload.get("sample") or ""
+        ranked = csl_detector.detect(sample)
+        best = csl_detector.best(sample)
+        return jsonify({
+            "ranked": [
+                {
+                    "style_key": m.style_key,
+                    "display_name": m.display_name,
+                    "score": round(m.score, 3),
+                    "raw_score": m.raw_score,
+                    "is_confident": m.is_confident,
+                    "hits": m.hits,
+                }
+                for m in ranked
+            ],
+            "best": {
+                "style_key": best.style_key,
+                "display_name": best.display_name,
+                "score": round(best.score, 3),
+            } if best else None,
+        })
+
     @app.route("/journals/new-from-html", methods=["GET", "POST"])
     @login_required
     def html_upload_start():
