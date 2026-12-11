@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Start a new layout from a PDF{% endblock %}
+{% block content %}
+<section class="card" style="max-width: 46rem;">
+  <h1>Start a new layout from a PDF</h1>
+  <p class="help-text">
+    Upload a published galley PDF and Graphion will read fonts, sizes, colors,
+    and page geometry; cluster font sizes to infer body and heading levels; and
+    scan the last portion of the text for a recognisable CSL style. A draft
+    TemplateSpec lands on the next screen for review before you save it as a
+    new journal.
+  </p>
+  <p class="help-text" style="border-left: 3px solid #b54e2c; padding-left: 0.75rem;">
+    <strong>Lowest-fidelity path.</strong> A PDF carries only placed ink, so
+    alignment, first-line indent, and leading can't be read back reliably —
+    those stay at the classic-scholarly defaults. Heading levels are inferred
+    from font-size frequency (modal size = body; larger clusters = h1/h2/h3),
+    which gets the common cases right but still wants an editor's eye on the
+    preview. If you have the IDML or HTML/CSS source instead, use those paths
+    — they recover much more structure.
+  </p>
+
+  <form method="post" enctype="multipart/form-data" class="stack">
+    <label>Layout / journal name
+      <input type="text" name="name" placeholder="e.g. Rhetoric Review" />
+      <span class="help-text">Optional — you can set this on save too.</span>
+    </label>
+
+    <label>Galley PDF <span style="color:#b54e2c">*</span>
+      <input type="file" name="pdf" accept=".pdf" required />
+      <span class="help-text">Any PDF that renders the layout you want to match. Scholarly articles work best because the extractor's heading heuristics expect frontmatter + body + references.</span>
+    </label>
+
+    <label>Reference PDF for the preview (optional)
+      <input type="file" name="reference_pdf" accept=".pdf" />
+      <span class="help-text">Leave blank to use the uploaded PDF itself as the reference — the preview will show the generated canary side by side against it.</span>
+    </label>
+
+    <div>
+      <button type="submit">Extract styles</button>
+      <a class="button ghost" href="{{ url_for('dashboard') }}">Cancel</a>
+    </div>
+  </form>
+</section>
+{% endblock %}

@@ -401,6 +401,69 @@ def register_routes(app: Flask):
             } if best else None,
         })
 
+    @app.route("/journals/new-from-pdf", methods=["GET", "POST"])
+    @login_required
+    def pdf_upload_start():
+        """PDF variant of /journals/new-from-idml. Accepts one .pdf file,
+        runs pdf_extractor against it, lands on the shared review flow.
+
+        Low-fidelity path: the PDF carries only placed ink so the review
+        screen's role is heavier than with IDML or HTML/CSS. The flash
+        on redirect says so explicitly."""
+        import pdf_extractor, idml_new_layout
+        from config import CONTENT_DIR as _CD
+
+        if request.method == "GET":
+            return render_template("pdf_upload.html")
+
+        pdf_file = request.files.get("pdf")
+        reference_pdf = request.files.get("reference_pdf")
+        journal_name = (request.form.get("name") or "").strip()
+
+        if not pdf_file or not pdf_file.filename:
+            flash("Pick a .pdf file to extract from.", "error")
+            return redirect(request.url)
+        if not pdf_file.filename.lower().endswith(".pdf"):
+            flash("That file isn't a .pdf.", "error")
+            return redirect(request.url)
+
+        token = idml_new_layout.new_token(_CD)
+        staging = idml_new_layout.staging_dir(_CD, token)
+        pdf_path = staging / "source.pdf"
+        pdf_file.save(pdf_path)
+
+        # The uploaded PDF doubles as the natural reference for the preview
+        # side-by-side — the goal is almost always to match what that PDF
+        # shows — so copy it over unless the user uploaded a different one.
+        if reference_pdf and reference_pdf.filename:
+            if not reference_pdf.filename.lower().endswith(".pdf"):
+                flash("Reference file must be a PDF; falling back to the source.", "warning")
+                import shutil as _sh
+                _sh.copy2(pdf_path, staging / "reference.pdf")
+            else:
+                reference_pdf.save(staging / "reference.pdf")
+        else:
+            import shutil as _sh
+            _sh.copy2(pdf_path, staging / "reference.pdf")
+
+        try:
+            spec = pdf_extractor.extract_spec(pdf_path, name=journal_name or None)
+        except Exception as exc:
+            flash(f"Could not read that PDF: {exc}", "error")
+            return redirect(request.url)
+
+        idml_new_layout.write_draft_spec(staging, spec)
+        if journal_name:
+            idml_new_layout.write_name(staging, journal_name)
+        flash(
+            "PDF extraction is a best-effort reading of placed ink — alignment, "
+            "first-line indent, and leading are left at the defaults, and "
+            "heading levels are inferred from font-size clusters. Verify on "
+            "the preview before saving.",
+            "warning",
+        )
+        return redirect(url_for("idml_review", token=token))
+
     @app.route("/journals/new-from-html", methods=["GET", "POST"])
     @login_required
     def html_upload_start():
