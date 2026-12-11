@@ -869,18 +869,62 @@ def register_routes(app: Flask):
                         )
                 elif ext == ".pdf":
                     # A PDF carries no structure, only placed ink, so ingest
-                    # infers the structure back and is a reading rather than a
-                    # conversion. Say so: the editor has to check this one
-                    # against the page in a way a DOCX ingest does not need.
+                    # has to infer the structure back out. There are two paths:
+                    #   * GROBID — a local docker service that parses scholarly
+                    #     PDFs and emits TEI with real structure. Much higher
+                    #     fidelity, but only reachable where it is deployed
+                    #     (typically a workstation at http://localhost:8070).
+                    #   * pdfplumber — the always-available geometry-based
+                    #     reader. Works anywhere; loses heading semantics.
+                    # Prefer GROBID when it answers its /api/isalive probe.
+                    import grobid_client
+                    used_grobid = False
+                    if grobid_client.available():
+                        try:
+                            conversion.ingest_pdf_grobid(staged, apath)
+                            used_grobid = True
+                        except Exception as exc:
+                            flash(
+                                f"GROBID ingest failed ({exc}); falling back "
+                                "to the geometry-based reader.",
+                                "warning",
+                            )
+                    if not used_grobid:
+                        try:
+                            conversion.ingest_pdf(staged, apath)
+                        except Exception as exc:
+                            flash(f"PDF ingest failed: {exc}", "error")
+                            return redirect(request.url)
+                    if used_grobid:
+                        flash(
+                            "PDF ingest via GROBID: title, authors, abstract, "
+                            "sections, and references were read from the "
+                            "scholarly structure. Figure images stay in the "
+                            "PDF; upload them separately via the Assets form.",
+                            "success",
+                        )
+                    else:
+                        flash(
+                            "PDF ingest via pdfplumber rebuilds structure "
+                            "from the page layout; check headings, paragraph "
+                            "breaks, and any hyphenated words against the "
+                            "original before publishing.",
+                            "warning",
+                        )
+                elif ext in (".html", ".htm"):
+                    # HTML carries its own structure, so Pandoc reads it
+                    # directly. Fidelity is close to DOCX for well-formed
+                    # markup; messy page-scrape HTML still works but the
+                    # editor may need to clean a few artifacts.
                     try:
-                        conversion.ingest_pdf(staged, apath)
+                        conversion.ingest_html(staged, apath)
                     except Exception as exc:
-                        flash(f"PDF ingest failed: {exc}", "error")
+                        flash(f"HTML ingest failed: {exc}", "error")
                         return redirect(request.url)
                     flash(
-                        "PDF ingest rebuilds structure from the page layout; "
-                        "check headings, paragraph breaks, and any hyphenated "
-                        "words against the original before publishing.",
+                        "HTML ingest kept the semantic markup; images "
+                        "referenced by relative path need to be uploaded "
+                        "separately via the article's Assets form.",
                         "warning",
                     )
                 else:

@@ -4,6 +4,7 @@ Stage 2 (cleanups) is in `cleanups.py` and called from here.
 """
 from __future__ import annotations
 
+import functools
 import json
 import os
 import re
@@ -511,6 +512,123 @@ def carry_editor_fields(front_matter: dict, previous: str) -> tuple:
         front_matter[field_name] = value
         carried.append(field_name)
     return front_matter, tuple(carried)
+
+
+def ingest_html(
+    html_path: Path,
+    article_path: Path,
+) -> IngestResult:
+    """Run Pandoc on the HTML source, write `article-raw.md`.
+
+    HTML carries its own structure, so Pandoc's native html reader does
+    the work. Page-scrape soup (Google Docs class salad, Word's <o:p>
+    tags, unused <style> blocks) comes through without a preprocessor:
+    Pandoc drops inline styles and <style> content and keeps the
+    semantic elements intact.
+
+    Images referenced by relative path will be missing from the article
+    directory and need to be uploaded separately via the usual assets
+    form. Absolute image URLs stay as absolute URLs in the Markdown; a
+    human can pull those down and rewrite the src if a self-contained
+    galley matters. This is the known trade-off vs. DOCX, where images
+    travel inside the file and Pandoc extracts them into assets/.
+    """
+    article_path.mkdir(parents=True, exist_ok=True)
+    (article_path / "assets").mkdir(exist_ok=True)
+
+    source_copy = article_path / "source.html"
+    if Path(html_path).resolve() != source_copy.resolve():
+        shutil.copy2(html_path, source_copy)
+
+    raw_md = article_path / "article-raw.md"
+    extra = [
+        "--wrap=none",
+        "--markdown-headings=atx",
+    ]
+
+    t0 = time.time()
+    pypandoc.convert_file(
+        str(source_copy),
+        to="markdown",
+        format="html",
+        outputfile=str(raw_md),
+        extra_args=extra,
+    )
+    dt = time.time() - t0
+
+    body = (
+        f"pandoc version: {_pandoc_version()}\n"
+        f"input: {source_copy.name}\n"
+        f"output: {raw_md.name}\n"
+        f"elapsed: {dt:.2f}s\n"
+    )
+    _append_log(article_path, "Stage 1: HTML ingest", body)
+
+    return IngestResult(raw_md_path=raw_md, log=body, has_tracked_changes=False)
+
+
+def ingest_pdf_grobid(
+    pdf_path: Path,
+    article_path: Path,
+    grobid_url: Optional[str] = None,
+) -> IngestResult:
+    """Send the PDF to GROBID; write its TEI reading as article-raw.md.
+
+    This is the high-fidelity path for the "author lost the Word source,
+    we only have the galley" recovery case. GROBID parses scholarly
+    structure that pdfplumber geometry cannot see — the difference
+    between an H1 and a 13pt-centered paragraph, author / affiliation
+    blocks, the references list as discrete entries.
+
+    The source PDF is kept beside the article like `source.docx` is.
+    GROBID's raw TEI is kept too (`source.tei.xml`) so a later re-run
+    can skip the model inference and work from the cached parse.
+
+    Raises RuntimeError if GROBID is unreachable or errors; the caller
+    is expected to fall back to pdfplumber-based `ingest_pdf`.
+    """
+    import grobid_client
+    import tei_to_markdown
+    import yaml
+
+    article_path.mkdir(parents=True, exist_ok=True)
+    (article_path / "assets").mkdir(exist_ok=True)
+
+    source_copy = article_path / "source.pdf"
+    if Path(pdf_path).resolve() != source_copy.resolve():
+        shutil.copy2(pdf_path, source_copy)
+
+    t0 = time.time()
+    tei_xml = grobid_client.extract_tei(source_copy, url=grobid_url)
+    tei_elapsed = time.time() - t0
+
+    tei_path = article_path / "source.tei.xml"
+    tei_path.write_text(tei_xml, encoding="utf-8")
+
+    fm, body_md = tei_to_markdown.convert(tei_xml)
+
+    raw_md = article_path / "article-raw.md"
+    if fm:
+        yaml_block = yaml.safe_dump(fm, allow_unicode=True,
+                                    sort_keys=False, default_flow_style=False)
+        raw_md.write_text(
+            f"---\n{yaml_block}---\n\n{body_md}",
+            encoding="utf-8",
+        )
+    else:
+        raw_md.write_text(body_md, encoding="utf-8")
+
+    body = (
+        f"grobid url: {grobid_client.grobid_url()}\n"
+        f"input: {source_copy.name}\n"
+        f"output: {raw_md.name}\n"
+        f"tei cached at: {tei_path.name}\n"
+        f"grobid elapsed: {tei_elapsed:.2f}s\n"
+        f"front matter fields: {', '.join(fm.keys()) if fm else '(none)'}\n"
+    )
+    _append_log(article_path, "Stage 1: PDF ingest (GROBID)", body)
+
+    return IngestResult(raw_md_path=raw_md, log=body, has_tracked_changes=False)
 
 
 def ingest_pdf(pdf_path: Path, article_path: Path,
@@ -1195,6 +1313,8 @@ def should_print_license(fm: dict, body: str) -> bool:
     This decides whether it also has to be printed: it does, unless the text
     already says it.
     """
+    if fm.get("print-license") is False:
+        return False        # print states none (a contributors' list)
     return bool(str(fm.get("license") or "").strip()) and not body_states_license(body)
 
 
@@ -1221,21 +1341,48 @@ def _nest_quotes(title: str) -> str:
                  .replace('"', "'"))
 
 
-def _teacher_front_matter(fm: dict) -> dict:
+def _teacher_heading(article_path: Path) -> str:
+    """The text of the heading the teaching resources open with in the
+    article's Markdown, as the printed volume worded it; "" if none."""
+    try:
+        _fm, body = read_article_metadata(article_path)
+    except Exception:
+        return ""
+    _chapter, teacher = split_teacher_resources(body)
+    first = teacher.lstrip("\n").split("\n", 1)[0] if teacher else ""
+    return re.sub(r"^#+\s*", "", first).strip() if first.startswith("#") else ""
+
+
+def _teacher_front_matter(fm: dict, heading: str = "") -> dict:
     """Front matter for the teacher galley, derived from the chapter's.
 
     It is a document in its own right, so it gets its own title and running
     head, and loses the things that belong to the chapter: the Overview, the
     chapter number, the pagination assembly assigned it.
+
+    Its title is "Teacher Resources for “Title”", unless the volume printed
+    it another way and the Markdown's heading says so: volume 3 sets
+    "Teacher Resources for Title by Author", unquoted.
     """
     out = dict(fm)
     title = _nest_quotes(plain_text(fm.get("title")) or "")
     out["title"] = f"Teacher Resources for “{title}”" if title else "Teacher Resources"
-    out["short-title"] = "Teacher Resources"
+    names = [plain_text(a.get("name") if isinstance(a, dict) else a) or ""
+             for a in (fm.get("author") or [])]
+    m = re.match(r"Teacher Resources for (.+) by (.+)$", heading or "")
+    if m and any(n and n.split()[-1] in m.group(2) for n in names):
+        out["title"] = heading
+    # The printed volumes run the chapter's own heads over its teaching
+    # resources, so the recto keeps the chapter's short title where it has
+    # one.
+    out["short-title"] = fm.get("short-title") or "Teacher Resources"
     for key in ("abstract", "chapter-number", "keywords", "doi", "subtitle",
                 "start-page", "end-page", "start-page-locked",
-                "teacher-resources"):
+                "teacher-resources", "teacher-start-page"):
         out.pop(key, None)
+    # Where the resources were printed, their folios continue the chapter's.
+    if fm.get("teacher-start-page"):
+        out["start-page"] = fm["teacher-start-page"]
     return out
 
 
@@ -1269,7 +1416,8 @@ def part_sources(article_path: Path) -> dict:
     # The "Teacher Resources for ..." heading becomes this document's title,
     # so leaving it in the body prints it twice: once in the title block and
     # again as the first heading under it.
-    _dump(_teacher_front_matter(fm), _strip_leading_heading(teacher_body), teacher_md)
+    _dump(_teacher_front_matter(fm, _teacher_heading(article_path)), _strip_leading_heading(teacher_body),
+          teacher_md)
     return {"chapter": chapter_md, "teacher": teacher_md}
 
 
@@ -1764,6 +1912,10 @@ def render_pdf(article_path: Path, journal_slug: str, part: str = "chapter") -> 
     # initial belongs at the start of a chapter, not at the start of the
     # notes its author wrote for whoever teaches the chapter.
     extra.append(f"--metadata=graphion-part:{part}")
+    # A series reset over the years is not one design: the issue says which
+    # of its template's designs it was printed in, and what its margin tab
+    # reads, so a rebuild looks like its own volume rather than the newest.
+    extra.extend(_issue_design_args(article_path))
     # Whether the template should print the licence. Decided here rather
     # than in the template because it depends on the body text, which a
     # Pandoc template cannot inspect.
@@ -1775,7 +1927,12 @@ def render_pdf(article_path: Path, journal_slug: str, part: str = "chapter") -> 
     _fm_for_license, _whole_body = read_article_metadata(article_path)
     _chapter_body, _teacher_body = split_teacher_resources(_whole_body)
     _body_for_license = _teacher_body if part == "teacher" else _chapter_body
-    if should_print_license(_fm_for_license, _body_for_license):
+    # Teaching resources a volume printed as the chapter's last pages
+    # (`teacher-start-page`) are the chapter's continuation: the licence is
+    # on its opening page, and the printed resources carry none. Adding one
+    # would also set it on a page of its own.
+    _printed_on = part == "teacher" and bool(_fm_for_license.get("teacher-start-page"))
+    if not _printed_on and should_print_license(_fm_for_license, _body_for_license):
         extra.append("--metadata=print-license:1")
     fig_filter = tpl / "figures-filter.lua"
     if fig_filter.exists():
@@ -1803,7 +1960,7 @@ def render_pdf(article_path: Path, journal_slug: str, part: str = "chapter") -> 
     if part == "teacher":
         # Derive the same way the part's source was written, or the teacher
         # galley takes the chapter's short title into its running head.
-        fm = _teacher_front_matter(fm)
+        fm = _teacher_front_matter(fm, _teacher_heading(article_path))
     typ_text = typst_input.read_text(encoding="utf-8")
     typ_text = _fill_typst_authors(typ_text, fm)
     # Read from the article's own front matter, not the part's: a split
@@ -1853,6 +2010,21 @@ def render_pdf(article_path: Path, journal_slug: str, part: str = "chapter") -> 
     # corner case where a `]]` follows (#strong[...] |]).
     typ_text = _re.sub(r"\s+\|(\]\s*[,)\n\]])", r"\1", typ_text)
     typ_text = _re.sub(r"\s+\|\](?=\s*[,)])", "]", typ_text)
+
+    # A chapter re-typeset from a printed original keeps the original's line
+    # breaks when its layout record is present (see line_lock.py), so its
+    # pages end where the printed pages ended.
+    import line_lock
+    record = line_lock.load(article_path)
+    if record and part == "teacher":
+        # The printed teaching resources, where the original carried them.
+        record = record.get("teacher")
+    if record:
+        typ_text = line_lock.apply_opener(typ_text, record)
+        typ_text, _ = line_lock.apply_title(typ_text, record)
+        typ_text, held = line_lock.apply(typ_text, record)
+        _append_log(article_path, f"Line lock ({part})",
+                    f"{held} of {len(record.get('line_starts', []))} original line breaks held")
 
     typst_input.write_text(typ_text, encoding="utf-8")
 
@@ -2391,6 +2563,22 @@ def assemble_issue(issue_id: int) -> AssemblyResult:
             (pdf_path, plain_text(fm.get("title") or art["title"]) or ""))
         cumulative = end_page
 
+        # Teaching resources the book printed, on pages of their own after
+        # the chapter, are bound there again. A chapter whose resources were
+        # never printed (no `teacher-start-page`) keeps them as a separate
+        # download only.
+        if teacher_resources_separate(fm) and fm.get("teacher-start-page"):
+            try:
+                teacher_pdf = render_pdf(apath, issue["journal_slug"], part="teacher")
+            except Exception as exc:
+                errors.append(f"render {art['slug']} (teacher resources): "
+                              f"{type(exc).__name__}: {exc}")
+            else:
+                article_parts.append(
+                    (teacher_pdf, _teacher_front_matter(fm, _teacher_heading(apath)).get("title")
+                     or "Teacher Resources"))
+                cumulative = int(fm["teacher-start-page"]) + _pdf_page_count(teacher_pdf) - 1
+
     # Refresh article rows so start_page is included for the ToC.
     refreshed_rows = db.query_all(
         "SELECT * FROM articles WHERE issue_id = ? "
@@ -2533,6 +2721,88 @@ def _toc_section_order(journal: dict) -> list[str]:
     return ["ARTICLES"]
 
 
+def _issue_design_args(article_path: Path) -> list:
+    """Pandoc metadata for the issue's `design` and `margin-tab`, if set.
+
+    The article sits at `<issue>/articles/<slug>`, so its issue's
+    `_issue.yaml` is two levels up. A value that is not a plain token is
+    ignored rather than passed, since it lands inside a Typst string.
+    """
+    import yaml
+
+    meta_file = article_path.parent.parent / "_issue.yaml"
+    if not meta_file.exists():
+        return []
+    try:
+        meta = yaml.safe_load(meta_file.read_text(encoding="utf-8")) or {}
+    except yaml.YAMLError:
+        return []
+    args = []
+    design = str(meta.get("design") or "").strip()
+    if re.fullmatch(r"[A-Za-z0-9_-]{1,32}", design):
+        args.append(f"--metadata=design:{design}")
+    tab = str(meta.get("margin-tab") or "").strip()
+    if tab and re.fullmatch(r"[\w .,'’&-]{1,60}", tab):
+        args.append(f"--metadata=margin-tab:{tab}")
+    if str(meta.get("long-descriptions-print") or "").strip() == "hidden":
+        args.append("--metadata=long-descriptions-print:hidden")
+    if design and _original_faces_available():
+        args.append("--metadata=faces:original")
+        if _face_file_available("agaramondpro-semibold"):
+            args.append("--metadata=garamond-semibold:true")
+    return args
+
+
+# The files a printed design's own faces ship as. Both must be present: the
+# template then names them first; otherwise it never names them at all.
+_ORIGINAL_FACE_FILES = ("agaramondpro-regular", "minionpro-regular")
+
+
+def _font_dirs() -> list:
+    """Every folder Typst reads fonts from: TYPST_FONT_PATHS and the system's."""
+    dirs = list(_typst_font_paths())
+    home = Path.home()
+    if os.name == "nt":
+        dirs.append(Path(os.environ.get("WINDIR", r"C:\Windows")) / "Fonts")
+        local = os.environ.get("LOCALAPPDATA")
+        if local:
+            dirs.append(Path(local) / "Microsoft" / "Windows" / "Fonts")
+    else:
+        dirs += ["/usr/share/fonts", "/usr/local/share/fonts", "/Library/Fonts",
+                 home / ".fonts", home / ".local/share/fonts", home / "Library/Fonts"]
+    return [Path(d) for d in dirs if Path(d).is_dir()]
+
+
+@functools.lru_cache(maxsize=None)
+def _face_file_available(stem: str) -> bool:
+    """True when a font file named `stem` (any extension) is where Typst looks."""
+    for d in _font_dirs():
+        for _root, _dirs, files in os.walk(d):
+            if any(f.rsplit(".", 1)[0].lower() == stem for f in files):
+                return True
+    return False
+
+
+@functools.lru_cache(maxsize=1)
+def _original_faces_available() -> bool:
+    """True when Typst can find Adobe Garamond Pro and Minion Pro.
+
+    The Writing Spaces originals were set in both. They are licensed faces
+    the production container does not carry, so the template only names
+    them when they are here, and falls back to free faces tracked out to the
+    same widths when they are not.
+    """
+    wanted = set(_ORIGINAL_FACE_FILES)
+    for d in _font_dirs():
+        for root, _dirs, files in os.walk(d):
+            for f in files:
+                stem = f.rsplit(".", 1)[0].lower()
+                wanted.discard(stem)
+            if not wanted:
+                return True
+    return False
+
+
 def _book_front_matter(out_dir: Path) -> dict:
     """The issue's own front matter choices, from its `_issue.yaml`.
 
@@ -2542,7 +2812,9 @@ def _book_front_matter(out_dir: Path) -> dict:
     image beside `_issue.yaml`, `cover-alt` describes it, and
     `contents-numbered: false` leaves the chapter numbers off, for a
     volume that printed none, and `contents-heading: small-caps` sets the
-    heading in small capitals, as the later volumes print it.
+    heading in small capitals, as the later volumes print it. `dedication`
+    is set on a page of its own before the contents, as Writing Spaces 1
+    prints "For Wendy Bishop".
     """
     import yaml
 
@@ -2620,6 +2892,16 @@ def _render_book_front_matter(issue: dict, journal: dict, articles: list,
             f"fit: \"cover\", alt: {_typst_str(alt)})\n"
             "#pagebreak()\n")
 
+    # Print sets it in 11pt italic, centred on the page an inch and a half
+    # down. The page's margins are uneven, so the line is moved back onto
+    # the page's centre rather than the text block's.
+    dedication = " ".join(str(meta.get("dedication") or "").split())
+    dedication_block = (
+        "#v(1.05in)\n"
+        "#pad(right: 7.2pt, align(center, text(size: 11pt, style: \"italic\", "
+        f"{_typst_str(dedication)})))\n"
+        "#pagebreak()\n") if dedication else ""
+
     entries = []
     section = None
     for art in articles:
@@ -2685,7 +2967,7 @@ def _render_book_front_matter(issue: dict, journal: dict, articles: list,
   text(size: {heading_size}, weight: "regular", it.body))
 #show heading.where(level: 2): it => align(center,
   text(size: 10.5pt, weight: "bold", it.body))
-#v(0.9in)
+{dedication_block}#v(0.9in)
 = {heading}
 
 {"".join(entries)}

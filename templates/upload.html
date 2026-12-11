@@ -5,8 +5,8 @@
   <h1>Upload article</h1>
   <p class="dim">Journal: {{ journal['name'] }}</p>
   <form method="post" enctype="multipart/form-data" class="stack">
-    <label>Source file (.docx, .md, or .markdown)
-      <input type="file" name="source" accept=".docx,.md,.markdown" required />
+    <label>Source file (.docx, .pdf, .html, .md, or .markdown)
+      <input type="file" name="source" accept=".docx,.pdf,.html,.htm,.md,.markdown" required />
     </label>
     <p class="dim" style="margin-top: -0.25rem; font-size: var(--text-sm);">
       Upload a Word document (.docx) for the standard ingest pipeline, or

@@ -16,7 +16,7 @@ PANDOC_PATH = os.environ.get("PANDOC_PATH", "pandoc")
 TYPST_PATH = os.environ.get("TYPST_PATH", "typst")
 
 MAX_UPLOAD_BYTES = 25 * 1024 * 1024
-ALLOWED_UPLOAD_EXTENSIONS = {".docx", ".md", ".markdown", ".pdf"}
+ALLOWED_UPLOAD_EXTENSIONS = {".docx", ".md", ".markdown", ".pdf", ".html", ".htm"}
 
 # Two routes take a batch of files rather than one manuscript, so they need
 # more room than a route that takes a single one. Flask's limit is per
