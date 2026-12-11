@@ -1,0 +1,132 @@
+# TemplateSpec that reproduces the LiCS classical layout when rendered
+# through the classic-scholarly starter. Used as a known-good reference by
+# tests/test_template_generator.py and as the worked example in the docs.
+#
+# Fields are keyed by role (not by Typst / CSS identifier), so a journal
+# with a different palette or different headings fills the same slots.
+# Values use the units Typst and CSS already understand (pt, em, in, px,
+# percentage, hex color), so what you write is what gets rendered.
+
+spec_version: 1
+name: "LiCS classical"
+starter: classic-scholarly
+
+# Role-coloured palette. The classic-scholarly starter declares three
+# Typst identifiers (ink, ink-soft, rule-color) and uses them everywhere
+# body text, muted copy, or a hairline rule appears — so re-skinning the
+# whole bundle usually means editing these three values plus a link color.
+colors:
+  ink: "#1a1612"           # body text, strongest contrast
+  ink_soft: "#4a4137"      # muted — captions, running head, subtitle
+  rule: "#b6a98c"          # hairline rules, dividers
+  link: "#5a3a1f"           # hyperlinks (print-friendly dark)
+
+# Typst font stacks. First available family wins; unmatched names are
+# silently skipped. Include the canonical family first and the deployment
+# fallbacks after, so a container missing the primary still renders cleanly.
+fonts:
+  body:
+    - "EB Garamond"
+    - "EB Garamond 12"
+    - "Garamond"
+    - "Georgia"
+  display:
+    - "Didot"
+    - "GFS Didot"
+    - "Bodoni 72"
+    - "Bodoni"
+    - "EB Garamond"
+    - "EB Garamond 12"
+    - "Garamond"
+  dropcap:
+    - "EB Garamond"
+    - "EB Garamond 12"
+    - "Garamond"
+    - "Georgia"
+
+# Page geometry. LiCS's 6 x 9 book trim; margins are generous by current
+# web habits but standard for scholarly print.
+page:
+  paper: "us-letter"       # Typst paper name for the stock "underneath"
+  width: "6in"             # trim width — this is what the reader sees
+  height: "9in"
+  margin:
+    top: "0.85in"
+    bottom: "0.95in"
+    left: "0.75in"
+    right: "0.75in"
+
+# Body typography. LiCS uses 10/15 (10pt body on 15pt leading = 0.5em
+# extra over the baseline), justified, with a classical first-line indent
+# marking paragraph breaks instead of a vertical gap.
+body:
+  size: "10pt"
+  leading: "0.5em"         # extra space between lines, inside a paragraph
+  spacing: "0.5em"         # extra space between paragraphs (matched to
+                           # leading so block-level spacing is invisible)
+  first_line_indent: "18pt"
+  hyphenate: false         # off — long words flow to natural breaks
+
+# Section headings. Each heading picks "body" or "display" font and sets
+# its own size, weight, alignment, and italic. "color" is optional and
+# references a key from `colors` above (ink_soft → ink-soft in Typst).
+headings:
+  h1:
+    font: display           # Didot centered 13pt, LiCS "SubHead"
+    size: "13pt"
+    weight: 400
+    italic: false
+    alignment: center
+  h2:
+    font: display           # LiCS "SubSection Heading" — italic Didot 11pt
+    size: "11pt"
+    weight: 400
+    italic: true
+    alignment: center
+  h3:
+    font: body              # body-sized italic, muted color — finer
+    size: "10pt"            # subdivisions not in LiCS print but useful
+    weight: 400
+    italic: true
+    alignment: left
+    color: ink_soft
+
+# Title page measurements. The display font from `fonts.display` carries
+# title and subtitle; author lines use the body font (italic, small).
+title_page:
+  top_space: "0.4in"       # breathing room above the title block
+  title_size: "15pt"       # LiCS "ChapterTitle Nested"
+  subtitle_size: "12pt"
+  author_size: "10pt"
+
+# Drop cap on the first paragraph of the body proper. Height is in body
+# lines — 2 means the initial sits across two rendered lines, with the
+# remaining text flowing beside it.
+drop_cap:
+  height: 2
+  gap: "3pt"
+  weight: 500
+
+# The labels above the keywords block and the abstract block. Typst
+# tracks (letter-spaces) them for a small-caps feel; Didot stacks don't
+# ship real small-caps glyphs, so `upper()` with tracking is the actual
+# rendering strategy. Change the labels per journal for different
+# nomenclature (e.g. "Zusammenfassung" for a German journal).
+front_matter:
+  keywords_label: "Keywords"
+  abstract_label: "Abstract"
+  label_size: "8.5pt"
+  label_tracking: "0.2em"
+  abstract_body_size: "9.75pt"
+
+# The character used between scene changes, flanked by vertical space.
+scene_break:
+  character: "*"
+  size: "11pt"
+
+# Running header and footer sizes. Font and color are fixed to
+# display-font / ink-soft inside the template; most journals keep those
+# constant even when the body typography changes.
+running:
+  header_size: "8pt"
+  footer_size: "8pt"
