@@ -7,7 +7,7 @@
     <p class="dim" style="font-size: 1.05rem;">What are you here to do?</p>
   </header>
 
-  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem;">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem;">
     <a class="card" href="{{ url_for('dashboard') }}"
        style="display: block; text-align: left; text-decoration: none; color: inherit; padding: 1.5rem; border: 1px solid var(--rule); border-radius: 8px; background: #fff; transition: border-color 0.15s, transform 0.15s;"
        onmouseover="this.style.borderColor='#5a3a1f'; this.style.transform='translateY(-1px)';"
