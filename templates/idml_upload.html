@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Start a new layout from IDML{% endblock %}
+{% block content %}
+<section class="card" style="max-width: 46rem;">
+  <h1>Start a new layout from an IDML</h1>
+  <p class="help-text">
+    Upload an InDesign Markup (<code>.idml</code>) file exported from InDesign
+    (<em>File → Export → InDesign Markup</em>) and Graphion will read the paragraph
+    styles, colors, fonts, and page geometry and produce a draft TemplateSpec.
+    You'll be able to edit the extracted values on the next screen and preview the
+    generated layout against a canary article before saving it as a new journal.
+  </p>
+
+  <form method="post" enctype="multipart/form-data" class="stack">
+    <label>Layout / journal name
+      <input type="text" name="name" placeholder="e.g. Rhetoric Review" />
+      <span class="help-text">Optional — you can set this on save too. Picked up as the spec's <code>name:</code> if present.</span>
+    </label>
+
+    <label>InDesign Markup (.idml) <span style="color:#b54e2c">*</span>
+      <input type="file" name="idml" accept=".idml" required />
+      <span class="help-text">Exported from InDesign. The file is a ZIP of XML; we read Resources/Styles.xml, Preferences.xml, Graphic.xml, Fonts.xml, and designmap.xml.</span>
+    </label>
+
+    <label>Reference PDF (optional)
+      <input type="file" name="reference_pdf" accept=".pdf" />
+      <span class="help-text">If you have the designer's PDF export of the same document, upload it here. The preview screen shows the generated galley <em>side by side</em> with this reference so you can verify the extraction visually.</span>
+    </label>
+
+    <div>
+      <button type="submit">Extract styles</button>
+      <a class="button ghost" href="{{ url_for('dashboard') }}">Cancel</a>
+    </div>
+  </form>
+</section>
+{% endblock %}

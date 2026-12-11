@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+{% block title %}Preview generated layout{% endblock %}
+{% block head %}
+<style>
+  .preview-grid {
+    display: grid;
+    grid-template-columns: {% if has_reference %}1fr 1fr{% else %}1fr{% endif %};
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+  .preview-pane {
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background: #fff;
+    overflow: hidden;
+  }
+  .preview-pane header {
+    padding: 0.4rem 0.75rem;
+    border-bottom: 1px solid var(--rule);
+    font: 0.85rem/1 ui-sans-serif, system-ui, sans-serif;
+    color: var(--ink-soft, #4a4137);
+    background: #fafaf8;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .preview-pane embed {
+    display: block;
+    width: 100%;
+    height: 78vh;
+    border: 0;
+  }
+</style>
+{% endblock %}
+{% block content %}
+<section style="max-width: 72rem; margin: 0 auto;">
+  <h1>Preview — {{ name or "Untitled layout" }}</h1>
+  <p class="help-text">
+    Generated canary (left{% if has_reference %}) vs. your reference PDF (right{% endif %}).
+    If something looks off, <a href="{{ url_for('idml_review', token=token) }}">go back to edit the spec</a>
+    and preview again. When it looks right, scroll down to save as a new journal.
+  </p>
+
+  <div class="preview-grid">
+    <div class="preview-pane">
+      <header>
+        <span>Generated from draft TemplateSpec</span>
+        <a href="{{ url_for('idml_preview_pdf', token=token) }}" download="canary.pdf" style="font-size:0.8rem;">Download</a>
+      </header>
+      <embed src="{{ url_for('idml_preview_pdf', token=token) }}" type="application/pdf" />
+    </div>
+    {% if has_reference %}
+    <div class="preview-pane">
+      <header>
+        <span>Reference PDF (your upload)</span>
+        <a href="{{ url_for('idml_reference_pdf', token=token) }}" download="reference.pdf" style="font-size:0.8rem;">Download</a>
+      </header>
+      <embed src="{{ url_for('idml_reference_pdf', token=token) }}" type="application/pdf" />
+    </div>
+    {% endif %}
+  </div>
+
+  <section class="card" style="margin-top: 1.5rem;">
+    <h2>Save as a new journal</h2>
+    <p class="help-text">
+      The generated bundle lands at <code>content/journals/&lt;slug&gt;/template/</code>
+      and the journal row is written to the DB. From there it behaves like LiCS — you
+      hand-edit the <code>.typ</code>/<code>.css</code>/Lua files; the TemplateSpec YAML
+      is saved beside the bundle for reference but not re-read at render time.
+    </p>
+    <form method="post" action="{{ url_for('idml_save', token=token) }}" class="stack">
+      <div class="field-grid">
+        <label>Name <span style="color:#b54e2c">*</span>
+          <input type="text" name="name" value="{{ name }}" required placeholder="e.g. Rhetoric Review" />
+        </label>
+        <label>Slug (URL)
+          <input type="text" name="slug" placeholder="auto from name if blank" pattern="[a-z0-9][a-z0-9\-]*" />
+          <span class="help-text">Lowercase letters, digits, dashes. Leave blank and we derive from the name.</span>
+        </label>
+        <label>Short name (for running headers)
+          <input type="text" name="short_name" placeholder="auto from initials if blank" />
+        </label>
+        <label>ISSN
+          <input type="text" name="issn" placeholder="e.g. 2326-5620" />
+        </label>
+      </div>
+      <div>
+        <button type="submit">Save as new journal</button>
+        <a class="button ghost" href="{{ url_for('idml_review', token=token) }}">Back to edit spec</a>
+      </div>
+    </form>
+  </section>
+</section>
+{% endblock %}

@@ -313,6 +313,190 @@ def register_routes(app: Flask):
               f"{starter}; edit it in git, not on the volume.", "success")
         return redirect(url_for("journal_settings", slug=made["slug"]))
 
+    # ---------- New layout from IDML (Tier 2 Phase 1B) ----------
+
+    # Four-step wizard: upload → review (edit extracted spec) → preview
+    # (side-by-side generated canary vs. user-provided reference PDF) →
+    # save (scaffold a new journal using the bundle). State is kept in
+    # content/_idml_staging/<token>/ rather than in the Flask session so a
+    # user can abandon and come back from the same browser.
+
+    @app.route("/journals/new-from-idml", methods=["GET", "POST"])
+    @login_required
+    def idml_upload_start():
+        import idml_extractor, idml_new_layout
+        from config import CONTENT_DIR as _CD
+
+        if request.method == "GET":
+            return render_template("idml_upload.html")
+
+        idml_file = request.files.get("idml")
+        reference_pdf = request.files.get("reference_pdf")
+        journal_name = (request.form.get("name") or "").strip()
+
+        if not idml_file or not idml_file.filename:
+            flash("Pick an .idml file to extract from.", "error")
+            return redirect(request.url)
+        if not idml_file.filename.lower().endswith(".idml"):
+            flash("That file isn't an .idml. Export from InDesign "
+                  "(File → Export → InDesign Markup).", "error")
+            return redirect(request.url)
+
+        token = idml_new_layout.new_token(_CD)
+        staging = idml_new_layout.staging_dir(_CD, token)
+        idml_path = staging / "source.idml"
+        idml_file.save(idml_path)
+
+        if reference_pdf and reference_pdf.filename:
+            if not reference_pdf.filename.lower().endswith(".pdf"):
+                flash("Reference file must be a PDF; ignored.", "warning")
+            else:
+                reference_pdf.save(staging / "reference.pdf")
+
+        try:
+            spec = idml_extractor.extract_spec(
+                idml_path, name=journal_name or None,
+            )
+        except Exception as exc:
+            flash(f"Could not read that .idml: {exc}", "error")
+            return redirect(request.url)
+
+        idml_new_layout.write_draft_spec(staging, spec)
+        if journal_name:
+            idml_new_layout.write_name(staging, journal_name)
+        return redirect(url_for("idml_review", token=token))
+
+    @app.route("/journals/new-from-idml/<token>/review", methods=["GET", "POST"])
+    @login_required
+    def idml_review(token):
+        import idml_new_layout
+        from config import CONTENT_DIR as _CD
+
+        try:
+            staging = idml_new_layout.staging_dir(_CD, token)
+        except FileNotFoundError:
+            abort(404)
+
+        if request.method == "POST":
+            import yaml
+            text = request.form.get("spec_yaml", "")
+            try:
+                spec = yaml.safe_load(text)
+                if not isinstance(spec, dict):
+                    raise ValueError("Spec must be a YAML mapping.")
+            except Exception as exc:
+                flash(f"YAML is not valid: {exc}", "error")
+                return render_template(
+                    "idml_review.html",
+                    token=token,
+                    spec_yaml=text,
+                    name=idml_new_layout.read_name(staging),
+                    has_reference=(staging / "reference.pdf").exists(),
+                )
+            idml_new_layout.write_draft_spec(staging, spec)
+            idml_new_layout.write_name(staging, request.form.get("name", "").strip())
+            return redirect(url_for("idml_preview", token=token))
+
+        spec_yaml = (staging / "draft-spec.yaml").read_text(encoding="utf-8")
+        return render_template(
+            "idml_review.html",
+            token=token,
+            spec_yaml=spec_yaml,
+            name=idml_new_layout.read_name(staging),
+            has_reference=(staging / "reference.pdf").exists(),
+        )
+
+    @app.route("/journals/new-from-idml/<token>/preview")
+    @login_required
+    def idml_preview(token):
+        import idml_new_layout
+        from config import CONTENT_DIR as _CD
+
+        try:
+            staging = idml_new_layout.staging_dir(_CD, token)
+        except FileNotFoundError:
+            abort(404)
+
+        try:
+            bundle_dir = idml_new_layout.generate_bundle(staging)
+            idml_new_layout.render_preview(staging, bundle_dir)
+        except Exception as exc:
+            flash(f"Preview render failed: {exc}", "error")
+            return redirect(url_for("idml_review", token=token))
+
+        return render_template(
+            "idml_preview.html",
+            token=token,
+            name=idml_new_layout.read_name(staging),
+            has_reference=(staging / "reference.pdf").exists(),
+        )
+
+    @app.route("/journals/new-from-idml/<token>/preview-pdf")
+    @login_required
+    def idml_preview_pdf(token):
+        import idml_new_layout
+        from config import CONTENT_DIR as _CD
+
+        try:
+            staging = idml_new_layout.staging_dir(_CD, token)
+        except FileNotFoundError:
+            abort(404)
+        pdf = staging / "canary" / "article.pdf"
+        if not pdf.exists():
+            abort(404)
+        return send_from_directory(pdf.parent, pdf.name)
+
+    @app.route("/journals/new-from-idml/<token>/reference-pdf")
+    @login_required
+    def idml_reference_pdf(token):
+        import idml_new_layout
+        from config import CONTENT_DIR as _CD
+
+        try:
+            staging = idml_new_layout.staging_dir(_CD, token)
+        except FileNotFoundError:
+            abort(404)
+        pdf = staging / "reference.pdf"
+        if not pdf.exists():
+            abort(404)
+        return send_from_directory(pdf.parent, pdf.name)
+
+    @app.route("/journals/new-from-idml/<token>/save", methods=["POST"])
+    @login_required
+    def idml_save(token):
+        import idml_new_layout
+        from config import CONTENT_DIR as _CD
+
+        try:
+            staging = idml_new_layout.staging_dir(_CD, token)
+        except FileNotFoundError:
+            abort(404)
+
+        slug = (request.form.get("slug") or "").strip().lower()
+        name = (request.form.get("name") or idml_new_layout.read_name(staging)).strip()
+        short_name = (request.form.get("short_name") or "").strip() or None
+        issn = (request.form.get("issn") or "").strip() or None
+
+        if not name:
+            flash("A name is required.", "error")
+            return redirect(url_for("idml_preview", token=token))
+        if not slug:
+            slug = slugify(name)
+
+        try:
+            idml_new_layout.promote_to_journal(
+                staging, slug=slug, name=name,
+                content_dir=_CD, issn=issn, short_name=short_name,
+            )
+        except Exception as exc:
+            flash(f"Could not scaffold the journal: {exc}", "error")
+            return redirect(url_for("idml_preview", token=token))
+
+        flash(f"Created {name!r} from the IDML extraction. "
+              f"The template is at content/journals/{slug}/template/; "
+              f"edit it in git from here.", "success")
+        return redirect(url_for("journal_settings", slug=slug))
+
     @app.route("/journals/<slug>/settings", methods=["GET", "POST"])
     @login_required
     def journal_settings(slug):

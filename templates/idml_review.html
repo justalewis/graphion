@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Review extracted layout{% endblock %}
+{% block content %}
+<section class="card" style="max-width: 56rem;">
+  <h1>Review the extracted TemplateSpec</h1>
+  <p class="help-text">
+    The extractor made a best guess at every field it could read from the
+    <code>.idml</code>. Anything it couldn't determine — unmapped paragraph
+    styles, missing colors, uncertain font roles — is filled in with the
+    classic-scholarly defaults so the preview always has something to render.
+    Edit the YAML directly below, then <strong>Preview</strong> to see the
+    generated layout.
+  </p>
+  {% if has_reference %}
+  <p class="help-text" style="border-left: 3px solid #5a3a1f; padding-left: 0.75rem;">
+    Reference PDF is on file — the preview will show it beside the generated canary.
+  </p>
+  {% else %}
+  <p class="help-text">
+    No reference PDF uploaded. The preview will show only the generated canary.
+    You can start over at <a href="{{ url_for('idml_upload_start') }}">upload</a> to attach one.
+  </p>
+  {% endif %}
+
+  <form method="post" class="stack">
+    <label>Layout / journal name
+      <input type="text" name="name" value="{{ name }}" placeholder="e.g. Rhetoric Review" />
+    </label>
+
+    <label>TemplateSpec YAML
+      <textarea name="spec_yaml" style="width: 100%; min-height: 32rem; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.85rem; line-height: 1.4;">{{ spec_yaml }}</textarea>
+      <span class="help-text">
+        Edit any field in place. Hex colors as <code>"#rrggbb"</code>; sizes with units (<code>10pt</code>, <code>0.75in</code>, <code>0.5em</code>);
+        font stacks as YAML lists. If you break the structure the preview will fail loudly — refresh and try again.
+      </span>
+    </label>
+
+    <div>
+      <button type="submit">Preview →</button>
+      <a class="button ghost" href="{{ url_for('idml_upload_start') }}">Start over</a>
+    </div>
+  </form>
+</section>
+{% endblock %}

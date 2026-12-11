@@ -1896,12 +1896,21 @@ def _typst_font_paths() -> list:
     return [p for p in raw.split(os.pathsep) if p and os.path.isdir(p)]
 
 
-def render_pdf(article_path: Path, journal_slug: str, part: str = "chapter") -> Path:
+def render_pdf(article_path: Path, journal_slug: str, part: str = "chapter",
+               template_dir_override: Optional[Path] = None) -> Path:
     """Render PDF via Pandoc (Typst template) + typst-py compile.
 
     Pandoc reads article.md, substitutes YAML front matter into the
     journal's Pandoc Typst template, and writes article.typ. The typst
     Python package then compiles that to article.pdf.
+
+    `template_dir_override` lets a caller point at a template bundle that
+    isn't under `content/journals/<slug>/template/` — used by the IDML
+    new-layout preview to render the canary article against a staged,
+    draft bundle without having to scaffold a throwaway journal row.
+    `journal_slug` is still used for the short-name header lookup, which
+    returns "" cleanly for unknown slugs, so preview callers can pass
+    whatever placeholder makes sense.
     """
     _repair_media_paths_in_file(article_path / "article.md")
     _repair_markdown_quirks_in_file(article_path / "article.md")
@@ -1918,7 +1927,7 @@ def render_pdf(article_path: Path, journal_slug: str, part: str = "chapter") -> 
             + ", ".join(sample) + more
         )
     md, out = _part_paths(article_path, part, ".pdf")
-    tpl = template_dir(journal_slug)
+    tpl = template_dir_override if template_dir_override is not None else template_dir(journal_slug)
     typ_template = tpl / "article.typ"
     lua_filter = tpl / "journal-filter.lua"
     if not lua_filter.exists():
