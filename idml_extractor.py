@@ -429,106 +429,186 @@ def _heading_spec(style: Optional[ParagraphStyle],
 def to_spec(extracted: ExtractedIdml,
             name: Optional[str] = None,
             starter: str = "classic-scholarly") -> Dict[str, Any]:
-    """Turn an `ExtractedIdml` into a TemplateSpec dict."""
+    """Turn an `ExtractedIdml` into a TemplateSpec dict (confidence
+    dropped). Thin wrapper over `to_spec_with_confidence` kept for
+    callers that don't care about the confidence dict."""
+    spec, _ = to_spec_with_confidence(extracted, name=name, starter=starter)
+    return spec
 
-    # Font stacks: pick body / display / dropcap from the body paragraph
-    # style's font and the h1 style's font; fall back to the first font
-    # the extractor saw. The dropcap uses the body stack by default.
+
+def to_spec_with_confidence(extracted: ExtractedIdml,
+                            name: Optional[str] = None,
+                            starter: str = "classic-scholarly"
+                            ) -> tuple[Dict[str, Any], Dict[str, str]]:
+    """`to_spec` plus a parallel flat dict of per-field confidence labels
+    (extracted / inferred / default) that the review UI uses to guide
+    the editor to what actually changed."""
+    import spec_confidence as sc
+    conf: Dict[str, str] = {}
+
     body_style = _pick_style(extracted.paragraph_styles, "body")
     h1_style = _pick_style(extracted.paragraph_styles, "h1")
-    body_font = body_style.font_family if body_style else (extracted.fonts[0] if extracted.fonts else None)
-    display_font = h1_style.font_family if h1_style else body_font
+    h2_style = _pick_style(extracted.paragraph_styles, "h2")
+    h3_style = _pick_style(extracted.paragraph_styles, "h3")
+
+    body_font = (body_style.font_family if body_style else None) \
+        or (extracted.fonts[0] if extracted.fonts else None)
+    display_font = (h1_style.font_family if h1_style else None) or body_font
 
     spec: Dict[str, Any] = {
         "spec_version": 1,
         "name": name or extracted.document_name or "Imported journal",
         "starter": starter,
 
-        # Palette: we have the IDML's whole color map but no way to tell
-        # which swatch is "the body ink" vs "a one-off tint on page 42".
-        # Pick darkest as ink and leave the rest for the user. The web
-        # dialogue can show the swatch grid for direct selection.
         "colors": {
-            "ink": _darkest_or(extracted.colors, "#1a1612"),
-            "ink_soft": "#4a4137",
-            "rule": "#b6a98c",
-            "link": "#5a3a1f",
+            # Palette: darkest swatch is a good guess for body ink; the
+            # rest have no reliable extraction and stay defaulted.
+            "ink": sc.mark(conf, "colors.ink",
+                           _darkest_or(extracted.colors, None), "#1a1612",
+                           inferred=True),
+            "ink_soft": sc.mark(conf, "colors.ink_soft", None, "#4a4137"),
+            "rule": sc.mark(conf, "colors.rule", None, "#b6a98c"),
+            "link": sc.mark(conf, "colors.link", None, "#5a3a1f"),
         },
 
         "fonts": {
-            "body": _font_list(body_font, "Georgia"),
-            "display": _font_list(display_font, body_font, "Georgia"),
-            "dropcap": _font_list(body_font, "Georgia"),
+            "body": sc.mark(conf, "fonts.body",
+                            _font_list(body_font) if body_font else None,
+                            _font_list(body_font, "Georgia") if body_font else ["Georgia"]),
+            "display": sc.mark(conf, "fonts.display",
+                               _font_list(h1_style.font_family) if h1_style and h1_style.font_family else None,
+                               _font_list(display_font, body_font, "Georgia"),
+                               inferred=not (h1_style and h1_style.font_family)),
+            "dropcap": sc.mark(conf, "fonts.dropcap", None,
+                               _font_list(body_font, "Georgia"),
+                               inferred=bool(body_font)),
         },
 
         "page": {
-            "paper": "us-letter",
-            "width": _pt_to_in(extracted.page_width_pt) or "6in",
-            "height": _pt_to_in(extracted.page_height_pt) or "9in",
+            "paper": sc.mark(conf, "page.paper", None, "us-letter"),
+            "width": sc.mark(conf, "page.width",
+                             _pt_to_in(extracted.page_width_pt), "6in"),
+            "height": sc.mark(conf, "page.height",
+                              _pt_to_in(extracted.page_height_pt), "9in"),
             "margin": {
-                "top": _pt_to_in(extracted.margin_top_pt) or "0.85in",
-                "bottom": _pt_to_in(extracted.margin_bottom_pt) or "0.95in",
-                "left": _pt_to_in(extracted.margin_left_pt) or "0.75in",
-                "right": _pt_to_in(extracted.margin_right_pt) or "0.75in",
+                "top": sc.mark(conf, "page.margin.top",
+                               _pt_to_in(extracted.margin_top_pt), "0.85in"),
+                "bottom": sc.mark(conf, "page.margin.bottom",
+                                  _pt_to_in(extracted.margin_bottom_pt), "0.95in"),
+                "left": sc.mark(conf, "page.margin.left",
+                                _pt_to_in(extracted.margin_left_pt), "0.75in"),
+                "right": sc.mark(conf, "page.margin.right",
+                                 _pt_to_in(extracted.margin_right_pt), "0.75in"),
             },
         },
 
         "body": {
-            "size": _pt_as_pt(body_style.size_pt) if body_style else "10pt",
-            "leading": _leading_em(body_style),
-            "spacing": _leading_em(body_style),
-            "first_line_indent": _pt_as_pt(body_style.first_line_indent_pt) if body_style else "18pt",
-            "hyphenate": False,
+            "size": sc.mark(conf, "body.size",
+                            _pt_as_pt(body_style.size_pt) if body_style else None,
+                            "10pt"),
+            "leading": sc.mark(conf, "body.leading",
+                               _leading_em(body_style) if body_style and body_style.leading_pt and body_style.size_pt else None,
+                               "0.5em"),
+            "spacing": sc.mark(conf, "body.spacing",
+                               _leading_em(body_style) if body_style and body_style.leading_pt and body_style.size_pt else None,
+                               "0.5em"),
+            "first_line_indent": sc.mark(conf, "body.first_line_indent",
+                                         _pt_as_pt(body_style.first_line_indent_pt) if body_style else None,
+                                         "18pt"),
+            "hyphenate": sc.mark(conf, "body.hyphenate", None, False),
         },
 
         "headings": {
-            "h1": _heading_spec(h1_style, "display", "13pt", "center"),
-            "h2": _heading_spec(_pick_style(extracted.paragraph_styles, "h2"),
-                                "display", "11pt", "center"),
-            "h3": _heading_spec(_pick_style(extracted.paragraph_styles, "h3"),
-                                "body", "10pt", "left"),
+            "h1": _heading_spec_with_conf(h1_style, "display", "13pt", "center",
+                                          conf, "headings.h1"),
+            "h2": _heading_spec_with_conf(h2_style, "display", "11pt", "center",
+                                          conf, "headings.h2"),
+            "h3": _heading_spec_with_conf(h3_style, "body", "10pt", "left",
+                                          conf, "headings.h3"),
         },
 
         "title_page": {
-            "top_space": "0.4in",
-            "title_size": "15pt",
-            "subtitle_size": "12pt",
-            "author_size": "10pt",
+            "top_space": sc.mark(conf, "title_page.top_space", None, "0.4in"),
+            "title_size": sc.mark(conf, "title_page.title_size", None, "15pt"),
+            "subtitle_size": sc.mark(conf, "title_page.subtitle_size", None, "12pt"),
+            "author_size": sc.mark(conf, "title_page.author_size", None, "10pt"),
         },
 
         "drop_cap": {
-            "height": 2,
-            "gap": "3pt",
-            "weight": 500,
+            "height": sc.mark(conf, "drop_cap.height", None, 2),
+            "gap": sc.mark(conf, "drop_cap.gap", None, "3pt"),
+            "weight": sc.mark(conf, "drop_cap.weight", None, 500),
         },
 
         "front_matter": {
-            "keywords_label": "Keywords",
-            "abstract_label": "Abstract",
-            "label_size": "8.5pt",
-            "label_tracking": "0.2em",
-            "abstract_body_size": "9.75pt",
+            "keywords_label": sc.mark(conf, "front_matter.keywords_label", None, "Keywords"),
+            "abstract_label": sc.mark(conf, "front_matter.abstract_label", None, "Abstract"),
+            "label_size": sc.mark(conf, "front_matter.label_size", None, "8.5pt"),
+            "label_tracking": sc.mark(conf, "front_matter.label_tracking", None, "0.2em"),
+            "abstract_body_size": sc.mark(conf, "front_matter.abstract_body_size", None, "9.75pt"),
         },
 
         "scene_break": {
-            "character": "*",
-            "size": "11pt",
+            "character": sc.mark(conf, "scene_break.character", None, "*"),
+            "size": sc.mark(conf, "scene_break.size", None, "11pt"),
         },
 
         "running": {
-            "header_size": "8pt",
-            "footer_size": "8pt",
+            "header_size": sc.mark(conf, "running.header_size", None, "8pt"),
+            "footer_size": sc.mark(conf, "running.footer_size", None, "8pt"),
         },
     }
 
     # Add a color field under h3 only if the style actually specified
     # a fill color — the starter template already has an "ink_soft"
     # default baked into the else branch.
-    h3_style = _pick_style(extracted.paragraph_styles, "h3")
     if h3_style and h3_style.fill_color:
         spec["headings"]["h3"]["color"] = "ink_soft"
+        sc.set_label(conf, "headings.h3.color", sc.INFERRED)
 
-    return spec
+    return spec, conf
+
+
+def _heading_spec_with_conf(style: Optional[ParagraphStyle],
+                            default_font: str,
+                            default_size: str,
+                            default_alignment: str,
+                            conf: Dict[str, str],
+                            key_prefix: str) -> Dict[str, Any]:
+    """Heading spec builder that also records per-field confidence.
+
+    If `style` is None, every sub-field is a `default`. Otherwise each
+    sub-field is `extracted` when the IDML had a direct value, `default`
+    when it didn't (even on a present style, some attributes default up
+    the style inheritance chain)."""
+    import spec_confidence as sc
+
+    if style is None:
+        for sub in ("font", "size", "weight", "italic", "alignment"):
+            sc.set_label(conf, f"{key_prefix}.{sub}", sc.DEFAULT)
+        return {
+            "font": default_font, "size": default_size,
+            "weight": 400, "italic": False, "alignment": default_alignment,
+        }
+
+    italic = bool(style.font_style and "italic" in style.font_style.lower())
+    weight = 700 if (style.font_style and "bold" in style.font_style.lower()) else 400
+    size = _pt_as_pt(style.size_pt) or default_size
+
+    sc.set_label(conf, f"{key_prefix}.font", sc.DEFAULT)   # left to user
+    sc.mark(conf, f"{key_prefix}.size",
+            _pt_as_pt(style.size_pt), default_size)
+    sc.mark(conf, f"{key_prefix}.weight",
+            weight if style.font_style else None, 400)
+    sc.mark(conf, f"{key_prefix}.italic",
+            italic if style.font_style else None, False)
+    sc.mark(conf, f"{key_prefix}.alignment",
+            style.alignment, default_alignment)
+
+    return {
+        "font": default_font, "size": size, "weight": weight,
+        "italic": italic, "alignment": style.alignment or default_alignment,
+    }
 
 
 def _leading_em(style: Optional[ParagraphStyle]) -> str:
@@ -545,10 +625,11 @@ def _leading_em(style: Optional[ParagraphStyle]) -> str:
     return f"{ratio:.2f}em"
 
 
-def _darkest_or(colors: Dict[str, str], fallback: str) -> str:
+def _darkest_or(colors: Dict[str, str], fallback: Optional[str]) -> Optional[str]:
     """Pick the darkest (lowest luma) color in the swatch map; if the map
-    is empty, return the fallback. This is a heuristic for the body ink —
-    the user is expected to verify in the dialogue."""
+    is empty, return the fallback (may be None, which the caller uses to
+    signal "no evidence, caller supplies the default"). A heuristic for
+    body ink — the user verifies in the dialogue."""
     if not colors:
         return fallback
     def luma(hx: str) -> float:
@@ -567,6 +648,15 @@ def extract_spec(idml_path: Path, name: Optional[str] = None,
     wrapper for callers that don't need the raw extraction."""
     raw = extract_raw(idml_path)
     return to_spec(raw, name=name, starter=starter)
+
+
+def extract_spec_with_confidence(
+    idml_path: Path, name: Optional[str] = None,
+    starter: str = "classic-scholarly",
+) -> tuple[Dict[str, Any], Dict[str, str]]:
+    """One-shot variant that also returns the per-field confidence dict."""
+    raw = extract_raw(idml_path)
+    return to_spec_with_confidence(raw, name=name, starter=starter)
 
 
 def _cli(argv: Optional[List[str]] = None) -> int:

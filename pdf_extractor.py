@@ -268,14 +268,28 @@ def to_spec(extracted: ExtractedPdf,
             name: Optional[str] = None,
             starter: str = "classic-scholarly",
             detect_csl: bool = True) -> Dict[str, Any]:
-    """Map raw PDF extraction to a TemplateSpec dict.
+    """Map raw PDF extraction to a TemplateSpec dict. Thin wrapper over
+    `to_spec_with_confidence` that drops the confidence dict."""
+    spec, _ = to_spec_with_confidence(extracted, name=name, starter=starter,
+                                      detect_csl=detect_csl)
+    return spec
 
-    If `detect_csl` and the extracted tail text produces a confident CSL
-    detection, the result goes into a new top-level `citation_style`
-    field (not currently part of the starter schema — the save flow can
-    pick it up to pre-select the dropdown in Journal Settings). Missing
-    values fall back to classic-scholarly defaults.
-    """
+
+def to_spec_with_confidence(extracted: ExtractedPdf,
+                            name: Optional[str] = None,
+                            starter: str = "classic-scholarly",
+                            detect_csl: bool = True
+                            ) -> tuple[Dict[str, Any], Dict[str, str]]:
+    """`to_spec` plus a per-field confidence dict for the review UI.
+
+    PDF extraction's confidence surface is coarser than the other paths:
+    page geometry is `extracted`; body size / font / color and the
+    inferred heading sizes are `inferred` (derived from clustering, not
+    read); everything else is `default` because PDF doesn't carry the
+    information reliably."""
+    import spec_confidence as sc
+    conf: Dict[str, str] = {}
+
     body_size_pt = extracted.body_size or 10.0
     body_font = extracted.body_font or (extracted.fonts[0] if extracted.fonts else None)
     heading_sizes = extracted.heading_sizes or []
@@ -289,64 +303,106 @@ def to_spec(extracted: ExtractedPdf,
         "starter": starter,
 
         "colors": {
-            "ink": extracted.body_color_hex or "#1a1612",
-            "ink_soft": "#4a4137",
-            "rule": "#b6a98c",
-            "link": "#5a3a1f",
+            "ink": sc.mark(conf, "colors.ink", extracted.body_color_hex, "#1a1612",
+                           inferred=True),
+            "ink_soft": sc.mark(conf, "colors.ink_soft", None, "#4a4137"),
+            "rule": sc.mark(conf, "colors.rule", None, "#b6a98c"),
+            "link": sc.mark(conf, "colors.link", None, "#5a3a1f"),
         },
 
         "fonts": {
-            "body": _font_list(body_font, "Georgia"),
-            "display": _font_list(body_font, "Georgia"),
-            "dropcap": _font_list(body_font, "Georgia"),
+            "body": sc.mark(conf, "fonts.body",
+                            [body_font] if body_font else None,
+                            _font_list(body_font, "Georgia"),
+                            inferred=True),
+            "display": sc.mark(conf, "fonts.display",
+                               [body_font] if body_font else None,
+                               _font_list(body_font, "Georgia"),
+                               inferred=True),
+            "dropcap": sc.mark(conf, "fonts.dropcap",
+                               [body_font] if body_font else None,
+                               _font_list(body_font, "Georgia"),
+                               inferred=True),
         },
 
         "page": {
-            "paper": "us-letter",
-            "width": _pt_to_in(extracted.page_width_pt) or "6in",
-            "height": _pt_to_in(extracted.page_height_pt) or "9in",
+            "paper": sc.mark(conf, "page.paper", None, "us-letter"),
+            "width": sc.mark(conf, "page.width",
+                             _pt_to_in(extracted.page_width_pt), "6in"),
+            "height": sc.mark(conf, "page.height",
+                              _pt_to_in(extracted.page_height_pt), "9in"),
             "margin": {
-                "top": _pt_to_in(extracted.margin_top_pt) or "0.85in",
-                "bottom": _pt_to_in(extracted.margin_bottom_pt) or "0.95in",
-                "left": _pt_to_in(extracted.margin_left_pt) or "0.75in",
-                "right": _pt_to_in(extracted.margin_right_pt) or "0.75in",
+                "top": sc.mark(conf, "page.margin.top",
+                               _pt_to_in(extracted.margin_top_pt), "0.85in",
+                               inferred=True),
+                "bottom": sc.mark(conf, "page.margin.bottom",
+                                  _pt_to_in(extracted.margin_bottom_pt), "0.95in",
+                                  inferred=True),
+                "left": sc.mark(conf, "page.margin.left",
+                                _pt_to_in(extracted.margin_left_pt), "0.75in",
+                                inferred=True),
+                "right": sc.mark(conf, "page.margin.right",
+                                 _pt_to_in(extracted.margin_right_pt), "0.75in",
+                                 inferred=True),
             },
         },
 
         "body": {
-            "size": _pt_as_pt(body_size_pt) or "10pt",
-            "leading": "0.5em",
-            "spacing": "0.5em",
-            "first_line_indent": "18pt",
-            "hyphenate": False,
+            "size": sc.mark(conf, "body.size",
+                            _pt_as_pt(extracted.body_size),
+                            "10pt",
+                            inferred=True),
+            "leading": sc.mark(conf, "body.leading", None, "0.5em"),
+            "spacing": sc.mark(conf, "body.spacing", None, "0.5em"),
+            "first_line_indent": sc.mark(conf, "body.first_line_indent", None, "18pt"),
+            "hyphenate": sc.mark(conf, "body.hyphenate", None, False),
         },
 
         "headings": {
-            "h1": {"font": "display", "size": _pt_as_pt(h1_size),
-                   "weight": 400, "italic": False, "alignment": "center"},
-            "h2": {"font": "display", "size": _pt_as_pt(h2_size),
-                   "weight": 400, "italic": True, "alignment": "center"},
-            "h3": {"font": "body", "size": _pt_as_pt(h3_size),
-                   "weight": 400, "italic": True, "alignment": "left",
-                   "color": "ink_soft"},
+            "h1": _heading_pdf(conf, "headings.h1",
+                               heading_sizes[0] if len(heading_sizes) > 0 else None,
+                               "display", _pt_as_pt(h1_size) or "13pt",
+                               False, "center"),
+            "h2": _heading_pdf(conf, "headings.h2",
+                               heading_sizes[1] if len(heading_sizes) > 1 else None,
+                               "display", _pt_as_pt(h2_size) or "11pt",
+                               True, "center"),
+            "h3": _heading_pdf(conf, "headings.h3",
+                               heading_sizes[2] if len(heading_sizes) > 2 else None,
+                               "body", _pt_as_pt(h3_size) or "10pt",
+                               True, "left", color="ink_soft"),
         },
 
         "title_page": {
-            "top_space": "0.4in", "title_size": "15pt",
-            "subtitle_size": "12pt", "author_size": "10pt",
+            "top_space": sc.mark(conf, "title_page.top_space", None, "0.4in"),
+            "title_size": sc.mark(conf, "title_page.title_size", None, "15pt"),
+            "subtitle_size": sc.mark(conf, "title_page.subtitle_size", None, "12pt"),
+            "author_size": sc.mark(conf, "title_page.author_size", None, "10pt"),
         },
 
-        "drop_cap": {"height": 2, "gap": "3pt", "weight": 500},
+        "drop_cap": {
+            "height": sc.mark(conf, "drop_cap.height", None, 2),
+            "gap": sc.mark(conf, "drop_cap.gap", None, "3pt"),
+            "weight": sc.mark(conf, "drop_cap.weight", None, 500),
+        },
 
         "front_matter": {
-            "keywords_label": "Keywords", "abstract_label": "Abstract",
-            "label_size": "8.5pt", "label_tracking": "0.2em",
-            "abstract_body_size": "9.75pt",
+            "keywords_label": sc.mark(conf, "front_matter.keywords_label", None, "Keywords"),
+            "abstract_label": sc.mark(conf, "front_matter.abstract_label", None, "Abstract"),
+            "label_size": sc.mark(conf, "front_matter.label_size", None, "8.5pt"),
+            "label_tracking": sc.mark(conf, "front_matter.label_tracking", None, "0.2em"),
+            "abstract_body_size": sc.mark(conf, "front_matter.abstract_body_size", None, "9.75pt"),
         },
 
-        "scene_break": {"character": "*", "size": "11pt"},
+        "scene_break": {
+            "character": sc.mark(conf, "scene_break.character", None, "*"),
+            "size": sc.mark(conf, "scene_break.size", None, "11pt"),
+        },
 
-        "running": {"header_size": "8pt", "footer_size": "8pt"},
+        "running": {
+            "header_size": sc.mark(conf, "running.header_size", None, "8pt"),
+            "footer_size": sc.mark(conf, "running.footer_size", None, "8pt"),
+        },
     }
 
     if detect_csl and extracted.full_text_tail:
@@ -355,10 +411,37 @@ def to_spec(extracted: ExtractedPdf,
             best = csl_detector.best(extracted.full_text_tail)
             if best:
                 spec["citation_style"] = best.style_key
+                sc.set_label(conf, "citation_style", sc.INFERRED)
         except Exception:
             pass
 
-    return spec
+    return spec, conf
+
+
+def _heading_pdf(conf: Dict[str, str], key_prefix: str,
+                 extracted_size: Optional[float],
+                 font: str, size_str: str,
+                 italic: bool, alignment: str,
+                 color: Optional[str] = None) -> Dict[str, Any]:
+    """Heading spec builder for the PDF path. `extracted_size` is the
+    inferred heading size from clustering — if present, the size field
+    is marked `inferred`; the other heading attributes stay `default`
+    because PDF doesn't carry alignment / italic / weight reliably."""
+    import spec_confidence as sc
+
+    sc.set_label(conf, f"{key_prefix}.font", sc.DEFAULT)
+    sc.mark(conf, f"{key_prefix}.size",
+            _pt_as_pt(extracted_size) if extracted_size else None,
+            size_str, inferred=True)
+    sc.set_label(conf, f"{key_prefix}.weight", sc.DEFAULT)
+    sc.set_label(conf, f"{key_prefix}.italic", sc.DEFAULT)
+    sc.set_label(conf, f"{key_prefix}.alignment", sc.DEFAULT)
+    out = {"font": font, "size": size_str, "weight": 400,
+           "italic": italic, "alignment": alignment}
+    if color:
+        out["color"] = color
+        sc.set_label(conf, f"{key_prefix}.color", sc.DEFAULT)
+    return out
 
 
 def extract_spec(pdf_path: Path,
@@ -367,6 +450,17 @@ def extract_spec(pdf_path: Path,
                  detect_csl: bool = True) -> Dict[str, Any]:
     raw = extract_raw(pdf_path)
     return to_spec(raw, name=name, starter=starter, detect_csl=detect_csl)
+
+
+def extract_spec_with_confidence(
+    pdf_path: Path,
+    name: Optional[str] = None,
+    starter: str = "classic-scholarly",
+    detect_csl: bool = True,
+) -> tuple[Dict[str, Any], Dict[str, str]]:
+    raw = extract_raw(pdf_path)
+    return to_spec_with_confidence(raw, name=name, starter=starter,
+                                   detect_csl=detect_csl)
 
 
 def _cli(argv: Optional[List[str]] = None) -> int:

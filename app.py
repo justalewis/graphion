@@ -354,7 +354,7 @@ def register_routes(app: Flask):
                 reference_pdf.save(staging / "reference.pdf")
 
         try:
-            spec = idml_extractor.extract_spec(
+            spec, confidence = idml_extractor.extract_spec_with_confidence(
                 idml_path, name=journal_name or None,
             )
         except Exception as exc:
@@ -362,6 +362,7 @@ def register_routes(app: Flask):
             return redirect(request.url)
 
         idml_new_layout.write_draft_spec(staging, spec)
+        idml_new_layout.write_confidence(staging, confidence)
         if journal_name:
             idml_new_layout.write_name(staging, journal_name)
         return redirect(url_for("idml_review", token=token))
@@ -447,12 +448,15 @@ def register_routes(app: Flask):
             _sh.copy2(pdf_path, staging / "reference.pdf")
 
         try:
-            spec = pdf_extractor.extract_spec(pdf_path, name=journal_name or None)
+            spec, confidence = pdf_extractor.extract_spec_with_confidence(
+                pdf_path, name=journal_name or None,
+            )
         except Exception as exc:
             flash(f"Could not read that PDF: {exc}", "error")
             return redirect(request.url)
 
         idml_new_layout.write_draft_spec(staging, spec)
+        idml_new_layout.write_confidence(staging, confidence)
         if journal_name:
             idml_new_layout.write_name(staging, journal_name)
         flash(
@@ -508,12 +512,15 @@ def register_routes(app: Flask):
                 reference_pdf.save(staging / "reference.pdf")
 
         try:
-            spec = css_extractor.extract_spec(paths, name=journal_name or None)
+            spec, confidence = css_extractor.extract_spec_with_confidence(
+                paths, name=journal_name or None,
+            )
         except Exception as exc:
             flash(f"Could not parse the uploaded files: {exc}", "error")
             return redirect(request.url)
 
         idml_new_layout.write_draft_spec(staging, spec)
+        idml_new_layout.write_confidence(staging, confidence)
         if journal_name:
             idml_new_layout.write_name(staging, journal_name)
         return redirect(url_for("idml_review", token=token))
@@ -528,6 +535,9 @@ def register_routes(app: Flask):
             staging = idml_new_layout.staging_dir(_CD, token)
         except FileNotFoundError:
             abort(404)
+
+        import spec_confidence
+        conf = idml_new_layout.read_confidence(staging)
 
         if request.method == "POST":
             import yaml
@@ -544,6 +554,8 @@ def register_routes(app: Flask):
                     spec_yaml=text,
                     name=idml_new_layout.read_name(staging),
                     has_reference=(staging / "reference.pdf").exists(),
+                    confidence_grouped=spec_confidence.grouped(conf),
+                    confidence_summary=spec_confidence.summarize(conf),
                 )
             idml_new_layout.write_draft_spec(staging, spec)
             idml_new_layout.write_name(staging, request.form.get("name", "").strip())
@@ -556,6 +568,8 @@ def register_routes(app: Flask):
             spec_yaml=spec_yaml,
             name=idml_new_layout.read_name(staging),
             has_reference=(staging / "reference.pdf").exists(),
+            confidence_grouped=spec_confidence.grouped(conf),
+            confidence_summary=spec_confidence.summarize(conf),
         )
 
     @app.route("/journals/new-from-idml/<token>/preview")

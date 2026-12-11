@@ -337,38 +337,48 @@ def _heading_spec_from_css(decls: Dict[str, str],
 def to_spec(raw: ExtractedCss,
             name: Optional[str] = None,
             starter: str = "classic-scholarly") -> Dict[str, Any]:
-    """Map an `ExtractedCss` into a TemplateSpec dict matching the shape
-    of `lics-matching.yaml`. Unknowns fall back to the classic-scholarly
-    defaults so the Generator always has something to render."""
+    """Map an `ExtractedCss` into a TemplateSpec dict. Thin wrapper that
+    drops the confidence dict for callers that don't need it."""
+    spec, _ = to_spec_with_confidence(raw, name=name, starter=starter)
+    return spec
 
-    # Body first — we need its font-size to resolve em-based lengths
-    # elsewhere (line-height, heading sizes expressed in rem).
+
+def to_spec_with_confidence(raw: ExtractedCss,
+                            name: Optional[str] = None,
+                            starter: str = "classic-scholarly"
+                            ) -> tuple[Dict[str, Any], Dict[str, str]]:
+    """`to_spec` plus a parallel flat confidence dict (extracted /
+    inferred / default) for each field the review UI surfaces."""
+    import spec_confidence as sc
+    conf: Dict[str, str] = {}
+
+    # Body first — its font-size resolves em-based lengths elsewhere.
     body_decls = _best_rule(raw, ["body", "article", ".article", "main"])
     body_fonts = _font_stack(body_decls.get("font-family", ""))
-    body_size_pt = _parse_length_to_pt(body_decls.get("font-size", ""), 10.0) or 10.0
-    body_leading = _parse_line_height(body_decls.get("line-height", ""), body_size_pt) \
-        or "0.5em"
-    body_color_hex = _parse_color(body_decls.get("color", "")) or "#1a1612"
+    body_size_pt_src = _parse_length_to_pt(body_decls.get("font-size", ""), 10.0)
+    body_size_pt = body_size_pt_src or 10.0
+    body_leading_src = _parse_line_height(body_decls.get("line-height", ""), body_size_pt)
+    body_color_hex = _parse_color(body_decls.get("color", ""))
 
-    # Link color.
     link_decls = _best_rule(raw, ["a", "a:link", "a:visited"])
-    link_color_hex = _parse_color(link_decls.get("color", "")) or "#5a3a1f"
+    link_color_hex = _parse_color(link_decls.get("color", ""))
 
-    # Headings.
     h1_decls = _best_rule(raw, ["h1", ".h1", "article h1"])
     h2_decls = _best_rule(raw, ["h2", ".h2", "article h2"])
     h3_decls = _best_rule(raw, ["h3", ".h3", "article h3"])
 
-    # Display font stack: prefer whatever h1 specifies, falling back to body.
-    display_fonts = _font_stack(h1_decls.get("font-family", "")) or body_fonts
+    h1_fonts = _font_stack(h1_decls.get("font-family", ""))
 
-    # Page geometry from @page, if present.
-    page_width = _page_length(raw.page, "size-width") or "6in"
-    page_height = _page_length(raw.page, "size-height") or "9in"
-    margin_top = _page_length(raw.page, "margin-top") or "0.85in"
-    margin_bottom = _page_length(raw.page, "margin-bottom") or "0.95in"
-    margin_left = _page_length(raw.page, "margin-left") or "0.75in"
-    margin_right = _page_length(raw.page, "margin-right") or "0.75in"
+    # @page block.
+    page_width_src = _page_length(raw.page, "size-width")
+    page_height_src = _page_length(raw.page, "size-height")
+    margin_top_src = _page_length(raw.page, "margin-top")
+    margin_bottom_src = _page_length(raw.page, "margin-bottom")
+    margin_left_src = _page_length(raw.page, "margin-left")
+    margin_right_src = _page_length(raw.page, "margin-right")
+
+    abstract_decls = _best_rule(raw, [".abstract", ".abstract p", "section.abstract p"])
+    abstract_size_pt_src = _parse_length_to_pt(abstract_decls.get("font-size", ""), body_size_pt)
 
     spec: Dict[str, Any] = {
         "spec_version": 1,
@@ -376,74 +386,118 @@ def to_spec(raw: ExtractedCss,
         "starter": starter,
 
         "colors": {
-            "ink": body_color_hex,
-            "ink_soft": "#4a4137",
-            "rule": "#b6a98c",
-            "link": link_color_hex,
+            "ink": sc.mark(conf, "colors.ink", body_color_hex, "#1a1612"),
+            "ink_soft": sc.mark(conf, "colors.ink_soft", None, "#4a4137"),
+            "rule": sc.mark(conf, "colors.rule", None, "#b6a98c"),
+            "link": sc.mark(conf, "colors.link", link_color_hex, "#5a3a1f"),
         },
 
         "fonts": {
-            "body": body_fonts or ["Georgia"],
-            "display": display_fonts or (body_fonts or ["Georgia"]),
-            "dropcap": body_fonts or ["Georgia"],
+            "body": sc.mark(conf, "fonts.body", body_fonts or None, ["Georgia"]),
+            "display": sc.mark(conf, "fonts.display",
+                               h1_fonts or None,
+                               body_fonts or ["Georgia"],
+                               inferred=not h1_fonts and bool(body_fonts)),
+            "dropcap": sc.mark(conf, "fonts.dropcap", None,
+                               body_fonts or ["Georgia"],
+                               inferred=bool(body_fonts)),
         },
 
         "page": {
-            "paper": "us-letter",
-            "width": page_width,
-            "height": page_height,
+            "paper": sc.mark(conf, "page.paper", None, "us-letter"),
+            "width": sc.mark(conf, "page.width", page_width_src, "6in"),
+            "height": sc.mark(conf, "page.height", page_height_src, "9in"),
             "margin": {
-                "top": margin_top, "bottom": margin_bottom,
-                "left": margin_left, "right": margin_right,
+                "top": sc.mark(conf, "page.margin.top", margin_top_src, "0.85in"),
+                "bottom": sc.mark(conf, "page.margin.bottom", margin_bottom_src, "0.95in"),
+                "left": sc.mark(conf, "page.margin.left", margin_left_src, "0.75in"),
+                "right": sc.mark(conf, "page.margin.right", margin_right_src, "0.75in"),
             },
         },
 
         "body": {
-            "size": f"{body_size_pt:g}pt",
-            "leading": body_leading,
-            "spacing": body_leading,
-            "first_line_indent": "18pt",
-            "hyphenate": False,
+            "size": sc.mark(conf, "body.size",
+                            f"{body_size_pt_src:g}pt" if body_size_pt_src else None,
+                            "10pt"),
+            "leading": sc.mark(conf, "body.leading", body_leading_src, "0.5em"),
+            "spacing": sc.mark(conf, "body.spacing", body_leading_src, "0.5em"),
+            "first_line_indent": sc.mark(conf, "body.first_line_indent", None, "18pt"),
+            "hyphenate": sc.mark(conf, "body.hyphenate", None, False),
         },
 
         "headings": {
-            "h1": _heading_spec_from_css(h1_decls, "display", "13pt", "center", body_size_pt),
-            "h2": _heading_spec_from_css(h2_decls, "display", "11pt", "center", body_size_pt),
-            "h3": _heading_spec_from_css(h3_decls, "body", "10pt", "left", body_size_pt),
+            "h1": _heading_spec_with_conf(h1_decls, "display", "13pt", "center",
+                                          body_size_pt, conf, "headings.h1"),
+            "h2": _heading_spec_with_conf(h2_decls, "display", "11pt", "center",
+                                          body_size_pt, conf, "headings.h2"),
+            "h3": _heading_spec_with_conf(h3_decls, "body", "10pt", "left",
+                                          body_size_pt, conf, "headings.h3"),
         },
 
         "title_page": {
-            "top_space": "0.4in",
-            "title_size": "15pt",
-            "subtitle_size": "12pt",
-            "author_size": "10pt",
+            "top_space": sc.mark(conf, "title_page.top_space", None, "0.4in"),
+            "title_size": sc.mark(conf, "title_page.title_size", None, "15pt"),
+            "subtitle_size": sc.mark(conf, "title_page.subtitle_size", None, "12pt"),
+            "author_size": sc.mark(conf, "title_page.author_size", None, "10pt"),
         },
 
         "drop_cap": {
-            "height": 2,
-            "gap": "3pt",
-            "weight": 500,
+            "height": sc.mark(conf, "drop_cap.height", None, 2),
+            "gap": sc.mark(conf, "drop_cap.gap", None, "3pt"),
+            "weight": sc.mark(conf, "drop_cap.weight", None, 500),
         },
 
         "front_matter": {
-            "keywords_label": "Keywords",
-            "abstract_label": "Abstract",
-            "label_size": "8.5pt",
-            "label_tracking": "0.2em",
-            "abstract_body_size": _front_matter_abstract_size(raw, body_size_pt),
+            "keywords_label": sc.mark(conf, "front_matter.keywords_label", None, "Keywords"),
+            "abstract_label": sc.mark(conf, "front_matter.abstract_label", None, "Abstract"),
+            "label_size": sc.mark(conf, "front_matter.label_size", None, "8.5pt"),
+            "label_tracking": sc.mark(conf, "front_matter.label_tracking", None, "0.2em"),
+            "abstract_body_size": sc.mark(conf, "front_matter.abstract_body_size",
+                                          f"{abstract_size_pt_src:g}pt" if abstract_size_pt_src else None,
+                                          "9.75pt"),
         },
 
         "scene_break": {
-            "character": "*",
-            "size": "11pt",
+            "character": sc.mark(conf, "scene_break.character", None, "*"),
+            "size": sc.mark(conf, "scene_break.size", None, "11pt"),
         },
 
         "running": {
-            "header_size": "8pt",
-            "footer_size": "8pt",
+            "header_size": sc.mark(conf, "running.header_size", None, "8pt"),
+            "footer_size": sc.mark(conf, "running.footer_size", None, "8pt"),
         },
     }
-    return spec
+    return spec, conf
+
+
+def _heading_spec_with_conf(decls: Dict[str, str],
+                            default_font: str, default_size: str,
+                            default_alignment: str, body_size_pt: float,
+                            conf: Dict[str, str], key_prefix: str) -> Dict[str, Any]:
+    """Heading builder that records per-field confidence. Each attribute is
+    `extracted` iff the CSS declaration was present; `default` otherwise."""
+    import spec_confidence as sc
+
+    size_pt = _parse_length_to_pt(decls.get("font-size", ""), body_size_pt)
+    italic = _parse_font_style(decls.get("font-style", ""))
+    align = _parse_text_align(decls.get("text-align", ""))
+    weight = _parse_font_weight(decls.get("font-weight", ""))
+
+    sc.set_label(conf, f"{key_prefix}.font", sc.DEFAULT)   # left to user
+    sc.mark(conf, f"{key_prefix}.size",
+            f"{size_pt:g}pt" if size_pt is not None else None, default_size)
+    sc.mark(conf, f"{key_prefix}.weight", weight, 400)
+    sc.mark(conf, f"{key_prefix}.italic",
+            italic if italic is not None else None, False)
+    sc.mark(conf, f"{key_prefix}.alignment", align, default_alignment)
+
+    return {
+        "font": default_font,
+        "size": f"{size_pt:g}pt" if size_pt is not None else default_size,
+        "weight": weight if weight is not None else 400,
+        "italic": bool(italic) if italic is not None else False,
+        "alignment": align or default_alignment,
+    }
 
 
 def _page_length(page_map: Dict[str, str], key: str) -> Optional[str]:
@@ -483,6 +537,15 @@ def extract_spec(sources: List[Path],
                  starter: str = "classic-scholarly") -> Dict[str, Any]:
     raw = extract_raw(sources)
     return to_spec(raw, name=name, starter=starter)
+
+
+def extract_spec_with_confidence(
+    sources: List[Path],
+    name: Optional[str] = None,
+    starter: str = "classic-scholarly",
+) -> tuple[Dict[str, Any], Dict[str, str]]:
+    raw = extract_raw(sources)
+    return to_spec_with_confidence(raw, name=name, starter=starter)
 
 
 def _cli(argv: Optional[List[str]] = None) -> int:

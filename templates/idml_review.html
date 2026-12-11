@@ -1,15 +1,89 @@
 {% extends "base.html" %}
 {% block title %}Review extracted layout{% endblock %}
+{% block head %}
+<style>
+  .review-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 20rem;
+    gap: 1.25rem;
+    align-items: start;
+  }
+  @media (max-width: 70rem) {
+    .review-grid { grid-template-columns: 1fr; }
+  }
+  .confidence-panel {
+    position: sticky;
+    top: 1rem;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background: #fafaf8;
+    padding: 0.9rem 1rem;
+    font-size: 0.85rem;
+    line-height: 1.4;
+  }
+  .confidence-panel h3 {
+    margin: 0 0 0.3rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #4a4137;
+  }
+  .confidence-panel .section {
+    margin-top: 0.75rem;
+  }
+  .confidence-panel .section h4 {
+    margin: 0 0 0.25rem;
+    font-size: 0.85rem;
+    color: #1a1612;
+  }
+  .confidence-panel .field-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .confidence-panel .field-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 1px 0;
+    font: 0.78rem/1.3 ui-sans-serif, system-ui, sans-serif;
+  }
+  .confidence-panel .field-list .name {
+    color: #4a4137;
+  }
+  .badge {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 3px;
+    font: 0.68rem/1.4 ui-sans-serif, system-ui, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .badge.extracted { background: #d6e8d4; color: #2e4428; }
+  .badge.inferred  { background: #f2e2b8; color: #6a5212; }
+  .badge.default   { background: #e5e3df; color: #6a6760; }
+  .summary-line {
+    display: flex;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 0.6rem;
+  }
+</style>
+{% endblock %}
 {% block content %}
-<section class="card" style="max-width: 56rem;">
+<section style="max-width: 72rem; margin: 0 auto;">
   <h1>Review the extracted TemplateSpec</h1>
   <p class="help-text">
     The extractor made a best guess at every field it could read from the
-    <code>.idml</code>. Anything it couldn't determine — unmapped paragraph
-    styles, missing colors, uncertain font roles — is filled in with the
-    classic-scholarly defaults so the preview always has something to render.
-    Edit the YAML directly below, then <strong>Preview</strong> to see the
-    generated layout.
+    source. Anything it couldn't determine fills in with the classic-scholarly
+    defaults so the preview always renders. Edit the YAML directly on the
+    left; the sidebar on the right flags which values came from real evidence
+    (<span class="badge extracted">extracted</span>), which were derived
+    heuristically (<span class="badge inferred">inferred</span>, worth a
+    double-check), and which are untouched defaults you might want to tune
+    (<span class="badge default">default</span>).
   </p>
   {% if has_reference %}
   <p class="help-text" style="border-left: 3px solid #5a3a1f; padding-left: 0.75rem;">
@@ -18,27 +92,60 @@
   {% else %}
   <p class="help-text">
     No reference PDF uploaded. The preview will show only the generated canary.
-    You can start over at <a href="{{ url_for('idml_upload_start') }}">upload</a> to attach one.
   </p>
   {% endif %}
 
-  <form method="post" class="stack">
-    <label>Layout / journal name
-      <input type="text" name="name" value="{{ name }}" placeholder="e.g. Rhetoric Review" />
-    </label>
+  <div class="review-grid">
+    <form method="post" class="stack">
+      <label>Layout / journal name
+        <input type="text" name="name" value="{{ name }}" placeholder="e.g. Rhetoric Review" />
+      </label>
 
-    <label>TemplateSpec YAML
-      <textarea name="spec_yaml" style="width: 100%; min-height: 32rem; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.85rem; line-height: 1.4;">{{ spec_yaml }}</textarea>
-      <span class="help-text">
-        Edit any field in place. Hex colors as <code>"#rrggbb"</code>; sizes with units (<code>10pt</code>, <code>0.75in</code>, <code>0.5em</code>);
-        font stacks as YAML lists. If you break the structure the preview will fail loudly — refresh and try again.
-      </span>
-    </label>
+      <label>TemplateSpec YAML
+        <textarea name="spec_yaml" style="width: 100%; min-height: 32rem; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.85rem; line-height: 1.4;">{{ spec_yaml }}</textarea>
+        <span class="help-text">
+          Edit any field in place. Hex colors as <code>"#rrggbb"</code>; sizes with units (<code>10pt</code>, <code>0.75in</code>, <code>0.5em</code>);
+          font stacks as YAML lists. If you break the structure the preview will fail loudly — refresh and try again.
+        </span>
+      </label>
 
-    <div>
-      <button type="submit">Preview →</button>
-      <a class="button ghost" href="{{ url_for('idml_upload_start') }}">Start over</a>
-    </div>
-  </form>
+      <div>
+        <button type="submit">Preview →</button>
+        <a class="button ghost" href="{{ url_for('idml_upload_start') }}">Start over</a>
+      </div>
+    </form>
+
+    <aside class="confidence-panel" aria-label="Field confidence">
+      <h3>Field confidence</h3>
+      {% if confidence_summary and (confidence_summary.extracted + confidence_summary.inferred + confidence_summary.default) > 0 %}
+      <div class="summary-line">
+        <span class="badge extracted">{{ confidence_summary.extracted }} extracted</span>
+        <span class="badge inferred">{{ confidence_summary.inferred }} inferred</span>
+        <span class="badge default">{{ confidence_summary.default }} default</span>
+      </div>
+      <p class="help-text" style="font-size: 0.78rem; margin: 0 0 0.3rem;">
+        Focus the review on <em>inferred</em> fields first — the extractor
+        had evidence but had to derive the value. <em>Default</em> fields
+        are untouched classic-scholarly values worth tuning per layout.
+      </p>
+      {% for section, fields in confidence_grouped.items() %}
+        <div class="section">
+          <h4>{{ section.replace("_", " ") }}</h4>
+          <ul class="field-list">
+            {% for name, label in fields.items() %}
+            <li><span class="name">{{ name }}</span><span class="badge {{ label }}">{{ label }}</span></li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endfor %}
+      {% else %}
+      <p class="help-text" style="margin: 0;">
+        No confidence data on file — this spec was written by hand or
+        uploaded before the per-field tracking landed. Edit the YAML as
+        usual and preview when ready.
+      </p>
+      {% endif %}
+    </aside>
+  </div>
 </section>
 {% endblock %}

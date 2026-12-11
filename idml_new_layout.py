@@ -88,6 +88,30 @@ def read_draft_spec(staging: Path) -> Dict[str, Any]:
     return data
 
 
+def write_confidence(staging: Path, confidence: Dict[str, str]) -> None:
+    """Persist the per-field confidence dict alongside the draft spec.
+
+    Separate file because the confidence data isn't part of the spec —
+    it guides the review UI and is discarded at save time."""
+    (staging / "confidence.yaml").write_text(
+        yaml.safe_dump(dict(confidence), allow_unicode=True, sort_keys=False,
+                       default_flow_style=False),
+        encoding="utf-8",
+    )
+
+
+def read_confidence(staging: Path) -> Dict[str, str]:
+    """Load the confidence dict; return empty if absent (an older staging
+    dir from before Phase 1B.5 or a hand-written spec with no extractor)."""
+    p = staging / "confidence.yaml"
+    if not p.exists():
+        return {}
+    data = yaml.safe_load(p.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        return {}
+    return {str(k): str(v) for k, v in data.items()}
+
+
 def write_name(staging: Path, name: str) -> None:
     (staging / "name.txt").write_text(name.strip(), encoding="utf-8")
 
