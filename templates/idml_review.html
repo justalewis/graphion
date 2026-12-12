@@ -63,12 +63,63 @@
   .badge.extracted { background: #d6e8d4; color: #2e4428; }
   .badge.inferred  { background: #f2e2b8; color: #6a5212; }
   .badge.default   { background: #e5e3df; color: #6a6760; }
+  .badge.ok        { background: #d6e8d4; color: #2e4428; }
+  .badge.fallback  { background: #f2e2b8; color: #6a5212; }
+  .badge.missing   { background: #f0cccc; color: #6a1c1c; }
   .summary-line {
     display: flex;
     gap: 0.4rem;
     flex-wrap: wrap;
     align-items: center;
     margin-bottom: 0.6rem;
+  }
+  .font-card {
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background: #fafaf8;
+    padding: 0.9rem 1rem;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    margin-bottom: 1rem;
+  }
+  .font-card h3 {
+    margin: 0 0 0.3rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #4a4137;
+  }
+  .font-card .role-row {
+    display: grid;
+    grid-template-columns: 5.5rem minmax(0, 1fr) auto;
+    gap: 0.5rem;
+    align-items: baseline;
+    padding: 0.35rem 0;
+    border-top: 1px dashed var(--rule);
+    font: 0.8rem/1.35 ui-sans-serif, system-ui, sans-serif;
+  }
+  .font-card .role-row:first-of-type { border-top: none; }
+  .font-card .role-name {
+    font-weight: 600;
+    color: #1a1612;
+    text-transform: capitalize;
+  }
+  .font-card .role-detail { color: #4a4137; }
+  .font-card .role-detail .shadowed {
+    text-decoration: line-through;
+    text-decoration-color: #b89090;
+    color: #8a6a6a;
+  }
+  .font-card .role-detail code {
+    background: transparent;
+    padding: 0;
+    font-size: 0.78rem;
+  }
+  .font-card .suggestion {
+    display: block;
+    margin-top: 0.15rem;
+    color: #6a5212;
   }
 </style>
 {% endblock %}
@@ -116,6 +167,53 @@
     </form>
 
     <aside class="confidence-panel" aria-label="Field confidence">
+      {% if font_warnings %}
+      <div class="font-card" aria-label="Font availability">
+        <h3>Font availability</h3>
+        <div class="summary-line">
+          {% if font_warnings_summary.ok %}
+          <span class="badge ok">{{ font_warnings_summary.ok }} ok</span>
+          {% endif %}
+          {% if font_warnings_summary.fallback %}
+          <span class="badge fallback">{{ font_warnings_summary.fallback }} fallback</span>
+          {% endif %}
+          {% if font_warnings_summary.missing %}
+          <span class="badge missing">{{ font_warnings_summary.missing }} missing</span>
+          {% endif %}
+        </div>
+        <p class="help-text" style="font-size: 0.78rem; margin: 0 0 0.3rem;">
+          Checked against the fonts bundled in the production container.
+          <strong>Ok</strong> renders with the designer's first choice;
+          <strong>fallback</strong> renders with a later name in the stack
+          because an earlier one isn't installed; <strong>missing</strong>
+          falls back to Typst's built-in default — the galley typography
+          will be wrong until you patch the stack.
+        </p>
+        {% for role, report in font_warnings.items() %}
+        <div class="role-row">
+          <span class="role-name">{{ role }}</span>
+          <span class="role-detail">
+            {% if report.status == 'ok' %}
+              Using <code>{{ report.first_match }}</code>.
+            {% elif report.status == 'fallback' %}
+              Using <code>{{ report.first_match }}</code> &mdash;
+              earlier name{% if report.missing_before_match|length > 1 %}s{% endif %}
+              {% for name in report.missing_before_match %}<span class="shadowed"><code>{{ name }}</code></span>{% if not loop.last %}, {% endif %}{% endfor %}
+              not on the container.
+            {% else %}
+              Nothing in the stack resolves:
+              {% for name in report.unresolved %}<span class="shadowed"><code>{{ name }}</code></span>{% if not loop.last %}, {% endif %}{% endfor %}.
+              {% if report.suggestion %}
+              <span class="suggestion">Try adding <code>{{ report.suggestion }}</code> to the stack.</span>
+              {% endif %}
+            {% endif %}
+          </span>
+          <span class="badge {{ report.status }}">{{ report.status }}</span>
+        </div>
+        {% endfor %}
+      </div>
+      {% endif %}
+
       <h3>Field confidence</h3>
       {% if confidence_summary and (confidence_summary.extracted + confidence_summary.inferred + confidence_summary.default) > 0 %}
       <div class="summary-line">

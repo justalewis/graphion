@@ -537,16 +537,34 @@ def register_routes(app: Flask):
             abort(404)
 
         import spec_confidence
+        import font_availability
+        import yaml as _yaml_mod
         conf = idml_new_layout.read_confidence(staging)
 
+        def _font_warnings_for(spec_obj):
+            """Build the font-availability report from a parsed spec.
+            Isolated so the POST-with-invalid-YAML branch can still show
+            the warnings that were on file before the broken edit."""
+            try:
+                if isinstance(spec_obj, dict):
+                    return font_availability.check_fonts(spec_obj)
+            except Exception:
+                pass
+            return {}
+
         if request.method == "POST":
-            import yaml
             text = request.form.get("spec_yaml", "")
             try:
-                spec = yaml.safe_load(text)
+                spec = _yaml_mod.safe_load(text)
                 if not isinstance(spec, dict):
                     raise ValueError("Spec must be a YAML mapping.")
             except Exception as exc:
+                # Parse the on-disk spec so the sidebar still shows
+                # something useful while the user fixes their edit.
+                try:
+                    disk_spec = idml_new_layout.read_draft_spec(staging)
+                except Exception:
+                    disk_spec = {}
                 flash(f"YAML is not valid: {exc}", "error")
                 return render_template(
                     "idml_review.html",
@@ -556,12 +574,20 @@ def register_routes(app: Flask):
                     has_reference=(staging / "reference.pdf").exists(),
                     confidence_grouped=spec_confidence.grouped(conf),
                     confidence_summary=spec_confidence.summarize(conf),
+                    font_warnings=_font_warnings_for(disk_spec),
+                    font_warnings_summary=font_availability.summarize(
+                        _font_warnings_for(disk_spec)),
                 )
             idml_new_layout.write_draft_spec(staging, spec)
             idml_new_layout.write_name(staging, request.form.get("name", "").strip())
             return redirect(url_for("idml_preview", token=token))
 
         spec_yaml = (staging / "draft-spec.yaml").read_text(encoding="utf-8")
+        try:
+            spec = _yaml_mod.safe_load(spec_yaml) or {}
+        except Exception:
+            spec = {}
+        font_warnings = _font_warnings_for(spec)
         return render_template(
             "idml_review.html",
             token=token,
@@ -570,6 +596,8 @@ def register_routes(app: Flask):
             has_reference=(staging / "reference.pdf").exists(),
             confidence_grouped=spec_confidence.grouped(conf),
             confidence_summary=spec_confidence.summarize(conf),
+            font_warnings=font_warnings,
+            font_warnings_summary=font_availability.summarize(font_warnings),
         )
 
     @app.route("/journals/new-from-idml/<token>/preview")
