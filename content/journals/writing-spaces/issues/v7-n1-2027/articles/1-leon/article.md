@@ -4,12 +4,13 @@ author:
 - name: Roberto S. Leon
 abstract: This chapter acts as a short historical introduction to the field of Writing Studies by situating the history of Writing Studies relative to our perceptions of and responses to literacy crises.[^1] The chapter begins by defining literacy and literacy crises, then provides three case studies for exploring the history of Writing Studies through its relationship to literacy crises. These case studies explore how Writing Studies teachers’ scholarly interests respond to and critique literacy crises. Readers are then invited to continue exploring where Writing Studies has been and where it is going, why we teach writing the way we do and whether these approaches accurately represent our current needs.
 short-title: Literacy Crisis!
-short-authors: Leon
+short-authors: Roberto S. Leon
 volume: 7
 year: 2027
 start-page: 1
 end-page: 12
 chapter-number: 1
+geometry-bottom: 50.35pt
 reading-order:
   descents: 0
   worst: 0
@@ -21,19 +22,19 @@ license: This work is licensed under the Creative Commons Attribution-NonCommerc
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 toc-section: Rhetoric, Reading, and Writing Studies
+start-page-locked: true
 ---
-
-> *[T]he Snapchat generation may produce more writing than* *any group of teenagers before it, writing copious text messages* *and social media posts, but when it comes to the formal writing* *expected at school and work, they struggle with the mechanics* *of simple sentences.*
+> *[T]he Snapchat generation may produce more writing than any group of teenagers before it, writing copious text messages and social media posts, but when it comes to the formal writing expected at school and work, they struggle with the mechanics of simple sentences.*
 
 > ---Dana Goldstein, “Why Kids Can’t Write,” *New York Times*, August 2, 2017
 
-> *If your children are attending college, the chances are that* *when they graduate they will be unable to write ordinary, expository English with any real degree of structure and lucidity.*
+> *If your children are attending college, the chances are that when they graduate they will be unable to write ordinary, expository English with any real degree of structure and lucidity.*
 
-> *If they are in high school and planning to attend college, the* *chances are less than ever that they will be able to write English* *at the minimal college level when they get there. If they are* *not planning to attend college, their skills in writing English* *may not even qualify them for secretarial or clerical work. . . .* *Willy-nilly, the US education system is spawning a generation* *of semiliterates.*
+> *If they are in high school and planning to attend college, the chances are less than ever that they will be able to write English at the minimal college level when they get there. If they are not planning to attend college, their skills in writing English may not even qualify them for secretarial or clerical work. . . . Willy-nilly, the US education system is spawning a generation of semiliterates.*
 
 > ---Merrill Scheils, “Why Johnny Can’t Write,” *Newsweek*, December 8, 1975
 
-> *Another influence against which you have to contend is the* *newspapers. The object of most writers in the newspapers is to* *produce an immediate impression, no matter how. The first* *word that comes to hand will often serve the purpose. Style and* *nicety of expression are the last thing the writer thinks of. Very* *often he imagines that slangy, slovenly, or vulgar speech will* *accomplish his object most quickly.*
+> *Another influence against which you have to contend is the newspapers. The object of most writers in the newspapers is to produce an immediate impression, no matter how. The first word that comes to hand will often serve the purpose. Style and nicety of expression are the last thing the writer thinks of. Very often he imagines that slangy, slovenly, or vulgar speech will accomplish his object most quickly.*
 
 > ---Edwin Godkin, “The Illiteracy of American Boys,” *Educational Review*, January 1897
 
@@ -59,7 +60,22 @@ Table 1. Panel titles at early CCCC conferences.
 
 | 1950 Conference | 1959 Conference |
 | --- | --- |
-| The Function of the Composition Course in General Education Objectives and Organization of the Composition Course Grammar in the Freshman Course Semantics in the Freshman English Course Reading and Grading Themes The Construction and Use of Objective Tests The Organization and Use of the Writing Laboratory The Organization and Use of a Reading Clinic Freshman English for Engineers Articulating High School and College Work Administration of the Composition Course | Implications of the Advanced Placement Programs The Problem of Numbers in the Composition / Communication course Recent Developments in Certification and Teacher Education Teaching the Composition / Communication Course by Television New Developments in Teaching Basic Skills: Spelling, Vocabulary, Sentences The Uses and Limitations of Entrance and Achievement Examinations in English Developing Creativity in Young Writers Grading the Composition and Communication Theme Logic in the Composition/Communication Course Literature in the Composition/Communication Course Linguistics in the Composition/Communication Course Semantics in the Composition/Communication Course Grammar in the Composition/Communication Course The Composition/Communication Course for the Technical and Engineering Student Composition/Communication Programs for the Remedial Student Composition/Communication Programs for the Foreign Student |
+| The Function of the Composition Course in General Education | Implications of the Advanced Placement Programs |
+| Objectives and Organization of the Composition Course | The Problem of Numbers in the Composition / Communication course |
+| Grammar in the Freshman Course | Recent Developments in Certification and Teacher Education |
+| Semantics in the Freshman English Course | Teaching the Composition / Communication Course by Television |
+| Reading and Grading Themes | New Developments in Teaching Basic Skills: Spelling, Vocabulary, Sentences |
+| The Construction and Use of Objective Tests | The Uses and Limitations of Entrance and Achievement Examinations in English |
+| The Organization and Use of the Writing Laboratory | Developing Creativity in Young Writers |
+| The Organization and Use of a Reading Clinic | Grading the Composition and Communication Theme |
+| Freshman English for Engineers | Logic in the Composition/Communication Course |
+| Articulating High School and College Work | Literature in the Composition/Communication Course |
+| Administration of the Composition Course | Linguistics in the Composition/Communication Course |
+| | Semantics in the Composition/Communication Course |
+| | Grammar in the Composition/Communication Course |
+| | The Composition/Communication Course for the Technical and Engineering Student |
+| | Composition/Communication Programs for the Remedial Student |
+| | Composition/Communication Programs for the Foreign Student |
 
 # Case Study #2: “Why Johnny Can’t Write”
 
@@ -73,21 +89,41 @@ Writing researchers didn’t stop there---they also continued to develop their o
 
 Table 2. Articles in *College English* in 1972 and 1979.
 
-| College English Vol. 33, No. 6, 1972 | College English Vol. 41, No. 1, 1979 |
+| *College English* Vol. 33, No. 6, 1972 | *College English* Vol. 41, No. 1, 1979 |
 | --- | --- |
-| Charles C. Bond, “A New Approach to Freshman Composition: A Trial of the Christensen Method” Richard L. Larson, “Problem-Solving, Composing, and Liberal Education” Ann E. Berthoff, “From Problem-Solving to a Theory of Imagination” Michael Paull and Jack Kligerman, “Invention, Composition, and the Urban College” Harvey S. Wiener, “The Single Narrative Paragraph and College Remediation” Sabina Thorne Johnson, “Remedial English: The Anglocentric Albatross?” Thomas W. Wilcox, “The Varieties of Freshman English” | John Rouse, “The Politics of Composition” Donald M. Murray, “The Listening Eye: Reflections on the Writing Conference” Linda Flower, “Writer-Based Prose: A Cognitive Basis for Problems in Writing” Andrea A. Lunsford, “Cognitive Development and the Basic Writer” Douglas B. Park, “Theories and Expectations: On Conceiving Composition and Rhetoric as a Discipline” Peter Parisi, “Close Reading, Creative Writing, and Cognitive Development” |
+| Charles C. Bond, “A New Approach to Freshman Composition: A Trial of the Christensen Method” | John Rouse, “The Politics of Composition” |
+| Richard L. Larson, “Problem-Solving, Composing, and Liberal Education” | Donald M. Murray, “The Listening Eye: Reflections on the Writing Conference” |
+| Ann E. Berthoff, “From Problem-Solving to a Theory of Imagination” | Linda Flower, “Writer-Based Prose: A Cognitive Basis for Problems in Writing” |
+| Michael Paull and Jack Kligerman, “Invention, Composition, and the Urban College” | Andrea A. Lunsford, “Cognitive Development and the Basic Writer” |
+| Harvey S. Wiener, “The Single Narrative Paragraph and College Remediation” | Douglas B. Park, “Theories and Expectations: On Conceiving Composition and Rhetoric as a Discipline” |
+| Sabina Thorne Johnson, “Remedial English: The Anglocentric Albatross?” | Peter Parisi, “Close Reading, Creative Writing, and Cognitive Development” |
+| Thomas W. Wilcox, “The Varieties of Freshman English” | |
 
 From these lists, we can see interest not only in supporting “basic” writers, or students in remedial courses, but also a deepening understanding of the writing process, exploring questions of cognitive development. When your writing teacher asks you to do pre-writing, to compose multiple drafts, to revise, and to reflect on that process, you are experiencing the continued influence of the Process Revolution. (To learn more about the writing process, check out Zack DePiero and Ryan Dippre’s “How Writing Happens” in *Writing Spaces* Vol. 5.) These shifts in scholarly attention show us how our understanding of writing shifts from just being a general problem of how to teach writing to the formation of a group of scholars who dedicate themselves to exploring where these questions might take us.
 
 # Case Study #3: *A Nation at Risk*
 
-In addition to changes in higher education, the United States suffered many other crises in the late 1970s. 1979, in particular, was a very hard year. The ongoing Iranian Revolution led to the 1979 Oil Crisis and the Iran Hostage Crisis, there was a nuclear meltdown at the Three Mile Island power plant outside of Harrisburg, Pennsylvania, and, right before Christmas, the Soviet Union invaded Afghanistan. With the possible exception of Pink Floyd’s album *The Wall*, it was not a very good year. These larger concerns, coupled with continued unease with the state of education, would continue to fester into the 1980s in the form of the “Back-to-the-Basics” movement---a call to teach the “basics” of writing such as grammar, vocabulary, and spelling, or, in other words, to teach Standard Written English.
+In addition to changes in higher education, the United States suffered many other crises in the late 1970s. 1979, in particular, was a very hard year. The ongoing Iranian Revolution led to the 1979 Oil Crisis and the Iran Hostage Crisis, there was a nuclear meltdown at the Three Mile Island power plant outside of Harrisburg, Pennsylvania, and, right before Christmas, the Soviet Union invaded Afghanistan. With the possible exception of Pink Floyd’s album *The Wall*, it was not a very good year. These larger concerns, coupled with continued unease with the state of education, would continue to fester into the 1980s in the form of the “Back-to-the-Basics” movement--- a call to teach the “basics” of writing such as grammar, vocabulary, and spelling, or, in other words, to teach Standard Written English.
 
-The Back-to-the-Basics movement, which started in the late 1970s, rose to prominence during the Reagan Administration. In 1983, the Reagan Administration released the report *A Nation at Risk: The Imperative for* *Educational Reform.* Among other things, this report focused on drops in SAT scores from 1963 to 1980. The report argued that “Nearly 40 percent [of 17-year-olds] cannot draw inferences from written material; only onefifth can write a persuasive essay” and that “The Department of the Navy... reported to the Commission that one-quarter of its recent recruits cannot read at the ninth grade level, the minimum needed simply to understand written safety instructions” (9). Sound familiar? Further, this report argues that literacy especially matters because “computers and computer-controlled equipment are penetrating every aspect of our lives---homes, factories, and offices” (10). Finally, the report recommends a return to the basics, including teaching students about “our literary heritage and how it enhances imagination and ethical understanding” (33). All in all, *A Nation* *at Risk* called for a return to teaching the basics of grammar and reading.
+The Back-to-the-Basics movement, which started in the late 1970s, rose to prominence during the Reagan Administration. In 1983, the Reagan Administration released the report *A Nation at Risk: The Imperative for Educational Reform.* Among other things, this report focused on drops in SAT scores from 1963 to 1980. The report argued that “Nearly 40 percent [of 17-year-olds] cannot draw inferences from written material; only onefifth can write a persuasive essay” and that “The Department of the Navy... reported to the Commission that one-quarter of its recent recruits cannot read at the ninth grade level, the minimum needed simply to understand written safety instructions” (9). Sound familiar? Further, this report argues that literacy especially matters because “computers and computer-controlled equipment are penetrating every aspect of our lives---homes, factories, and offices” (10). Finally, the report recommends a return to the basics, including teaching students about “our literary heritage and how it enhances imagination and ethical understanding” (33). All in all, *A Nation at Risk* called for a return to teaching the basics of grammar and reading.
 
 While some writing scholars did take up this call, many more argued that there was a better way. Writing scholars who relied on linguistics, for example, turned to sentence-combining, a teaching method that improved students’ reading and writing abilities by having them intentionally combine shorter sentences into longer sentences. Whereas this approach might have received more welcome in earlier decades, writing researchers were critical of such moves. In her 1981 article “Closing the Books on Alchemy,” Martha Kolln compares traditional grammar instruction to outdated chemistry. Michael Holzman, too, disparages sentence combining specifically in his 1983 article “Scientism and Sentence-Combining.” Patrick Hartwell’s 1985 “Grammar, Grammars, and the Teaching of Grammar” was the icing on the cake. This article compiled research that suggested that traditional grammar instruction (i.e., learning the parts of speech and diagramming sentences) did not improve students’ grammar at all. While there were perhaps more effective ways to teach grammar such as Kolln’s later book *Rhetorical Grammar*, writing scholars in the 1980s were more confident to question popular beliefs about how we should teach writing and argue for superior teaching methods.
 
 A key ingredient in this episode was a growing awareness that fears of literacy crises were nothing new. Writing scholars began to more consistently turn to the deep history of writing instruction, where they found that every time there was increased access to education and/or new technologies there was popular concern about what to teach. Robert J. Connors, for example, published several important papers detailing where and when certain approaches to teaching writing arose. His 1985 article “Mechanical Correctness as a Focus in Composition Instruction,” for instance, shows that grammar instruction wasn’t just a concern in the 1980s; in fact, grammar instruction had been a concern at least since the 1840s and up through the creation of the college composition course at Harvard in the 1870s. Indeed, when writing teachers in the 1890s were faced with their own influx of new students, they created rubrics that were really just checklists of grammatical issues they could skim for without really engaging the content of students’ writing (67). Robin Varnum’s “From Crisis to Crisis” (cited above) also notes that literacy crises have happened multiple times before the 1980s. Harvey J. Graff’s *The Literacy Myth,* too, explores literacy crises in the 1800s and early 1900s. Grant M. Boswell’s 1986 article “The Rhetoric of Pedagogy: Changing Assumptions in Seventeenth-Century English Rhetorical Education” looked even further back to concerns about English boys having trouble learning Latin grammar in the 1600s. And, eventually, it became commonplace to look all the way back to the rise of Athenian democracy and the role of rhetorical education in citizenship (Graff and Duffy 37, 40-41). Armed with this deeper sense of the discipline, the field of Writing Studies could better set the research agenda rather than have an agenda handed to them by non-experts. The selections below from the journal *Freshman English News* below further demonstrate how the growing discipline of Writing Studies was beginning to take control of the questions asked.
+
+Table 3. *Freshman English News* in 1980 and 1988.
+
+| *FEN* Vol. 9, No. 1, 1980 | *FEN* Vol. 17, No. 1, 1988 |
+| --- | --- |
+| Richard L. Graves and Harry M. Solomon, “New Graduate Courses in Rhetoric and Composition: A National Survey” | C. Jan Swearingen, “Bloomsday for Literacy: How Reactionaries and Relativists Alike Undermine Literacy While Seeming to Promote It” |
+| Jasper Neel, “A Dramatic Essay Not on the Teaching of Poesy” | Joseph J. Compone, “Classical ‘Elementary Exercises’ and In-Process Composing” |
+| Lisa S. Ede, “The Composing Process: What We Know / What We Tell Our Students” | Jeanette Harris, “Rethinking Invention” |
+| Richard Gebhardt, “The Writing Process: Core of the Writing Program” | Maurice Hunt, “‘*Imitatio*’ Revived: A Curriculum Based on Mimesis” |
+| Linda Woodson, “Travels by a Composition Teacher” | Wilson Snipes, “A Modest Proposal: In Defense of Digressive Writing” |
+| | Bonnie Devet, “Figurative Language in Students’ Writings” |
+| | Mark Rocha, “The Unsurprising Case Against Television Literacy” |
+| | Dabney Gray, “Flux: The Shifting Role of the Composition Teacher” |
+| | Joe K. Law, “Bloom, Hirsch, and Barthes in the Classroom: Negotiating Cultural Literacy” |
 
 These articles suggest how research in the beginning of the 1980s continued a focus on the writing process and ended with more engagement with historical concepts (like writing exercises, imitation, and digression) as well as direct responses to the cultural literacy expectations of critics Alan Bloom and E.D. Hirsch. We can also note further development of the field of Writing Studies, with more discussions of graduate programs that train future writing researchers and teachers. This case study can help us begin to recognize how knowing about Writing Studies can help us not only respond to literacy crises but also to more fully address the assumptions that drive these crises.
 
@@ -101,31 +137,31 @@ Through these case studies, we also get a sense of what studying the history of 
 
 Babb, Jacob. “America Is Facing a Literacy Crisis.” In Cheryl E. Ball and Drew M. Loewe, eds. *Bad Ideas about Writing*, West Virginia University Libraries Digital Publishing Institute, 2017, pp. 13-17.
 
-Boswell, Grant M. “The Rhetoric of Pedagogy: Changing Assumptions in Seventeenth-Century English Rhetorical Education.” *Rhetoric Society* *Quarterly,* vol. 16, no. 3 (1986), pp. 109--23.
+Boswell, Grant M. “The Rhetoric of Pedagogy: Changing Assumptions in Seventeenth-Century English Rhetorical Education.” *Rhetoric Society Quarterly,* vol. 16, no. 3 (1986), pp. 109--23.
 
-Brandt, Deborah. “Writing for a Living: Literacy and the Knowledge Economy.” *Written Communication,* vol. 22, no. 2 (2005), pp. 166--97. https://doi.org/10.1177/0741088305275218.
+Brandt, Deborah. “Writing for a Living: Literacy and the Knowledge Economy.” *Written Communication,* vol. 22, no. 2 (2005), pp. 166–97. [https://doi.org/10.1177/0741088305275218]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Connors, Robert J. “Mechanical Correctness as a Focus in Composition Instruction.” *College Composition and Communication,* vol. 36, no. 1 (1985), pp. 61-72. https://doi.org/10.2307/357607.
+Connors, Robert J. “Mechanical Correctness as a Focus in Composition Instruction.” *College Composition and Communication,* vol. 36, no. 1 (1985), pp. 61-72. [https://doi.org/10.2307/357607]{color="#3474ba" cmyk="81 52 0 0"}.
 
 Crowley, Sharon. “Communication Skills and a Brief Rapprochement of Rhetoricians.” *Rhetoric Society Quarterly,* vol. 34, no. 1 (2004), pp. 89-103.
 
-Fleming, David. *From Form to Meaning: Freshman Composition and the Long* *Sixties, 1957-1974.* University of Pittsburgh Press, 2011.
+Fleming, David. *From Form to Meaning: Freshman Composition and the Long Sixties, 1957-1974.* University of Pittsburgh Press, 2011.
 
-Graff, Harvey J. *The Literacy Myth: Cultural Integration and Social Structure* *in the Nineteenth Century.* The WAC Clearinghouse, 2023. https://wac.colostate.edu/books/landmarks/literacy-myth/ (Originally published in 1991 by Transaction Publishers).
+Graff, Harvey J. *The Literacy Myth: Cultural Integration and Social Structure in the Nineteenth Century.* The WAC Clearinghouse, 2023. [https://wac.colostate.edu/books/landmarks/literacy-myth/]{color="#3474ba" cmyk="81 52 0 0"} (Originally published in 1991 by Transaction Publishers).
 
-Graff, Harvey J., and John Duffy. “The Literacy Myth.” In *Literacy Myths,* *Legacies, and Lessons: New Studies in Literacy.* The WAC Clearinghouse, 2023, pp. 35-47. https://wac.colostate.edu/books/landmarks/literacylegacies/. (Originally published in 2011 by Transaction Publishers).
+Graff, Harvey J., and John Duffy. “The Literacy Myth.” In *Literacy Myths, Legacies, and Lessons: New Studies in Literacy.* The WAC Clearinghouse, 2023, pp. 35-47. [https://wac.colostate.edu/books/landmarks/literacylegacies/.]{color="#3474ba" cmyk="81 52 0 0"} (Originally published in 2011 by Transaction Publishers).
 
-Hartwell, Patrick. “Grammar, Grammars, and the Teaching of Grammar.” *College English,* vol. 47, no. 2 (1985), pp. 105--27. https://doi.org/10.2307/376562.
+Hartwell, Patrick. “Grammar, Grammars, and the Teaching of Grammar.” *College English,* vol. 47, no. 2 (1985), pp. 105–27. [https://doi.org/10.2307/376562]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Holzman, Michael. “Scientism and Sentence-Combining.” *College Composition* *and Communication,* vol. 34, no. 1 (1983), pp. 73-79. https://doi.org/10.2307/358117.
+Holzman, Michael. “Scientism and Sentence-Combining.” *College Composition and Communication,* vol. 34, no. 1 (1983), pp. 73-79. [https://doi.org/10.2307/358117]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Kolln, Martha. “Closing the Books on Alchemy.” *College Composition* *and Communication,* vol. 32, no. 2 (1981), pp. 139--51. https://doi.org/10.2307/356688.
+Kolln, Martha. “Closing the Books on Alchemy.” *College Composition and Communication,* vol. 32, no. 2 (1981), pp. 139–51. [https://doi.org/10.2307/356688]{color="#3474ba" cmyk="81 52 0 0"}.
 
-*A Nation at Risk: The Imperative for Educational Reform. An Open Letter to* *the American People. A Report to the Nation and the Secretary of Education.* Washington, DC: National Commission on Excellence in Education, 1983. ERIC #ED226006.
+*A Nation at Risk: The Imperative for Educational Reform. An Open Letter to the American People. A Report to the Nation and the Secretary of Education.* Washington, DC: National Commission on Excellence in Education, 1983. ERIC #ED226006.
 
 Nelms, Gerald, and Maureen Daly Goggin. “The Revival of Classical Rhetoric for Modern Composition Studies: A Survey.” *Rhetoric Society Quarterly,* vol. 23, no. 4 (1994), pp. 11--26.
 
-Nystrand, Martin, Greene, Stuart, and Jeffrey Weimelt. “Where Did Composition Come From?: An Intellectual History.” *Written* *Communication,* vol. 10, no. 3 (1993), pp. 267--33.
+Nystrand, Martin, Greene, Stuart, and Jeffrey Weimelt. “Where Did Composition Come From?: An Intellectual History.” *Written Communication,* vol. 10, no. 3 (1993), pp. 267--33.
 
 Rafoth, Ben. “Why Visit Your Campus Writing Center?” *Writing Spaces,* vol. 1 (2010), pp. 146--55.
 
@@ -133,17 +169,11 @@ Trimbur, John. “Literacy and the Discourse of Crisis.” In Richard Bullock an
 
 Varnum, Robin. “From Crisis to Crisis: The Evolution toward Higher Standards of Literacy in the United States.” *Rhetoric Society Quarterly,* vol. 16, no. 3 (1986), pp. 145--65.
 
-Wardle, Elizabeth, and Linda Adler-Kassner, eds. *(Re)Considering What We* *Know: Learning Thresholds in Writing, Composition, Rhetoric, and Literacy.* Utah State UP, 2020.
+Wardle, Elizabeth, and Linda Adler-Kassner, eds. (*Re)Considering What We Know: Learning Thresholds in Writing, Composition, Rhetoric, and Literacy.* Utah State UP, 2020.
 
-Wible, Scott. “Pedagogies of the ‘Students’ Right’ Era: The Language Curriculum Research Group’s Project for Linguistic Diversity.” *College* *Composition and Communication,* vol. 57, no. 3, 2006, pp. 442--78.
+Wible, Scott. “Pedagogies of the ‘Students’ Right’ Era: The Language Curriculum Research Group’s Project for Linguistic Diversity.” *College Composition and Communication,* vol. 57, no. 3, 2006, pp. 442--78.
 
 Williams, Bronwyn T. “Why Johnny Can Never, Ever Read: The Perpetual Literacy Crisis and Student Identity.” *Journal of Adolescent and Adult Literacy,* vol. 51, no. 2 (2011), pp. 178--82.
-
-Table 3. *Freshman English News* in 1980 and 1988.
-
-| FEN Vol. 9, No. 1, 1980 | FEN Vol. 17, No. 1, 1988 |
-| --- | --- |
-| Richard L. Graves and Harry M. Solomon, “New Graduate Courses in Rhetoric and Composition: A National Survey” Jasper Neel, “A Dramatic Essay Not on the Teaching of Poesy” Lisa S. Ede, “The Composing Process: What We Know / What We Tell Our Students” Richard Gebhardt, “The Writing Process: Core of the Writing Program” Linda Woodson, “Travels by a Composition Teacher” | C. Jan Swearingen, “Bloomsday for Literacy: How Reactionaries and Relativists Alike Undermine Literacy While Seeming to Promote It” Joseph J. Compone, “Classical ‘Elementary Exercises’ and In-Process Composing” Jeanette Harris, “Rethinking Invention” Maurice Hunt, “‘Imitatio’ Revived: A Curriculum Based on Mimesis” Wilson Snipes, “A Modest Proposal: In Defense of Digressive Writing” Bonnie Devet, “Figurative Language in Students’ Writings” Mark Rocha, “The Unsurprising Case Against Television Literacy” Dabney Gray, “Flux: The Shifting Role of the Composition Teacher” Joe K. Law, “Bloom, Hirsch, and Barthes in the Classroom: Negotiating Cultural Literacy” |
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces usage guidelines, visit https://writingspaces.org.
 
@@ -153,7 +183,7 @@ Table 3. *Freshman English News* in 1980 and 1988.
 
 The field of Writing Studies is blessed with many histories of the discipline.[^tr-1] We have histories that outline and critique major trends in the field as well as histories that focus on specific institutions and individuals in the history of writing instruction. The typical writing course, however, will rightly focus more on providing students with opportunities to engage in the threshold concepts of Writing Studies and highlight key terms for transfer. How can the history of the field fit into that effort?
 
-Elizabeth Wardle and Linda Adler-Kassner’s *(Re)Considering What We* *Know: Learning Thresholds in Writing, Composition, Rhetoric, and Literacy* identifies “Literacy Is a Sociohistoric Phenomenon with the Potential to Liberate or Oppress” as another key threshold concept. This threshold concept involves more than recognizing that literacy matters; rather, it also involves developing a historical understanding of our literacy tools, be they conceptual heuristics like a research paper or a technology such as AI. Just as a technical writer can benefit from understanding where a genre comes from so that they can better critique and improve that genre, so too can a writing student benefit from learning that the way we write and learn to write has a history. A goal for introducing the history of Writing Studies, then, is to provide students with opportunities for getting a sense of that history.
+Elizabeth Wardle and Linda Adler-Kassner’s *(Re)Considering What We Know: Learning Thresholds in Writing, Composition, Rhetoric, and Literacy* identifies “Literacy Is a Sociohistoric Phenomenon with the Potential to Liberate or Oppress” as another key threshold concept. This threshold concept involves more than recognizing that literacy matters; rather, it also involves developing a historical understanding of our literacy tools, be they conceptual heuristics like a research paper or a technology such as AI. Just as a technical writer can benefit from understanding where a genre comes from so that they can better critique and improve that genre, so too can a writing student benefit from learning that the way we write and learn to write has a history. A goal for introducing the history of Writing Studies, then, is to provide students with opportunities for getting a sense of that history.
 
 ## Option A: Exploring the Case Studies
 

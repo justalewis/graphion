@@ -4,10 +4,10 @@ author:
 - name: Kerry Smith-Saxman
 abstract: Writing classes often include instructions about the writing process---brainstorming, drafting, revising, editing, etc.[^1] While there is significant discussion around instruction of the writing process and pedagogical strategies for guiding students through the processes of various writing tasks, one dimension of writing that there is significantly less discussion about is the role of emotion in the writing process. Discussions of emotion are often relegated to topics such as pathos (emotional appeals) or fallacies (incomplete or faulty reasoning). But what if emotions play a much larger role? From perspectives on a topic to interactions in class, emotions shape writing experiences from beginning to end. This chapter begins with definitions of emotion and emotion in the writing process and provides examples of emotion in writing. What follows is a discussion of writing studies scholarship that traces and examines the role of emotion in writing. The chapter then offers strategies for students to navigate the emotional experiences in writing.
 short-title: Navigating Emotions in the Writing Process
-short-authors: Smith-Saxman
+short-authors: Kerry Smith-Saxman
 volume: 7
 year: 2027
-start-page: 158
+start-page: 140
 end-page: 150
 chapter-number: 12
 source-file: 12Smith-Saxman.pdf
@@ -16,6 +16,7 @@ license: This work is licensed under the Creative Commons Attribution-NonCommerc
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 toc-section: Motivation and Emotions
+start-page-locked: true
 ---
 
 # Introduction
@@ -46,7 +47,7 @@ Writing Studies researchers Dana Lynn Driscoll and Roger Powell conducted a five
 
 In this section, I provide a few strategies and approaches for navigating emotion in the writing process. Keep in mind that these are not the *only* methods. As you engage with writing, consider what strategies and approaches to your emotions in writing you already use or think of as you read this chapter. As Driscoll and Powell noted in their research of college writers’ emotional experiences, student writers are resilient, innovative, and thoughtful. So, as you read the approaches, think about your own strategies and how those might connect and add to the ones below.
 
-# DTR (Define the Relationship): You and Writing
+## DTR (Define the Relationship): You and Writing
 
 One strategy for navigating emotions in the writing process is to take time and define your relationship with writing. All of us have some kind of history with writing that shapes our current approaches to it. That history is made up of experiences, prior knowledge, theories, and beliefs of writing. Emotion is weaved throughout each of those. How you felt in past writing experiences (anxious, relaxed, excited, bored), how you categorize certain writing (“good” or “bad”), the principles of writing you adhere to (“writing always includes X” or “writing should never do Y”), and the personal ideas of writing you hold (“I’m a bad writer” or “I know everything I need to know about writing”) are all informed by emotion. Emotion, as defined earlier, is that “unseen lens that colors all our thoughts, actions, perceptions, and judgements” (Goodwin et al., 10). Emotions are how we filter information and determine our relationships with the things around us.
 
@@ -59,17 +60,21 @@ Here are some brief exercises you might do to define your relationship with writ
 - DTR introduction: As if you were introducing a friend, create an introduction to your “friend” writing. When did you first meet? How has your relationship been over the years? What are your favorite things or least favorite things about your relationship? This can get you started on thinking more specifically about how you relate to writing.
 - Create an analogy: Creating your own analogy can be a helpful exercise in thinking through your feelings toward a person, place, or thing. An analogy is a comparison between two things that provide clarification or explanation. For example, “Talking with you is as enjoyable as stepping on nails.” From this analogy, you can understand that conversing with this person is not a particularly pleasurable experience. The analogy helps explain how the person feels about talking with this other person. Let’s try it with writing. Take writing and finish the sentence “Writing is like…” or “My relationship with writing feels like…” Once you create the “thing” you use to describe writing or your relationship to it, add to it. Like, “Writing is like a roller coaster. There are a lot of ups and downs, but I generally enjoy the ride.” See how much detail you can add to your analogy and then reflect on it.
 
-# Metacognitive Practices
+## Metacognitive Practices
 
 A strategy for students navigating the “complex emotional landscape of writing in higher education” that Driscoll and Powell found in their study was something called “metacognitive practices” (par. 1). As I mentioned earlier, cognition deals with our thinking. *Metacognition* describes thinking about one’s thinking. For example, when you are walking, your mind and body communicate and work to put one foot in front of the other (cognition). Then, as you’re walking, your friend says, “Have you ever noticed how you walk?” Now, you’re walking, but you’re conscious of *how* you’re walking while you are doing it (metacognition). So, in writing and learning about writing, it is useful to think about how you are approaching writing before, during, and after you do it. In this way, metacognition can help you reflect on what approaches were helpful to you, what tasks you found challenging and why, and what new ways of thinking might be useful to you when approaching a similar writing task.
 
 Specifically, when it comes to emotion, Driscoll and Powell highlight two sub concepts of metacognition, called monitoring and control, that can be helpful for students navigating the emotional dimension of writing. Monitoring, they describe, “occurs when students actively evaluate their efforts concerning a task” (par. 13). Control “occurs when action is taken as a direct result of that monitoring” (par. 13). Consider, for example, you have been assigned a research essay in your writing class. From prior experience and your reflection on your current feelings toward this task, you assess that assignments like these can make you anxious and stressed (monitoring). Because of your assessment based on your past and present feelings toward the assignment, you schedule a writing center appointment to brainstorm ideas and create an outline (control). When it comes to managing the emotional aspect of writing, these tools of monitoring and control can be helpful. So, for this strategy, next time you are faced with a writing task, you might try the following:
 
-1. Monitor: Pause and evaluate the task and your past experiences with it. What emotions does it bring up? How do you feel about the writing task? You could use the following activities to support you in this: a Write it out: Jot down some notes about your immediate reaction to the assignment, how it makes you feel, what you are excited about, and what you might be nervous about. Read that back and reflect on what emotions emerge. b. Talk it out: Find a classmate and talk about the writing task. What are your feelings toward the assignments, and what have your past experiences been with assignments like this?
+1. Monitor: Pause and evaluate the task and your past experiences with it. What emotions does it bring up? How do you feel about the writing task? You could use the following activities to support you in this: a Write it out: Jot down some notes about your immediate reaction to the assignment, how it makes you feel, what you are excited about, and what you might be nervous about. Read that back and reflect on what emotions emerge.
 
-2. Control: Consider first what is in your control around your emotional experience at this moment. What action could you take to help manage the emotions that come up for you with this assignment? You might consider the following activities to support you in this: a. Use the writing center: If your institution has one, go to the writing center to talk aloud with someone else about the assignment. This can help you create a game plan which can help manage some of the feelings of being overwhelmed or anxious in having to begin a new writing assignment. b. Seek out feedback: Especially when anxiety and fear are at play, procrastination and writer’s block can occur. Be proactive in communication with your teacher. Seek out their expertise and advice for approaching the assignments.
+b. Talk it out: Find a classmate and talk about the writing task. What are your feelings toward the assignments, and what have your past experiences been with assignments like this?
 
-# Emotions as Information
+2. Control: Consider first what is in your control around your emotional experience at this moment. What action could you take to help manage the emotions that come up for you with this assignment? You might consider the following activities to support you in this:
+    a. Use the writing center: If your institution has one, go to the writing center to talk aloud with someone else about the assignment. This can help you create a game plan which can help manage some of the feelings of being overwhelmed or anxious in having to begin a new writing assignment.
+    b. Seek out feedback: Especially when anxiety and fear are at play, procrastination and writer’s block can occur. Be proactive in communication with your teacher. Seek out their expertise and advice for approaching the assignments.
+
+## Emotions as Information
 
 Another strategy you might consider for navigating emotions when writing is to view your emotions as valuable sources of information. Researcher Alice Brand describes how emotions can provide helpful “cues” about writing: “[Writers] should become familiar with the emotional as well as the intellectual cues that tell them they are ready to write, ready to stop, and ready to do a number of things in between” (441). That frustration and desire to throw your computer across the room might be an emotional cue telling you to take a break before trying again to write. That excitement and passion you feel when reading sources for a topic you are writing about might be an emotional cue telling you to keep going and get writing. The dread and fear you feel before peer review might be telling you that past experiences sharing work have been stressful, and you may need to do some metacognitive control. Ballenger and Myers even talk about how writers’ emotional responses to their writing can be used to point them to places where they want to revise their writing. One student who participated in their study employed a strategy where they reread their work for “cringe moments.” These moments describe sentences or ideas in their writing that felt wrong or weird, and so the student marked them for revision. This is an example of how emotions can be valuable sources of information to you in the writing process.
 
@@ -92,11 +97,11 @@ A last consideration for thinking about emotion and the writing process is less 
 
 Baecker, Diann. “‘Can You Hear Me Now, Ms. Monster?’: Anger, ‘Thumos,’ and First-Year Composition.” *Composition Forum*, vol. 17, 2007.
 
-Ballenger, Bruce, and Kelly Myers. “The Emotional Work of Revision.” *College* *Composition and Communication*, vol. 70, no. 4, 2019, pp. 590--614. https:// doi.org/10.58680/ccc201930180.
+Ballenger, Bruce, and Kelly Myers. “The Emotional Work of Revision.” *College Composition and Communication*, vol. 70, no. 4, 2019, pp. 590--614. https:// doi.org/10.58680/ccc201930180.
 
 Brand, Alice. *The Psychology of Writing: The Affective Experience*. Bloomsbury Academic, 1989.
 
-Brand, Alice G. “Hot Cognition: Emotions and Writing Behavior.” *Journal of* *Advanced Composition*, vol. 6, 1986, p. 5-15.
+Brand, Alice G. “Hot Cognition: Emotions and Writing Behavior.” *Journal of Advanced Composition*, vol. 6, 1986, p. 5-15.
 
 Crawford, Ilene. “Building a Theory of Affect in Cultural Studies Composition Pedagogy.” *JAC*, vol. 22, no. 3, 2002, pp. 678--84.
 
@@ -104,7 +109,7 @@ Driscoll, Dana Lynn, and Roger Powell. “States, Traits, and Dispositions: The 
 
 Goodwin, Jeff, et al. *Passionate Politics: Emotions and Social Movements*. University of Chicago Press, 2001.
 
-Steinberg, Carola. “Assessment as an ‘Emotional Practice.’” *English Teaching:* *Practice and Critique*, vol. 7, no. 3, 2008, p. 42-64.
+Steinberg, Carola. “Assessment as an ‘Emotional Practice.’” *English Teaching: Practice and Critique*, vol. 7, no. 3, 2008, p. 42-64.
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces usage guidelines, visit https://writingspaces.org.
 
@@ -119,13 +124,9 @@ This chapter introduces to students the idea that emotions are an ever-present d
 Here are some discussion questions you might use along with this reading:
 
 1. What part of the writing process tends to bring up the most positive or negative emotions for you?
-
 2. Have you experienced the feelings of anger and chaos discussed in this chapter in your writing process? If so, how did you move through it?
-
 3. How would you describe the way writing makes you feel? How might those feelings impact how you approach writing?
-
 4. What strategies have you used to navigate your emotions during the writing process?
-
 5. Throughout the essay, emotions are described as an “unseen lens that colors all our thoughts, actions, perceptions, and judgements” (Goodwin et al., 10). How have you observed or experienced emotions shaping thoughts, actions, perceptions, and judgments? What are some examples?
 
 [^tr-1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces usage guidelines, visit https://writingspaces.org.

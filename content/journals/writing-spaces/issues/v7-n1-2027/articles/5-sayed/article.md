@@ -4,10 +4,10 @@ author:
 - name: Sana Sayed
 abstract: This chapter draws from Aja Martinez’s concept of counterstories as a rhetorical research methodology in rhetoric and writing studies and encourages you, a first year writing student, to draw upon your experiential knowledge to both challenge and reframe master narratives that are accepted by the majority.[^1] In first-year composition classrooms, you can use counterstories to give legitimacy to your diverse background and varied lived experiences by interrogating and challenging the master narrative. Counterstories foster agency, which first year writing students use to build navigational capital as undergraduates. This chapter begins by explaining what counterstory is, followed by an example of a counterstory. Then, you learn the importance of counterstories and how they help you interrogate your own rhetorical decisions in writing. Afterwards, practical applications are provided to understand how counterstory, as a rhetorical approach, helps multilingual learners achieve linguistic freedom and justice.
 short-title: Writing Counterstories
-short-authors: Sayed
+short-authors: Sana Sayed
 volume: 7
 year: 2027
-start-page: 61
+start-page: 56
 end-page: 64
 chapter-number: 5
 source-file: 5Sayed.pdf
@@ -16,8 +16,8 @@ license: This work is licensed under the Creative Commons Attribution-NonCommerc
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 toc-section: Rhetoric, Reading, and Writing Studies
+start-page-locked: true
 ---
-
 # What Is Counterstory?
 
 Coined by Aja Y. Martinez, counterstory is a rhetorical device that uses narrative and anecdote to present an alternate perspective to a commonly held belief, otherwise known as a stock story. For Martinez, counterstory offers an opportunity for students, especially those from marginalized backgrounds and multilingual, to become voices of authority. We grow up with a lot of stock stories; these are stories told by the dominant group and reinforced through oral and written traditions and history. For example, as a South Asian Muslim woman who covers her hair with a *hijab*, or head covering, people oftentimes assume I am oppressed or was forced by my family to cover. This is an example of a stock story; it furthers a myth that does not reflect nor is inclusive of everyone’s lived realities. For Martinez, stock narratives wield significant influence; they burden societies with unexamined practices, policies, and behaviors while simultaneously negatively impacting those affected by such norms.

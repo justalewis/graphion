@@ -3,11 +3,11 @@ title: Reflecting on Literacy Identities Through Writing Personal Narratives
 author:
 - name: Ruth Li
 abstract: In this chapter, I offer an approach to teaching literacy narratives, which encourage students to reflect critically on their diverse linguistic and cultural backgrounds.[^1] I interweave examples from literacy narratives written by three of my first-year writing students in Saudi Arabia. By examining the ways students’ stories reverberate across multicultural dimensions, I recontextualize Stewart’s essay “Weaving Personal Experience into Academic Writings” and Chaudhuri and Bhowmik’s “Literacy Autobiography” assignment for a global, multilingual context. I conclude by sharing guidance for writing a literacy narrative that examines the complex ways literacy becomes interwoven with identity.
-short-title: Reflecting on Literacy Identities
-short-authors: Li
+short-title: Reflecting on Literacy Identities Through Writing Personal Narratives
+short-authors: Ruth Li
 volume: 7
 year: 2027
-start-page: 244
+start-page: 217
 end-page: 225
 chapter-number: 18
 source-file: 18Li.pdf
@@ -16,11 +16,11 @@ license: This work is licensed under the Creative Commons Attribution-NonCommerc
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 toc-section: Language, Culture and Identity
+start-page-locked: true
 ---
-
 # Introduction: Reflecting on Your Story
 
-What stories have shaped you into who you are today? Why are these moments significant to you, and what lessons or insights have you learned from your experiences? One way to explore your own stories is to write a literacy narrative, a reflection on the ways literacy --- including reading, writing, speaking, listening, and other forms of communication --- has influenced your development as a reader, writer, or communicator. You can think of *reflection* as a looking within --- a peering deeply into yourself, your pasts, presents, and futures. In writing a literacy narrative, you might reflect on your experiences with language and literacy within the context of your identity and community. You might consider how you express yourself differently across various languages and cultures. As Chaudhuri and Bhowmik suggest in their “Literacy Autobiography” assignment published in the *Writing Spaces Assignment and Activity* *Archive*, you could consider questions such as “…how do [you] communicate as part of specific groups, what identities do [you] associate with, what language(s)/dialects do [you] use and how do [you] move between linguistic or cultural differences?” In your narrative, you could draw from your experiences “as part of diverse social, cultural and or linguistic communities” (Chaudhuri and Bhowmik).
+What stories have shaped you into who you are today? Why are these moments significant to you, and what lessons or insights have you learned from your experiences? One way to explore your own stories is to write a literacy narrative, a reflection on the ways literacy --- including reading, writing, speaking, listening, and other forms of communication --- has influenced your development as a reader, writer, or communicator. You can think of *reflection* as a looking within --- a peering deeply into yourself, your pasts, presents, and futures. In writing a literacy narrative, you might reflect on your experiences with language and literacy within the context of your identity and community. You might consider how you express yourself differently across various languages and cultures. As Chaudhuri and Bhowmik suggest in their “Literacy Autobiography” assignment published in the *Writing Spaces Assignment and Activity Archive*, you could consider questions such as “…how do [you] communicate as part of specific groups, what identities do [you] associate with, what language(s)/dialects do [you] use and how do [you] move between linguistic or cultural differences?” In your narrative, you could draw from your experiences “as part of diverse social, cultural and or linguistic communities” (Chaudhuri and Bhowmik).
 
 In this chapter, I share excerpts from literacy narratives written by three of my first-year writing students in Saudi Arabia. In the narratives, the students reflect critically on their diverse linguistic and cultural backgrounds, illustrating the complex ways literacy becomes interwoven with identity. By re-examining their encounters with new languages and cultures, the students come to deeper understandings of their literacy and cultural heritages and identities.
 
@@ -42,9 +42,9 @@ Jlenar sheds light on the way a single moment, a single letter, a single sound c
 
 As Tan writes, language, with its “observation and imagery,” can shape our experience, altering the ways we perceive the world. Like Tan, Jlenar gives voice to the sounds of her mother tongue, Arabic, while imbuing her experience with a new resonance: Jlenar expresses the way a moment of misunderstanding inspired a shift in her perspective, expanding her sense of empathy across differences. Jlenar’s story of a word “lost in translation,” like Hala’s narrative below, highlights the importance of representation, of opening spaces for the rich languages and literatures that comprise the Arabic-speaking world.
 
-# Explore Your Connection with Your Cultural Heritage
+## Explore Your Connection with Your Cultural Heritage
 
-In considering your literacy journey, you could explore the ways your culture has influenced your identity. In her narrative “Retrieving Literature,” Hala relates how she grew up speaking her mother tongue, Arabic, and reading Arabic books. Then, she transferred to an international school in seventh grade, when she began reading more books written in English. As Hala writes, “I had this stance that Arab writers did not have the creativity to write captivating topics in a compelling style.” However, while studying abroad in Turkey, a place with an unfamiliar language and culture, Hala “longed for something that reminded [her] of home” and returned to Arabic books. In particular, Hala reflects on reading a book called *To* *Stay* by Khawla Hamdi, a Tunisian-born Arabic-language author. *To Stay* explores the challenges Muslim immigrants face while living in Europe and navigating dual identities. Hala describes the way she resonated with the Tunisian main character’s experiences searching for opportunities in France --- with “the inability to use my mother tongue in daily life, the vast difference in culture, with the sense of never belonging.” Hala’s experience reflects “the idea that a sense of belonging is challenged by the straddling of cultures” (Noor Brara); that is, while living in an unfamiliar environment away from our own customs and cultures, we may struggle to find a sense of belonging. Yet while reading *To Stay*, Hala could see herself and her experiences reflected in the story of a character navigating a new culture and language.
+In considering your literacy journey, you could explore the ways your culture has influenced your identity. In her narrative “Retrieving Literature,” Hala relates how she grew up speaking her mother tongue, Arabic, and reading Arabic books. Then, she transferred to an international school in seventh grade, when she began reading more books written in English. As Hala writes, “I had this stance that Arab writers did not have the creativity to write captivating topics in a compelling style.” However, while studying abroad in Turkey, a place with an unfamiliar language and culture, Hala “longed for something that reminded [her] of home” and returned to Arabic books. In particular, Hala reflects on reading a book called *To Stay* by Khawla Hamdi, a Tunisian-born Arabic-language author. *To Stay* explores the challenges Muslim immigrants face while living in Europe and navigating dual identities. Hala describes the way she resonated with the Tunisian main character’s experiences searching for opportunities in France --- with “the inability to use my mother tongue in daily life, the vast difference in culture, with the sense of never belonging.” Hala’s experience reflects “the idea that a sense of belonging is challenged by the straddling of cultures” (Noor Brara); that is, while living in an unfamiliar environment away from our own customs and cultures, we may struggle to find a sense of belonging. Yet while reading *To Stay*, Hala could see herself and her experiences reflected in the story of a character navigating a new culture and language.
 
 Hala describes how reading *To Stay* inspired a shift in her perception of literature: as Hala expresses, differences between Arabic and English literature transcend language to encompass a “difference in cultural backgrounds, religious beliefs, and contrasting traditions.” Rediscovering Arabic literature inspired Hala to realize the extent to which our cultures shape our unique perspectives, beliefs, and identities. As Hala writes,
 
@@ -52,7 +52,7 @@ Hala describes how reading *To Stay* inspired a shift in her perception of liter
 
 In reflecting on her experiences navigating diverse languages and cultures, Hala articulates the ways she came to recognize the richness and uniqueness of her own literary and cultural heritage. Hala’s narrative conveys insights into the ways our cultures shape how we perceive the world and express ourselves through literature and language.
 
-# Reveal Insights into the Connections Between Literacy and Identity
+## Reveal Insights into the Connections Between Literacy and Identity
 
 Like Hala and Jlenar, HFB expresses the ways our linguistic and cultural identities are intertwined. HFB’s narrative, “Life’s Game of Tug of War,” opens by describing a moment of transition---her migration from Saudi Arabia to Canada. HFB recounts the way she gradually lost touch with her culture and community as she adapted to new cultures and customs. Sensing that the threads of her identity were “slipping away,” HFB relates how she sought to “reconnect the ties I held so close to my heart and identity,” navigating between her home environment and an unfamiliar one. In stitching together the threads of her heritage, HFB recounts how she made efforts to reconnect with Arabic by taking Arabic classes and reading stories in Arabic. In returning to her language, she could return to herself, to her stories. At the same time, she adapted to Canadian culture by learning French and developing a knowledge of francophone culture. HFB writes,
 
@@ -70,7 +70,7 @@ Now that you have seen a few examples of student-written literacy narratives, yo
 
 As you tease apart one thread in the fabric of your story, you can offer readers a glimpse into the experiences that have shaped you into who you are. By reflecting on your journey, you can explore more deeply the intertwining of your linguistic and cultural backgrounds. In writing your narrative, you might come to new insights into the ways your languages and cultures have shaped your literacy identity. In the process, you might discover something new or surprising about yourself and the stories that have shaped you into who you are today. In creating spaces for our stories, we create spaces for ourselves.
 
-# Steps Toward Writing a Literacy Narrative
+## Steps Toward Writing a Literacy Narrative
 
 1. To help you start thinking of ideas for a literacy narrative, you could write about a memory related to literacy. For example, you could describe your first memory of reading. What was the first book you read? What details about this memory do you remember? Why is this memory important to you?
 
@@ -84,7 +84,7 @@ As you tease apart one thread in the fabric of your story, you can offer readers
 
 6. Once you have a polished draft, you might consider sharing your work with others or even publishing your narrative in a collection such as the Digital Archive of Literacy Narratives (daln.org).
 
-# Charting Your Story: Incorporating the Elements of a Narrative Arc
+## Charting Your Story: Incorporating the Elements of a Narrative Arc
 
 As with many stories, a literacy narrative follows a narrative arc, including a beginning, middle, and end. More specifically, a literacy narrative typically includes an exposition, rising action, central conflict/climax, falling action, and resolution.
 
@@ -100,9 +100,9 @@ In the conclusion (and resolution), reflect on your experience and connect your 
 
 # Works Cited
 
-Brara, Noor. “Finding a Place for Third-Culture Kids in the Culture.” *The New* *York Times Style Magazine*. 2020. https://www.nytimes.com/2020/09/11/tmagazine/luca-guadagnino-third-culture-kids.html
+Brara, Noor. “Finding a Place for Third-Culture Kids in the Culture.” *The New York Times Style Magazine*. 2020. https://www.nytimes.com/2020/09/11/tmagazine/luca-guadagnino-third-culture-kids.html
 
-Chaudhuri, Anita and Subrata Bhowmik. “Literacy Autobiography.” *Writing* *Spaces: Readings on Writings, Assignment and Activity Archive*, edited by Dana Driscoll, Mary Stewart and Matthew Vetter, Parlor Press, 2020. http:// writingspaces.org/aaa
+Chaudhuri, Anita and Subrata Bhowmik. “Literacy Autobiography.” *Writing Spaces: Readings on Writings, Assignment and Activity Archive*, edited by Dana Driscoll, Mary Stewart and Matthew Vetter, Parlor Press, 2020. http:// writingspaces.org/aaa
 
 Stewart, Marjorie. “Weaving Personal Experience into Academic Writings.” *Writing Spaces: Readings on Writings*, Volume 3, edited by Dana Driscoll, Mary Stewart and Matthew Vetter, Parlor Press, 2020, pp. 162-174.
 
@@ -132,11 +132,11 @@ In this chapter, I offer an approach to writing literacy narratives, which encou
 
 # Prewriting Activity
 
-1. Brainstorm an experience you would like to write about for your literacy narrative. Remember that the memory should relate with literacy (such as reading, writing, speaking, or learning a language, etc.). Explain why you chose to write about this experience. *(one* *paragraph, around 5 sentences)*
+1. Brainstorm an experience you would like to write about for your literacy narrative. Remember that the memory should relate with literacy (such as reading, writing, speaking, or learning a language, etc.). Explain why you chose to write about this experience. *(one paragraph, around 5 sentences)*
 
 2. Reflect upon the larger meaning, lesson, or insight you gained from this experience. Your reflection will help you construct the narrative’s argument. *(one paragraph, around 5 sentences)*
 
-3. Outline ideas for the structure of your narrative *(can be in bullet* *point or note form, one sentence for each element of the narrative arc)*:
+3. Outline ideas for the structure of your narrative *(can be in bullet point or note form, one sentence for each element of the narrative arc)*:
 
 Table 1: Narrative Structure
 

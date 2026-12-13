@@ -3,11 +3,11 @@ title: 'Getting the Job You Want: How to Write an Amazing Application Letter'
 author:
 - name: Laura Vernon
 abstract: This chapter helps undergraduate students write a persuasive job application letter that moves them closer to getting the job they want.[^1] An application letter (also known as a cover letter or statement of interest) is often required by a hiring organization to accompany a résumé and is also often read first to help the hiring decision-maker determine the candidate’s viability. Writing an effective application letter requires skillful rhetorical (or persuasive) moves that many students do not typically learn in their courses. Therefore, this chapter strives to teach students in all disciplines recommended rhetorical moves they can make in their application letter to get that all-important interview. It also provides examples of how undergraduate students have made these moves in their own application letters.
-short-title: Getting the Job You Want
-short-authors: Vernon
+short-title: 'Getting the Job You Want: How to Write an Amazing Application Letter'
+short-authors: Laura Vernon
 volume: 7
 year: 2027
-start-page: 439
+start-page: 393
 end-page: 404
 chapter-number: 31
 source-file: 31Vernon.pdf
@@ -16,8 +16,8 @@ license: This work is licensed under the Creative Commons Attribution-NonCommerc
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 toc-section: Professional Writing and Real World Genres
+start-page-locked: true
 ---
-
 One of the most important documents you will ever write is the application letter (also known as a cover letter or statement of interest) for the job you really want. Many companies looking to hire their ideal candidate ask for an application letter to go with a résumé. When this is the case, you have an amazing opportunity to tell a compelling story of who you are as a professional and how your skills can help the company succeed. For this to happen, though, you need to persuade your reader, a hiring decision-maker, that you are the ideal candidate. This chapter shows you how you can tell your story in a persuasive way that gets results---that all-important interview, which is the first step to getting the job you want.
 
 Before we get to the meat of this chapter, let’s go back a few thousand years to the time of Aristotle (384-322 BCE). He was an ancient Greek philosopher who taught us about the art of persuasion, or rhetoric. The use of rhetoric in our writing influences how other people accept our ideas. He taught that we can use three strategies, among many possible strategies, when trying to persuade a reader: ethos, pathos, and logos. Ethos is the writer’s credibility, pathos is the reader’s emotional reaction, and logos is the message’s logic or sense of reasoning. I recommend these three strategies for two reasons. First, when used together, they create a powerful tipping point of persuasion during the competitive hiring process. Second, all these years later, writers still use these three persuasive strategies because they work and have worked for my former students in helping them get interviews. I am confident that they will work for you, too.
@@ -44,7 +44,7 @@ These general moves may seem superficial to the content moves you learn about in
 
 The introduction is the most important part of your letter. Here is where you make your first emotional connection with your reader. However, before we get into that, in the first sentence, you should identify the job for which you are applying (including a job number if it is available). If your application goes through a gatekeeper (e.g., a human resource representative, recruiter, or AI tool that controls access to the hiring decision-maker), which is common in big companies, then they need to know you are in the right place. In the rest of the introduction, make the next move.
 
-# Rhetorical Move: Connect Your Values to Your Reader’s Values
+## Rhetorical Move: Connect Your Values to Your Reader’s Values
 
 As stated above, your reader---the hiring decision-maker---will not read a generic application letter that does not address their needs. The first persuasive move you make is to demonstrate that you know something about the company. Visit their website and learn about the company. Most companies have an “About Us” page that tells their story. Find something you genuinely like about the company and mention it and say why, carefully pivoting to mention that you value the same thing they value. When you connect your values to theirs, you indicate that you are a good fit for each other. People like to be with others like them, so when you show respect by doing research and praising their good work, then you quickly start to build a positive relationship that propels the reader to continue reading your application letter. They start to like you and want to know more about you. To be sure, this rhetorical move is pathos at its finest. Here is an example of how an undergraduate student made this move while applying for a job as a preschool teacher.
 
@@ -62,7 +62,7 @@ This introduction is a bit unconventional, but it shows that the student appreci
 
 The body of the application letter can be one or two paragraphs. Do not make either paragraph too long. Long blocks of text discourage readers from reading and may stop your reader in their tracks. Remember that a hiring decision-maker has a stack of letters to review, so they look for any excuse to stop reading. You want your reader to stick around, so give your reader a reason to keep reading. The following two persuasive moves will do just that.
 
-# Rhetorical Move: Share a Compelling Success Story
+## Rhetorical Move: Share a Compelling Success Story
 
 Too often, application letter writers summarize their résumé. Do not make this common mistake. Instead, use the prime real estate of the letter’s body to tell a success story of how you used your skills to solve a problem. A story is fun to read, persuasive, and memorable, and you definitely want to be remembered. Your story may be more compelling if it relates to a need the company mentioned in the job advertisement, so go that route if you can; however, you can still tell a good story because many skills transfer from one context to another. You can draw from your coursework, workplace, or community, church, or club activities. Your story tells who was involved, what the problem was, and how you solved it using your skills. When you do so, you show your skills in action, and you show your personality in a favorable way. Here is an example of how a student shared a success story while working as an oncology certified nursing assistant when she applied for a similar certified nursing assistant position at an Allergy and Asthma Clinic.
 
@@ -76,7 +76,7 @@ Another student told the following story in their application letter about helpi
 
 From this story, we can infer that the student helped the young girl engage in class by actively using ASL with her to the point that the young girl felt comfortable enough to sign her recipe in front of her peers. That is a remarkable achievement for both the student and the young girl---a story definitely worth telling to evoke positive feelings (or pathos) in the hiring decision-maker.
 
-# Rhetorical Move: Show Your Skills in Action
+## Rhetorical Move: Show Your Skills in Action
 
 While sharing a success story is a powerful persuasive move, you can also show your skills in action by providing examples. For example, if you say you work well with others and leave it at that, then you are blowing hot air. Your vague statement requires your reader to take you at your word, which they are unlikely to do (even if they start to like you after reading your introduction). It is important to give a concrete example of how you work well with others. Even better, give a concrete example that has a positive outcome.
 
@@ -96,11 +96,11 @@ In addition to pathos, logos and ethos are at work in these stories and examples
 
 In the conclusion of your letter, in the first sentence, I recommend you refer to your enclosed résumé so that the reader knows it is available. In the last sentence, I suggest you give your contact information (i.e., phone number and email address). In between the first and last sentences, you can make these next persuasive moves.
 
-# Rhetorical Move: Focus on a Key Feeling (Enthusiasm)
+## Rhetorical Move: Focus on a Key Feeling (Enthusiasm)
 
 So far, you have written a highly persuasive letter. It looks good, it is well written, and it combines ethos, pathos, and logos. Your reader is at the end. Now what? I recommend you end your letter by using pathos because your reader needs one last push to act in your favor. Since many people make decisions based on how they feel, you can give yourself a competitive edge when you focus on a key feeling: your enthusiasm for the job. Express your enthusiasm for the opportunity to help the company succeed and how you can do that. You can also express your desire to have an opportunity to share more about how your skills can help the company succeed. However, I recommend that you do not ask for an interview and that you do not say you will contact the company. Hiring decision-makers often work according to slow timelines, and they will contact you when they are ready. Do not undo your good work. Be patient with and respect the process and have confidence in yourself. I include two examples in the next section that show this move of focusing on a key feeling.
 
-# Rhetorical Move: Say Thank You
+## Rhetorical Move: Say Thank You
 
 Above all, thank the reader for considering your application. It shows good manners when you thank someone for doing something they may not want to do such as reading a stack of application letters. A little appreciation for their time and attention goes a long way, plus you demonstrate humility, an attractive quality that further strengthens your likeability (good use of pathos). Also let your reader know that you look forward to hearing from them.
 
@@ -118,7 +118,7 @@ These conclusions work well in their simplicity because they come from students 
 
 Writing an application letter is a tricky undertaking, but the rhetorical moves discussed in this chapter can help you to be more persuasive and memorable and move you closer to getting you what you want: your dream job doing what brings you joy. To be sure, there are no guarantees when it comes to applying for a job. Many factors beyond your control influence decisions during the hiring process. However, based on my experience helping students like you write their application letters, these rhetorical moves are highly effective. Over the years, I have known students to receive quick requests for interviews. These strategies do work, and I encourage you to give them a try and see what happens. You may just find yourself doing a job you never thought possible until now.
 
-# Key Takeaways
+## Key Takeaways
 
 The key takeaways from this chapter are as follows:
 
@@ -142,9 +142,7 @@ The key takeaways from this chapter are as follows:
 
 This chapter helps undergraduate students write a persuasive job application letter that moves them closer to getting the job they want.[^tr-1] An application letter is often required by a hiring organization to accompany a résumé and is also often read first to help the hiring decision-maker determine the candidate’s viability. Writing an effective application letter requires skillful rhetorical moves that many students do not typically learn in their courses. Therefore, this chapter recommends some rhetorical moves they can make in their application letter to get that all-important interview. The rhetorical moves are based on Aristotle’s ethos, pathos, and logos appeals. While all three are important, I argue that pathos is the most important for job application letters. The chapter explains multiple rhetorical moves (from formatting their letter and connecting with their reader to showing their skills in action and ending on a positive note) and why they are important (creating a feeling of satisfaction and enthusiasm in their reader). It also provides examples of how undergraduate students have made these moves in their own application letters.
 
-Because of its focus on persuasive writing, this chapter may be helpful when teaching students about ethos, pathos, and logos. Students may find writing an application letter a meaningful exercise because it serves a practical purpose and allows them to write about a subject they know well---themselves. This chapter may also be helpful for instructors who teach a unit on career preparation. Students are often taught how to write a résumé, but the often-overlooked application letter is equally important and needs to be taught as well. This chapter, therefore, provides the support instructors need to teach students how to write a persuasive applica-
-
-tion letter using rhetorical moves not typically seen in this genre, which is why they are so effective.
+Because of its focus on persuasive writing, this chapter may be helpful when teaching students about ethos, pathos, and logos. Students may find writing an application letter a meaningful exercise because it serves a practical purpose and allows them to write about a subject they know well---themselves. This chapter may also be helpful for instructors who teach a unit on career preparation. Students are often taught how to write a résumé, but the often-overlooked application letter is equally important and needs to be taught as well. This chapter, therefore, provides the support instructors need to teach students how to write a persuasive application letter using rhetorical moves not typically seen in this genre, which is why they are so effective.
 
 When teaching how to write a persuasive application letter, instructors should know that students struggle to:
 

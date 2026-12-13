@@ -4,10 +4,10 @@ author:
 - name: Theo Oğuzhan Tekin
 abstract: Harnessing the motivation to write can be very challenging for student writers and perceiving writing assignments simply as tasks to complete without much relevance to life beyond school may further dampen the motivation to write.[^1] With this in mind, I argue that assuming the role of an academic citizen fosters student writers’ motivation to engage in writing. This is because, as academic citizens, students can view seemingly mundane writing tasks as a means to create positive social change for communities beyond academia and cultivate a sense of belonging, especially if they come from multilingual and multicultural backgrounds and the North American academic context feels relatively “foreign” to them. In what follows, I briefly introduce a theory of motivation that supports the link I establish between being an academic citizen and writing motivation. Finally, I discuss how to implement the academic citizen mindset across various sample writing assignments from different fields of study, ranging from humanities and social sciences to engineering.
 short-title: Why Am I Even Writing This?
-short-authors: Tekin
+short-authors: Theo Oğuzhan Tekin
 volume: 7
 year: 2027
-start-page: 147
+start-page: 130
 end-page: 139
 chapter-number: 11
 source-file: 11Tekin.pdf
@@ -16,8 +16,8 @@ license: This work is licensed under the Creative Commons Attribution-NonCommerc
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 toc-section: Motivation and Emotions
+start-page-locked: true
 ---
-
 # Introduction
 
 If you are currently dragging your feet on a writing assignment, you are absolutely not alone in your lack of motivation to write. In fact, here comes a confession: that I am a published scholar who currently teaches a writing course to undergraduate students shouldn’t fool anyone. This very chapter is a result of many days of procrastination fueled by my own lack of motivation. That being said, I must also acknowledge that the ubiquitous use of generative artificial intelligence (AI) systems such as ChatGPT has disproportionately impacted students, and particularly, their motivation to genuinely engage with writing tasks. In his recently published sensational article, James D. Walsh paints a dismal picture of academia where most students report little motivation to write and largely rely on AI to complete what they perceive to be meaningless writing tasks without much critical thinking (i.e., they lack the motivation to write). Students are not happy with their over-reliance on AI, either (Shirky). So, instead of thinking students are lazy, have little or no interest in learning (and writing), and are more inclined to commit academic dishonesty than before, I believe that we simply need to find strategies that will turn writing from a chore into a purposeful core activity to increase students’ motivation to write. One such strategy is to assume the role of an academic citizen who has a responsibility to share your hard work and knowledge with the community or communities you belong to or have a particular interest in. I argue that doing so will help you reframe seemingly mundane writing tasks into authentic and meaningful ones and harness the motivation you need to write in academia and beyond.
@@ -28,7 +28,7 @@ Being an English-as-a-second-language-speaking, first-generation, international 
 
 I get it. College *is* a big milestone in your life marked with a drastic shift into adulthood, leaving you juggling new responsibilities while tackling a constant stream of academic tasks. Therefore, it is easy to lose sight of the fact that the work you do in your classes has meaning beyond a grade. However, you don’t need to wait until graduation to make a difference in the communities of which you are a part or about which you care, and there is no better time than today to put your academic skills (e.g., critical thinking, writing, and research) into use to bring about positive change for those communities.
 
-One easy way to do so, as suggested earlier, is to assume the role of an “academic citizen.” According to Ashley Holmes, who wrote a *Writing* *Spaces* essay about writing for social change, an academic citizen is “someone who takes the writing and research [they] do in college and puts it to practical and civic use in [their] communities in the hopes of contributing toward positive social change” (199). As this definition suggests, academic citizenship concerns civic engagement and is open to all who are willing to actively work for the benefit of their communities regardless of one’s place of birth or first language. In her chapter, Holmes urges us to think beyond our immediate school environment to positively contribute to our communities with our research and writing. As a starting point, she recommends choosing a public space (e.g., libraries, parks) to observe life as it unfolds and freewrite in order to find a timely topic or an issue that has relevance either to you as a person or to the community you’re observing. As academic citizens, students can tap into their academic skills to bring about a positive social change, which is a noble cause in and of itself; however, the benefits of being an academic citizen don’t end there. By taking on the role of an academic citizen, you can re-envision your current writing assignments to make them more interesting, meaningful, and valuable, all of which play a critical role in cultivating writing motivation (Wigfield and Eccles).
+One easy way to do so, as suggested earlier, is to assume the role of an “academic citizen.” According to Ashley Holmes, who wrote a *Writing Spaces* essay about writing for social change, an academic citizen is “someone who takes the writing and research [they] do in college and puts it to practical and civic use in [their] communities in the hopes of contributing toward positive social change” (199). As this definition suggests, academic citizenship concerns civic engagement and is open to all who are willing to actively work for the benefit of their communities regardless of one’s place of birth or first language. In her chapter, Holmes urges us to think beyond our immediate school environment to positively contribute to our communities with our research and writing. As a starting point, she recommends choosing a public space (e.g., libraries, parks) to observe life as it unfolds and freewrite in order to find a timely topic or an issue that has relevance either to you as a person or to the community you’re observing. As academic citizens, students can tap into their academic skills to bring about a positive social change, which is a noble cause in and of itself; however, the benefits of being an academic citizen don’t end there. By taking on the role of an academic citizen, you can re-envision your current writing assignments to make them more interesting, meaningful, and valuable, all of which play a critical role in cultivating writing motivation (Wigfield and Eccles).
 
 # Writing Motivation and Being an Academic Citizen
 
@@ -58,29 +58,29 @@ Writing is a complex activity because it requires creativity, clear judgment, an
 
 # Works Cited
 
-Boscolo, Pietro. “Motivation to Write.” *The Routledge International Handbook of* *Research on Writing* (2nd Edition), edited by Rosalind Horowitz, Routledge, 2023, pp. 493--507.
+Boscolo, Pietro. “Motivation to Write.” *The Routledge International Handbook of Research on Writing* (2nd Edition), edited by Rosalind Horowitz, Routledge, 2023, pp. 493--507.
 
-Bruning, Roger, and Christy Horn. “Developing Motivation to Write.” *Educational Psychologist*, vol. 35, no. 1, 2010, pp. 25--37, https://doi.org/10.1207/S15326985EP3501_4.
+Bruning, Roger, and Christy Horn. “Developing Motivation to Write.” *Educational Psychologist*, vol. 35, no. 1, 2010, pp. 25–37, [https://doi.org/10.1207/S15326985EP3501_4]{color="#3474ba" cmyk="81 52 0 0"}.
 
 Bruning, Roger H., and Douglas. F. Kauffman. “Self-Efficacy Beliefs and Motivation in Writing Development.” *Handbook of Writing Research* (2nd edition), edited by Charles A. MacArthur et al, The Guilford Press, 2016, pp. 160--73.
 
-Curry, Ariel. “Building Your Writing Self-Efficacy.” *Jane Friedman*, 20 February 2025, https://janefriedman.com/building-your-writing-self-efficacy/.
+Curry, Ariel. “Building Your Writing Self-Efficacy.” *Jane Friedman*, 20 February 2025, [https://janefriedman.com/building-your-writing-self-efficacy/]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Holmes, Ashley. J. “Public Writing for Social Change.” *Writing Spaces: Readings* *on Writing Volume 4*, edited by Dana L. Driscoll et al., Parlor Press, 2022, pp. 199--216.
+Holmes, Ashley. J. “Public Writing for Social Change.” *Writing Spaces: Readings on Writing Volume 4*, edited by Dana L. Driscoll et al., Parlor Press, 2022, pp. 199--216.
 
-Meshi, Dar et al. “The Emerging Neuroscience of Social Media.” *Trends* *in Cognitive Sciences*, vol. 19, no. 12, 2015, pp. 771--782. http://dx.doi.org/10.1016/j.tics.2015.09.004.
+Meshi, Dar et al. “The Emerging Neuroscience of Social Media.” *Trends in Cognitive Sciences*, vol. 19, no. 12, 2015, pp. 771–782. [http://dx.doi.org/10.1016/j.tics.2015.09.004]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Shirky, Clay. “Is AI Enhancing Education or Replacing It?” *The Chronicle* *of Higher Education*, 29 April 2025, www.chronicle.com/article/is-aienhancing-education-or-replacing-it. Accessed 22 July 2025.
+Shirky, Clay. “Is AI Enhancing Education or Replacing It?” *The Chronicle of Higher Education*, 29 April 2025, [www.chronicle.com/article/is-aienhancing-education-or-replacing-it.]{color="#3474ba" cmyk="81 52 0 0"} Accessed 22 July 2025.
 
-Strayhorn, Terrell L. *College Students’ Sense of Belonging: A Key to Educational* *Success for All Students*. 2nd Ed., Routledge, 2019.
+Strayhorn, Terrell L. *College Students’ Sense of Belonging: A Key to Educational Success for All Students*. 2nd Ed., Routledge, 2019.
 
-Troia, Gary. A. et al. “Motivation Research in Writing: Theoretical and Empirical Considerations.” *Reading & Writing Quarterly*, vol. 28, no. 1, 2012, pp. 5--28. https://doi.org/10.1080/10573569.2012.632729.
+Troia, Gary. A. et al. “Motivation Research in Writing: Theoretical and Empirical Considerations.” *Reading & Writing Quarterly*, vol. 28, no*.* 1, 2012, pp. 5–28. [https://doi.org/10.1080/10573569.2012.632729.]{color="#3474ba" cmyk="81 52 0 0"}
 
-Walsh, James D. “Everyone Is Cheating Their Way Through College.” *New* *York Magazine*, 7 May 2025, www.nymag.com/intelligencer/article/openaichatgpt-ai-cheating-education-college-students-school.html. Accessed 18 July 2025.
+Walsh, James D. “Everyone Is Cheating Their Way Through College.” *New York Magazine*, 7 May 2025, [www.nymag.com/intelligencer/article/openaichatgpt-ai-cheating-education-college-students-school.html.]{color="#3474ba" cmyk="81 52 0 0"} Accessed 18 July 2025.
 
 Wardle, Elizabeth and Doug Downs. *Writing About Writing*. Bedford/St. Martin’s, 2023.
 
-Wigfield, Allan, and Jacquelynne S. Eccles. “Expectancy--Value Theory of Achievement Motivation.” *Contemporary Educational Psychology*, vol. *25*, 2000, pp. 68--81. https://doi.org/10.1006/ceps.1999.1015.
+Wigfield, Allan, and Jacquelynne S. Eccles. “Expectancy–Value Theory of Achievement Motivation.” *Contemporary Educational Psychology*, vol. *25,* 2000, pp. 68–81. [https://doi.org/10.1006/ceps.1999.1015.]{color="#3474ba" cmyk="81 52 0 0"}
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces usage guidelines, visit https://writingspaces.org.
 

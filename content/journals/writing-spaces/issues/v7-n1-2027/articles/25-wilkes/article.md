@@ -3,11 +3,11 @@ title: Writing Wisely with Water in a Time of Generative AI and Digital Damage
 author:
 - name: Lydia Wilkes
 abstract: Based on the idea that writing involves making ethical choices, this chapter provides a way to make wise, ethically sound decisions about writing with generative AI considering its enormous consumption of water and power on a warming planet with finite resources.[^1] This chapter explains digital damage---the environmental harm done by digital technologies---at the scale of AI and invites readers to grapple with the efficiency gains and environmental costs of using generative AI as a writing assistant. Offering both individual and collective action as responses to generative AI’s digital damage, this chapter gives readers options as they weigh difficult questions about what sort of relationship they want to have with communities and the planet when they write with water.
-short-title: Writing Wisely with Water
-short-authors: Wilkes
+short-title: Writing Wisely with Water in a Time of Generative AI and Digital Damage
+short-authors: Lydia Wilkes
 volume: 7
 year: 2027
-start-page: 343
+start-page: 306
 end-page: 322
 chapter-number: 25
 source-file: 25Wilkes.pdf
@@ -16,6 +16,7 @@ license: This work is licensed under the Creative Commons Attribution-NonCommerc
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 toc-section: Algorithms and AI
+start-page-locked: true
 ---
 
 When I write, I usually have my water bottle next to me. It holds about 16 ounces or 500 milliliters of water, the same amount in most single-use plastic bottles of water, the kind you buy from a vending machine on campus. When I write between ten and fifty prompts in ChatGPT on a warm day, the data center that powers ChatGPT needs the same amount of water that’s in my bottle to keep its servers from overheating (Li et al.; Ren).[^a1] Depending on what I’m doing, I might drink several bottles of water myself on warm day, and ChatGPT might “drink”
@@ -36,7 +37,10 @@ In the next sections, I discuss writing as involving ethical choices and digital
 
 # Writing, Ethical Choices, and Digital Damage
 
-Let’s start with ethical choices about writing. Composition scholar John Duffy, who’s written extensively about writing and ethics, states that when we write, we address other people, and doing so creates a relationship with them (31). Duffy notes that human relationships always involve ethical questions: “What kind of person do I want to be? How should I treat others? How should I live my life?” (31). He revises these questions for writers: “What kind of writer do I wish to be? What are my obligations to my readers? What effects will my words have upon others, upon my community?” (31). Although writing may not have explicitly ethical content, a relationship with a reader is always present, even if you never meet your readers. For this reason, writing always “involves making ethical choices” (31).
+Let’s start with ethical choices about writing. Composition scholar John Duffy, who’s written extensively about writing and ethics, states that when we write, we address other people, and doing so creates a relationship with them (31). Duffy notes that human relationships always involve ethical questions:
+
+- “What kind of person do I want to be? How should I treat others? How should I live my life?” (31). He revises these questions for writers:
+- “What kind of writer do I wish to be? What are my obligations to my readers? What effects will my words have upon others, upon my community?” (31). Although writing may not have explicitly ethical content, a relationship with a reader is always present, even if you never meet your readers. For this reason, writing always “involves making ethical choices” (31).
 
 We can extend Duffy’s ideas to include the place of writing. Writing in digital environments often feels placeless, but you and I always write from somewhere. I’m drafting this chapter in the Mountain West where springlike temperatures are melting the snow in February. Where are you reading and writing from right now?
 
@@ -72,7 +76,7 @@ To look ahead, I’ll encourage you in a later section to consider two kinds of 
 
 Let’s dive into some specifics about digital damage. The numbers in this section are head-spinning, but we have to know the scope of the problem before we can solve it. You’ll notice lots of citations in this section, but don’t let them intimidate you. They’re here because I want you to have the receipts. The academic writing you’ll do should also come with receipts in the form of citations. You might consider reading this section twice: once for the head-spinning content and a second time for how I use citations to support my argument. You might also consider the kinds of action you can take in response to the scale of GenAI’s energy and water use.
 
-# How Much Energy Do Data Centers Use?
+## How Much Energy Do Data Centers Use?
 
 Tech companies are not transparent about their water and energy use, making it difficult to know exactly how much of these resources GenAI uses (Chen; Hao, “AI”; Hao, *Empire*; Li et al.; Ren). Nonetheless, researchers have come up with ways to calculate water and energy use (Electric; Li et al.; Luccioni, Jernite, and Strubell; Shehabi et al.). GenAI is especially thirsty and energy hungry because it generates new words, images, videos, sounds, etc., using those graphics processing unit chips (Luccioni, Jernite, and Strubell). For example, asking ChatGPT something you could search for using Google consumes ten times the energy of a Google search (without an AI overview), according to multiple estimates (Electric; Goldman). And these energy-intensive GenAI searches are less accurate than search engines (Jaźwińska and Chandrasekar). Researchers do their best, but the lack of data from tech companies means researchers don’t know with certainty how much energy and water GenAI consumes compared to digital technologies already in use (Chen).
 
@@ -84,7 +88,7 @@ Yet it isn’t as simple as providing new power sources. The aging electric grid
 
 Historically, data center electricity demand has been offset by increased efficiencies in their operations (Electric). However, the Electric Power Research Institute notes that these gains have leveled off recently. Further efficiencies are likely, but so is greater demand. Why is this a problem? First, a phenomenon from economics known as the Jevons paradox states that increasing efficiency also increases demand because greater efficiencies drive down prices and when goods and services are cheaper, people use more of them (Rosalsky). When China’s DeepSeek debuted, a cutting-edge model built for far less than ChatGPT and other US-based models, Microsoft’s CEO posted on social media, “‘Jevons paradox strikes again! […] As AI gets more efficient and accessible, we will see its use skyrocket, turning it into a commodity we just can’t get enough of’” (qtd. in Rosalsky). This skyrocketing demand may or may not happen---it’s too early to know with certainty as I write this in 2025 (Rosalsky)---but the Jevons paradox gives us good reason to be skeptical about efficiency gains solving the problem of GenAI’s massive energy and water demands. Second, as environmentalists like David Attenborough note, you can’t have infinite growth, a requirement of capitalism, on a finite planet (Cardwell; Nogrady). In other words, increasing efficiency doesn’t solve this problem; it may make the problem worse by increasing demand in ways the planet can’t sustain. Yet tech companies tout efficiency gains in data center operations as a solution to both energy and water consumption. As a critical thinker, you can practice skepticism in response to Big Tech company claims, knowing that increasing their profits, not environmental sustainability or stewardship, is always their top priority (Hao, *Empire*).
 
-# How Much Water Do Data Centers Use?
+## How Much Water Do Data Centers Use?
 
 So much focus on GenAI’s energy consumption has meant that its water consumption has received less attention (Li et al.; Proof). Data centers use air cooling much of the time to prevent overheating, but when air temperatures are over 85 degrees, data centers turn to water for cooling through evaporation---the same way sweating on a warm day cools your body down (Hao, “AI”). Location matters: data centers located in Texas process a different number of queries per bottle of water (500 mL) compared to data centers in Illinois or another state (Li et al. 5).
 
@@ -96,7 +100,7 @@ Did you know that only three percent of the water on Earth is fresh water, and t
 
 This is a lot to think about. I have one more idea for you, then we’ll turn to what you can do.
 
-# Technical Debt and Environmental Debt
+## Technical Debt and Environmental Debt
 
 Computational rhetoric scholar Annette Vee offers a way to understand GenAI’s technical debt that can be applied to its water and energy use. GenAI’s technical debt refers to the biases and inaccuracies in inadequately tested GenAI models that people like you and me find without being paid for our work. Yep, GenAI companies are putting us to work for free. This is something Google has done for years: when we choose the traffic lights or motorcycles from a set of images to prove we’re not robots, we’re training Google’s deep learning image networks (Hao, *Empire*). When GenAI models make something up and you report it as inaccurate, you’re working without pay for the company that made the model. As the saying goes, if you’re not paying anything for a service, you’re the product (in the form of data you produce). As a result, tech companies keep the profits and pass the losses on to everyday people (Vee).
 
@@ -108,7 +112,7 @@ Regulators have the authority to mitigate this problem, but the US government ha
 
 What does this mean for you as a writer negotiating demands on your time that GenAI helps you meet more efficiently? What does this mean for you as a college student who’ll enter industries where you’ll be expected to know how to use GenAI to work more effectively?[^3] What does this mean for you as a thirsty human on a planet rapidly running out of fresh water? These are difficult questions that take time to answer, so it’s okay if you don’t have answers right away or if you’re uncertain. This section should help you think through these questions by combining the twin focuses of this chapter on digital damage and writing wisely with water.
 
-# Writing Wisely with Water as a Student and Worker
+## Writing Wisely with Water as a Student and Worker
 
 When you’re taught to write in elementary and secondary school, discussions about writing responsibly usually center on using other people’s words and ideas appropriately. Giving them credit with citations and accurately representing what they say helps you avoid plagiarism---that is, avoid harming others by stealing their work and claiming it as your own, which also harms your ethos as a writer. Giving credit is an ethical practice of writing that honors your relationship with your readers and answers the question of “what kind of writer do I want to be?” with “an honest writer who does not steal.”
 
@@ -129,7 +133,7 @@ Summary is a key skill not only in academic writing, where you’re working with
 
 What if you choose to use GenAI to avoid much of that effort? And what if others in your classes build their cognitive muscles while yours atrophy because you’re skipping several repetitions of this practice? Who will be most likely to get a job offer? A promotion?
 
-# Writing Wisely with Water as a Thirsty Human
+## Writing Wisely with Water as a Thirsty Human
 
 Although capitalism encourages us to think of ourselves as consumers and workers first and humans second, the fact is that we reside in thirsty human bodies first and foremost. I don’t know about you, but I drink *a lot* of liquid every day. And our planet is running out of fresh water faster than expected. One study projects that by 2025 “over half of the world’s population will reside in water-stressed areas” (Famiglietti). The study also found that several aquifers around the world are “being overly exploited,” such as California’s Central Valley and the North China Plain (Famiglietti). The result? “This disappearance of groundwater places regional and global water and food security at increasing risk” (Famiglietti). Another result of disappearing fresh water will be water refugees migrating across national borders. It’s all very scary and stressful to consider, yet it’s the reality we live in, and we still have some time to address this problem.
 
@@ -157,73 +161,73 @@ You can do difficult things. You made it college, after all. Remember, be gentle
 
 # Works Cited
 
-Alexander, Ames. “Muddy Waters: In Helene’s Wake, Asheville Installs Giant Curtain to Battle Water Woes.” *Charlotte Observer*, 31 Oct. 2024, https:// www.charlotteobserver.com/news/state/north-carolina/article294820109. html.
+Alexander, Ames. “Muddy Waters: In Helene’s Wake, Asheville Installs Giant Curtain to Battle Water Woes.” *Charlotte Observer*, 31 Oct. 2024, [https:// www.charlotteobserver.com/news/state/north-carolina/article294820109. html.]{color="#3474ba" cmyk="81 52 0 0"}
 
 Baron, Dennis. “From Pencils to Pixels: The Strategies of Literacy Technologies.” *Passions, Pedagogies, and Twenty-First Century Technologies*, edited by Gail E. Hawisher and Cynthia L. Selfe, Utah State University Press, 1999, pp. 15--33.
 
-Cardwell, Mark Riley. “Attenborough: Poorer Countries are Just as Concerned about the Environment.” *The Guardian*, 16 Oct. 2013, https://www.theguardian.com/environment/2013/oct/16/attenborough-poorer-countries-concerned-environment.
+Cardwell, Mark Riley. “Attenborough: Poorer Countries are Just as Concerned about the Environment.” *The Guardian*, 16 Oct. 2013, [https://www.theguardian.com/environment/2013/oct/16/attenborough-poorer-countries-concerned-environment]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Chen, Sophia. “How Much Energy will AI Really Consume? The Good, the Bad and the Unknown.” *Nature*, 5 Mar. 2025, https://www.nature.com/articles/d41586-025-00616-z.
+Chen, Sophia. “How Much Energy will AI Really Consume? The Good, the Bad and the Unknown.” *Nature*, 5 Mar. 2025, [https://www.nature.com/articles/d41586-025-00616-z]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Cohn, Scott. “To Land Meta’s Massive $10 Billion Data Center, Louisiana Pulled Out All the Stops. Will It be Worth It?” CNBC.com, 25 June 2025, https://www.cnbc.com/2025/06/25/meta-massive-data-center-louisiana-costjobs-energy-use.html.
+Cohn, Scott. “To Land Meta’s Massive \$10 Billion Data Center, Louisiana Pulled Out All the Stops. Will It be Worth It?” CNBC.com, 25 June 2025, [https://www.cnbc.com/2025/06/25/meta-massive-data-center-louisiana-costjobs-energy-use.html.]{color="#3474ba" cmyk="81 52 0 0"}
 
-Cunningham, Mary. “The AI Revolution is Likely to Drive Up Your Electricity Bill. Here’s Why.” *CBS News*, 17 June 2025, https://www.cbsnews.com/news/artificial-intelligene-ai-data-centers-electricity-bill-energy-costs/.
+Cunningham, Mary. “The AI Revolution is Likely to Drive Up Your Electricity Bill. Here’s Why.” *CBS News*, 17 June 2025, [https://www.cbsnews.com/news/artificial-intelligene-ai-data-centers-electricity-bill-energy-costs/]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Duffy, John. “Writing Involves Making Ethical Choices.” *Naming What We* *Know: Threshold Concepts of Writing Studies*. Edited by Linda Adler-Kassner and Elizabeth Wardle, Utah State University Press, 2015, pp. 31--32.
+Duffy, John. “Writing Involves Making Ethical Choices.” *Naming What We Know: Threshold Concepts of Writing Studies*. Edited by Linda Adler-Kassner and Elizabeth Wardle, Utah State University Press, 2015, pp. 31--32.
 
-Edwards, Dustin. “Digital Rhetoric on a Damaged Planet: Storying Digital Damage as Inventive Response to the Anthropocene.” *Rhetoric Review*, vol. 39, no. 1, 2020, pp. 59--72, https://doi.org/10.1080/07350198.2019.1690372.
+Edwards, Dustin. “Digital Rhetoric on a Damaged Planet: Storying Digital Damage as Inventive Response to the Anthropocene.” *Rhetoric Review*, vol. 39, no. 1, 2020, pp. 59–72, [https://doi.org/10.1080/07350198.2019.1690372]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Electric Power Research Institute. “Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption.” *Electric* *Power Research Institute*, 28 May 2024, https://www.epri.com/research/products/000000003002028905. White paper.
+Electric Power Research Institute. “Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption.” *Electric Power Research Institute*, 28 May 2024, [https://www.epri.com/research/products/000000003002028905]{color="#3474ba" cmyk="81 52 0 0"}. White paper.
 
-Famiglietti, Jay. “A Map of the Future of Water.” *Pew Charitable* *Trusts*, 3 Mar. 2019, https://www.pewtrusts.org/en/trend/archive/spring-2019/a-map-of-the-future-of-water.
+Famiglietti, Jay. “A Map of the Future of Water.” *Pew Charitable Trusts*, 3 Mar. 2019, [https://www.pewtrusts.org/en/trend/archive/spring-2019/a-map-of-the-future-of-water]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Global Commission on the Economics of Water. “Turning the Tide: A Call to Collective Action.” March 2023, https://watercommission.org/wp-content/uploads/2023/03/Turning-the-Tide-Report-Web.pdf.
+Global Commission on the Economics of Water. “Turning the Tide: A Call to Collective Action.” March 2023, [https://watercommission.org/wp-content/uploads/2023/03/Turning-the-Tide-Report-Web.pdf]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Goldman Sachs. “AI is Poised to Drive 160% Increase in Data Center Power Demand.” *Goldman Sachs*, 14 May 2024, https://www.goldmansachs.com/insights/articles/AI-poised-to-drive-160-increase-in-power-demand. Google. “2023 Environmental Report.” Google, July 2023, https://sustainability.google/reports/google-2023-environmental-report/.
+Goldman Sachs. “AI is Poised to Drive 160% Increase in Data Center Power Demand.” *Goldman Sachs*, 14 May 2024, [https://www.goldmansachs.com/insights/articles/AI-poised-to-drive-160-increase-in-power-demand]{color="#3474ba" cmyk="81 52 0 0"}. Google. “2023 Environmental Report.” Google, July 2023, [https://sustainability.google/reports/google-2023-environmental-report/]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Halper, Evan. “Amid Explosive Demand, America is Running Out of Power.” *The Washington Post*, 7 March 2024, https://www.washingtonpost.com/business/2024/03/07/ai-data-centers-power/.
+Halper, Evan. “Amid Explosive Demand, America is Running Out of Power.” *The Washington Post*, 7 March 2024, [https://www.washingtonpost.com/business/2024/03/07/ai-data-centers-power/]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Hao, Karen. “AI is Taking Water from the Desert.” *The Atlantic*, 1 Mar. 2024, https://www.theatlantic.com/technology/archive/2024/03/ai-water-climate-microsoft/677602/.
+Hao, Karen. “AI is Taking Water from the Desert.” *The Atlantic*, 1 Mar. 2024, [https://www.theatlantic.com/technology/archive/2024/03/ai-water-climate-microsoft/677602/]{color="#3474ba" cmyk="81 52 0 0"}.
 
 ---. *Empire of AI: Dreams and Nightmares in Sam Altman’s OpenAI*. Penguin Random House, 2025.
 
-Jaźwińska, Klaudia, and Aisvarya Chandrasekar. “AI Search has a Citation Problem.” *Columbia Journalism Review*, 6 Mar. 2025, https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citingnews.php.
+Jaźwińska, Klaudia, and Aisvarya Chandrasekar. “AI Search has a Citation Problem.” *Columbia Journalism Review*, 6 Mar. 2025, [https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citingnews.php.]{color="#3474ba" cmyk="81 52 0 0"}
 
-Lee, Hao-Ping (Hank). “The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects from a Survey of Knowledge Workers.” *CHI 2025*, https://www.microsoft.com/en-us/research/wp-content/uploads/2025/01/lee_2025_ai_critical_thinking_survey.pdf.
+Lee, Hao-Ping (Hank). “The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects from a Survey of Knowledge Workers.” *CHI 2025*, [https://www.microsoft.com/en-us/research/wp-content/uploads/2025/01/lee_2025_ai_critical_thinking_survey.pdf]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Li, Pengfei, Jianyi Yang, Mohammad A. Islam, and Shaolei Ren. “Making AI Less ‘Thirsty’: Uncovering and Addressing the Secret Water Footprint of AI Models.” *Communications of the ACM*, v4, 15 Jan. 2025 [6 April 2023], n.p. https://arxiv.org/abs/2304.03271. Working paper.
+Li, Pengfei, Jianyi Yang, Mohammad A. Islam, and Shaolei Ren. “Making AI Less ‘Thirsty’: Uncovering and Addressing the Secret Water Footprint of AI Models.” *Communications of the ACM*, v4, 15 Jan. 2025 \[6 April 2023\], n.p. [https://arxiv.org/abs/2304.03271]{color="#3474ba" cmyk="81 52 0 0"}. Working paper.
 
-Luccioni, Alexandra Sasha, Yacine Jernite, and Emma Strubell. “Power Hungry Processing: Watts Driving the Cost of AI Deployment?” *FAccT* *‘24: Proceedings of the 2024 ACM Conference on Fairness, Accountability,* *and Transparency*, Association for Computing Machinery, 5 June 2024, pp. 85--99, https://doi.org/10.1145/3630106.3658542.
+Luccioni, Alexandra Sasha, Yacine Jernite, and Emma Strubell. “Power Hungry Processing: Watts Driving the Cost of AI Deployment?” *FAccT ‘24: Proceedings of the 2024 ACM Conference on Fairness, Accountability, and Transparency*, Association for Computing Machinery, 5 June 2024, pp. 85–99, [https://doi.org/10.1145/3630106.3658542]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Michel, Arthur Holland. “Every Time You Post to Instagram, You’re Turning on a Light Bulb Forever.” *The Atlantic*, 5 July 2024, https://www.theatlantic.com/technology/archive/2024/07/how-much-data-ai-use/678908/. Microsoft. “How Can We Advance Sustainability? 2024 Environmental Sustainability Report: Data Fact Sheet.” 2024, https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2024-Environmental-Sustainability-Report-Data-Fact.pdf.
+Michel, Arthur Holland. “Every Time You Post to Instagram, You’re Turning on a Light Bulb Forever.” *The Atlantic*, 5 July 2024, [https://www.theatlantic.com/technology/archive/2024/07/how-much-data-ai-use/678908/]{color="#3474ba" cmyk="81 52 0 0"}. Microsoft. “How Can We Advance Sustainability? 2024 Environmental Sustainability Report: Data Fact Sheet.” 2024, [https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2024-Environmental-Sustainability-Report-Data-Fact.pdf]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Mollick, Ethan. “15 Times to use AI, and 5 Not to: Notes on the Practical Wisdom of AI Use.” *One Useful Thing*, 9 Dec. 2024, https://www.oneusefulthing.org/p/15-times-to-use-ai-and-5-not-to.
+Mollick, Ethan. “15 Times to use AI, and 5 Not to: Notes on the Practical Wisdom of AI Use.” *One Useful Thing*, 9 Dec. 2024, [https://www.oneusefulthing.org/p/15-times-to-use-ai-and-5-not-to]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Monahan, Kelly, and Gabby Burlacu. “From Burnout to Balance: AI-Enhanced Work Models.” *Upwork*, 23 July 2024, https://www.upwork.com/research/ai-enhanced-work-models.
+Monahan, Kelly, and Gabby Burlacu. “From Burnout to Balance: AI-Enhanced Work Models.” *Upwork*, 23 July 2024, [https://www.upwork.com/research/ai-enhanced-work-models]{color="#3474ba" cmyk="81 52 0 0"}.
 
-National Drought Mitigation Center, United States Department of Agriculture, and the National Oceanic and Atmospheric Administration. “US Drought Monitor.” 2025, https://droughtmonitor.unl.edu/.
+National Drought Mitigation Center, United States Department of Agriculture, and the National Oceanic and Atmospheric Administration. “US Drought Monitor.” 2025, [https://droughtmonitor.unl.edu/]{color="#3474ba" cmyk="81 52 0 0"}.
 
-National Geographic, Esri, and Utrecht University. “World Water Map.” N.d., https://livingatlas.arcgis.com/wwm-insights/.
+National Geographic, Esri, and Utrecht University. “World Water Map.” N.d., [https://livingatlas.arcgis.com/wwm-insights/]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Nelson, Bria, and Dionna Brown. “Ten Years Later, Flint Still Doesn’t Have Clean Water.” *Newsweek*, 17 May 2024, https://www.newsweek.com/ten-years-later-flint-still-doesnt-have-clean-water-opinion-1901561.
+Nelson, Bria, and Dionna Brown. “Ten Years Later, Flint Still Doesn’t Have Clean Water.” *Newsweek*, 17 May 2024, [https://www.newsweek.com/ten-years-later-flint-still-doesnt-have-clean-water-opinion-1901561]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Nogrady, Bianca. “The Planet Can’t Sustain Rapid Growth Much Longer.” *Wired*, 22 May 2023, https://www.wired.com/story/gaya-herrington-avoiding-global-collapse/.
+Nogrady, Bianca. “The Planet Can’t Sustain Rapid Growth Much Longer.” *Wired*, 22 May 2023, [https://www.wired.com/story/gaya-herrington-avoiding-global-collapse/]{color="#3474ba" cmyk="81 52 0 0"}.
 
-O’Neill, Ruth. “Addressing a Growing Water Crisis in the US.” *CDC* *Foundation*, 22 Mar. 2023, https://www.cdcfoundation.org/blog/addressing-growing-water-crisis-us.
+O’Neill, Ruth. “Addressing a Growing Water Crisis in the US.” *CDC Foundation*, 22 Mar. 2023, [https://www.cdcfoundation.org/blog/addressing-growing-water-crisis-us]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Proof News. “Ingredients: Dr. Shaolei Ren on AI’s Extraordinary Water Consumption.” *YouTube*, 12 Dec. 2024, https://www.youtube.com/watch?v=Vqvb3G8hJiI.
+Proof News. “Ingredients: Dr. Shaolei Ren on AI’s Extraordinary Water Consumption.” *YouTube*, 12 Dec. 2024, [https://www.youtube.com/watch?v=Vqvb3G8hJiI]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Ren, Shaolei. “AI Consumes a Lot of Water---But Why?” *TEDAI Vienna*, Oct. 2024, https://www.ted.com/talks/shaolei_ren_ai_consumes_a_lot_of_water_but_why.
+Ren, Shaolei. “AI Consumes a Lot of Water—But Why?” *TEDAI Vienna*, Oct. 2024, [https://www.ted.com/talks/shaolei_ren_ai_consumes_a_lot_of_water_but_why]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Rosalsky, Greg. “Why the AI World is Suddenly Obsessed with a 160-year-old Economics Paradox.” NPR, 4 Feb. 2025, https://www.npr.org/sections/planet-money/2025/02/04/g-s1-46018/ai-deepseek-economics-jevonsparadox.
+Rosalsky, Greg. “Why the AI World is Suddenly Obsessed with a 160-year-old Economics Paradox.” NPR, 4 Feb. 2025, [https://www.npr.org/sections/planet-money/2025/02/04/g-s1-46018/ai-deepseek-economics-jevonsparadox.]{color="#3474ba" cmyk="81 52 0 0"}
 
-Shaw, Al, et al. “New Climate Maps Show a Transformed United States.” *ProPublica*, 15 Sept. 2020, https://projects.propublica.org/climate-migration/.
+Shaw, Al, et al. “New Climate Maps Show a Transformed United States.” *ProPublica*, 15 Sept. 2020, [https://projects.propublica.org/climate-migration/]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Shehabi, Arman, et al. “2024 United States Data Center Energy Usage Report.” *Lawrence Berkley National Laboratory*, 19 Dec. 2024, https://energyanalysis.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report.
+Shehabi, Arman, et al. “2024 United States Data Center Energy Usage Report.” *Lawrence Berkley National Laboratory*, 19 Dec. 2024, [https://energyanalysis.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Vee, Annette. “The Moral Hazards of Technical Debt in Large Language Models: Why Moving Fast and Breaking Things Is Bad.” *Critical AI*, vol. 2, no. 1, 2024, n.p., https://doi.org/10.1215/2834703X-11205182.
+Vee, Annette. “The Moral Hazards of Technical Debt in Large Language Models: Why Moving Fast and Breaking Things Is Bad.” *Critical AI*, vol. 2, no. 1, 2024, n.p., [https://doi.org/10.1215/2834703X-11205182]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Water Science School. “The Distribution of Water on, in, and above the Earth.” *US Geological Survey*. 25 Oct. 2019, https://www.usgs.gov/media/images/distribution-water-and-above-earth.
+Water Science School. “The Distribution of Water on, in, and above the Earth.” *US Geological Survey*. 25 Oct. 2019, [https://www.usgs.gov/media/images/distribution-water-and-above-earth]{color="#3474ba" cmyk="81 52 0 0"}.
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces usage guidelines, visit https://writingspaces.org.
 

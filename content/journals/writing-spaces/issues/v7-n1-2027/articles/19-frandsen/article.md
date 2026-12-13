@@ -4,10 +4,10 @@ author:
 - name: Gitte Frandsen
 abstract: Drawing from recent research conducted with transnational, multilingual students, this essay introduces a dynamic and complex set of translanguaging practices that current students of writing can learn from.[^1] The essay starts with stories about how students in the study use their multiple linguistic and communicative resources as they navigate different contexts of their lives. These resources include translating words and ideas, mixing or switching languages, using multimodal, paralinguistic, or technological means of communication, and developing the ability to ‘read the world’ and understand affordances and constraints on communication. However, as the next section discusses, the students often felt that their translanguaging practices were unvalued, invisible, or irrelevant in classrooms that prioritized standardized language practices and Euro-American styles of writing as markers of success. The last part of the essay offers suggestions for reimagining the classroom as a transnational space. In this space, students are encouraged to draw from and reflect on their translanguaging practices, while fostering critical awareness about language ideologies which, in turn, helps them make decisions about when/where/how to resist or conform to others’ norms and expectations.
 short-title: Transnational Students’ Dynamic Meaning-Making Practices
-short-authors: Frandsen
+short-authors: Gitte Frandsen
 volume: 7
 year: 2027
-start-page: 254
+start-page: 226
 end-page: 237
 chapter-number: 19
 source-file: 19Frandsen.pdf
@@ -16,8 +16,8 @@ license: This work is licensed under the Creative Commons Attribution-NonCommerc
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 toc-section: Writing Across Borders
+start-page-locked: true
 ---
-
 Though I am a teacher now, I used to be a multilingual, transnational student. When I lived in my home country and, later, when I moved to the US, I did not appreciate my language difference: I lamented making errors, not sounding “right,” and not having fully mastered English. Throughout my own education, I learned that to be a successful writer or speaker, I would have to scrub my accent, fix my errors, and learn how to speak and write like I had grown up in the U.K. (I learned British English in school). Also, while I generally considered my bilingualism (and knowledge of several other languages) and cross-cultural knowledge which I had gained from living in Denmark, the UK, New Zealand, and the US valuable, I didn’t consider my transnational resources relevant or welcomed in the classroom. When I became a teacher, I taught my students the same way I had been taught: I emphasized “correct” grammar and expected my students to write essays in a Euro-American rhetorical style. I asked my students to only speak English in the classroom and use English-medium sources when doing research.
 
 Slowly, I became uneasy with this approach to teaching. I began to realize that all the corrective feedback I provided did not make much of a difference and, more importantly, I started noticing that most of my students had a negative self-image and saw themselves as “bad writers,” “bad at English,” or having a “bad accent.” Language is an integral part of who we are and our experiences and journeys in life, so I realized that this negative self-image was harmful. I started reading about “translanguaging,” which really shifted my view on language and writing fundamentally. Translanguaging scholars study how people mix and integrate all their linguistic and communicative resources in different ways depending on their communication situation; we pull from different languages, dialects, and styles, as well as other means of communication such as body language and technologies (García and Wei). The word “translanguaging” has two parts: “trans” means across or beyond, and “languaging” refers to the act of using language and other symbolic means of communication. Adding -ing to language makes it active, a verb. The word, then, illustrates the dynamic nature of language because when we cross or go beyond linguistic borders in our communication, new meaning emerges in response to the communicative situation. When looking at language through this lens, it is evident that multilinguals *and* monolinguals all use translanguaging because it is a natural way of “languaging.”
@@ -78,21 +78,21 @@ Rather than requiring Halimah to write her paper according to a very specific mo
 
 It is important to stress that the intention behind prescriptive approaches in the writing classroom is good. When I used to teach this way, my intention was good. The reasoning is that mastery of native-like English leads to good grades and, later, good jobs. And it makes sense because powerful institutions and the people who lead them promote and privilege this type of language. This is also why it makes sense that many of you desire mastery. As discussed, however, the approach raises concerns about learning, harm to students, and fairness. In the following section, I propose some ideas for what translingual classrooms should do:
 
-# Inviting and Supporting Translanguaging Learning Strategies
+## Inviting and Supporting Translanguaging Learning Strategies
 
 Classrooms should offer opportunities for you to draw from all your resources to learn. You may prefer taking lecture notes entirely in one language and translating them into another language when you review; you may prefer taking notes in a mixture of languages and signs; you may like to discuss difficult concepts in a language other than English to better understand and contextualize concepts, ideas, and phenomena; you may have a translation app or search engine open during class to look up words or see visual representations; you may like to read a book or article in English first and then in your dominant language to fully understand; you may prefer the opposite; you may read about events, ideas, or phenomena in a language other than English to develop a basic understanding; when writing, you may write your paper in one language first and then translate it into English, either independently or using translation technologies; you may write in English and use words or phrases from other languages if you need to express something that can be said by using non-English words or phrases; you may pre-write by drawing. These are just samples of the myriad learning strategies multilingual students use, and by experimenting with them and discussing pros and cons, you can decide what works for you in different learning contexts.
 
-# Creating a Space for Students’ Linguistic Resources
+## Creating a Space for Students’ Linguistic Resources
 
 Classrooms should invite you to think about how you use language and other means of communication in different contexts of your life. They should ask you to reflect on why you use certain languages and not others in certain contexts; why you speak in one way to some audiences and in another way to other audiences; or how the different physical and digital spaces you are in may signal to you subtly or directly what is expected and accepted in terms of language use. You don’t have to be transnational to benefit from this exercise because we all use language in different ways. But I think if you record all your movements across borders, you will become more aware of all the things you already do with language and how you can hone your skills to achieve your goals.
 
-## Paloma’s Story
+#### Paloma’s Story
 
 > For a film project, Paloma decided to do an ethnographic project interviewing residents on the city’s South-side, a majority Latinx community. She wanted to learn about the impact of the city’s segregation and disparate opportunities in Latinx communities. In her film, she interviewed residents in English, Spanish, and Spanglish as needed, naturally deciding how to use language depending on whom she was interviewing and what the topic was. Though Paloma otherwise had a negative perception of her “unsophisticated” English, she realized that her linguistic resources allowed her to do meaningful, ethical research that contributed valuable academic knowledge because of her “unique language background,” as she put it.
 
 By drawing from her linguistic resources, Paloma shifted her perception of “my English is bad” to “I have some really cool skills that allow me to do things other students can’t do.” I think we need to scale these experiences and adopt them into all our classrooms. Again, language is a huge part of our identity, and it connects us to our family and communities, so our language and other knowledges should be valued. It also invites more creativity in how we approach writing, research, and academic work, and it expands the possibilities for new information, perspectives, and knowledge.
 
-# Supporting Critical Language Awareness
+## Supporting Critical Language Awareness
 
 Classrooms should help you develop critical awareness of how language ideologies---and therefore norms and expectations for writing and communication---are tied to power and privilege. As linguist Rosina Lippi-Green notes, linguists have long established that standardized forms of language are not superior to other forms: speakers of non-standardized English (e.g. African American English) or those who translanguage have equal communicative competence and know how to get things done and make meaning. Standardized English is not inherently better suited for academic or professional language, so why does it have predominance in academic and professional writing? This is where the concepts of power and privilege are helpful. Power can be defined as the ability to influence or make decisions that impact other people. People close to power are leaders in education, science, research, publishing, media, entertainment, politics, law, business, and industry. People close to power tend to be White and middle- or upper-class, and and their proximity to power enables them to position their own language practices as the norm. As Lippi-Green explains, standardized English is a social construction based on people’s sense of etiquette, not empirical linguistic facts. The concept of privilege can be defined as unearned advantages in life that only some people have. When students from monolingual, White, middle-class backgrounds come to college, their use of English often closely resembles traditional academic English, and the cultural knowledge they possess is centered in the curriculum. This, then, creates unfairness because some students have better access to the language and literacy considered necessary for “successful” performance while others need to catch up and fill in the “gaps.”
 
@@ -102,25 +102,25 @@ Classrooms should help you develop critical awareness of how language ideologies
 
 Unpacking the connections between language, identity, privilege, and power can help students like Ella understand their experiences with language. It can help you ask critical questions about why your language is valued or devalued in educational and public contexts, and how this could be different. It can also help you decide if you want to conform to others’ norms and expectations based on your own priorities and goals, or whether you want to resist these (Shapiro). It gives you a vocabulary and a set of ideas to help you resist. Even if your choice is to conform, this critical awareness can help you feel less like you are doing something wrong, or your language is “bad” or “broken” because you understand it is not. It can help heal your “writing scars.”
 
-# Grading for Engagement with Language and Writing Choices
+## Grading for Engagement with Language and Writing Choices
 
 I argue teachers should stop grading for grammar and correctness in the traditional way. Research has demonstrated the unfairness of this approach (Inoue), while other research has demonstrated that you don’t become a better writer by getting a bunch of corrective feedback (Dunn). Instead, you might be rewarded for reflecting on your writing choices (e.g. grammar, word choice, and organization) by considering how various choices work on the intended audience based on things like time, place, or genre. While I am not dismissing that some of you may desire corrective feedback and learn from it as you work toward English proficiency, this feedback doesn’t need to be part of the grading rubric. Another aspect of this approach is that your choice to use Standardized American English is not dismissed, but it is no longer the assumed norm.
 
 # Works Cited
 
-De Mint Bailey, Kristin, An Ha, and AJ Outlar. “What Color Is My Voice? Academic Writing and the Myth of Standard English.” *Writing Spaces:* *Readings on Writing*, edited by Trace Daniels-Lerberg, Dana Driscoll, Mary K. Stewart, and Matthew Vetter, vol. 5, Parlor Press and WAC Clearinghouse, 2023, pp. 63-86.
+De Mint Bailey, Kristin, An Ha, and AJ Outlar. “What Color Is My Voice? Academic Writing and the Myth of Standard English.” *Writing Spaces: Readings on Writing*, edited by Trace Daniels-Lerberg, Dana Driscoll, Mary K. Stewart, and Matthew Vetter, vol. 5, Parlor Press and WAC Clearinghouse, 2023, pp. 63-86.
 
-Dunn, Patricia A. “Teaching Grammar Improves Writing.” *Bad Ideas about* *Writing*, edited by Cheryl E. Ball and Drew M. Loewe. West Virginia University Libraries, 2017, pp.144-149, https://textbooks.lib.wvu.edu/badideas/badideasaboutwriting-book.pdf.
+Dunn, Patricia A. “Teaching Grammar Improves Writing.*” Bad Ideas about Writing*, edited by Cheryl E. Ball and Drew M. Loewe. West Virginia University Libraries, 2017, pp.144-149, [https://textbooks.lib.wvu.edu/badideas/badideasaboutwriting-book.pdf.]{color="#3474ba" cmyk="81 52 0 0"}
 
-García, Ofelia, and Li Wei. *Translanguaging: Language, Bilingualism and* *Education*. Palgrave Macmillan. 2014.
+García, Ofelia, and Li Wei. *Translanguaging: Language, Bilingualism and Education*. Palgrave Macmillan. 2014.
 
-Horner, Bruce, Min-Zhan Lu, Jacqueline Jones Royster, and John Trimbur. “Language Difference in Writing: Toward a Translingual Approach.” *College* *English*, vol. 73, no. 3, January 2011, pp. 303-321.
+Horner, Bruce, Min-Zhan Lu, Jacqueline Jones Royster, and John Trimbur. “Language Difference in Writing: Toward a Translingual Approach.” *College English*, vol. 73, no. 3, January 2011, pp. 303-321.
 
-Inoue, Asao B. *Antiracist Writing Assessment Ecologies: Teaching and Assessing* *Writing for a Socially Just Future*. Parlor Press, 2015. Leonard, Rebecca Lorimer. “Multilingual Writing as Rhetorical Attunement.” *College English*, vol. 76, no. 3, 2014, pp. 227--247.
+Inoue, Asao B. *Antiracist Writing Assessment Ecologies: Teaching and Assessing Writing for a Socially Just Future*. Parlor Press, 2015. Leonard, Rebecca Lorimer. “Multilingual Writing as Rhetorical Attunement.” *College English*, vol. 76, no. 3, 2014, pp. 227--247.
 
-Lippi-Green, Rosina. *English with an Accent: Language, Ideology, and* *Discrimination in the United States*. 2nd ed., Routledge, 2012.
+Lippi-Green, Rosina. *English with an Accent: Language, Ideology, and Discrimination in the United States*. 2nd ed., Routledge, 2012.
 
-Shapiro, Shawna. *Cultivating Critical Language Awareness in the Writing* *Classroom.* Routledge, 2022.
+Shapiro, Shawna. *Cultivating Critical Language Awareness in the Writing Classroom.* Routledge, 2022.
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces usage guidelines, visit https://writingspaces.org.
 
@@ -132,38 +132,22 @@ Several “turns” in the field of writing studies have moved the field toward 
 
 This essay seeks to address the experiences of transnational, multilingual students to better understand the experiences of this population and to foster awareness about language difference in and outside the classroom. The essay can be integrated into any undergraduate language or writing classroom that focuses on language and/or literacy. It will work well in a unit, in which students have already been introduced to basic sociolinguistic concepts and discussions about the connections between language, identity, and community as well as connections between language, privilege, and power. The first part of the essay, which reports on findings from a qualitative study with transnational, multilingual students, does not need any particular context; the latter part of the essay, which challenges classrooms that prioritize and privilege standardized language and Euro-American styles of writing, will resonate with readers who have some contextual knowledge.
 
-In terms of the student body: it may be interesting for the class discussion if students have diverse backgrounds, but I don’t think it is necessary that the classroom enrolls a high number of transnational students. As sug-
-
-gested, the study and my proposal for making classrooms a transnational space are also relevant for other students. Not only do we all have different experiences with language and navigating shifting rhetorical situations, but even “monolingual” students need to be prepared for communication in transnational spaces and grappling with their language attitudes and responses to language difference.
+In terms of the student body: it may be interesting for the class discussion if students have diverse backgrounds, but I don’t think it is necessary that the classroom enrolls a high number of transnational students. As suggested, the study and my proposal for making classrooms a transnational space are also relevant for other students. Not only do we all have different experiences with language and navigating shifting rhetorical situations, but even “monolingual” students need to be prepared for communication in transnational spaces and grappling with their language attitudes and responses to language difference.
 
 # Questions
 
-1. On a piece of paper, visualize all the spaces in which you communi-
+1. On a piece of paper, visualize all the spaces in which you communicate in your daily life. This could include home, school, work, and different communities. You can include physical and digital spaces.
 
-cate in your daily life. This could include home, school, work, and different communities. You can include physical and digital spaces.
+   Then, consider: how do you communicate and use language in each of these spaces? Do you notice differences in style or register? Do you use different dialects or languages? Do you use different slang, lingo, or any particular “insider language”? What does this “communication visual” tell you about yourself? Can you identify your own translingual practices?
 
-Then, consider: how do you communicate and use language in each of these spaces? Do you notice differences in style or register? Do you use different dialects or languages? Do you use different slang, lingo, or any particular “insider language”? What does this “communication visual” tell you about yourself? Can you identify your own translin-
-
-gual practices?
-
-2. We all communicate in and across different contexts all the time; as
-
-such, we might say that we cross different borders. These borders can be between home and school, between one community and another, or cultural borders, linguistic borders, national borders etc. Consider:
+2. We all communicate in and across different contexts all the time; as such, we might say that we cross different borders. These borders can be between home and school, between one community and another, or cultural borders, linguistic borders, national borders etc. Consider:
 
 what helps you determine what changes you make to your language and communication style when you cross a border and enter a new space for communication? What helps you determine if you even need to make any changes?
 
-3. The study found that participants describe most language and writing
+3. The study found that participants describe most language and writing classrooms they have experienced to be prescriptive and monolingual spaces, in which their language and writing are expected to target a standardized English, such as Standardized American English. Do the participants’ experiences align with or differ from your own experiences? What are your experiences with language and writing instruction?
 
-classrooms they have experienced to be prescriptive and monolingual spaces, in which their language and writing are expected to target a standardized English, such as Standardized American English. Do the participants’ experiences align with or differ from your own experienc-
+4. Do you feel that your linguistic and communicative resources have been valued in different language and writing classrooms in your life?
 
-es? What are your experiences with language and writing instruction?
-
-4. Do you feel that your linguistic and communicative resources have
-
-been valued in different language and writing classrooms in your life?
-
-The essay brings up the concept of “writing scars” as being traumatic experiences accumulating over time when teachers have identified a writer’s language as deficient and in need to improvement. Have you experienced “writing scars” and if so, how do they feel, and how do they impact your feelings about writing? 5. The essay argues that prescriptive and monolingual approaches to language are common, but also well-intended. Consider why the approaches continue to have dominance in the classroom. What are some advantages and disadvantages? Why? To what extent do you think teachers’ good intentions with teaching standardized English are appropriate? To what extent are they misguided? How can class-
-
-rooms that emphasize standardized English still be inclusive and open to translanguaging?
+The essay brings up the concept of “writing scars” as being traumatic experiences accumulating over time when teachers have identified a writer’s language as deficient and in need to improvement. Have you experienced “writing scars” and if so, how do they feel, and how do they impact your feelings about writing? 5. The essay argues that prescriptive and monolingual approaches to language are common, but also well-intended. Consider why the approaches continue to have dominance in the classroom. What are some advantages and disadvantages? Why? To what extent do you think teachers’ good intentions with teaching standardized English are appropriate? To what extent are they misguided? How can classrooms that emphasize standardized English still be inclusive and open to translanguaging?
 
 [^tr-1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces usage guidelines, visit https://writingspaces.org.

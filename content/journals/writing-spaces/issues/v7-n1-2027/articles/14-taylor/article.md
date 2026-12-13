@@ -4,10 +4,10 @@ author:
 - name: Natalie E. Taylor
 abstract: First year writing expects oral participation from students in many types of collaborative activities, including group work and peer review.[^1] However, instructors don’t always discuss with students that those expectations exist to support writing as a social process and or explain how such expectations can shape perceptions of students who choose silence over speaking. This chapter critically examines cultural and pedagogical beliefs about silence that equate silence with disengagement. Through various types of examples, the chapter challenges students to reimagine silence as a rhetorical choice both in and outside of the classroom. The final section offers concrete strategies for both quiet and not-so-quiet students to practice silence more deliberately, to listen for its rhetorical value, and to include it as part of writing as a social process.
 short-title: Is There a Place for Silence in First-Year Writing?
-short-authors: Taylor
+short-authors: Natalie E. Taylor
 volume: 7
 year: 2027
-start-page: 186
+start-page: 166
 end-page: 177
 chapter-number: 14
 source-file: 14Taylor.pdf
@@ -16,8 +16,8 @@ license: This work is licensed under the Creative Commons Attribution-NonCommerc
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 toc-section: Motivation and Emotions
+start-page-locked: true
 ---
-
 # Introduction: One Quiet Student’s Perspective
 
 Whenever I encountered participation grades in course syllabi as a college student, I immediately felt defeated. I am an observant, quiet person, someone who struggles to engage in conversations with people who aren’t my close friends. In college, that meant participating in discussions in most of my classes seemed beyond my capabilities. I was (mostly) prepared each day, having done the required reading.
@@ -44,7 +44,7 @@ Cultural expectations can shape all discussion-oriented classrooms to value verb
 
 Your FYW instructor likely believes in a long-held theory that writing is a *social process*. While writing seems like a solitary activity, composition scholars argue that much of the work of writing happens *in conversation*. Kenneth Bruffee, a scholar who traces the history and value of collaborative learning, argues that writing is deeply linked with the ability to converse. Essentially, he believed that in order to improve your writing, you need to talk more. (To learn more, check out the *Writing Spaces* chapter, “Navigating Your Collaborative Project” which applies Bruffee’s argument to group writing assignments.)
 
-While these theories have been developed and complicated since Bruffee was writing in the 1980s, the social activities that support writing as a collaborative process persist because they *are* often invaluable to your writing process. For example, in another *Writing Spaces* chapter called “How Writing Happens,” Zach DePiero and Ryan Dippre model a messy writing process that includes social activities like giving and receiving feedback. Their argument is that collaborative tasks play a critical role in developing your writing for an audience that isn’t your teacher. In yet another *Writing* *Spaces* chapter, “We Write Because We Care,” the authors ask you to see yourself as a writer with your own rhetorical purpose. Without collaborating and talking with others, it can be more difficult to make that cognitive leap from being a student writing for a grade to being a writer who has a purpose and an audience beyond the classroom.
+While these theories have been developed and complicated since Bruffee was writing in the 1980s, the social activities that support writing as a collaborative process persist because they *are* often invaluable to your writing process. For example, in another *Writing Spaces* chapter called “How Writing Happens,” Zach DePiero and Ryan Dippre model a messy writing process that includes social activities like giving and receiving feedback. Their argument is that collaborative tasks play a critical role in developing your writing for an audience that isn’t your teacher. In yet another *Writing Spaces* chapter, “We Write Because We Care,” the authors ask you to see yourself as a writer with your own rhetorical purpose. Without collaborating and talking with others, it can be more difficult to make that cognitive leap from being a student writing for a grade to being a writer who has a purpose and an audience beyond the classroom.
 
 Such beliefs about the sociality of writing directly impact instructors’ decisions to include participation as part of their grading policies. Genevieve Critel, who studied FYW instructors’ participation policies, explains that “[g]iving students grades for participation…gives teachers another way to signal they value the social elements of writing processes and practices.” Participation grades often intend to assign academic weight to the work you do in the FYW classroom, but as my own experiences in the introduction to this chapter show, that’s not always what it might feel like to you---even if you are someone who finds it easier to speak in class.
 
@@ -72,7 +72,7 @@ There are many other ways you might choose silence. Take a moment to think about
 
 # Making Space for Silence in FYW: Some Suggestions
 
-# Leveraging Rhetorical Silence as a Quiet Student
+## Leveraging Rhetorical Silence as a Quiet Student
 
 Once you recognize silence as holding rhetorical potential, you also have to think about the whole situation around the silence. What is going on? What is your purpose? How does your audience hear your silence? How do you *want* them to hear it? As a quiet student, I noticed professors often viewed my silences as static representation of a shy and unconfident person. However, through conscious reflection about my own silences, I learned they signaled different things depending on the situation. Sometimes, I was nervous or lacked confidence, but more often, my silences meant I was thinking deeply about something while the conversation had moved on to something else. Other times, I simply didn’t trust my professor enough to talk in front of them. Sometimes I was using silence to show my disapproval of a conflict between classmates. Saying I was shy simply didn’t cover the multiple reasons my silences emerged, and that bothered me. I realized I needed to work more consciously to ensure my audience---including myself---understood what my silences were doing.
 
@@ -86,7 +86,7 @@ If you’re a quiet student, take some time to think about your silences and how
 - Practice paying attention to your own body language and facial expressions. Could you support your silences through gestures or facial expressions? Your usual impulse may be to avoid eye contact in class. So, if you’re worried that deliberate silent gestures will be invitations to be called on, try to make your purpose clear to your professors. Some may not be receptive, but many will see that you are taking an active role in your own learning.
 - If you have things to say but can’t always find the right moment to say it in a fast-moving conversation, try to find a more talkative classmate who can work as your teammate and help interrupt the conversation.
 
-# Listening to and Including Silence
+## Listening to and Including Silence
 
 In class, whether you’re quiet or not, try paying attention to silence and making more deliberate space for it.
 
@@ -95,7 +95,7 @@ In class, whether you’re quiet or not, try paying attention to silence and mak
 - Look around the classroom more. How do you read your peers’ body language and facial expressions? Can you voice some of your observations aloud without singling your peers out?
 - When you are working in groups, ask your peers how they want to participate. Be open to methods like group chats or leaving pauses in the conversation to ensure everyone has space to think and process. Don’t assume that because someone isn’t talking they aren’t willing or capable of pulling their weight.
 
-# Using Silence as a Contemplative Practice in Writing
+## Using Silence as a Contemplative Practice in Writing
 
 We’ve discussed how we can use and listen to silence rhetorically in the classroom, but let’s also circle back to those activities that make up FYW. If silence can be rhetorical, then what can silence do for that social process work we do in FYW?
 
@@ -117,33 +117,33 @@ Bruffee, Kenneth A. “Collaborative Learning and the ‘Conversation of Mankind
 
 Cecil-Lemkin, Ellen, and Tamara Gluck. “Navigating Your Collaborative Project.” *Writing Spaces: Readings on Writing,* edited by Trace Daniels-Lerberg, Dana L. Driscoll, Mary Stewart, and Mathew A. Vetter, vol. 5, Parlor Press, 2023, pp. 352-371.
 
-Critel, Genevieve. “Mapping Student Participation in the College-Level Writing Classroom: An Exploration of Instructors’ Definitions and Syllabus Policy Statements.” *The Rhetoric of Participation*, edited by Paige V. Banaji, Lisa Blankenship, Katherine DeLuca, Lauren Obermark, & Ryan Omizo, Computers and Composition Digital Press, 2019, https://ccdigitalpress.org/book/rhetoric-of-participation/critel/.
+Critel, Genevieve. “Mapping Student Participation in the College-Level Writing Classroom: An Exploration of Instructors’ Definitions and Syllabus Policy Statements.” *The Rhetoric of Participation*, edited by Paige V. Banaji, Lisa Blankenship, Katherine DeLuca, Lauren Obermark, & Ryan Omizo, Computers and Composition Digital Press, 2019, [https://ccdigitalpress.org/book/rhetoric-of-participation/critel/]{color="#3474ba" cmyk="81 52 0 0"}.
 
-DeMint Bailey, Kristin, An Ha, and AJ Outlar. “What Color is My Voice? Academic Writing and the Myth of Standard English.” *Writing Space:* *Readings on Writing*, edited by Trace Daniels-Lerberg, Dana L. Driscoll, Mary Stewart, and Matthew A. Vetter, vol. 5, Parlor Press, 2023, pp. 64-86.
+DeMint Bailey, Kristin, An Ha, and AJ Outlar. “What Color is My Voice? Academic Writing and the Myth of Standard English.” *Writing Space: Readings on Writing*, edited by Trace Daniels-Lerberg, Dana L. Driscoll, Mary Stewart, and Matthew A. Vetter, vol. 5, Parlor Press, 2023, pp. 64-86.
 
-DePiero, Zach and Ryan Dippre. “How Writing Happens.” *Writing Spaces:* *Readings on Writing*, edited by Trace Daniels-Lerberg, Dana L. Driscoll, Mary Stewart, and Mathew A. Vetter, vol. 5, Parlor Press, 2023, pp. 43-62.
+DePiero, Zach and Ryan Dippre. “How Writing Happens.” *Writing Spaces: Readings on Writing*, edited by Trace Daniels-Lerberg, Dana L. Driscoll, Mary Stewart, and Mathew A. Vetter, vol. 5, Parlor Press, 2023, pp. 43-62.
 
 Glenn, Cheryl. *Unspoken: A Rhetoric of Silence*. Southern Illinois University Press, 2004.
 
-Gonzalez, X (speaking as Emma Gonzalez). “Fight for Your Lives Before It’s Someone Else’s Job.” *YouTube,* uploaded by *CBS News*, 24 Mar. 2018, https://www.youtube.com/watch?v=Dz6YarZ5upE.
+Gonzalez, X (speaking as Emma Gonzalez). “Fight for Your Lives Before It’s Someone Else’s Job.” *YouTube,* uploaded by *CBS News*, 24 Mar. 2018, [https://www.youtube.com/watch?v=Dz6YarZ5upE.]{color="#3474ba" cmyk="81 52 0 0"}
 
-Grayson, Mara Lee. “Writing toward Racial Literacy.” *Writing Spaces: Readings* *on Writing,* edited by Dana Driscoll, Mary Steward, Megan Heise, and Matthew Vetter, vol. 5, Parlor Press, 2022, pp. 166-183.
+Grayson, Mara Lee. “Writing toward Racial Literacy.” *Writing Spaces: Readings on Writing,* edited by Dana Driscoll, Mary Steward, Megan Heise, and Matthew Vetter, vol. 5, Parlor Press, 2022, pp. 166-183.
 
 Hao, Richie Neil. “Rethinking Critical Pedagogy: Implications on Silence and Silent Bodies.” *Text and Performance Quarterly*, vol. 31, no. 3, 2011, pp. 267--84.
 
 Howes, Emma, and Christian Smith. “’You Have To Listen Very Hard’: Contemplative Reading, *Lectio Divina,* and Social Justice in the Classroom.” *Assay: A Journal of Nonfiction Studies*, vol. 3, no. 2, 2017, pp. 1-14.
 
-Lester, Glenn, Taylor Lucas, Sydney Doyle, and Alison Overcash. “We Write Because We Care: Developing Your Writerly Identity.” *Writing Spaces:* *Readings on Writing*, edited by Trace Daniels-Lerberg, Dana L. Driscoll, Mary Stewart, and Mathew A. Vetter, vol. 5, Parlor Press, 2023, pp. 1-16.
+Lester, Glenn, Taylor Lucas, Sydney Doyle, and Alison Overcash. “We Write Because We Care: Developing Your Writerly Identity.” *Writing Spaces: Readings on Writing*, edited by Trace Daniels-Lerberg, Dana L. Driscoll, Mary Stewart, and Mathew A. Vetter, vol. 5, Parlor Press, 2023, pp. 1-16.
 
 McIntosh, Jason. “Is This for a Grade? Understanding Assessment, Evaluation, and Low-Stakes Writing Assignments.” *Writing Spaces: Readings on Writing*, edited by Trace Daniels-Lerberg, Dana L. Driscoll, Mary Stewart, and Mathew A. Vetter, vol. 5, Parlor Press, 2023, pp. 28-42.
 
-Oleksiak, Timothy. “Slow Peer Review in the Writing Classroom.” *Pedagogy:* *Critical Approaches to Teaching Literature, Language, Composition, and* *Culture,* vol. 21, no. 2, 2021, pp. 369-383.
+Oleksiak, Timothy. “Slow Peer Review in the Writing Classroom.” *Pedagogy: Critical Approaches to Teaching Literature, Language, Composition, and Culture,* vol. 21, no. 2, 2021, pp. 369-383.
 
 Reda, Mary M. *Between Speaking and Silence: A Study of Quiet Students.* SUNY Press, 2009.
 
-San Pedro, Timothy. “Silence as Shields: Agency and Resistances among Native American Students in the Urban Southwest.” *Research in the Teaching of* *English*, vol. 50, Nov. 2015, pp. 132--53.
+San Pedro, Timothy. “Silence as Shields: Agency and Resistances among Native American Students in the Urban Southwest.” *Research in the Teaching of English*, vol. 50, Nov. 2015, pp. 132--53.
 
-Taylor, Natalie Elise. *Centering Silence: Graduate Student Instructors Negotiating* *Quiet in the Writing Classroom.* 2022. The University of Texas at El Paso. PhD Dissertation.
+Taylor, Natalie Elise. *Centering Silence: Graduate Student Instructors Negotiating Quiet in the Writing Classroom.* 2022. The University of Texas at El Paso. PhD Dissertation.
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces usage guidelines, visit https://writingspaces.org.
 

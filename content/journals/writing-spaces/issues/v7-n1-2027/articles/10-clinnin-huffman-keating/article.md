@@ -6,10 +6,10 @@ author:
 - name: Benjamin Keating
 abstract: Reading is a key part of the peer feedback process, and yet how to read peer drafts often receives less attention than other stages of this process.[^1] As a result, students may ask, “What am I reading this draft for?” Within this question are student concerns about the rhetorical and pedagogical purposes of reading peer drafts as well as the students’ own credibility and ability to read peer work compared to other presumably more “expert” sources of feedback. The chapter helps students grasp the social and rhetorical purposes of reading for peer workshops. It then presents a set of reading filters and associated activities for applying each filter. Ultimately, this chapter helps students answer their own question not only about why they are reading but also how they can learn to do so effectively in the classroom and beyond.
 short-title: “What Am I Reading This Draft for?”
-short-authors: Clinnin, Huffman, and Keating
+short-authors: Kaitlin Clinnin, Mellisa Huffman, and Benjamin Keating
 volume: 7
 year: 2027
-start-page: 130
+start-page: 116
 end-page: 129
 chapter-number: 10
 source-file: 10Clinnin-Huffman-Keating.pdf
@@ -19,6 +19,7 @@ license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 images-of-text: []
 teacher-resources: separate
 toc-section: Source-Based Writing, Academic Language, and Peer Review
+start-page-locked: true
 ---
 
 If you’re reading this, you have probably been assigned to give and receive peer feedback (also commonly referred to as peer review or peer workshop). In this chapter, we focus on an important but often overlooked part of the peer feedback process: reading. We believe that intentional reading is fundamental to delivering the kind of supportive, actionable feedback writers seek. However, based on our years of experience teaching college writing across the country, we (Kaitlin, Mellisa, and Ben) have found that many of our students are unsure how to read drafts for the purpose of peer review because they have never been taught how to do so. We believe that with the right tools (what we call reading filters) and some practice, you will be able to read your peers’ work in different ways that will set you up to give constructive feedback.
@@ -41,7 +42,7 @@ Finally, Mellisa’s student was asking how he should read his peer’s draft. T
 
 You are probably familiar with the concept of filters from social media. When you take a picture or video with your phone, you can apply a filter to it. Different filters on the same image can accentuate particular aspects of an image and can hide or minimize other elements. Figure 1 shows an image of Kaitlin’s cat, Kyrie, with her tongue sticking out. These different filters change what you notice in the picture about Kyrie, her tongue, and the background.
 
-![A two-by-two grid of black-and-white photographs of the same tabby cat looking straight at the camera with the tip of its tongue showing. Top left is the unedited photo on a patterned bedspread; top right cuts the cat out against a plain white background; bottom left turns it into a high-contrast line drawing; bottom right blurs it.](assets/figure-p004-1.jpg)\
+![A two-by-two grid of black-and-white photographs of the same tabby cat looking straight at the camera with the tip of its tongue showing. Top left is the unedited photo on a patterned bedspread; top right cuts the cat out against a plain white background; bottom left turns it into a high-contrast line drawing; bottom right blurs it.](assets/figure-p004-1.jpg){width=315.0pt}\
 Figure 1. Image of Kaitlin’s cat and three filtered images. Photo by Kaitlin Clinnin.
 
 Like social media filters, reading filters are ways of “seeing” a text that can reveal new insights into a text. You can see all of the reading filters in
@@ -85,25 +86,25 @@ Once you understand the rhetorical situation, you can apply the “Rhetorical Si
 
 The following questions about the rhetorical situation of the draft and its effectiveness can provide useful information to the writer as they revise their draft. Try to provide concrete details from the draft so that your feedback will be specific.
 
-# Questions about Purpose
+## Questions about Purpose
 
 - According to the assignment prompt, what is the writer’s purpose? What does it ask the writer to do?
 - Based on the draft, what do you think is the writer’s purpose?
 - Does the writer’s purpose match with the assignment prompt?
 
-# Questions about Audience
+## Questions about Audience
 
 - According to the assignment prompt, who is the audience?
 - Based on the draft, who do you think is the writer’s intended audience?
 - Does the writer’s audience match with the assignment prompt?
 - How does the draft address the audience? Does the draft meet the audience’s expectations?
 
-# Question about the Writer
+## Question about the Writer
 
 - According to the assignment prompt, how should the writer represent themself?
 - How does the writer’s tone and language choices affect the text?
 
-# Questions about Text
+## Questions about Text
 
 - According to the assignment prompt, what is the expected genre?
 - What genre is the draft? How does the draft meet the genre conventions?
@@ -183,9 +184,7 @@ As you read, connect the draft to other texts or concepts. Here are some sample 
 - How does the other material connect to the draft?
 - Why should the writer make the connection between their draft and the other material? How will this contextual connection change or strengthen the draft?
 - How do you suggest that the writer integrate the connection into their draft?
-
-Some questions to prompt personal connections:
-
+- Some questions to prompt personal connections:
 - What memories, thoughts, or feelings does the draft evoke for you?
 - How do your personal experiences connect to the draft?
 - Is your personal connection beneficial to share with the writer to help them with their project? (For example, does the connection offer a new perspective, or does it provide additional support?).
@@ -220,15 +219,15 @@ Bolin Carroll, Laura. “Backpacks vs. Briefcases: Steps Toward Rhetorical Analy
 
 Cunningham, Jennifer M. “African American Language is Not Good English.” *Bad Ideas About Writing*, edited by Cheryl E. Ball and Drew M. Loewe, West Virginia University Libraries, 2017, pp. 88-92.
 
-DePeter, Ron. “How to Write Meaningful Peer Response Praise.” *Writing Spaces:* *Readings on Writing*, edited by Dana Driscoll, Mary Stewart, and Matthew Vetter, vol. 3, Parlor Press, 2020, pp. 40-49.
+DePeter, Ron. “How to Write Meaningful Peer Response Praise.” *Writing Spaces: Readings on Writing*, edited by Dana Driscoll, Mary Stewart, and Matthew Vetter, vol. 3, Parlor Press, 2020, pp. 40-49.
 
 Jacobson, Brad, Madelyn Pawlowski, & Christine M. Tardy. “Make Your “Move”: Writing in Genres.” *Writing Spaces: Readings on Writing*, edited by Dana Driscoll, Megan Heise, Mary Stewart, and Matthew Vetter, vol. 4, Parlor Press, 2022, pp. 217-238.
 
-Pattanayak, Anjali. “There Is One Correct Way of Writing and Speaking.” *Bad* *Ideas About Writing*, edited by Cheryl E. Ball and Drew M. Loewe, West Virginia University Libraries, 2017, pp. 87-98.
+Pattanayak, Anjali. “There Is One Correct Way of Writing and Speaking.” *Bad Ideas About Writing*, edited by Cheryl E. Ball and Drew M. Loewe, West Virginia University Libraries, 2017, pp. 87-98.
 
 Rosenberg, Karen. “Reading Games: Strategies for Reading Scholarly Sources.” *Writing Spaces: Readings on Writing*, edited by Charles Lowe and Pavel Zemliansky, vol. 2, Parlor Press, 2011, pp. 210-220.
 
-Sanchez-Martin, Cristina. “Beyond Language Difference in Writing: Investigating Complex and Equitable Language Practices.” *Writing Spaces:* *Readings on Writing*, edited by Dana Driscoll, Megan Heise, Mary Stewart, and Matthew Vetter, vol. 4, Parlor Press, 2022, pp. 269-280 Sayed, Sana. “Writing Counterstories: Ways to Challenge Dominant Narratives in FYC.” *Writing Spaces: Readings on Writing*, edited by Matthew Vetter, Mary Stewart, Trace Daniles-Lerberg, Bryna Siegel Finer, Xioa Tan, and Colin Charlton, vol. 7, Parlor Press, 2025, pp. 32-44 Spear, Karen. *Sharing Writing: Peer Response Groups in English Classes*. Boyton/ Cook Publishers, 1988.
+Sanchez-Martin, Cristina. “Beyond Language Difference in Writing: Investigating Complex and Equitable Language Practices.” *Writing Spaces: Readings on Writing*, edited by Dana Driscoll, Megan Heise, Mary Stewart, and Matthew Vetter, vol. 4, Parlor Press, 2022, pp. 269-280 Sayed, Sana. “Writing Counterstories: Ways to Challenge Dominant Narratives in FYC.” *Writing Spaces: Readings on Writing*, edited by Matthew Vetter, Mary Stewart, Trace Daniles-Lerberg, Bryna Siegel Finer, Xioa Tan, and Colin Charlton, vol. 7, Parlor Press, 2025, pp. 32-44 Spear, Karen. *Sharing Writing: Peer Response Groups in English Classes*. Boyton/ Cook Publishers, 1988.
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces usage guidelines, visit https://writingspaces.org.
 

@@ -6,10 +6,10 @@ author:
 - name: Nicoleta Bateman
 abstract: 'In this essay, we define the term “standard language ideology” and explain how this ideology leads to linguistic discrimination.[^1] Then, we discuss how standard language ideology has shaped people’s understanding of Academic English. Throughout, we share the results of interviews with 18 college students who reflect on the relationship between Academic English and Standardized English. Their hope is that, if they use Standardized English in academic and professional spaces, then they will gain the respect necessary to be accepted and successful. At the same time, the students argued that Standardized English isn’t actually necessary for the thinking and learning and communicating that’s expected in college. By sharing these results, we invite you to ask yourself: what would Academic English mean to you if it wasn’t (or didn’t have to be) standardized?'
 short-title: “Isn’t it, like, outdated?”
-short-authors: Stewart, Ahlers, and Bateman
+short-authors: Mary K. Stewart, Jocelyn Ahlers, and Nicoleta Bateman
 volume: 7
 year: 2027
-start-page: 215
+start-page: 192
 end-page: 204
 chapter-number: 16
 source-file: 16Stewart-Ahlers-Bateman.pdf
@@ -18,8 +18,8 @@ license: This work is licensed under the Creative Commons Attribution-NonCommerc
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 toc-section: Language, Culture and Identity
+start-page-locked: true
 ---
-
 # Introduction
 
 Have you noticed that you change the way you talk based on who you are talking to? Imagine that you are telling your best friend a story about what you did last weekend. What do you say? (And do you say it out loud? Maybe you’re texting?) Now imagine you’re telling the same story, but to an older person you know well. What’s different? Let’s try it one more time, thinking about how you would tell your classmates or coworkers. What’s that like?
@@ -38,7 +38,7 @@ When we put “language” together with “ideology,” we get *language ideolo
 
 If you’re thinking, “who cares if I say soda or coke? They mean the same thing,” then you’re agreeing with linguistic researchers like Rosina Lippi-Green and April Baker-Bell who argue that there’s no one version of English that’s better than another. There are many different versions of English out there in the world---for example, think about Indian English, Sri Lankan English, and Black English. Indian and Sri Lankan English have roots in British English, but Indian English incorporates Hindi while Sri Lankan English draws on Sinhala and Tamil. Black English has roots in a range of African languages that enslaved people fused with Southern American English. These Englishes have different histories that led them to develop unique grammars, vocabularies, and pronunciations. Linguistic researchers---people who study how language works---have proven that, even though these Englishes are different, they are equally grammatical, which is to say they are equally capable of communicating ideas.
 
-The idea that one version of English is “better” than others is nonsensical from a *linguistic* perspective. However, from a *social* perspective, that idea is very real. Lots of people believe you need to use a version of English that is “proper” in academic and professional settings. That “proper” version looks and sounds an awful lot like the language that’s “natural” or “normal” for the dominant social class, which, in the USA, would be white, middle-to-upper class, straight, cis-gendered, neurotypical, non-disabled men. A long time ago, before radio and television, Standardized English in the US was most similar to the language people used in the Northeast (because Harvard University is in Boston). Once radio arrived, it shifted to the Midwest (because Chicago was the home of many early radio stations). These days, Standardized English is most similar to the English in California (because of Hollywood). And of course, the same situation exists in other countries: in Britain it’s the BBC in London that shapes people’s perceptions of Standardized English. People who hold a *standard language* *ideology* believe that “standard English” (i.e., the variety of English affiliated with Hollywood or the BBC) is better and more capable of critical and creative thinking than other versions of English. And this is where we run into a real problem---linguistically, all varieties of English are equally capable of critical and creative thinking. Believing that one version is superior leads to *linguistic discrimination*.
+The idea that one version of English is “better” than others is nonsensical from a *linguistic* perspective. However, from a *social* perspective, that idea is very real. Lots of people believe you need to use a version of English that is “proper” in academic and professional settings. That “proper” version looks and sounds an awful lot like the language that’s “natural” or “normal” for the dominant social class, which, in the USA, would be white, middle-to-upper class, straight, cis-gendered, neurotypical, non-disabled men. A long time ago, before radio and television, Standardized English in the US was most similar to the language people used in the Northeast (because Harvard University is in Boston). Once radio arrived, it shifted to the Midwest (because Chicago was the home of many early radio stations). These days, Standardized English is most similar to the English in California (because of Hollywood). And of course, the same situation exists in other countries: in Britain it’s the BBC in London that shapes people’s perceptions of Standardized English. People who hold a *standard language ideology* believe that “standard English” (i.e., the variety of English affiliated with Hollywood or the BBC) is better and more capable of critical and creative thinking than other versions of English. And this is where we run into a real problem---linguistically, all varieties of English are equally capable of critical and creative thinking. Believing that one version is superior leads to *linguistic discrimination*.
 
 Professor Naashia Mohamed, who studies language education policy at the University of Auckland, addresses linguistic discrimination in a 2024 blog post. She explains that many people express prejudice toward versions of English that they believe are “broken” or incorrect. Those prejudices can lead to “mistreatment … and acts of discrimination toward people based on their language use,” including “making assumptions about a person’s character and intelligence level.” To return to our earlier example, this would be like saying that people who say “soda” are less smart than people who say “coke.” While the soft drink example may seem trivial, the results of linguistic discrimination can be severe. Linguist Lippi-Green provides examples in her book, *English with an Accent*, detailing how linguistic discrimination has affected people’s ability to secure housing, employment, healthcare, and fair legal counsel in the US.
 
@@ -60,7 +60,7 @@ Our interviewees’ perspectives on Academic English included three big ideas th
 
 We’re going to talk through those ideas one at a time.
 
-# #1 - Academic English Uses Big Words
+## #1 - Academic English Uses Big Words
 
 Most of the students we interviewed explained that, when they use Academic English, they have to use what Hannah called “bigger words” than they would use in their regular life. Nathalie explained: “it’s a big factor of, like, how your environment is and if you feel safe to just speak regularly? … I’m not saying [my professors] don’t make me feel safe, but I feel like I need to have a more academic vocabulary when I’m talking, especially to the whole class.” Kristi similarly said, “when I speak in class, … I definitely think about my words more than I would outside of class.” A lot of them talked about using a thesaurus to help them with this, particularly in writing.
 
@@ -68,7 +68,7 @@ They also noted that these bigger words can make it hard to understand what’s 
 
 These students feel like they need to use big words in academic spaces, but at the same time they argue that big words make things harder to understand. As college professors, we’d like to let you in on a little secret: it’s obvious to us when a student has used a thesaurus to “update” their language and, more often than not, the result is a little confusing. We highly recommend using language that *makes sense to you* in your academic speaking and writing. If you understand what you’re saying, you’re much more likely to express a complicated and interesting idea. When it comes to reading, our interviewees are right that a lot of academic articles and books use highly specialized terms. This is partly because academic communities spend a long time thinking about an idea, and they create big words in an effort to be more precise in how they describe it. The good news is that, the more you read and the more classes you take, the more familiar you’ll become with the vocabulary in your major. In the meantime, we encourage you to ask questions in class. If you’re confused, odds are that your classmates are, too.
 
-# #2 - Writing in Academic English Means Memorizing Arbitrary Rules
+## #2 - Writing in Academic English Means Memorizing Arbitrary Rules
 
 In addition to big words, the students we interviewed explained that writing in Academic English involved changing their language to follow grammar and punctuation rules. Everyone we interviewed could name at least one rule that they had been required to memorize, even though they didn’t understand why the rule existed. Cecilia recalled, “I remember there was one of my teachers who was obsessed with … the little, like, comma, semicolon things. And my teacher would insist it’s semicolon-however-comma. And for the rest of my life I’m going to remember semicolon-however-comma. [laughter] And I’m like, okay, but why?” Kristi told a similar story: “my English honors teacher didn’t want to use any ‘be’ verbs. And I remember now it was because she was trying to teach us not to use passive voice. … But it didn’t teach me passive voice at all. It just taught me to use different verbs [laughter].”
 
@@ -76,7 +76,7 @@ Over and over, the students we talked to ended up questioning the purpose of lea
 
 Alexis and Kristi make compelling arguments about why standardization is not necessary for---and actually can be a hindrance to---academic pursuits. We’d also like to point out that when a rule feels “arbitrary,” it’s probably because it isn’t part of your internal grammar. We all have an internal grammar that lines up with the variety of English (or other languages) we learned as kids. If you grew up speaking a variety of English that’s close to the “standard,” then you’re less likely to feel confused by the rules of Standardized English. If you’re not, then you have to put in more effort to sound “academic.” This is why *standard language ideology* is discriminatory---it benefits the dominant class and disadvantages everybody else. Now, we can’t promise that you won’t run into linguistic discrimination if you use “non-standard” grammar around someone who rocks a *standard language ideology*. But the more people who recognize standardization as discriminatory, the better chance we have of creating a world where linguistic diversity is valued and expected in academic and professional spaces.
 
-# #3 - The Assumed Goal of Academic English Is Clarity, but It Doesn’t Always Work That Way
+## #3 - The Assumed Goal of Academic English Is Clarity, but It Doesn’t Always Work That Way
 
 The students we interviewed speculated that the reason Academic English values big words and arbitrary rules is because it’s trying to achieve “clarity.” As Kai put it, “Academic English to me would probably be the sort of English you use … in a setting where in a professional sense you want it to be universally understood.” Or, as Hannah said, “it’s there, like, to get the point across.” While “clarity” might be the *intended* goal of Standardized Academic English, the students we talked to were not sure that this goal was often achieved. Alexis commented, “If you’re trying to explain something to a broad audience, shouldn’t you do it in the way … that most people can understand it? And maybe that’s why we have a Standard English, because we decided, you know, we want something that the majority of people are going to be able to understand. … But is Academic English the way of speaking and writing that does apply to the majority of people? Or is that, like, outdated?”
 
@@ -112,15 +112,15 @@ The other thing we’re hoping y’all will do as a result of reading this essay
 
 # Works Cited
 
-Baker-Bell, April. *Linguistic Justice: Black Language, Literacy, Identity, and* *Pedagogy*. Routledge/Taylor Francis Group, 2020.
+Baker-Bell, April. *Linguistic Justice: Black Language, Literacy, Identity, and Pedagogy*. Routledge/Taylor Francis Group, 2020.
 
-Frandsen, Gitte. “Map-Making and Storytelling.” *Writing Spaces Assignments* & *Activities Archive*, edited by Xiao Tran, Matthew Vetter, and Brian Ernst, 2024.
+Frandsen, Gitte. “Map-Making and Storytelling.” *Writing Spaces Assignments & Activities Archive*, edited by Xiao Tran, Matthew Vetter, and Brian Ernst, 2024.
 
-Lippi-Green, Rosina. *English with an Accent: Language, Ideology, and* *Discrimination in the United States* (2nd ed.). Routledge/Taylor Francis Group, 2012.
+Lippi-Green, Rosina. *English with an Accent: Language, Ideology, and Discrimination in the United States* (2nd ed.). Routledge/Taylor Francis Group, 2012.
 
-Mohamed, Naashia. “Proper” and “Broken” English: The Problem of Linguistic Racism.” *TESOL International Association*, 29 Jan 2024, https://www.tesol.org/blog/posts/proper-and-broken-english-the-problem-of-linguistic-racism/.
+Mohamed, Naashia. “Proper” and “Broken” English: The Problem of Linguistic Racism.” *TESOL International Association*, 29 Jan 2024, [https://www.tesol.org/blog/posts/proper-and-broken-english-the-problem-of-linguistic-racism/.]{color="#3474ba" cmyk="81 52 0 0"}
 
-Rubin, Donald L. “Nonlanguage Factors Affecting Undergraduates’ Judgments of Nonnative English-Speaking Teaching Assistants.” *Research in Higher* *Education*, vol. 33, no. 4, 1992, pp. 511-531.
+Rubin, Donald L. “Nonlanguage Factors Affecting Undergraduates’ Judgments of Nonnative English-Speaking Teaching Assistants.” *Research in Higher Education*, vol. 33, no. 4, 1992, pp. 511-531.
 
 # Appendix: Student Interviewee Demographics
 
@@ -132,9 +132,7 @@ Rubin, Donald L. “Nonlanguage Factors Affecting Undergraduates’ Judgments of
 | Bug | White | 20 | Nonbinary |
 | Cecilia | Hispanic/Latina | 21 | Female |
 | GGM | White | 51 | Male |
-
 | Hannah | White | 21 | Female |
-| --- | --- | --- | --- |
 | Jackie | Native American | 21 | Female |
 | Jessica | White | 21 | Female |
 | Joey | White | 33 | Male |
@@ -157,7 +155,7 @@ One way into that conversation might be to invite students to examine the non-st
 
 For additional in-class or online activities that students complete after reading this essay, we recommend adapting one of the following from the *Writing Spaces Activities & Assignments Archive:* Esposito’s improv activity, Frandsen’s map-making activity, or Krasova’s digital storytelling activity. If you’re building a full unit, we recommend putting this essay alongside one or more of the following *Writing Spaces* essays: Sanchez-Martin, Bailey et al., Tremain, Grayson, Li, and/or Sayed.
 
-We imagine that a unit with this essay in it would culminate in a writing project that invites students to reflect on and engage with diverse language practices, such as one the following from the *Writing Spaces Activities &* *Assignments Archive:* Franklin’s Non-Standardized Grammar assignment, Chaudhuri & Bhowmik’s literacy autobiography, Hanson’s Communication Guide, and Hawkins’ GenAI assignment.
+We imagine that a unit with this essay in it would culminate in a writing project that invites students to reflect on and engage with diverse language practices, such as one the following from the *Writing Spaces Activities & Assignments Archive:* Franklin’s Non-Standardized Grammar assignment, Chaudhuri & Bhowmik’s literacy autobiography, Hanson’s Communication Guide, and Hawkins’ GenAI assignment.
 
 In our own courses, we plan to use this essay to facilitate a Genre Analysis assignment. Below are the instructions:
 
@@ -175,34 +173,34 @@ In the past, we have provided students with paired sources that include *Writing
 
 # Works Cited
 
-Bailey, Kristin DeMint, An Ha, and Anthony J. Outlar. “What Color is my Voice? Academic Writing and the Myth of Standard English.” *Writing* *Spaces: Readings on Writing, Volume 5*, edited by Trace Daniels-Lerberg, Dana Lynn Driscoll, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2023, pp. 63--86.
+Bailey, Kristin DeMint, An Ha, and Anthony J. Outlar. “What Color is my Voice? Academic Writing and the Myth of Standard English.” *Writing Spaces: Readings on Writing, Volume 5*, edited by Trace Daniels-Lerberg, Dana Lynn Driscoll, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2023, pp. 63--86.
 
-Chaudhuri, Anita and Bhowmik, Subrata. “Literacy Autobiography.” *Writing* *Spaces Assignments & Activities Archive*, edited by Megan Heise and Matthew Vetter, 2020.
+Chaudhuri, Anita and Bhowmik, Subrata. “Literacy Autobiography.” *Writing Spaces Assignments & Activities Archive*, edited by Megan Heise and Matthew Vetter, 2020.
 
 Esposito, Lauren. “‘Establishing the Who’: Professional Writing, Power Dynamics, & Improv.” *Writing Spaces Assignments & Activities Archive*, edited by Megan Heise and Matthew Vetter, 2020.
 
-Franklin, Cheyenne. “Non-Standardized Grammar Assignment.” *Writing Spaces* *Assignments & Activities Archive*, edited by Xiao Tran and Matthew Vetter, 2022.
+Franklin, Cheyenne. “Non-Standardized Grammar Assignment.” *Writing Spaces Assignments & Activities Archive*, edited by Xiao Tran and Matthew Vetter, 2022.
 
-Grayson, Mara Lee. “Writing Toward Racial Literacy.” *Writing Spaces: Readings* *on Writing, Volume 4,* edited by Dana Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2021, pp. 166--83.
+Grayson, Mara Lee. “Writing Toward Racial Literacy.” *Writing Spaces: Readings on Writing, Volume 4,* edited by Dana Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2021, pp. 166--83.
 
-Hanson, Alexandria. “Communication Guide Assignment.” *Writing Spaces* *Assignments & Activities Archive*, edited by Xiao Tran, Matthew Vetter, and Brian Ernst, 2024.
+Hanson, Alexandria. “Communication Guide Assignment.” *Writing Spaces Assignments & Activities Archive*, edited by Xiao Tran, Matthew Vetter, and Brian Ernst, 2024.
 
-Hawkins, Kelsey. “AI and Language: Facilitating Emergent Participation in New Discourse Communities.” *Writing Spaces Assignments & Activities* *Archive*, edited by Xiao Tran, Matthew Vetter, and Brian Ernst, 2024.
+Hawkins, Kelsey. “AI and Language: Facilitating Emergent Participation in New Discourse Communities.” *Writing Spaces Assignments & Activities Archive*, edited by Xiao Tran, Matthew Vetter, and Brian Ernst, 2024.
 
-Jacobson, Brad, Madelyn Pawlowski, and Christin M. Tardy. “Make Your ‘Move’: Writing in Genres.” *Writing Spaces: Readings on Writing, Volume* *4,* edited by Dana Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2021, pp. 217--38.
+Jacobson, Brad, Madelyn Pawlowski, and Christin M. Tardy. “Make Your ‘Move’: Writing in Genres.” *Writing Spaces: Readings on Writing, Volume 4,* edited by Dana Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2021, pp. 217--38.
 
 Krasova, Alexandra. “Shaping Multilingual Identity: Translanguaging Practices through Digital Storytelling Workshop.” *Writing Spaces Assignments* & *Activities Archive*, edited by Xiao Tran, Matthew Vetter, and Brian Ernst, 2024.
 
 Li, Ruth. “Reflecting on Literacy Identities through Writing Personal Narratives.” *Writing Spaces: Readings on Writing, Volume 7*, edited by Rachel Buck, Bryna Siegel Finer, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2025.
 
-Raz, Guy and Jamila Lyiscott. “What Does it Mean to be ‘Articulate’?” *TED* *Radio Hour,* NPR, 2014.
+Raz, Guy and Jamila Lyiscott. “What Does it Mean to be ‘Articulate’?” *TED Radio Hour,* NPR, 2014.
 
-Sánchez-Martín, Cristina. “Beyond Language Difference in Writing: Investigating Complex and Equitable Language Practices.” *Writing Spaces:* *Readings on Writing, Volume 4*, edited by Dana Lynn Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2021, pp. 269--80.
+Sánchez-Martín, Cristina. “Beyond Language Difference in Writing: Investigating Complex and Equitable Language Practices.” *Writing Spaces: Readings on Writing, Volume 4*, edited by Dana Lynn Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2021, pp. 269--80.
 
 Sayed, Sana. “Writing Counterstories: Ways to Challenge Dominant Narratives in FYC.” *Writing Spaces: Readings on Writing, Volume 7*, edited by Rachel Buck, Bryna Siegel Finer, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2025.
 
-Tremain, Lisa. “What Can I add to Discourse Communities? How Writers use Code-Meshing and Translanguaging to Negotiate Discourse.” *Writing* *Spaces: Readings on Writing, Volume 5*, edited by Trace Daniels-Lerberg, Dana Lynn Driscoll, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2023, pp. 87--101.
+Tremain, Lisa. “What Can I add to Discourse Communities? How Writers use Code-Meshing and Translanguaging to Negotiate Discourse.” *Writing Spaces: Readings on Writing, Volume 5*, edited by Trace Daniels-Lerberg, Dana Lynn Driscoll, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2023, pp. 87--101.
 
-Veit, Helen Zoe. “The Making of the Modern American Recipe.” *Smithsonian* *Magazine*, 2017.
+Veit, Helen Zoe. “The Making of the Modern American Recipe.” *Smithsonian Magazine*, 2017.
 
 [^tr-1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces usage guidelines, visit https://writingspaces.org.

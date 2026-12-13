@@ -4,11 +4,11 @@ author:
 - name: Gabrielle Isabel Kelenyi
 - name: Aidan DiCarlo
 abstract: Sometimes receiving feedback from peers and professors can feel uncomfortable and exasperating for students.[^1] However, interacting with audiences and collaborating with community partners on professional and community-engaged writing can help students develop a more positive and empowering orientation to feedback on their writing. In this chapter, a writing teacher and an undergraduate writer discuss “community listening” (Jackson & DeLaune; Rowan & Cavallaro) as a strategy for collecting and productively incorporating feedback on writing that helps students continuously raise their audience awareness---whether that audience is real or imagined.
-short-title: Community Listening
-short-authors: Kelenyi and DiCarlo
+short-title: Community Listening as a Different Orientation to Audience and Feedback
+short-authors: Gabrielle Isabel Kelenyi and Aidan DiCarlo
 volume: 7
 year: 2027
-start-page: 46
+start-page: 42
 end-page: 55
 chapter-number: 4
 reading-order:
@@ -22,11 +22,11 @@ license: This work is licensed under the Creative Commons Attribution-NonCommerc
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 toc-section: Rhetoric, Reading, and Writing Studies
+start-page-locked: true
 ---
-
 # Introduction
 
-How many times has a writing instructor asked you to *imagine a* *particular audience* for a writing assignment? Perhaps you were given an audience to imagine or you got to choose your own. Sometimes called audience awareness, the role of *knowing* one’s audience (or at least pretending to) in building writerly ability is well-documented and often discussed in writing classrooms: as you write, you learn how to
+How many times has a writing instructor asked you to *imagine a particular audience* for a writing assignment? Perhaps you were given an audience to imagine or you got to choose your own. Sometimes called audience awareness, the role of *knowing* one’s audience (or at least pretending to) in building writerly ability is well-documented and often discussed in writing classrooms: as you write, you learn how to
 
 “conjure” your audience. That is, you craft and adapt your language to help your readers understand how *you* understand the needs and expectations of the audience *you* imagined for the piece. Your ability to do this grows through experience with addressing similar audiences---through trial and error---and/or through feedback you’ve received from a member of your audience while writing (Ede & Lunsford).
 
@@ -34,7 +34,7 @@ For example, right now, I (Prof. Kelenyi) am imagining trying to explain audienc
 
 I say sometimes because how many times have you received feedback on your writing that indicated you missed an important detail about your audience? Perhaps you misjudged their previous knowledge, vocabulary level, or what they might want (or need) to know. It can be frustrating and sometimes overwhelming to receive feedback asking you to revise your writing in consideration of some imagined audience’s interests, preferences, and needs, when what really happened is you imagined your audience differently from the instructor or peer providing you with feedback. Why can’t *your* imagined audience be the “correct” or at least the “good enough” imagined audience?
 
-The long and short of strong audience awareness is encapsulated in the adage *two heads are better than one*. For example, while I drafted this introduction, my undergraduate co-author Aidan read through it and provided feedback in order to help it better reach the intended audience of *Writing* *Spaces*---college students from diverse backgrounds and contexts. A strong connection to one’s audience awareness makes writing better. So, feedback that helps writers reach a broader, more diverse audience is important because it can help them strengthen their ability to write for multiple audiences in various academic, professional, and community contexts.
+The long and short of strong audience awareness is encapsulated in the adage *two heads are better than one*. For example, while I drafted this introduction, my undergraduate co-author Aidan read through it and provided feedback in order to help it better reach the intended audience of *Writing Spaces*---college students from diverse backgrounds and contexts. A strong connection to one’s audience awareness makes writing better. So, feedback that helps writers reach a broader, more diverse audience is important because it can help them strengthen their ability to write for multiple audiences in various academic, professional, and community contexts.
 
 In professional and community-engaged writing, the difference between a correct and misinformed understanding of the audience is particularly important since it can impact who has equitable access to what information (Chenowith). Intentionally thinking about how to relate to your audience can help you write with care for power dynamics and the accessibility of your piece (Esposito). In knowing your audience for professional and community-engaged writing, you can competently value and elevate community members’ knowledge and expertise (Iglesias).
 
@@ -132,9 +132,9 @@ We believe that viewing feedback through the lens of community listening can cha
 
 # Works Cited
 
-Ede, Lisa, and Andrea Lunsford. “Audience Addressed/Audience Invoked: The Role of Audience in Composition Theory and Pedagogy.” *College* *Composition and Communication*, vol. 35, no. 2, 1984, pp. 155--71. JSTOR, https://doi.org/10.2307/358093. Accessed 28 Feb. 2025.
+Ede, Lisa, and Andrea Lunsford. “Audience Addressed/Audience Invoked: The Role of Audience in Composition Theory and Pedagogy.” *College Composition and Communication*, vol. 35, no. 2, 1984, pp. 155--71. JSTOR, https://doi.org/10.2307/358093. Accessed 28 Feb. 2025.
 
-Esposito, Lauren. “‘Establishing the Who’: Professional Writing, Power Dynamics, & Improv.” *Writing Spaces Activities &* *Assignments Archive,* Parlor Press, 2021, writingspaces.org/ establishing-the-who-professional-writing-power-dynamics-amp-improv/.
+Esposito, Lauren. “‘Establishing the Who’: Professional Writing, Power Dynamics, & Improv.” *Writing Spaces Activities & Assignments Archive,* Parlor Press, 2021, writingspaces.org/ establishing-the-who-professional-writing-power-dynamics-amp-improv/.
 
 Fischer, Bob, and Nathan Nobis. “Why Writing Better Will Make You a Better Person.” *The Chronicle of Higher Education*, 4 June 2019, www.chronicle. com/article/why-writing-better-will-make-you-a-better-person.
 

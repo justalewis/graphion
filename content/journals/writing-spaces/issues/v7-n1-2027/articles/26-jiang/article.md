@@ -4,10 +4,10 @@ author:
 - name: Jialei Jiang
 abstract: This chapter introduces students to digital storytelling projects that are mediated by generative artificial intelligence (GenAI).[^1] By exploring tools like Canva and Vyond, students will learn how to determine the rhetorical situation, gather and organize digital assets, use GenAI tools, engage in storyboarding and scriptwriting, as well as produce and revise their digital stories. The step-by-step guidance helps students to create engaging digital stories with the assistance of GenAI-powered video creators. This essay also includes discussions surrounding ethical issues such as AI biases, coupled with strategies for citing and acknowledging AI-generated content. Ultimately, this chapter provides students with the opportunity to engage in critical and creative uses of GenAI in digital storytelling projects.
 short-title: Storytelling 2.0
-short-authors: Jiang
+short-authors: Jialei Jiang
 volume: 7
 year: 2027
-start-page: 362
+start-page: 323
 end-page: 336
 chapter-number: 26
 source-file: 26Jiang.pdf
@@ -19,8 +19,8 @@ images-of-text:
 - figure-p009-1.png
 teacher-resources: separate
 toc-section: Algorithms and AI
+start-page-locked: true
 ---
-
 # Introduction
 
 The rapid development of generative artificial intelligence (GenAI) platforms has presented new opportunities for multimodal composing in first year composition multimodal composition classrooms. As a teacher of writing and digital media myself, I spent much of
@@ -55,7 +55,7 @@ Since both novice and experienced students can benefit from GenAI-assisted desig
 
 Now that you’ve learned why and how GenAI tools like Canva and Vyond can enhance your storytelling, this section will take you through a detailed, step-by-step process of creating your own engaging digital story. Following these clear steps will facilitate your storytelling process and allow you to produce effective narratives that resonate with your intended audience.
 
-# Step 1: Determine Your Rhetorical Situation
+## Step 1: Determine Your Rhetorical Situation
 
 Before starting your project, it’s crucial to clearly identify your rhetorical situation, which includes your “purpose,” “audience,” the “author,” the “genre,” and the “medium” (Gagich 75-76). Defining your rhetorical situation will help make sure that your digital story stays focused and impactful. The first step for analyzing your rhetorical situation involves understanding the purpose of your design. You should consider what you want to communicate with your digital story.
 
@@ -63,9 +63,11 @@ In terms of analyzing the audience, you should consider both the intended audien
 
 Furthermore, as the author, you need to consider your relationship to both the message and the audience. This process includes recognizing any explicit (obvious) and/or implicit (not obvious) biases you might bring to your message and how these could affect it and your audience. You should also think about your familiarity with the intended audience and how that might influence your message. It would also be beneficial to determine the type of text you want to create (Gagich). After brainstorming ideas for the rhetorical situation, including the purpose, audience, author, genre, and medium, it’s time to find other texts representative of your topic and genre to analyze.
 
-Finally, the medium refers to where you plan to distribute your digital story, or the way the story is distributed in relation to your target audience. By carefully considering these five components, you can effectively analyze your rhetorical situation before beginning to compose your digital story. Activity: Take five minutes to write down a brief description of your intended audience. Ask yourself: Who are they? Why should they care about your story? Then, jot down the central objective of your narrative: What main idea or emotional response do you want to communicate?
+Finally, the medium refers to where you plan to distribute your digital story, or the way the story is distributed in relation to your target audience. By carefully considering these five components, you can effectively analyze your rhetorical situation before beginning to compose your digital story.
 
-# Step 2: Gather and Organize Digital Assets
+**Activity:** Take five minutes to write down a brief description of your intended audience. Ask yourself: Who are they? Why should they care about your story? Then, jot down the central objective of your narrative: What main idea or emotional response do you want to communicate?
+
+## Step 2: Gather and Organize Digital Assets
 
 Your story’s visual and audio elements are crucial for engaging your viewers. These design elements can include images, video clips, audio tracks, animations, and other multimedia assets. GenAI tools can generate some materials for you, but supplementing AI-generated content with manually collected digital assets will enhance your autonomy (Jiang “When”) as a digital storyteller.
 
@@ -75,9 +77,9 @@ In addition to textual information, you should also gather images, sounds, video
 
 Last but not least, you may consider using GenAI to create digital assets. GenAI tools such as OpenAI’s ChatGPT, DALL.E, and Sora provide additional opportunities for you to generate image and video content. Furthermore, you can benefit from audio generators such as ElevenLabs and Speechify. However, it is important to cite and attribute GenAI-created content in your final digital story (See “Citing and Acknowledging GenAI Content” in this chapter).
 
-Activity: Explore online repositories offering openly licensed content, such as Unsplash (photos), Pexels (videos), or Freesound (audio). Explore GenAI platforms that allow you to generate multimodal content, such as DALL.E (images), Sora (videos), and ElevenLabs (audios). Bookmark or download at least three assets relevant to your story’s theme and message.
+**Activity:** Explore online repositories offering openly licensed content, such as Unsplash (photos), Pexels (videos), or Freesound (audio). Explore GenAI platforms that allow you to generate multimodal content, such as DALL.E (images), Sora (videos), and ElevenLabs (audios). Bookmark or download at least three assets relevant to your story’s theme and message.
 
-# Step 3: Using GenAI Tools
+## Step 3: Using GenAI Tools
 
 Once you have your assets, it’s time to familiarize yourself with the GenAI tools you’ve selected. For beginners, Canva’s user-friendly interface simplifies the integration of AI-generated visuals. For students more comfortable with digital media, Vyond offers specific design features like customized animations and character creations.
 
@@ -85,14 +87,14 @@ Canva allows you to upload your chosen assets easily and integrate GenAI-generat
 
 Although Canva allows video regeneration if the initial results are unsatisfactory, there is limited capability for fine-tuning the details of the generated scenes directly using the GenAI function. However, Canva compensates for this limitation with its user-friendly built-in video editor. Through this editor, you can easily supplement the AI-generated clips with additional scenes, incorporate smooth transitions, and enhance your story with appropriate sound effects and background music. In this way, you can start building a cohesive and engaging story that draw on a combination of generated videos and the digital assets you’ve collected from license-free websites.
 
-![Screenshot of Canva’s Magic Media panel with the Videos tab selected: a box asking the user to describe what they’d like to create in five or more words, an Inspire me button, a note that this is experimental new technology and that scenes with people or animals may not look quite right, and a Generate video button. To the right, three sample stills show giant mushroom-shaped rocks on an alien plain, a field of bright flowers, and a misty forest of huge trees.](assets/figure-p008-1.png)\
+![Screenshot of Canva’s Magic Media panel with the Videos tab selected: a box asking the user to describe what they’d like to create in five or more words, an Inspire me button, a note that this is experimental new technology and that scenes with people or animals may not look quite right, and a Generate video button. To the right, three sample stills show giant mushroom-shaped rocks on an alien plain, a field of bright flowers, and a misty forest of huge trees.](assets/figure-p008-1.png){width=315.0pt}\
 Figure 1. A screenshot of Canva Magic Media, which allows users to generate 5-second short videos using textual prompts.
 
 In Vyond, you can explore advanced customization options. Vyond Go is designed for students seeking more advanced digital storytelling experiences. More specifically, you can play around with the Vyond Go feature to convert your written script into an animated video quickly (Figure 2). By providing textual prompts, you can generate 2-minute-long animation-style videos. After that, you may manually refine the animations and add customized characters, voiceovers, transitions, and scenes.
 
 What sets Vyond apart is its extensive post-generation editing capabilities within the Vyond Studio. You can easily refine generated scenes using two primary editing modes. The Quick Edit tool provides the opportunity for you to quickly adjust and synchronize voiceovers, while the Full Edit mode in Vyond Studio provides advanced customization options. Within this mode, you can replace characters, redesign scene settings, and adjust background music and sound effects to enhance the overall effectiveness of your digital storytelling. These editing tools allow you to exercise control over the storytelling details through manual editing.
 
-![Screenshot of Vyond Go, marked Beta, under the line Go from prompt to editable script and video in an instant! A Topic box asks for a topic prompt or pasted content, with the example Time management and productivity, set reminders, establish routine, and a 4,000-character limit. Option buttons follow for Vibe (Formal, Informative, Casual, Playful), Format (Anecdote, Announcement, Debate, Diatribe, How-to, Overview, Tips) and Layout (Conversation, Talking head), with Informative, Overview and Conversation selected, above four animated settings: Conference room, Reception area, Hospital reception and Warehouse.](assets/figure-p009-1.png)\
+![Screenshot of Vyond Go, marked Beta, under the line Go from prompt to editable script and video in an instant! A Topic box asks for a topic prompt or pasted content, with the example Time management and productivity, set reminders, establish routine, and a 4,000-character limit. Option buttons follow for Vibe (Formal, Informative, Casual, Playful), Format (Anecdote, Announcement, Debate, Diatribe, How-to, Overview, Tips) and Layout (Conversation, Talking head), with Informative, Overview and Conversation selected, above four animated settings: Conference room, Reception area, Hospital reception and Warehouse.](assets/figure-p009-1.png){width=315.0pt}\
 Figure 2. A screenshot of Vyond Go, which allows users to generate 2-minute animation-style videos using textual prompts.
 
 Tips for embedding and editing AI-generated content:
@@ -101,16 +103,16 @@ Tips for embedding and editing AI-generated content:
 - Edit AI-generated scenes and props to enhance the clarity of your video and build a smoother transition between the scenes.
 - Adjust AI-generated scripts and voiceovers to align the video with your narrative’s purposes.
 
-# Step 4: Storyboarding and Scriptwriting
+## Step 4: Storyboarding and Scriptwriting
 
 Organizing your narrative visually and textually can streamline your video production process. Storyboarding helps map out each scene and provide a visual sequence for your digital story (Kendrick et al. 963), which makes the structure of your story look more tangible and manageable. Meanwhile, incorporating scripts within your storyboard will help you map your dialogue, narration, and textual content in a clear and concise manner.
 
-![A blank storyboard template with lines for a title and a name across the top and six numbered scene panels in two rows of three. Each panel is an empty box with three ruled lines beneath it labelled Movement, Script and Music/Sound.](assets/figure-p010-1.png)\
+![A blank storyboard template with lines for a title and a name across the top and six numbered scene panels in two rows of three. Each panel is an empty box with three ruled lines beneath it labelled Movement, Script and Music/Sound.](assets/figure-p010-1.png){width=315.0pt}\
 Figure 3. An image of a storyboard template created by the author.
 
 To assist you in this process, I’ve provided a storyboard template (Figure 3) designed specifically to help you map out each scene in your digital story comprehensively. This template allows you to define character or object movements, script dialogues or narrations, and add music or sound effects to each scene. You have the option to print the template and use traditional pen and paper to sketch your scenes, or alternatively, you may use your digital tablet to draw and arrange your storyboard digitally. It is important to remember that the goal here is not to produce highly detailed or polished artworks, but rather to visualize and concretize your creative ideas before proceeding to the actual video composing. This approach helps make sure that you build a strong foundation for storytelling during the video composing stage.
 
-# Step 5: Producing and Revising Your Digital Story
+## Step 5: Producing and Revising Your Digital Story
 
 Finally, it’s time to put all your assets, AI-generated content, storyboard, and script together into a coherent digital story. After using your selected GenAI platform (Canva or Vyond) to assemble your narrative, you may review your project to ensure the narrative flow remains consistent, solicit feedback from peers or your instructor and refine your project based on their constructive feedback, and create clear, engaging, and rhetorically effective stories that resonates with your intended audience (Jiang, “Emotions” 3; Lazareva and Cruz-Martinez 384). Once you have created your initial video, the revision and peer-review processes are essential for enhancing the clarity of your digital storytelling. Revising your work involves carefully reviewing your digital story and making the necessary adjustments to enhance your narrative effectiveness, audience engagement, and story accessibility.
 
@@ -134,11 +136,11 @@ How to Appropriately Cite AI-generated Materials? According to Gagich, clearly i
 
 Here are examples of how you might cite AI-generated materials:
 
-> AI-generated image citation example: “My Language Journey.” Generated by Canva AI, 12 Jan. 2025, www.canva.com.
+> **AI-generated image citation example:** “My Language Journey.” Generated by Canva AI, 12 Jan. 2025, [www.canva.com]{color="#3474ba" cmyk="81 52 0 0"}.
 
-> AI-generated video sequence citation example: “Language Journey Animation.” Generated by Vyond Go AI, 15 Feb. 2025, www.vyond.com.
+> **AI-generated video sequence citation example:** “Language Journey Animation.” Generated by Vyond Go AI, 15 Feb. 2025, [www.vyond.com]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Best practices for acknowledging GenAI content:
+**Best practices for acknowledging GenAI content:**
 
 - Always mention the AI tool used directly in your project attribution or description.
 - Clearly distinguish AI-generated content from your original creative work and openly licensed third-party content.
@@ -146,7 +148,7 @@ Best practices for acknowledging GenAI content:
 
 Following these guidelines will help you responsibly and ethically engage with the innovative affordances of GenAI in your digital storytelling projects.
 
-# Common Pitfalls and How to Avoid Them
+## Common Pitfalls and How to Avoid Them
 
 While GenAI tools offer substantial benefits, they also come with several challenges. One major pitfall is students’ over-reliance on automation (Vetter et al. “Towards”). Students might rely too heavily on AI-generated content, which may potentially compromise their own sense of creativity and critical thinking skills.
 
@@ -162,7 +164,7 @@ Gagich, Melanie. “An Introduction to and Strategies for Multimodal Composing.�
 
 Jiang, Jialei. “When Generative Artificial Intelligence Meets Multimodal Composition: Rethinking the Composition Process Through an AI-assisted Design Project.” *Computers and Composition*, 2024, doi:10.1016/j. compcom.2024.102883.
 
-Jiang, Jialei. “Emotions Are What Will Draw People In: A Study of Critical Affective Literacy Through Digital Storytelling.” *Journal of Adolescent &* *Adult Literacy*, vol. 67, no. 4, 2024, pp. 253-263, doi:10.1002/jaal.1322.
+Jiang, Jialei. “Emotions Are What Will Draw People In: A Study of Critical Affective Literacy Through Digital Storytelling.” *Journal of Adolescent & Adult Literacy*, vol. 67, no. 4, 2024, pp. 253-263, doi:10.1002/jaal.1322.
 
 Jiang, Jialei, Matthew A. Vetter, and Ben Lucia. “Toward a ‘More-Than-Digital’ AI Literacy: Reimagining Agency and Authorship in the Postdigital Era with ChatGPT.” *Postdigital Science and Education*, 2024, doi:10.1007/ s42438-024-00477-1.
 
@@ -178,13 +180,13 @@ Lewis Ellison, Tisha, and Huan Wang. “Resisting and Redirecting: Agentive Prac
 
 Pani, Prajna. “Storyboarding: A Pedagogical Tool for Digital Learning.” In *Transforming Higher Education Through Digitalization*, edited by S. L. Gupta, Nawal Kishor, Niraj Mishra, Sonali Mathur, and Utkarsh Gupta. CRC Press, 2021, pp. 221--30.
 
-Tham, Jason, and Jialei Jiang. “Understanding Writing Instructors’ Feelings Toward the Affordances of Multimodal Social Advocacy Projects: Implications for Service-Learning Pedagogies.” *College Composition &* *Communication*, vol. 76, no. 1, 2024, pp. 4-34, doi:10.58680/ccc20247614.
+Tham, Jason, and Jialei Jiang. “Understanding Writing Instructors’ Feelings Toward the Affordances of Multimodal Social Advocacy Projects: Implications for Service-Learning Pedagogies.” *College Composition & Communication*, vol. 76, no. 1, 2024, pp. 4-34, [doi:10.58680/ccc20247614.]{color="#3474ba" cmyk="81 52 0 0"}
 
-Vetter, Matthew A., Brent Lucia, Jialei Jiang, and Mahmood Othman. “Towards a Framework for Local Interrogation of AI Ethics: A Case Study on Text Generators, Academic Integrity, and Composing with ChatGPT.” Computers and Composition, vol. 71, 2024, doi:10.1016/j. compcom.2024.102831.
+Vetter, Matthew A., Brent Lucia, Jialei Jiang, and Mahmood Othman. “Towards a Framework for Local Interrogation of AI Ethics: A Case Study on Text Generators, Academic Integrity, and Composing with ChatGPT.” Computers and Composition, vol. 71, 2024, [doi:10.1016/j. compcom.2024.102831.]{color="#3474ba" cmyk="81 52 0 0"}
 
-Vetter, Matthew A., Jialei Jiang, and Zachary J. McDowell. “An Endangered Species: How LLMs Threaten Wikipedia’s Sustainability.” *AI & SOCIETY*, 2025, pp. 1-14. doi:10.1007/s00146-025-02199-9.
+Vetter, Matthew A., Jialei Jiang, and Zachary J. McDowell. “An Endangered Species: How LLMs Threaten Wikipedia’s Sustainability.” *AI & SOCIETY*, 2025, pp. 1-14. [doi:10.1007/s00146-025-02199-9]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Yan, Dan. “Impact of ChatGPT on Learners in an L2 Writing Practicum: An Exploratory Investigation.” *Education and Information Technologies*, vol. 28, 2023, pp. 13943-13967, doi:10.1007/s10639-023-11742-4.
+Yan, Dan. “Impact of ChatGPT on Learners in an L2 Writing Practicum: An Exploratory Investigation.” *Education and Information Technologies*, vol. 28, 2023, pp. 13943-13967, [doi:10.1007/s10639-023-11742-4]{color="#3474ba" cmyk="81 52 0 0"}.
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces usage guidelines, visit https://writingspaces.org.
 

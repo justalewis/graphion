@@ -3,12 +3,11 @@ title: '“I Wouldn’t Say I Felt Comfortable with Writing, Ever”: Addressing
 author:
 - name: Krystia Nora
 - name: David Wrench
-abstract: This chapter shares two literacy narratives to introduce students to some of the ways disabilities can affect writing in college.[^1] The first is by the co-author of this chapter, David, a veteran who has returned to school because of his physical injuries and navigates writing with varied disabilities by using resources provided by his college’s accommodations office. The second narrative is about Ann, a woman who struggled with writing before American disability advocacy laws. After some of these laws passed and inspired the creation of a disability accommodations office at her college, Ann was referred for proper diagnosis. She then earned her undergraduate and graduate degrees after she was provided reasonable and appropriate accommodations. We discuss several concepts at the intersection of disability and writing studies in the context of these stories, including Universal Design, Universal Design for Learning, and ableism. We briefly review key laws and resources that help college students who have or suspect they may have disabilities. This chapter also includes some recommended practices and resources that assist writers with and without diagnosed issues.
 short-title: “I Wouldn’t Say I Felt Comfortable with Writing, Ever”
-short-authors: Nora and Wrench
+short-authors: Krystia Nora and David Wrench
 volume: 7
 year: 2027
-start-page: 230
+start-page: 205
 end-page: 216
 chapter-number: 17
 source-file: 17Nora-Wrench.pdf
@@ -17,7 +16,9 @@ license: This work is licensed under the Creative Commons Attribution-NonCommerc
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 toc-section: Language, Culture and Identity
+start-page-locked: true
 ---
+This chapter shares two literacy narratives to introduce students to some of the ways disabilities can affect writing in college.[^1] The first is by the co-author of this chapter, David, a veteran who has returned to school because of his physical injuries and navigates writing with varied disabilities by using resources provided by his college’s accommodations office. The second narrative is about Ann, a woman who struggled with writing before American disability advocacy laws. After some of these laws passed and inspired the creation of a disability accommodations office at her college, Ann was referred for proper diagnosis. She then earned her undergraduate and graduate degrees after she was provided reasonable and appropriate accommodations. We discuss several concepts at the intersection of disability and writing studies in the context of these stories, including Universal Design, Universal Design for Learning, and ableism. We briefly review key laws and resources that help college students who have or suspect they may have disabilities. This chapter also includes some recommended practices and resources that assist writers with and without diagnosed issues.
 
 # Introduction
 
@@ -49,9 +50,9 @@ To be successful in a classroom setting, you will have to find out what works be
 
 2. Microsoft Word can transcribe everything for you. This means that I can dictate what I want to write, and the program will write what I say. Another Microsoft program, OneNote, can also store the audio recording.
 
-3. Kurzweil 3000 is a text-to-speech program that can read your textbooks out loud to you. I find a combination of hearing, seeing, and saying the words helps me remember more. I was able to get the LiveScribe SmartPen and Kurzweil 3000 software
+3. Kurzweil 3000 is a text-to-speech program that can read your textbooks out loud to you. I find a combination of hearing, seeing, and saying the words helps me remember more.
 
-through the Student Accommodation Center. Without those programs in place, it would have taken me a lot longer to get through school. Another word of advice to any student dealing with any kind of disability: do the best you can with what you have, and don’t give up on yourself.
+I was able to get the LiveScribe SmartPen and Kurzweil 3000 software through the Student Accommodation Center. Without those programs in place, it would have taken me a lot longer to get through school. Another word of advice to any student dealing with any kind of disability: do the best you can with what you have, and don’t give up on yourself.
 
 # Interlude
 
@@ -79,7 +80,7 @@ After Ann retired, she worked to respond to her nieces’ request for her life s
 
 # What We Can Learn from Ann and David
 
-It was both luck and determination that helped Ann get an education despite having been a child when people with disabilities were not protected. She found tutors and resources, even though these were not systematically available at the time. Even when resources were introduced to educational institutions because of IDEA and ADA and their later amendments, Ann’s needs were difficult to determine because some of her disabilities were rare, as well as because of persisting ableist educational structures. Ableism refers to systems and attitudes that privilege non-disabled people and discriminate against disabled people (“Ableism”; Dolmage *Academic* *Ableism* 7). An example of ableist thinking was when Ann’s parents were told to remove Ann from school at the earliest legal age.
+It was both luck and determination that helped Ann get an education despite having been a child when people with disabilities were not protected. She found tutors and resources, even though these were not systematically available at the time. Even when resources were introduced to educational institutions because of IDEA and ADA and their later amendments, Ann’s needs were difficult to determine because some of her disabilities were rare, as well as because of persisting ableist educational structures. Ableism refers to systems and attitudes that privilege non-disabled people and discriminate against disabled people (“Ableism”; Dolmage *Academic Ableism* 7). An example of ableist thinking was when Ann’s parents were told to remove Ann from school at the earliest legal age.
 
 Like with David, hearing and dictating texts were vital for Ann’s success. The night school she attended offered auditory tests and presentations that allowed her to show off what she learned, unlike Ann’s high school. Composition and disability scholars agree that we should expand literacy definitions to include more than silent reading and writing. Speaking and hearing text are equally valuable to silent reading and writing, and incorporating audible text can help students who might otherwise be left behind (Green 459). Patricia A. Dunn says more students can show off their meaning-making talents when writing and reading activities involve not just visual textual (silent) labor, but multisensory activities involving sound, images, movement, and more (*Learning Re-Abled* 201). Another strategy is creating computer texts using words, images, and audio recordings (Price and Bahl).
 
@@ -131,13 +132,13 @@ We thank Morgan Conway, Disability and Accessibility Services Department Lead at
 
 “About Idea.” *Individuals with Disabilities Education Act*, 23 Apr. 2025, sites. ed.gov/idea/about-idea/#IDEA-History. Accessed 25 November 2025.
 
-Babcock, Rebecca Day. “Disabilities in the Writing Center.” *Praxis: A* *Writing Center Journal,* vol. 13, no. 1, 2015, https://www.praxisuwc.com/babcock-131.
+Babcock, Rebecca Day. “Disabilities in the Writing Center.” *Praxis: A Writing Center Journal,* vol. 13, no. 1, 2015, https://www.praxisuwc.com/babcock-131.
 
-Brueggemann, Brenda J. “An Enabling Pedagogy.” In *Disability Studies:* *Enabling the Humanities*, edited by Sharon L. Snyder, Brenda J. Brueggemann, and Rosemary Garland-Thomson. The Modern Language Association, 2002, pp. 317-336.
+Brueggemann, Brenda J. “An Enabling Pedagogy.” In *Disability Studies: Enabling the Humanities*, edited by Sharon L. Snyder, Brenda J. Brueggemann, and Rosemary Garland-Thomson. The Modern Language Association, 2002, pp. 317-336.
 
 Brueggemann, Brenda Jo. “Why I Mind.” *YouTube*, 17 Feb. 2011, https://youtu.be/RoNR6EWT7D4?si=dlcQ4TMnbMY89hfF.
 
-“Disclosing a Disability/Requesting Accommodations: Project10.” *Project 10:* *Transition Education Network*, https://project10.info/DPage.php?ID=124. Accessed 14 Mar. 2025.
+“Disclosing a Disability/Requesting Accommodations: Project10.” *Project 10: Transition Education Network*, https://project10.info/DPage.php?ID=124. Accessed 14 Mar. 2025.
 
 Dolmage, Jay. “Mapping Composition: Inviting Disability in the Front Door.” In *Disability and the Teaching of Writing: A Critical Sourcebook*, edited by Cynthia Lewiecki-Wilson and Brenda Jo Brueggemann. Bedford/St. Martins, 2008, pp. 14-27, https://files.commons.gc.cuny.edu/wp-content/blogs.dir/2708/files/2020/02/Dolmage-Mapping-Composition.pdf.
 
@@ -145,25 +146,25 @@ Dolmage, Jay Timothy. *Academic Ableism: Disability and Higher Education*. Unive
 
 Dobrin, Sidney I. *AI and Writing*. Broadview Press, 2023. Donegan, Rachel. “The Rhetorical Possibilities of Accessibility.” *Writing Spaces,* Vol. 4, edited by Dana Driscoll, Mary Stewart, Megan Heise, and Matthew Vetter. Parlor Press, 2022, pp. 110-121, https://wac.colostate.edu/docs/books/writingspaces4/donegan.pdf.
 
-Dragoo, Kyrie E. *The Individuals with Disabilities Education Act: A Comparison* *of State Eligibility Criteria.* Congressional Research Service, October 12, 2020, https://crsreports.congress.gov/product/pdf/R/R46566.
+Dragoo, Kyrie E. *The Individuals with Disabilities Education Act: A Comparison of State Eligibility Criteria.* Congressional Research Service, October 12, 2020, https://crsreports.congress.gov/product/pdf/R/R46566.
 
-Dunn, Patricia. *Learning Re-Abled: The Learning Disability Controversy and* *Composition Studies*. Boynton/Cook Heinemann, 1995.
+Dunn, Patricia. *Learning Re-Abled: The Learning Disability Controversy and Composition Studies*. Boynton/Cook Heinemann, 1995.
 
 Dunn, Patricia. “Teaching Disability Access in a Teaching of Writing Class.” *Teaching/Writing: The Journal of Writing Teacher Education*, vol. 11, no. 2, 2022, https://scholarworks.wmich.edu/cgi/viewcontent.cgi?article=1290&context=wte.
 
-“Dyslexia FAQ.” *The Yale Center for Dyslexia and Creativity*, 2022, https:// dyslexia.yale.edu/dyslexia/dyslexia-faq/. Accessed 25 November 2025.
+“Dyslexia FAQ.” *The Yale Center for Dyslexia and Creativity*, 2022, [https:// dyslexia.yale.edu/dyslexia/dyslexia-faq/.]{color="#3474ba" cmyk="81 52 0 0"} Accessed 25 November 2025.
 
 Green, Nicole E. “Heard Any Good Books Lately? Reseeing the Sound of Literacy in the College English Classroom.” *College English*, vol. 83, no. 6, 2021, pp. 442-462.
 
-Hamilton, Lorna G., and Stephanie Petty. “Compassionate Pedagogy for Neurodiversity in Higher Education: A Conceptual Analysis.” *Frontiers* *in Psychology*, vol. 14, Feb. 2023, pp. 1-9. *DOI.org (Crossref)*, https://doi.org/10.3389/fpsyg.2023.1093290.
+Hamilton, Lorna G., and Stephanie Petty. “Compassionate Pedagogy for Neurodiversity in Higher Education: A Conceptual Analysis.” *Frontiers in Psychology*, vol. 14, Feb. 2023, pp. 1-9. *DOI.org (Crossref)*, [https://doi.org/10.3389/fpsyg.2023.1093290]{color="#3474ba" cmyk="81 52 0 0"}.
 
 Hubrig, Ada/Adam. “Editor’s Introduction: Emphasizing Access in Open-Access Education: One Disabled Person’s Plea to Two-Year College English Teacher-Scholar-Activists.” *Teaching English in the Two-Year College*, vol. 49, no. 3, 2022, pp. 193-202.
 
-Hurlbert, Claude Mark. *National Healing: Race, State, and the Teaching of* *Composition.* Utah State UP, 2012.
+Hurlbert, Claude Mark. *National Healing: Race, State, and the Teaching of Composition.* Utah State UP, 2012.
 
-Kim, Young-Suk Grace. “Co-Occurrence of Reading and Writing Difficulties: The Application of the Interactive Dynamic Literacy Model.” *Journal* *of Learning Disabilities,* vol. 55 no. 6, 2022, pp. 447-464, https://doi.org/10.1177/00222194211060868.
+Kim, Young-Suk Grace. “Co-Occurrence of Reading and Writing Difficulties: The Application of the Interactive Dynamic Literacy Model.” *Journal of Learning Disabilities,* vol. 55 no. 6, 2022, pp. 447-464, https://doi.org/10.1177/00222194211060868.
 
-Laist, Randy. *Rethinking Writing Instruction in the Age of AI: A Universal Design* *for Learning Approach*. CAST, Inc., 2024.
+Laist, Randy. *Rethinking Writing Instruction in the Age of AI: A Universal Design for Learning Approach*. CAST, Inc., 2024.
 
 McAdoo, Timothy. “How to Cite ChatGPT.” *APA Style*. 23 Apr. 2024, https:// apastyle.apa.org/blog/how-to-cite-chatgpt.
 
@@ -171,23 +172,23 @@ MLA Style Center. “How Do I Cite Generative AI in MLA Style?” 17 Mar. 2023, 
 
 Molloy, Catherine. “Basic Approaches to Creating Accessible Documentation Projects: What Is Accessibility, and What Does It Have to do with Documentation Projects?” In *Writing Spaces*, vol. 6, edited by Kirk St. Amant and Pavel Zamelianski, Parlor Press, 2024, pp. 267-286, https:// parlormultimedia.com/writingspaces/basic-approaches-to-creatingaccessible-documentation-projects-what-is-accessibility-and-what-does-ithave-to-do-with-documentation-projects/.
 
-Nora, Krystia. *“A New Lease on Life”: Three Narrative Case Studies from a* *Subsidized Senior High Rise, Participant Design Writing Group*. 2008. Indiana University of Pennsylvania. PhD Dissertation, https://harbor.klnpa.org/iup/islandora/object/iup%3A182.
+Nora, Krystia. *“A New Lease on Life”: Three Narrative Case Studies from a Subsidized Senior High Rise, Participant Design Writing Group*. 2008. Indiana University of Pennsylvania. PhD Dissertation, https://harbor.klnpa.org/iup/islandora/object/iup%3A182.
 
-Olivas, Bernice. “‘Accounting for Time by Letting Time Go: Recognizing Time as a Resource’ in ‘Symposium: Cultivating Anti-Ableist Action across Two-Year College Contexts’ by Ada/Adam Hubrig. *Teaching in the Two-Year* *College*, vol. 49, no. 3, 2022, pp. 258-261.
+Olivas, Bernice. “‘Accounting for Time by Letting Time Go: Recognizing Time as a Resource’ in ‘Symposium: Cultivating Anti-Ableist Action across Two-Year College Contexts’ by Ada/Adam Hubrig. *Teaching in the Two-Year College*, vol. 49, no. 3, 2022, pp. 258-261.
 
 Price, Margaret, and Erin Kathleen Bahl. “The Rhetoric of Description: Embodiment, Power, and Playfulness in Representations of the Visual.” *Kairos: A Journal of Rhetoric, Technology, and Pedagogy*, vol. 26., no. 2, 2022, https://kairos.technorhetoric.net/26.2/topoi/price-bahl/index.html.
 
 Rinaldi, Kerri. “Disability in the Writing Center: A New Approach (That’s Not So New).” *Praxis: A Writing Center Journal,* vol. 13 no. 1, 2015, https://www.praxisuwc.com/rinaldi-131.
 
-Shor, Ira. *When Students Have Power: Negotiating Authority in the Critical* *Pedagogy Classroom.* University of Chicago Press, 1997.
+Shor, Ira. *When Students Have Power: Negotiating Authority in the Critical Pedagogy Classroom.* University of Chicago Press, 1997.
 
-Smilges, J. Logan. “Neuroqueer Literacies; or, Against Able-Reading.” *College* *Composition and Communication*, vol. 73, no. 1, 2021, pp. 103-125.
+Smilges, J. Logan. “Neuroqueer Literacies; or, Against Able-Reading.” *College Composition and Communication*, vol. 73, no. 1, 2021, pp. 103-125.
 
 “The Americans with Disabilities Act.” *ADA.Gov*, 16 Jan. 2025, https://www.ada.gov/.
 
 Womack, Anne-Marie. “Teaching Is Accommodation: Universally Designing Composition Classes and Syllabi.” *College Composition and Communication*, vol. 68, no. 3, 2017, pp. 494-525.
 
-Wood, Tara. “Cripping Time in the College Composition Classroom.” *College* *Composition and Communication*, vol. 69, no. 2, 2017, pp. 260-286.
+Wood, Tara. “Cripping Time in the College Composition Classroom.” *College Composition and Communication*, vol. 69, no. 2, 2017, pp. 260-286.
 
 Zdenek, Sean. *[Reading] [Sound]: Closed-Captioned Media and Popular Culture*. University of Chicago Press, 2015.
 

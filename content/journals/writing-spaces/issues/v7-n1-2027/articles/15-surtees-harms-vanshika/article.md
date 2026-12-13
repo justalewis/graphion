@@ -6,10 +6,10 @@ author:
 - name: Vanshika
 abstract: This chapter addresses struggles that many students---especially international students---face when confronted with reflective writing assignments.[^1] Though we, as writing and language scholars, know that reflection is an essential component of transfer, and though we are also aware of Indigenous and decolonial educational methods centered around reflection, we nonetheless have found that our reflective practices contain cultural biases and expectations that many students might not be used to. In this piece, two instructors explain their rationale for assigning reflective assignments, and an international student “speaks back” by talking about her experience with reflective writing, and pointing out biases inherent in the instructors’ rationales, suggesting new ways that both teachers and students can approach reflection.
 short-title: Do You Really Want to Know What I Think?
-short-authors: Surtees, Harms, and Vanshika
+short-authors: Victoria Surtees, Keith Harms, and Vanshika
 volume: 7
 year: 2027
-start-page: 199
+start-page: 178
 end-page: 191
 chapter-number: 15
 source-file: 15Surtees-Harms-Vanshika.pdf
@@ -18,24 +18,22 @@ license: This work is licensed under the Creative Commons Attribution-NonCommerc
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 toc-section: Language, Culture and Identity
+start-page-locked: true
 ---
-
 # Introduction
 
 Dear students:
 
 This is an apology.
 
-We are a pair of university instructors in Western Canada (well, actually Keith Harms is a writing instructor, and Victoria Surtees is an inter-
-
-nationalization specialist and applied linguist--but close enough). We have noticed that some students struggle with writing that involves making personal connections to course concepts or readings, what is often called *reflective writing*. In these assignments, students are expected to share their own ideas, experiences, opinions, goals, or emotions.
+We are a pair of university instructors in Western Canada (well, actually Keith Harms is a writing instructor, and Victoria Surtees is an internationalization specialist and applied linguist--but close enough). We have noticed that some students struggle with writing that involves making personal connections to course concepts or readings, what is often called *reflective writing*. In these assignments, students are expected to share their own ideas, experiences, opinions, goals, or emotions.
 
 Usually, reflective assignments start with questions like:
 
 - What about the reading resonated with you and why?
 - Describe your writing process. Which parts felt challenging, which parts felt good?
 
-Hot tip for students: For reflective assignments, you are not supposed to repeat or copy what you read (except to help the prof understand how your opinion connects to the course materials). And you are definitely not supposed to ask generative artificial intelligence (AI) tools like ChatGPT to come up with an opinion for you (profs really hate that). That defeats the whole purpose of the assignment, which is to actively use your brain to make connections between what you already know and what you’re learning.
+**Hot tip for students:** For reflective assignments**,** you are not supposed to repeat or copy what you read (except to help the prof understand how your opinion connects to the course materials). And you are definitely not supposed to ask generative artificial intelligence (AI) tools like ChatGPT to come up with an opinion for you (profs really hate that). That defeats the whole purpose of the assignment, which is to actively use your brain to make connections between what you already know and what you’re learning.
 
 Reflective assignments are a standard assignment for writing and arts classes in North America. In fact, your instructor is probably making you read this because they plan to assign a reflection or two. Recently, we have been chatting with undergraduate international students like Vanshika, our co-author, about their writing experiences in higher education. Through our conversations, we’ve realized that even though we are trying to empower and connect with you by giving reflection assignments, in some cases, we are actually doing the opposite.
 
@@ -57,13 +55,13 @@ We (Keith and Victoria) always take time to explain to students why reflections 
 
 # Rationale #1: Process Matters
 
-# Keith’s Perspective
+## Keith’s Perspective
 
 One thing that you may not be aware of is that the best writing teachers see writing more as a verb than a noun, a thing you do, not a finished product. From this perspective, if we base your grade entirely on finished papers, as was the standard practice for decades in writing classes, we miss all the decisions made along the way that ended in that polished piece. In other words, focusing on a finished, polished essay hides the learning process. Further, empowering you to make decisions during the writing process is better for transfer than giving you a detailed list of expectations that you follow diligently on the first attempt. When you just follow a list of expectations, the decision-making process is taken from you, and so you’re not actually learning to improve your writing. Many writing instructors even believe that grading a final product at all (as opposed to the process, or your reflections *on* the process) is counterproductive because it encourages students to focus more on scores than learning.
 
 As a new teacher, reflective essays were a revelation. I felt that I suddenly had a window into my students’ thinking that essays and research papers alone didn’t provide. When I first read students’ descriptions of their learning processes, not only did I feel like I was working with more information to assess their learning, but I also felt (and still feel) that it is unjust to base the assessment of an entire semester’s learning on polished writing, like essays or research papers. And I’m not being dramatic when I use the word “unjust.” I truly believe that.
 
-# Vanshika’s Response
+## Vanshika’s Response
 
 When we shared our reasoning for assigning reflection with Vanshika, she generously shared a few reasons that the importance of reflection assignments was just not on her radar when she first arrived in Canada.
 
@@ -75,7 +73,7 @@ In other words, Vanshika was just learning to navigate an overwhelming number of
 
 # Rationale #2: It’s Culturally Responsive
 
-# Keith and Victoria’s Perspective
+## Keith and Victoria’s Perspective
 
 For instructors like us, we want you to feel like your culture and experience has a place in our classroom. In our institution, and we suspect in many others, there is a growing feeling that reflections create space for students to express their cultural perspectives in ways that other assignments, like exams or research papers, don’t. Indigenous Canadian scholar Jo Chrona of the Kitsumkalum First Nation explains the importance of reflective learning from an Indigenous perspective:
 
@@ -83,7 +81,7 @@ For instructors like us, we want you to feel like your culture and experience ha
 
 We also see reflections as a way to challenge traditional assessments, like multiple-choice exams and timed essay writing, that have excluded students based on cultural and linguistic identities. You may or may not already be aware of the debates surrounding standardized testing. Some universities have even stopped accepting standardized test scores because the tests contain the cultural biases of the people who write them. Further, more economically advantaged students can pay for classes that prepare them for these standardized tests that disadvantaged students can’t. We feel these kinds of inequalities are especially problematic in multicultural, immigrant nations with histories of colonial domination like Canada or the United States. One common response to this problem, especially in writing classrooms, has been to use reflective writing prompts in which students describe their own learning and previous experiences in school rather than forcing them to take tests that might exclude their own cultural experiences. We definitely have this in mind when we award a significant portion of your grade for reflection. After all, the thinking goes, everyone knows how to talk about their own experiences.
 
-# Vanshika’s Response
+## Vanshika’s Response
 
 In speaking back to us about the issue of culture, Vanshika highlights how reflection assignments were a totally new genre for her and not really part of her “culture” at all.
 
@@ -91,9 +89,7 @@ In speaking back to us about the issue of culture, Vanshika highlights how refle
 
 > … So Indian students, specifically Indian students, I would say, have never done this. Even me, when I just came here, and I was like, what is this? I have never done this. I have never written like that. And I was, like, I had zero knowledge about, like, citation. … It’s totally different versus when you are asked to write on computer, because you have to give your thoughts, and it’s all about your thoughts.”
 
-> “I do believe that was the first time … is when I was giving my IELTS exam[^2] … There’s an essay which comes, like, opinion-based, so you give opinions there but if I think, like, going to
-
-> high school or the school which I attended like the junior school, it was the English stuff, we used to give opinions. But it was more of like … you’re given a situation where … you have this opinion and you have to write about it, so it’s quite different. So yeah, I think when I was doing IELTS, that was one thing when I gave my own opinions writing.”
+> “I do believe that was the first time … is when I was giving my IELTS exam[^2] … There’s an essay which comes, like, opinion-based, so you give opinions there but if I think, like, going to high school or the school which I attended like the junior school, it was the English stuff, we used to give opinions. But it was more of like … you’re given a situation where … you have this opinion and you have to write about it, so it’s quite different. So yeah, I think when I was doing IELTS, that was one thing when I gave my own opinions writing.”
 
 > “Also, there are, like, some cases because our cultures are totally different, right, and when there is some sort of reading, if the reading is based on, like, Western culture and you have never heard about some phenomena, so how can you have an opinion, right? For, like, for me, when I just came here I didn’t know why do you celebrate Halloween. What’s Halloween? I don’t even know. How can I have opinion on that thing, right? When you don’t understand something, you cannot have an opinion, so you use AI at some point of time.”
 
@@ -101,13 +97,13 @@ From her response, we came to understand that Vanshika’s previous schooling ha
 
 # Rationale #3: Connection and Trust-building
 
-# Victoria’s Perspective
+## Victoria’s Perspective
 
 If I’m honest, the reflections that get the highest scores from me are the ones in which students write about personal revelations or growth: the more emotional and personal, the better. Reflections make me feel connected to students, and like I am making a difference. Reflections also help me see where I could improve my teaching. When a student admits they didn’t understand something, that isn’t a “bad” reflection. It’s helpful. It’s a sign of trust and I value it. I think that sometimes, students think that I have a correct answer or opinion in mind, and they get stressed trying to figure out what I want. But truthfully, all I want is to know what they noticed, liked, hated or what worked for them. I get disappointed when students just summarize whatever they read. For me, that’s not the point of reflections. I already know the reading. I assigned it!
 
 Tell me something I don’t know. Something personal, so I know it’s real. When students started using AI to write reflections, it robbed assignments of their authenticity. It stole my opportunity for connection. I was resentful, especially because I viewed reflections as easy grades for students. I mean, it doesn’t even involve extra work or research. Is it so much to ask students to just write something from the heart? Telling my students to loosen up and write more informally never seems to help.
 
-# Vanshika’s Response
+## Vanshika’s Response
 
 When we asked Vanshika what we could do differently to support students in their reflective work, she was not shy about giving direct advice: more talking, less writing.
 
@@ -123,7 +119,7 @@ Vanshika’s reference to humility took us both by surprise--you might even say 
 
 As you read, you probably noticed a few differences between Vanshika’s values, practices and experiences and ours. After reflecting on our reflections, we identified four assumptions that lead to biased outcomes for multilingual and international students (and probably others, too).
 
-# Assumption #1: Reflective Writing Is Natural And Easy
+## Assumption #1: Reflective Writing Is Natural And Easy
 
 Just because you dance bhangra does not mean you can dance ballet or hip hop.
 
@@ -133,7 +129,7 @@ Even though we teach the structure of essays, reports, and memos, most instructo
 
 Oops. Our bad.
 
-# Assumption #2: The Reflections Are The Problem
+## Assumption #2: The Reflections Are The Problem
 
 Expectations about what should be learned in the classroom differed vastly between us and Vanshika. In his Rationale #1, Keith explained that he’s teaching habits, strategies, and ways of thinking. He sees learning processes as more important than learning products (e.g., a polished essay) and so he gives higher grade value to process. This way of teaching contrasts sharply with Vanshika’s experience in India, where teachers are responsible for delivering knowledge and textbooks serve as study aids for exams. For her, the goal of university education is accumulating knowledge--in her words in Rationale #2, “it’s theory-based.” From this perspective, it’s only logical that assessment should be an opportunity to demonstrate what you know, not writing about how you feel or what you don’t know. That’s probably why in Rationale #1, Vanshika expresses her frustration and explains that at the beginning, she didn’t appreciate reflection or know what the hell it was for and was frankly too overwhelmed by everything else going on to care.
 
@@ -143,13 +139,13 @@ We should briefly explore where the banking model came from. Exam-focused system
 
 Perspectives like Keith’s that value process over product challenged Vanshika’s understanding of education and asked her to make a substantial values shift at a time when her whole world had been turned upside down: she was literally learning the basics of survival--like cooking meals-- in a new country without the support of parents. So, it’s not surprising that Vanshika viewed these assignments as less important. Shifting values is hard. If an instructor told you suddenly that swearing in class was important for learning, would you believe them right away? Would you be able to just start swearing at your teacher and peers? I bet you wouldn’t. And that’s why students can’t just suddenly open up in their reflections just because we say it’s good for them.
 
-# Cultural Assumption #3: Reflective Assignments Should Be Written
+## Cultural Assumption #3: Reflective Assignments Should Be Written
 
 Why do we have to demonstrate our learning in writing? Vanshika invited us to reflect on this question, explaining that humility--or a “humble attitude” as she calls it in Rationale #3--was something better demonstrated in conversation with others. We found that Vanshika was indeed more open, vulnerable, and authentic in her spoken interaction with us--and that’s one reason we included her thoughts in their “spoken” form in this paper.
 
 By lamenting opportunities for oral reflection, Vanshika, perhaps unknowingly, drew our attention to a bias that has existed in the colonial education system for a long time: that for knowledge to be legitimate, it has to be written. In the documentary *People Are Knowledge*, which Keith has assigned in many of his writing courses, Geetha Narayanan, director of Srishti School of Art and Design in Bangalore asks, “coming from a country like India … where so little is written down, do we then say we know nothing?” Of course, we would answer no. But this was not always the case. The privileging of written information is so deeply ingrained in our academic system that Vanshika’s suggestion to allow student reflections to be orally delivered was a total revelation to both of us, despite our career-long commitments to decolonizing our teaching.
 
-# Cultural Assumption #4: We Are Doing You A Favor By Allowing Your Cultural Stories
+## Cultural Assumption #4: We Are Doing You A Favor By Allowing Your Cultural Stories
 
 Finally, in Rationale #2, we assumed that you’d like these assignments because we were asking you to write about how your cultural experiences are connected to course concepts. We believed that by setting you up as experts, you would feel confident and included and that, just maybe, we were cooler than other profs that didn’t give you that opportunity.
 
@@ -169,23 +165,23 @@ To conclude, we just want to thank Vanshika for what she has taught us. It was i
 
 # Works Cited
 
-Alvarez, Sara P., Wan, Amy J., and Lee, Eunjeong. “Workin’ Languages: Who We Are Matters in Our Writing.” *Writing Spaces: Readings on Writing,* *Volume 4*, edited by Dana Lynn Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2021, pp. 1-17.
+Alvarez, Sara P., Wan, Amy J., and Lee, Eunjeong. “Workin’ Languages: Who We Are Matters in Our Writing.” *Writing Spaces: Readings on Writing, Volume 4*, edited by Dana Lynn Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2021, pp. 1-17.
 
 Chrona, Jo. *Wayi Wah! Indigenous pedagogies: An act for reconciliation and antiracist education*. Portage & Main Press, 2022.
 
-DePiero, Zack and Dippre, Ryan. “How Writing Happens.” *Writing Spaces:* *Readings on Writing, Volume 5*, edited by Trace Daniels-Lerberg, Dana Lynn Driscoll, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2023, pp. 43-62.
+DePiero, Zack and Dippre, Ryan. “How Writing Happens.” *Writing Spaces: Readings on Writing, Volume 5*, edited by Trace Daniels-Lerberg, Dana Lynn Driscoll, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2023, pp. 43-62.
 
 Freire, Paulo. *Pedagogy of the Oppressed*. Translated by Myra Bergman Ramos. 30th Anniversary Edition. Continuum, 2006.
 
-Hammond, Zaretta. *Culturally responsive teaching and the brain: Promoting* *authentic engagement and rigor among culturally and linguistically diverse* *students*. Corwin Press, 2014.
+Hammond, Zaretta. *Culturally responsive teaching and the brain: Promoting authentic engagement and rigor among culturally and linguistically diverse students*. Corwin Press, 2014.
 
-Jimenez, Florianne and Salonga, Aileen. “Writing as the World Falls Apart: A Filipino Perspective on Academic Writing.” *Writing Spaces: Readings on* *Writing, Volume 7*, edited by Rachel Buck, Bryna Siegel Finer, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2025.
+Jimenez, Florianne and Salonga, Aileen. “Writing as the World Falls Apart: A Filipino Perspective on Academic Writing.” *Writing Spaces: Readings on Writing, Volume 7*, edited by Rachel Buck, Bryna Siegel Finer, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2025.
 
 Li, Ruth. “Reflecting on Literacy Identities through Writing Personal Narratives.” *Writing Spaces: Readings on Writing, Volume 7*, edited by Rachel Buck, Bryna Siegel Finer, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2025.
 
-Macaulay, Thomas Babington. “Macaulay’s Minute on Education.” *Language* *in India*, 2 Feb. 1835, www.languageinindia.com/april 2003/macaulay. html#minute McIntosh, Jason. “ ‘Is This for a Grade?’: Understanding Assessment, Evaluation, and Low-Stakes Writing Assignments.” *Writing Spaces: Readings* *on Writing, Volume 5*, edited by Trace Daniels-Lerberg, Dana Lynn Driscoll, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2023, pp. 28-42.
+Macaulay, Thomas Babington. “Macaulay’s Minute on Education.” *Language in India*, 2 Feb. 1835, www.languageinindia.com/april 2003/macaulay. html#minute McIntosh, Jason. “ ‘Is This for a Grade?’: Understanding Assessment, Evaluation, and Low-Stakes Writing Assignments.” *Writing Spaces: Readings on Writing, Volume 5*, edited by Trace Daniels-Lerberg, Dana Lynn Driscoll, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2023, pp. 28-42.
 
-Naranyanan, Geetha, interviewee. *People Are Knowledge.* Created by Achal R. Prabhala, 15 July 2011, *Vimeo*, https://vimeo.com/26469276. Accessed 30 August 2025.
+Naranyanan, Geetha, interviewee. *People Are Knowledge.* Created by Achal R. Prabhala, 15 July 2011, *Vimeo*, [https://vimeo.com/26469276. Accessed 30 August 2025]{color="#3474ba" cmyk="81 52 0 0"}.
 
 Sayed, Sana. “Writing Counterstories: Ways to Challenge Dominant Narratives in FYC.” *Writing Spaces: Readings on Writing, Volume 7*, edited by Rachel Buck, Bryna Siegel Finer, Mary K. Stewart, and Matthew Vetter, Parlor Press / The WAC Clearinghouse, 2025.
 
@@ -193,7 +189,7 @@ Taczak, Kara. “The Importance of Transfer in Your First Year Writing Course.�
 
 Street, Brian V. *Literacy in theory and practice*. Vol. 9. Cambridge University Press, 1984.
 
-Yancey, Kathleen Blake. “Introduction: Contextualizing reflection.” *A Rhetoric* *of Reflection*, edited by Kathleen Blake Yancey. UP of Colorado, 2016, pp. 3-20.
+Yancey, Kathleen Blake. “Introduction: Contextualizing reflection.” *A Rhetoric of Reflection*, edited by Kathleen Blake Yancey. UP of Colorado, 2016, pp. 3-20.
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces usage guidelines, visit https://writingspaces.org.
 
@@ -211,9 +207,9 @@ If we return to our initial comments, the very first bias we need to confront is
 
 2. The language and cultural context of the readings she was supposed to reflect on; and
 
-3. The meanings of reflective prompts. We realized that we don’t very often teach ways to structure reflec-
+3. The meanings of reflective prompts.
 
-tions in helpful language; we just expect that students will inherently know it. The current North American obsession with individual achievement, signified by the many online influencers selling “personal growth” and “wellness” strategies, and the emphasis on reflective learning in K-12 education in North America means that many students who have grown up in this context will already be familiar with ways of using language to “do self-reflection,” and so they likely will have an advantage in this kind of writing. People who grew up in other communities may be more familiar with other ways to do reflection, such as through prayer. And we should probably do away with the phrase “resonate with.” Though this is a common phrasing in reflective assignments, it is one that can trip up students who use English as an additional language, even experienced ones, such as Vanshika.
+We realized that we don’t very often teach ways to structure reflections in helpful language; we just expect that students will inherently know it. The current North American obsession with individual achievement, signified by the many online influencers selling “personal growth” and “wellness” strategies, and the emphasis on reflective learning in K-12 education in North America means that many students who have grown up in this context will already be familiar with ways of using language to “do self-reflection,” and so they likely will have an advantage in this kind of writing. People who grew up in other communities may be more familiar with other ways to do reflection, such as through prayer. And we should probably do away with the phrase “resonate with.” Though this is a common phrasing in reflective assignments, it is one that can trip up students who use English as an additional language, even experienced ones, such as Vanshika.
 
 As we previously explained, one reason we assign reflections is because we feel they level the playing field for students, unlike exams. However, because the flipped classroom model usually requires students to do the reflective assignment *before* discussing the reading in class, reflections can sometimes exacerbate inequities. As Vanshika points out, how can students reflect on something if they don’t understand it in the first place? By giving students reading without previewing the technical terms, the reason for assigning it, or background or context, we advantage students that have prior knowledge of the language and context in the reading.
 

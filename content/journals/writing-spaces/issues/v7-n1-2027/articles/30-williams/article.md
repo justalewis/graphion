@@ -3,11 +3,11 @@ title: 'Between Information and Entertainment: Writing a Compelling Script for Y
 author:
 - name: David Williams
 abstract: Podcasts are an incredibly popular source of both information and entertainment, and learning how to create them can be a valuable and marketable skill for students.[^1] However, while podcasts have been shown to have educational value, scriptwriting is one element of podcasting that remains underexamined in classrooms. Drawing from my own experiences teaching podcasting to writing students and using several examples, this chapter offers practical advice on how to write a podcast script, including citation practices when writing for audio, writing to match human speech, and using carefully crafted word choices to create narrative pull. In offering this advice, this chapter draws parallels between scriptwriting and formal academic writing to illustrate how the former can help students become better overall writers.
-short-title: Between Information and Entertainment
-short-authors: Williams
+short-title: David Williams
+short-authors: Between Information and Entertainment
 volume: 7
 year: 2027
-start-page: 426
+start-page: 382
 end-page: 392
 chapter-number: 30
 source-file: 30Williams.pdf
@@ -16,8 +16,23 @@ license: This work is licensed under the Creative Commons Attribution-NonCommerc
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 toc-section: Professional Writing and Real World Genres
----
+start-page-locked: true
+long-descriptions:
+  figure-p009-1.png: |
+    There indeed was a time when Clemson was a “small” college town. But things change, and Clemson is no exception.
 
+    Over the last decade, the city has experienced exponential growth, both economically and in population.
+
+    This is undeniably tied to the growth of the university itself, which remains the top source of employment in Pickens County. When we talk about the university, for all intents and purposes, we *are* talking about the city in the same breath.
+
+    Student enrollment has steadily increased over the years, and new facilities have been added, as the school has gained a greater national prominence.
+
+    A lot of this is thanks to the tremendous success of the football program. Two national championships in a decade will do that. Another saying we’re fond of is “There’s power in the paw.” And it’s stronger than ever, becoming one of the most recognizable brands in college athletics.
+
+    At an initial glance, Clemson’s growth might be thought of as a good thing. But it’s a bit more complicated than that.
+images-of-text:
+- figure-p009-1.png
+---
 # Introduction
 
 My morning commute is typically about fifty minutes, which means I spend nearly two hours in my car on any given day (or longer, depending on the traffic on I-85). That’s without adding time spent dropping my kids off at school and running errands. To fill those hours and keep my mind engaged, or if I just need some reliable entertainment, I’ll usually connect my phone to the car stereo and fire up one of my favorite podcasts. If I’m in the mood for sports talk, I’ll opt for *Shutdown Fullcast* or *Split Zone Duo*. If I need to satisfy my movie nerd cravings, I’ll see which movie the hosts of *Unspooled* are dissecting this week or catch up on the latest Hollywood gossip with *The Big Picture*. Or maybe there’s an episode of *Philosophize This!* that can help me learn more about a key thinker who keeps surfacing in my research. If whichever podcast I choose really captures my attention, I’ll use my earbuds to keep listening while grocery shopping or doing my cardio at the gym.
@@ -42,9 +57,9 @@ While this essay may be focused on the writing portion of your podcast assignmen
 
 # 2. Consider the Rhetorical Situation
 
-The “rhetorical situation” is a set of circumstances that shape communication. These include audience, topic, author, purpose, and context (“The Rhetorical Situation”). When writing your script---or *any* writing, for that matter---you should always be mindful of your rhetorical situation. Consider this essay. My intended audience is undergraduate writing students. The topic is podcast scriptwriting. I establish myself as an authority by discussing my knowledge of podcasts and citing my teaching experience. My purpose is to prepare students for a kind of writing that is likely foreign to them. Finally, the context---i.e., where this essay is published---is *Writing* *Spaces*, an open-source textbook. These considerations collectively inform how I share my ideas, from organization to tone.
+The “rhetorical situation” is a set of circumstances that shape communication. These include audience, topic, author, purpose, and context (“The Rhetorical Situation”). When writing your script---or *any* writing, for that matter---you should always be mindful of your rhetorical situation. Consider this essay. My intended audience is undergraduate writing students. The topic is podcast scriptwriting. I establish myself as an authority by discussing my knowledge of podcasts and citing my teaching experience. My purpose is to prepare students for a kind of writing that is likely foreign to them. Finally, the context---i.e., where this essay is published---is *Writing Spaces*, an open-source textbook. These considerations collectively inform how I share my ideas, from organization to tone.
 
-When writing a podcast script, context and audience are especially important. Because podcasts are typically distributed online---and the online world is, you know, *massive*---you may be especially tempted to think that the audience for your work is simply “anyone” or “the general public.” However, listen to any number of successful podcasts, and you’ll notice an important quality that they share: all tailor their content for specific audiences. Folks who listen to *Big Screen Sports* do so because they enjoy watching and talking about a distinct cinematic genre: sports movies. *The* *Daily* is a popular option for those who want to stay up to date on current political events. I keep returning to *The Fantasy Footballers* because I want to figure out how I can win my league for the third time. Ask yourself who your intended audience is and write your script accordingly. Your work will be more focused, compelling, and effective overall if you carefully consider who it is meant for. Listeners, who have seemingly endless options to choose from, want podcasts that speak to their unique interests. They aren’t nearly as interested in podcasts created for “anyone.”
+When writing a podcast script, context and audience are especially important. Because podcasts are typically distributed online---and the online world is, you know, *massive*---you may be especially tempted to think that the audience for your work is simply “anyone” or “the general public.” However, listen to any number of successful podcasts, and you’ll notice an important quality that they share: all tailor their content for specific audiences. Folks who listen to *Big Screen Sports* do so because they enjoy watching and talking about a distinct cinematic genre: sports movies. *The Daily* is a popular option for those who want to stay up to date on current political events. I keep returning to *The Fantasy Footballers* because I want to figure out how I can win my league for the third time. Ask yourself who your intended audience is and write your script accordingly. Your work will be more focused, compelling, and effective overall if you carefully consider who it is meant for. Listeners, who have seemingly endless options to choose from, want podcasts that speak to their unique interests. They aren’t nearly as interested in podcasts created for “anyone.”
 
 # 3. Find and Analyze Examples
 
@@ -65,9 +80,9 @@ For further guidance on how to approach others’ works with a critical eye, con
 
 # 4. Rethink How You Cite Your Research
 
-Another reason why I’m a fan of podcasting is that it demands thorough engagement with one’s research. You must consider the sources collected, why you chose them, and how to introduce them to your audience. Granted, these considerations are *always* important in composition. Once again, though, writing for audio means doing things a little differently. For example, let’s say that I’m writing an essay about great American cinema and want to incorporate a line from Roger Ebert’s review of Martin Scorsese’s *GoodFellas*. I might write something like the following: *It has been said* *that Martin Scorsese’s best films are “poems about guilt” (Ebert)*. This would work fine for an essay. My chosen quote is clearly indicated with quotation marks, and the parenthetical citation credits the original author. (No pagination is included since this source was published online.) These are important textual and visual markers that ensure I have used my research ethically. However, we can’t assume that a *listening* audience will have this same information handy. Perhaps someone is not in position to access your transcript---like if they are listening while driving---or maybe they are visually impaired. How can they know which words are yours and which are someone else’s? Who is the source? For that matter, without a works cited page, how can the listener be sure that this source is trustworthy?
+Another reason why I’m a fan of podcasting is that it demands thorough engagement with one’s research. You must consider the sources collected, why you chose them, and how to introduce them to your audience. Granted, these considerations are *always* important in composition. Once again, though, writing for audio means doing things a little differently. For example, let’s say that I’m writing an essay about great American cinema and want to incorporate a line from Roger Ebert’s review of Martin Scorsese’s *GoodFellas*. I might write something like the following: *It has been said that Martin Scorsese’s best films are “poems about guilt” (Ebert)*. This would work fine for an essay. My chosen quote is clearly indicated with quotation marks, and the parenthetical citation credits the original author. (No pagination is included since this source was published online.) These are important textual and visual markers that ensure I have used my research ethically. However, we can’t assume that a *listening* audience will have this same information handy. Perhaps someone is not in position to access your transcript---like if they are listening while driving---or maybe they are visually impaired. How can they know which words are yours and which are someone else’s? Who is the source? For that matter, without a works cited page, how can the listener be sure that this source is trustworthy?
 
-Therefore, when writing your script, you should provide enough information to properly contextualize your sources (Gagich 80; Woods and Ralston). Going back to the previous example, I might revise it for a podcast script thusly: *Chicago-Sun Times film critic Roger Ebert, in his 1990* *review of Martin Scorsese’s GoodFellas, writes that the legendary director’s* *films are “poems about guilt.”* That works much better for audio, doesn’t it? I have identified my source, which should always be done by full name when they are being introduced for the first time. My source’s relevance is established by mentioning his professional title. The context is made clear with mentions of the *type* of source (a review), its date, and the publication in which it appears. Additionally, any time a direct quote is used in your podcast, you should verbally bookend it with “quote” and “end-quote” to distinguish your words from your source’s. For that same reason, I recommend using direct quotes sparingly in your script, as too many can undermine your authorial voice and make your work seem less authentic as a result. (This is sound advice not just for scripts but any academic writing you do.) Remember, it is *your* distinct persona and storytelling style that differentiate your podcast from others and build genuine audience investment. Direct quotes are a great way to demonstrate that you’ve done your homework, but they are best used in moderation.
+Therefore, when writing your script, you should provide enough information to properly contextualize your sources (Gagich 80; Woods and Ralston). Going back to the previous example, I might revise it for a podcast script thusly: *Chicago-Sun Times film critic Roger Ebert, in his 1990 review of Martin Scorsese’s GoodFellas, writes that the legendary director’s films are “poems about guilt.”* That works much better for audio, doesn’t it? I have identified my source, which should always be done by full name when they are being introduced for the first time. My source’s relevance is established by mentioning his professional title. The context is made clear with mentions of the *type* of source (a review), its date, and the publication in which it appears. Additionally, any time a direct quote is used in your podcast, you should verbally bookend it with “quote” and “end-quote” to distinguish your words from your source’s. For that same reason, I recommend using direct quotes sparingly in your script, as too many can undermine your authorial voice and make your work seem less authentic as a result. (This is sound advice not just for scripts but any academic writing you do.) Remember, it is *your* distinct persona and storytelling style that differentiate your podcast from others and build genuine audience investment. Direct quotes are a great way to demonstrate that you’ve done your homework, but they are best used in moderation.
 
 Lastly, it bears noting that there’s more to ethical citation than just making sure you have included the relevant information. Properly crediting sources is how you establish your credibility, earn the trust of the academic community, and acknowledge your debt to those who have helped shape your knowledge. When I say “properly,” that incudes demonstrating *cultural sensitivity*, which becomes even more critical when citing research verbally. For example, if you are citing an author from a foreign country, take time to learn the proper pronunciation of their name. Additionally, if you borrow a direct quote, do not “correct” linguistic styles to align with your own language, as doing so erases cultural identity and reinforces harmful notions about “right” and “wrong” means of expression (Young 112). These few extra considerations ensure that you cite your sources both correctly and respectfully.
 
@@ -77,7 +92,7 @@ Thoughtfully crafted wording is the difference between mere description and crea
 
 In addition to blending writing and performance (Jones 77), evocative wording serves a functional purpose by creating mental imagery that can make your ideas more accessible for your audience (Gutiérrez 41). One example of a work that is enhanced by imaginative writing is “Beaching and Moaning,” a podcast episode in the long-running series *This American Life*. The narrator, James Spring, discusses a heated public controversy in San Diego, California over the presence and safety of harbor seals at La Jolla Beach. (If you listen to this episode, be advised that it contains strong language and threats of violence.) Spring opens with the following: “I feel like it all starts with their little noses. So cute. Soft and rubbery like a pony’s. And their stubby flippers. Their plump little bodies like speckled bean bags” (“Beaching and Moaning”). His words paint a vivid picture of what the seals look like, which helps the audience understand why humans would be simultaneously drawn to and protective of them. It’s a fantastic way to kickstart the episode. More than just adding artistry, your words have the potential to concretize images and abstract concepts for your audience.
 
-The other quality one notices in Spring’s narration is that it is straightforward and free of any specialized jargon. His metaphors are effective because they are rendered in wording that any audience can understand. You should proceed similarly while writing your own script. This is just one more way of making your work accessible. You needn’t populate your writing with the most lavish terms you can find. As the above example shows, there is poetry to be found in everyday language. Therefore, a worthwhile approach to considering word choices would be to develop a personal thesaurus “geared to the spoken word” (Gutiérrez 29). “Perspicacious” and “perceptive” may mean the same thing, but the latter is probably easier for you to say in narration and will therefore make a better listening experience for your audience. Compiling a thesaurus can also help you identify challenging words---if, for example, you are writing about a subject pertaining to a culture other than your own---so that you can check their phonetic spellings.
+The other quality one notices in Spring’s narration is that it is straightforward and free of any specialized jargon. His metaphors are effective because they are rendered in wording that any audience can understand. You should proceed similarly while writing your own script. This is just one more way of making your work accessible. You needn’t populate your writing with the most lavish terms you can find. As the above example shows, there is poetry to be found in everyday language. Therefore, a worthwhile approach to considering word choices would be to develop a personal thesaurus “geared to the spoken word” (Gutiérrez 29). “[Perspicacious” and “perceptive” may mean the same thing, but the latter is probably easier for you to say in narration and will therefore make a better listening experience for your audience.]{color="#001d35"} Compiling a thesaurus can also help you identify challenging words—if, for example, you are writing about a subject pertaining to a culture other than your own—so that you can check their phonetic spellings.
 
 Given that your word choices are important, you should make them responsibly. Remember that there is a difference between enhancing and embellishing. Being overly reliant on performative language can push your work closer to the latter and compromise your position as the author. Keeping your audience engaged is important, but you still bear the responsibility for treating your subject with the sensitivity it deserves. This is especially true if your podcast is on a somber topic like sexual violence or our flawed criminal justice system, in which case there is a fine ethical line between audience engagement and reducing serious subjects to mere entertainment (Peterson). Think about what words serve your podcast and translate well to audio, and in doing so, remember that the words you choose can ultimately say just as much about you as they do about your subject.
 
@@ -85,18 +100,7 @@ Given that your word choices are important, you should make them responsibly. Re
 
 As you can likely tell from this section and the previous one, I am a firm believer in the notion that *delivery* plays a crucial role in determining whether a podcast is successful or not. I also love nothing more as a writing instructor than moving my students away from the five-paragraph structure. You are likely familiar with this form of writing. In fact, you have probably written so many essays this way that by now, doing so feels like muscle memory. But imagine trying to read through a five-paragraph essay for a podcast. It likely wouldn’t go very well because that structure does not match the rhythms of actual human speech. So, as I tell my students very frankly: write your script however you plan to speak it into existence. This is precisely what I do with my own work. Just glance at the excerpt from a script I wrote a few years ago (Figure 1).
 
-> There indeed was a time when Clemson was a “small” college town. But things change, and Clemson is no exception.
->
-> Over the last decade, the city has experienced exponential growth, both economically and in population.
->
-> This is undeniably tied to the growth of the university itself, which remains the top source of employment in Pickens County. When we talk about the university, for all intents and purposes, we *are* talking about the city in the same breath.
->
-> Student enrollment has steadily increased over the years, and new facilities have been added, as the school has gained a greater national prominence.
->
-> A lot of this is thanks to the tremendous success of the football program. Two national championships in a decade will do that. Another saying we’re fond of is “There’s power in the paw.” And it’s stronger than ever, becoming one of the most recognizable brands in college athletics.
->
-> At an initial glance, Clemson’s growth might be thought of as a good thing. But it’s a bit more complicated than that.
-
+![A typed page from the author’s podcast script: six short paragraphs, each a sentence or two long, about Clemson’s growth from a small college town. The script is given in full below.](assets/figure-p009-1.png){width=315.0pt}\
 Figure 1. A sample portion from a podcast script. Original image provided by the author.
 
 Notice the lack of traditional structure. This is by design, because while writing this script, I was mindful of how it would sound verbalized. Put otherwise, my scriptwriting requires self-awareness of my individual speech patterns and how I present myself for an audience who (assuming they don’t have the transcript in front of them) will be relying almost entirely on my voice to guide them. You should exercise the same mindset in your work. This is one more way of practicing metacognition to produce writing that is uniquely yours.
@@ -107,45 +111,45 @@ Gardner Campbell, a retired English professor, writes, “There is magic in the 
 
 # Works Cited
 
-Ball, Cheryl E., and Colin Charlton. “2.4: All Writing Is Multimodal.” *Naming* *What We Know: Threshold Concepts of Writing Studies*, edited by Linda Adler-Kassner and Elizabeth Wardle, University Press of Colorado, Urban Institute, 2015, pp. 42-43.
+Ball, Cheryl E., and Colin Charlton. “2.4: All Writing Is Multimodal.” *Naming What We Know: Threshold Concepts of Writing Studies*, edited by Linda Adler-Kassner and Elizabeth Wardle, University Press of Colorado, Urban Institute, 2015, pp. 42-43.
 
 Bunn, Mike. “How to Read like a Writer.” *Writing Spaces: Readings on Writing*, vol. 2, edited by Charles Lowe and Parvel Zemlianksy, Parlor Press, 2011, pp. 71-86.
 
 Campbell, Gardner. “Podcasting in Education.” *EDUCAUSE*, vol. 5, 2005, pp. 33--44.
 
-Curlee, Amber, and Jessica Singer Early. “Teaching the Podcast: Using a Genre Approach to Secondary Writing Instruction.” *Quality Instruction and* *Intervention. Strategies for Secondary Educators*, edited by Brittany L. Hott, Rowman & Littlefield Publishers, 2023, pp. 87-107.
+Curlee, Amber, and Jessica Singer Early. “Teaching the Podcast: Using a Genre Approach to Secondary Writing Instruction.” *Quality Instruction and Intervention. Strategies for Secondary Educators*, edited by Brittany L. Hott, Rowman & Littlefield Publishers, 2023, pp. 87-107.
 
-Ebert, Roger. “*GoodFellas* movie review & film summary.” *Rogerebert.com*, 1990, https://www.rogerebert.com/reviews/goodfellas-1990.
+Ebert, Roger. “*GoodFellas* movie review & film summary.” *Rogerebert.com*, 1990, [https://www.rogerebert.com/reviews/goodfellas-1990]{color="#3474ba" cmyk="81 52 0 0"}.
 
 Gagich, Melanie. “An Introduction to and Strategies for Multimodal Composing.” *Writing Spaces: Readings on Writing*, edited by Dana Driscoll, Mary Stewart, and Matt Vetter, 2020, pp. 65-85.
 
-Gutiérrez, Peter. *The Power of Scriptwriting!: Teaching Essential Writing Skills* *through Podcasts, Graphic Novels, Movies, and More*. Teachers College Press, 2013.
+Gutiérrez, Peter. *The Power of Scriptwriting!: Teaching Essential Writing Skills through Podcasts, Graphic Novels, Movies, and More*. Teachers College Press, 2013.
 
 Hendry, Toni. “The Growing Popularity of Podcasts.” *PPL PRS*, 24 Mar. 2020, https://pplprs.co.uk/benefitsmusic/popularity-of-podcasts/.
 
 Jones, Leigh A. “Podcasting and Performativity: Multimodal Invention in an Advanced Writing Class.” *Composition Studies*, vol. 38, no. 2, 2010, pp. 75--91.
 
-Lee, Janet, and Steve Drummond. “Here They Are: The Best Student Podcasts in America.” *NPR*, 9 Sept. 2025, https://www.npr.org/2025/09/09/nx-s1-5527245/npr-best-student-podcast-finalists-announced.
+Lee, Janet, and Steve Drummond. “Here They Are: The Best Student Podcasts in America.” *NPR*, 9 Sept. 2025, [https://www.npr.org/2025/09/09/nx-s1-5527245/npr-best-student-podcast-finalists-announced]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Lemerond, Saul B., and Leigh Camacho Rourks. “The Virtues of Podcasting and Multimodal Literacies in the Creative Writing Classroom: Diversity, Voice, and the New Digital Environment.” *Journal of Creative Writing* *Studies*, vol. 7, no. 1, 2022.
+Lemerond, Saul B., and Leigh Camacho Rourks. “The Virtues of Podcasting and Multimodal Literacies in the Creative Writing Classroom: Diversity, Voice, and the New Digital Environment.” *Journal of Creative Writing Studies*, vol. 7, no. 1, 2022.
 
 Maher, Bron. “Data: Podcasts ‘Bright Spot for Publishers’ Despite Remaining ‘Minority Activity.’” *PressGazette*, 17 Jun. 2024, https://pressgazette.co.uk/podcasts/reuters-institute-digital-news-report-2024-podcasts-men/.
 
-Peterson, Kate. “Podcast as Pedagogy: Using Serial as a Bridge to Understanding Research in Composition.” *Impact: The Journal of the Center for* *Interdisciplinary Teaching & Learning*, vol. 6, no. 2, 2024.
+Peterson, Kate. “Podcast as Pedagogy: Using Serial as a Bridge to Understanding Research in Composition.” *Impact: The Journal of the Center for Interdisciplinary Teaching & Learning*, vol. 6, no. 2, 2024.
 
 Spring, James, narrator. “Beaching and Moaning.” *This American Life*, episode 582, WBEZ Chicago, 12 Dec. 2017, https://www.thisamericanlife.org/582/when-the-beasts-come-marching-in/act-one-13.
 
-Taczak, Kara, and Liane Robertson. “Metacognition and the Reflective Writing Practitioner: An Integrated Knowledge Approach.” *Contemporary Perspectives* *on Cognition and Writing*, edited by Patricia Portanova, J. Michael Rifenburg, and Duane Roen, The WAC Clearinghouse; University Press of Colorado, 2017, pp. 211-29. https://doi.org/10.37514/PER-B.2017.0032.2.11
+Taczak, Kara, and Liane Robertson. “Metacognition and the Reflective Writing Practitioner: An Integrated Knowledge Approach.” *Contemporary Perspectives on Cognition and Writing*, edited by Patricia Portanova, J. Michael Rifenburg, and Duane Roen, The WAC Clearinghouse; University Press of Colorado, 2017, pp. 211-29. https://doi.org/10.37514/PER-B.2017.0032.2.11
 
-“The Rhetorical Situation.” *The University of Illinois Springfield*, https:// www.uis.edu/learning-hub/writing-resources/handouts/learning-hub/ rhetorical-situation. “‘The War of the Worlds’ radio script from October 30, 1938.” *Wellesnet*, 2013, https://wellesnet.com/the-war-of-the-worlds-radio-script/.
+“The Rhetorical Situation.” *The University of Illinois Springfield*, https:// www.uis.edu/learning-hub/writing-resources/handouts/learning-hub/ rhetorical-situation. “‘The War of the Worlds’ radio script from October 30, 1938.” *Wellesnet*, 2013, [https://wellesnet.com/the-war-of-the-worlds-radio-script/]{color="#3474ba" cmyk="81 52 0 0"}.
 
 Winn, Ross. “2021 Podcast Stats & Facts.” *Podcast Insights*, 2021, https://www.podcastinsights.com/podcast-statistics/.
 
 Woods, Charles, and Devon Fitzgerald Ralston. “Towards Best Practices for Podcasting in Rhetoric and Composition.” *Peitho*, vol. 25, no. 3, 2023, pp. 140--56.
 
-Woods, Charles, and Shane A. Wood. “Podcasts in Rhetoric and Composition: A Review of The Big Rhetorical Podcast and Pedagogue.” *Computers and* *Composition*, 2023. https://doi.org/10.1016/j.compcom.2023.102757
+Woods, Charles, and Shane A. Wood. “Podcasts in Rhetoric and Composition: A Review of The Big Rhetorical Podcast and Pedagogue.” *Computers and Composition*, 2023. https://doi.org/10.1016/j.compcom.2023.102757
 
-Young, Vershawn Ashanti. “Should Writers Use They Own English?” *Iowa* *Journal of Cultural Studies*, vol. 12, no. 1, 2010, pp. 110-117. https://doi.org/10.17077/2168-569X.1095
+Young, Vershawn Ashanti. “Should Writers Use They Own English?” *Iowa Journal of Cultural Studies*, vol. 12, no. 1, 2010, pp. 110-117. https://doi.org/10.17077/2168-569X.1095
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces usage guidelines, visit https://writingspaces.org.
 

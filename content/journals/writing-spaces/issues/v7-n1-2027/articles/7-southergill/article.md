@@ -4,10 +4,10 @@ author:
 - name: Glen Southergill
 abstract: This chapter explains synthesis in theory and practice.[^1] Synthesis, or simply creating new ideas from existing reliable sources, builds on prior knowledge of how to find and interpret appropriate sources to any given writing situation. Students will first explore synthesis through examples in order to understand its value to academic writing. Next, it offers practical strategies to effectively quote, paraphrase, and summarize. Finally, this work concludes with advice, discussion prompts, and suggested assignments for teaching synthesis.
 short-title: Synthesizing in College Writing
-short-authors: Southergill
+short-authors: Glen Southergill
 volume: 7
 year: 2027
-start-page: 84
+start-page: 77
 end-page: 92
 chapter-number: 7
 reading-order:
@@ -23,13 +23,13 @@ images-of-text:
 - figure-p012-1.png
 teacher-resources: separate
 toc-section: Source-Based Writing, Academic Language, and Peer Review
+start-page-locked: true
 ---
-
 # Introduction
 
 This article examines synthesis---the making of something new by the ethical manipulation of what’s already available. To begin, imagine standing before a simple interactive art exhibit which, at first glance, looks like nothing more than a pile of broken colored glass such as in Figure 1:
 
-![Photograph of an art installation seen from below: thousands of small iridescent cut-outs shaped like butterflies hang in a dark space, catching pinpoint lights and glinting green, gold, pink and violet.](assets/figure-p002-1.jpg)\
+![Photograph of an art installation seen from below: thousands of small iridescent cut-outs shaped like butterflies hang in a dark space, catching pinpoint lights and glinting green, gold, pink and violet.](assets/figure-p002-1.jpg){width=315.0pt}\
 Figure 1. Broken Glass. Photo by Jack Van Hel on Unsplash.
 
 However, next to it, you notice instructions that challenge you to create something new by sorting, sifting, and rearranging the pieces. You acquire some gloves and carefully pick up one piece and look at it closely---noting its shape, weight, color, and imperfections. As you study the pieces and move them around, new configurations emerge. Perhaps you look closely at the size of pieces, and see how they form a sense of weight by how you work symmetrically (or not). Or perhaps you look at the colors---the greens next to the reds seem to dance in the light.
@@ -54,7 +54,7 @@ Beyond the varied authorship cited, an astute reader may note other signs of syn
 - Each piece of evidence receives an introduction in the form of a verb. The authors use “characterizes,” “applying,” and “further clarifying” to help create connections between each piece of evidence and retain the reader’s focus on the central claim.
 - In the final two sentences, the authors go beyond simply restating the main claim. They introduce “hierarchy” as a next step in their analysis. Upcoming paragraphs can explore and connect that concept to their writing.
 
-For further demonstration, here’s an excerpt from Stephen Graham John’s “Foreword” to *Never Whistle at Night: An Indigenous Dark Fiction* *Anthology*. John, a Blackfeet Native American horror and science fiction author, orients readers to the collection of short stories as he writes:
+For further demonstration, here’s an excerpt from Stephen Graham John’s “Foreword” to *Never Whistle at Night: An Indigenous Dark Fiction Anthology*. John, a Blackfeet Native American horror and science fiction author, orients readers to the collection of short stories as he writes:
 
 > There’s scary stuff in stories, sure, there’s stuff that keeps you up at night, there’s stuff that makes you watch the darkness you’re driving through that much closer. But there’s hope, too. Just---some nights you have to wade through a lot of blood to get there. So, for these next 392 pages, let these twenty-six writers take you by the hand, lead you into the darkness at the heart of---let me put some quotation marks around it---“America.” (xvi).
 
@@ -97,18 +97,18 @@ Naturally, how best to populate the far-left column may rise to the surface as a
 
 3. Select a stance.
 
-### Ask Inquiry Questions
+## Ask Inquiry Questions
 
 When reading your sources (again) you can pick questions to brainstorm possible connections between them. The questions you ask allow you to interpret the source text for a nuance otherwise not as easily seen. For instance, it may be productive to ask where one source disagrees with something. Or perhaps you may ask something like what does this source do particularly well? Inquiry questions often help writers flesh out their ideas early in their writing processes. Here, they also can serve to engage with texts to spot connective tissues. The University of Illinois at Springfield categorizes inquiry questions into four major topics: similarity, contrast, accumulation, and causation.
 
-- Similarity: how do sources support one another?
-- Contrast: how do sources disagree with one another?
-- Accumulation: how have sources used other sources?
-- Causation: how do sources consider the impact of other sources?
+- **Similarity**: how do sources support one another?
+- **Contrast**: how do sources disagree with one another?
+- **Accumulation**: how have sources used other sources?
+- **Causation**: how do sources consider the impact of other sources?
 
 These four major questions permit writers to more readily spot areas that can become entries on the left-side of a matrix table.
 
-### Align by Action
+## Align by Action
 
 As you contemplate ways to read across texts in your matrix, another approach available to you surrounds identifying the *actions* an author takes. Here, a style analysis may prove especially insightful.
 
@@ -129,17 +129,9 @@ Table 1. Verb Choices. Dawn Atkinson and Stacey Corbitt (1135).
 | Making recommendations | Advises, advocates, calls for, demands, encourages, exhorts, implores, insists, recommends, suggests, urges, warns |
 | Providing explanation | Articulates, clarifies, defines, explains, identifies, illustrates |
 
-| Model | Underlying Logic | Example |
-| --- | --- | --- |
-| Sequence | Time or spatial order. | Cinderella was a poor sister who was treated badly. She went to a ball that transformed her. She lived happily ever after. |
-| Description | Characteristic features. | Write about a cherished friend or happy memory. |
-| Cause and Effect | Things or events that create other things or events. | Gorilla meat is a dietary staple for 12 million people in Africa. Scientists predict that at the present rate of decline, in 30 years all of the world’s wild gorillas will be gone. |
-| Compare and contrast | Similarities and differences. | Discuss vacationing at beaches rather than mountains. |
-| Problems and Solutions | Favorable outcomes. | A school should implement [solution] to stop bullying due to [study x]. |
-
 In essence, reading for action statements allows you to note commonplaces across texts. For instance, you may spot how two sources make similar recommendations. Alternatively, both sources may disagree in similar ways to a common idea. Reading for verbs can help you see these similarities and differences.
 
-### Listen to and for Open Spaces
+## Listen to and for Open Spaces
 
 In another strategy, read and think in terms of space. Space in this sense has nothing to do with physical distance. Rather, metaphorically, space represents the degree of agreement between authors. They as independent authors may not explicitly say they agree or disagree with each other. You as a writer can identify the degree of agreement.
 
@@ -155,9 +147,9 @@ In the preceding section, we discussed our first step and recognized how inquiry
 
 Existing materials can be brought into a new work through one of three ways: quotes, paraphrases, and summaries. Each approach translates an existing author’s ideas into a new text.
 
-- *Quotes* retain the original language of the source material. A quotation can take only a word or part of a sentence from the original source.
-- *Summaries* condense larger pieces of prose into smaller chunks and may include both quotations and paraphrases.
-- *Paraphrases* present ideas from another author using entirely new language.
+- ***Quotes*** retain the original language of the source material. A quotation can take only a word or part of a sentence from the original source.
+- ***Summaries*** condense larger pieces of prose into smaller chunks and may include both quotations and paraphrases.
+- ***Paraphrases*** present ideas from another author using entirely new language.
 
 Armed with these definitions, the questions then become: when and why should I quote, paraphrase, or summarize? As a general guideline, more advanced writers quote sparingly and only when a substitution of language compromises the value of the original work. Common reasons to quote include the literary value of the source language, accuracy of definitions, and correctness of exact statistics. Otherwise, summarizing and paraphrasing tends to work well.
 
@@ -201,7 +193,7 @@ Table 2. “Transition words and their functions.” Dawn Atkinson & Stacey Corb
 | Summary | To summarize, in sum, in brief, to sum up, in short, in summary |
 | Conclusion | In conclusion, to conclude, finally |
 
-To see these two approaches in action, let’s look at a published work written by Annika Hodges as a student at Eastern Oregon University:
+To see these two approaches in action, let’s look at a published work written by Annika Hodges as a student at Eastern Oregon University*:*
 
 > There is evidence suggesting that being exposed to sexually objectifying advertisements leads to the development of anti-woman attitudes. In their study, “Images of Women in Advertisements: Effects on Attitudes Related to Sexual Aggression,” Kyra Lanis and Katherine Covell found that men exposed to advertisements in which women were objectified, compared to men shown more humanizing images of women, were “significantly more accepting of rape-supportive attitudes,” while women exposed to the more humanizing images of women “were less accepting of such attitudes” (639). . . .
 
@@ -217,12 +209,14 @@ When done correctly, proper citation ensures that the reader can see where anoth
 
 Figure 4, below, provides an example of an APA in-text citation. APA uses the author’s last name, year of publication, and a locator (often a page number). The author-year can serve as the subject of the sentence (“narrative” in-text citations), such as illustrated below. Note that the name, year of publication, and locator are shaded. Also note that the paraphrased material is sandwiched within the parts of the in-text citation, which is a common practice both for appropriate citation and clarity of precisely which material has been paraphrased.
 
-![A three-line sample sentence on a light grey band: Webster-Stratton (2016) described a case example of a 4-year-old girl who showed an insecure attachment to her mother; in working with the family dyad, the therapist focused on increasing the mother’s empathy for her child (pp. 152–153). The author and year at the start and the page numbers at the end are highlighted in blue.](assets/figure-p012-1.png)\
+![A three-line sample sentence on a light grey band: Webster-Stratton (2016) described a case example of a 4-year-old girl who showed an insecure attachment to her mother; in working with the family dyad, the therapist focused on increasing the mother’s empathy for her child (pp. 152–153). The author and year at the start and the page numbers at the end are highlighted in blue.](assets/figure-p012-1.png){width=315.0pt}\
 Figure 4. Sample APA In-Text Citation. Adapted from *Paraphrases.*
 
 APA citation also requires a reference list that provides all the information your readers will need to find the source. The full reference list entry starts with the exact same information as the in-text citation: the author (or in this case authors) and date of publication. For a basic journal article, the entry would look like Figure 5:
 
-> Grady, J. S., Her, M., Moreno, G., Perez, C., & Jelinek, J. (2019). Emotions in storybooks: A comparison of storybooks that represent ethnic and racial groups in the United States. *Psychology of Popular Media Culture, 8*(3), 207--217. https://doi.org/10.1037/ppm0000185
+::: {.tip}
+Grady, J. S., Her, M., Moreno, G., Perez, C., & Jelinek, J. (2019). Emotions in storybooks: A comparison of storybooks that represent ethnic and racial groups in the United States. *Psychology of Popular Media Culture, 8*(3), 207--217. https://doi.org/10.1037/ppm0000185
+:::
 
 Figure 5. Sample APA Reference List Entry. Adapted from “1. Journal article.”
 
@@ -230,9 +224,9 @@ Full citation includes both in-text and reference list entries, and promotes eth
 
 1. Ensuring the reader knows when an idea comes from another writer and given credit for it, which corresponds to *attribution* as an ethical objective.
 
-2. Providing a means by which the reader can find the original source, which corresponds to *transparency* as an ethical objective. While the specific rules associated with citation will vary across stan-
+2. Providing a means by which the reader can find the original source, which corresponds to *transparency* as an ethical objective.
 
-dards, all citations accomplish these same two objectives.
+While the specific rules associated with citation will vary across standards, all citations accomplish these same two objectives.
 
 ### E= Explain
 
@@ -252,6 +246,14 @@ Explanations can use a wide range of structures. Table 3 summaries Ursinus Colle
 
 Table 3. Models. Adapted from Ursinus College Center for Speaking and Writing.
 
+| Model | Underlying Logic | Example |
+| --- | --- | --- |
+| Sequence | Time or spatial order. | Cinderella was a poor sister who was treated badly. She went to a ball that transformed her. She lived happily ever after. |
+| Description | Characteristic features. | Write about a cherished friend or happy memory. |
+| Cause and Effect | Things or events that create other things or events. | Gorilla meat is a dietary staple for 12 million people in Africa. Scientists predict that at the present rate of decline, in 30 years all of the world’s wild gorillas will be gone. |
+| Compare and contrast | Similarities and differences. | Discuss vacationing at beaches rather than mountains. |
+| Problems and Solutions | Favorable outcomes. | A school should implement [solution] to stop bullying due to [study x]. |
+
 Explanations work alongside introductions and citations to bring other texts into your own writing toward some larger end: synthesis.
 
 # Conclusion
@@ -260,27 +262,27 @@ As a college writer, you can quickly and easily access lots of information. Ther
 
 # Works Cited
 
-American Psychological Association. “1. Journal article.” *Journal* *Article References*, Last Updated July 2023, https://apastyle.apa.org/style-grammar-guidelines/references/examples/journal-article-references.
+American Psychological Association. “1. Journal article.” *Journal Article References*, Last Updated July 2023, [https://apastyle.apa.org/style-grammar-guidelines/references/examples/journal-article-references.]{color="#3474ba" cmyk="81 52 0 0"}
 
----. *Paraphrases*, Last Updated July 2022, https://apastyle.apa.org/style-grammar-guidelines/citations/paraphrasing.
+—. *Paraphrases*, Last Updated July 2022, [https://apastyle.apa.org/style-grammar-guidelines/citations/paraphrasing]{color="#3474ba" cmyk="81 52 0 0"}.
 
-U. of Arizona Global Campus Writing Center. *Quoting, Paraphrasing, &* *Summarizing: Explore 3 ways of including the ideas of others into your academic* *writing*. https://writingcenter.uagc.edu/quoting-paraphrasing-summarizing.
+U. of Arizona Global Campus Writing Center. *Quoting, Paraphrasing, & Summarizing: Explore 3 ways of including the ideas of others into your academic writing*. [https://writingcenter.uagc.edu/quoting-paraphrasing-summarizing]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Atkinson, Dawn and Stacey Corbitt. *Advanced-Level Writing in the University* *Classroom and Beyond: Mindful Practices for Technical, Business, and* *Scientific Communication*. Open Textbook Library, 2024, https://open.umn.edu/opentextbooks/textbooks/advanced-level-writing-in-the-universityclassroom-and-beyond-mindful-practices-for-technical-business-andscientific-communication.
+Atkinson, Dawn and Stacey Corbitt. *Advanced-Level Writing in the University Classroom and Beyond: Mindful Practices for Technical, Business, and Scientific Communication*. Open Textbook Library, 2024, [https://open.umn.edu/opentextbooks/textbooks/advanced-level-writing-in-the-universityclassroom-and-beyond-mindful-practices-for-technical-business-andscientific-communication.]{color="#3474ba" cmyk="81 52 0 0"}
 
-Brandeis U. “Constructing Effective Research Paragraphs.” *Writing Resources*, research paragraph by Wenjing Dai, 2011, https://www.brandeis.edu/writing-program/resources/faculty/handouts/constructing-effective-researchparagraphs.html.
+Brandeis U. “Constructing Effective Research Paragraphs.” *Writing Resources*, research paragraph by Wenjing Dai, 2011, [https://www.brandeis.edu/writing-program/resources/faculty/handouts/constructing-effective-researchparagraphs.html.]{color="#3474ba" cmyk="81 52 0 0"}
 
-Gillette, Madeline. “Student Reflection-Robocop.” *JUMP+*, vol. 14, no. 1. Dec. 2024, https://jumpplus.net/issue-14-1/4reasons-robocop-should-be-considered-a-feminist-icon-14-1/student-reflection-robocop-14-1/.
+Gillette, Madeline. “Student Reflection-Robocop.” *JUMP+*, vol. 14, no. 1. Dec. 2024, [https://jumpplus.net/issue-14-1/4reasons-robocop-should-be-considered-a-feminist-icon-14-1/student-reflection-robocop-14-1/.]{color="#3474ba" cmyk="81 52 0 0"}
 
-Hodges, Annika. “Dissecting Desires: A Rhetorical Analysis on Objectification in Advertising.” *Queen City Writers*, vol. 13, no. 1, Jan. 2025, https://qcwriters.com/2025/01/03/2101/.
+Hodges, Annika. “Dissecting Desires: A Rhetorical Analysis on Objectification in Advertising.” *Queen City Writers*, vol. 13, no. 1, Jan. 2025, [https://qcwriters.com/2025/01/03/2101/.]{color="#3474ba" cmyk="81 52 0 0"}
 
-Jones, Stephen Graham. “Foreword.” *Never Whistle at Night: An Indigenous Dark* *Fiction Anthology*, edited by Shane Hawk and Theodore C. Van Alst Jr., Vintage Books, 2023, pp. x-xvi.
+Jones, Stephen Graham. “Foreword.” *Never Whistle at Night: An Indigenous Dark Fiction Anthology*, edited by Shane Hawk and Theodore C. Van Alst Jr., Vintage Books, 2023, pp. x-xvi.
 
-Maeda, Shoda. “My Literacy Adventure with People, AI, and a Piglet.” *RhetTech*, vol. 6, 2023-2024, https://www.jmu.edu/wrtc/journals/rhet-tech/volumes/volume-6.shtml. U. Illinois at Springfield. “Synthesizing Research.” *The Learning Hub*, 2024, https://www.uis.edu/learning-hub/writing-resources/handouts/learning-hub/synthesizing-research.
+Maeda, Shoda. “My Literacy Adventure with People, AI, and a Piglet.” *RhetTech*, vol. 6, 2023-2024, [https://www.jmu.edu/wrtc/journals/rhet-tech/volumes/volume-6.shtml]{color="#3474ba" cmyk="81 52 0 0"}. U. Illinois at Springfield. “Synthesizing Research.” *The Learning Hub*, 2024, [https://www.uis.edu/learning-hub/writing-resources/handouts/learning-hub/synthesizing-research]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Ursinus College Center for Speaking and Writing. *Five Organizational Models*. Prepared by Jaime Bocanumenth, edited by Talia Argondezzi. https://www.ursinus.edu/live/files/1157-five-organizational-modelspdf.
+Ursinus College Center for Speaking and Writing. *Five Organizational Models*. Prepared by Jaime Bocanumenth, edited by Talia Argondezzi. [https://www.ursinus.edu/live/files/1157-five-organizational-modelspdf]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Utah State U. “Synthesis: Synthesizing Your Research.” *USU Libraries*, 2024, https://libguides.usu.edu/synthesize/process.
+Utah State U. “Synthesis: Synthesizing Your Research.” *USU Libraries*, 2024, [https://libguides.usu.edu/synthesize/process]{color="#3474ba" cmyk="81 52 0 0"}.
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces usage guidelines, visit https://writingspaces.org.
 

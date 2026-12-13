@@ -4,12 +4,13 @@ author:
 - name: Katherine Mavridou-Hernandez
 abstract: Search engines and generative AI play a significant role in how students conduct research, yet many do not understand the underlying mechanisms that shape their search results.[^1] This chapter explores how search engines can reflect the biases of their designers, influencing the information users encounter. By examining metaphors that anthropomorphize technology, the environmental impact of large data centers, and real-world examples of algorithmic bias, this chapter encourages students to think critically about the digital tools that they rely on.
 short-title: A Peek Behind the Algorithmic Curtain
-short-authors: Mavridou-Hernandez
+short-authors: Katherine Mavridou-Hernandez
 volume: 7
 year: 2027
-start-page: 312
+start-page: 279
 end-page: 293
 chapter-number: 23
+geometry-bottom: 44.85pt
 source-file: 23Mavridou-Hernandez.pdf
 volume-title: Writing Spaces 7
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
@@ -20,13 +21,11 @@ images-of-text:
 - figure-p007-1.jpg
 teacher-resources: separate
 toc-section: Algorithms and AI
+start-page-locked: true
 ---
-
 # Introduction
 
-When you need something, it always feels good to find it fast. There is no denying a sense of magic in using a search engine, especially when you are trying to save time and complete an assignment for class. With just a few keystrokes and clicks, you can find a variety of websites and databases that help you to answer your question. But have you ever stopped to ask yourself where these search results are coming from? Why do they appear in that specific order on your search results page, and how do they make their way to you across the great mys-
-
-tery that is digital space? As a researcher, it is important that you know how search engines work, and what happens when you use them.
+When you need something, it always feels good to find it fast. There is no denying a sense of magic in using a search engine, especially when you are trying to save time and complete an assignment for class. With just a few keystrokes and clicks, you can find a variety of websites and databases that help you to answer your question. But have you ever stopped to ask yourself where these search results are coming from? Why do they appear in that specific order on your search results page, and how do they make their way to you across the great mystery that is digital space? As a researcher, it is important that you know how search engines work, and what happens when you use them.
 
 The first thing that we need to address is that search engines don’t work like a claw machine at an arcade. They don’t just sweep down, rummage through a collection of toys and stuffed animals, and randomly pull up a prize. When you go to the library, the books on the shelf are static objects waiting to be found. In contrast, a search engine works by “crawling” the web, saving the information it finds to an index, and using that index of information to match your search with ranked results that it determines most relevant to what you are looking for using an algorithm, or a set of rules based on your clicks and previous searches. We’ll talk more about how search engines and algorithms work later, but for now, it’s important for you to know that search engines are not as straightforward as you might think. In fact, the way these search engines are described is often misleading, as the language used to describe them gives human-like qualities to machines in a way that disconnects responsibility from technological design.
 
@@ -44,7 +43,7 @@ When information is found and downloaded to the search engine’s larger databas
 
 The final process, and the one that you are likely most familiar with as a user of technology, is called serving. As the name suggests, this is when the search engine “serves” you with several pages in response to your search. Moreover, a chef will attempt to match your order to a recipe that most closely resembles what you asked for. In a search engine, these results are presented to you in several search engine results pages, or SERPs, that give you different links to the indexed pages that the search engine has determined best match what you are looking for. However, if you are unaware of how this system works, you may become comfortable in accepting that your experience on a social media app or platform is *the* experience, when it would make more sense to consider your use of these digital spaces as one possible slice within a much larger pie that you may never see on *your specific* plate.
 
-## Search Engine Optimization: How Search Results Find You
+# Search Engine Optimization: How Search Results Find *You*
 
 Now that we’ve examined how search engines work from your perspective as a searcher, let’s discuss how they work from the point of view of someone who wants their website to reach you. As you might know from personal experience, the results that appear at the top of a search engine results page are more likely to get clicked. (Think about it--when was the last time you started by going to the *fifth* page of results instead of the *first?*) Other websites are aware of this and want to make sure that their website is listed at the very top of your results page. The process of designing and writing content for websites with search engine rankings in mind is known as Search Engine Optimization or SEO for short.
 
@@ -66,7 +65,7 @@ This kind of language has real consequences. If we think of AI as intelligent or
 
 The integration of AI in search engines like Google means you might now see an AI overview at the top of your search before you see a list of different website links. For example, when asked, “Is writing an important skill?” Google’s AI summary responded with a clear “yes,” along with an explanation and links to the sources it used to generate its answer.
 
-![A Google results page for the search is writing an important skill?, with an AI Overview answer on the left and two linked sources on the right; the text is given in full below.](assets/figure-p007-1.jpg)\
+![A Google results page for the search is writing an important skill?, with an AI Overview answer on the left and two linked sources on the right; the text is given in full below.](assets/figure-p007-1.jpg){width=315.0pt}\
 Figure 1: A screenshot of the Google AI overview result for the question “Is writing an important skill?” The left side of the page displays the narrative AI summary of the search results. The right side of the page includes links to specific pages used to generate that narrative result. Photo by Katherine Mavridou-Hernandez.
 
 This change is part of a larger trend that seeks to make the search experience more user-friendly by taking away the need to search through a results page for an answer. But as many have pointed out, having two moving parts complicates things. The first is the algorithm’s ability to find helpful web pages in the search engine’s index. The second is the ability of the AI software to use language to summarize that website in a way that is helpful and usable. The larger obstacle here is that the AI overview is completely opaque, meaning we can’t always see how it came to certain conclusions beyond certain selected links. While it is certainly tempting to accept easy and immediate answers to your questions, it is important to note that this new feature has not been without its hiccups (Ellis). The AI overview feature on Google doesn’t know the difference between reliable sources and Reddit threads, which might explain why one searcher was told to drink their urine to treat kidney stones, another was encouraged to run with scissors, and some searchers were encouraged to eat one small rock a day (Grant).
@@ -75,7 +74,7 @@ If you click on the first search result without thinking, you’re accepting the
 
 # Why Do I Need to Know How Search Engines and AI Work?
 
-# Bias in Search Algorithms and Artificial Intelligence
+## Bias in Search Algorithms and Artificial Intelligence
 
 We often rely on technology to give us answers to our questions, seeing search engines or artificial intelligence as a way to find fast and objective answers. But it’s important to realize that search results are not as objective and fool-proof as they may seem. Algorithms, the systems that determine the order of results or the prompt generated in response to your question, are designed by humans, and humans are often biased. This can lead to algorithmic bias: systematic and repeatable errors in computer systems that lead to unfair outcomes and disproportionate privileging of one group of users over others.
 
@@ -87,13 +86,13 @@ Being critical is not the same thing as criticizing. Rather, we use the word *cr
 
 As users of technology, we must recognize that search engines are not neutral or magical. The results that appear are shaped by the algorithms built into these systems, and those algorithms can reflect societal biases---whether intentional or not. When we don’t fully understand how these algorithms work, we risk accepting biased or misleading information without questioning it. This can have real-world consequences, such as spreading hate or reinforcing harmful stereotypes. The next time you search for something, take a moment to think critically about the results you see. Why might one result be ranked higher than another? Who is the author or organization behind this piece of information? Are claims supported by evidence or citations? How was this source created, and when was it published or updated? By thinking about the rhetorical situation surrounding the search result---considering elements like the audience, purpose, and context surrounding each webpage---you can go beyond accepting search results and instead actively engage with them. Search engines are powerful tools, but understanding how they work and how they can sometimes reflect biases is an important step toward becoming a more informed and critical consumer of information online.
 
-# Environmental Impacts of Digital Tools
+## Environmental Impacts of Digital Tools
 
 Have you ever pressed “search” and wondered if your question has floated off into a magical dimension? It’s easy to think of AI and search engines as invisible helpers, but every online search has a real, physical cost. When you type in a question, massive data centers---huge buildings packed with powerful computers---go to work, processing your request and pulling information from all over the internet. These data centers require enormous amounts of electricity, much of which comes from nonrenewable sources. These data centers also generate a tremendous amount of heat that requires huge amounts of water to cool. That means every Google search and every AI-generated response has an impact on our environment. We don’t usually think about the environmental footprint of something virtual like an online search, but in a world where we all share the same planet, understanding the hidden costs of our digital habits is more important than ever.
 
 You might have seen a baby’s wonder and surprise when someone plays peekaboo with them. Part of this is because the baby hasn’t yet developed what’s called object permanence, or the knowledge that an object or person exists even when that object or person is unseen and unheard. When something is taken out of a baby’s line of sight, that object no longer exists for them. As we grow and develop, we start to understand that something can be out of our field of view and still exist (and with this, peekaboo becomes arguably less exciting). However, you might have found that when something is removed from your immediate environment, it can also be removed from your thoughts--hence the expression “out of sight out of mind.” It’s easy to forget your laundry in a closed dryer, lose track of a deadline that you don’t write in your calendar, or buy an extra tub of butter when your old tub of butter is hiding from you in the back of your fridge. When we are working with technology, it can be easy to forget that our keyboard strokes and clicks have a real material impact and output, especially when this output is often removed from our immediate field of vision. One of the places where this impact can be physically experienced and examined is at a data center (see Figure 2).
 
-![Photograph of a long, narrow aisle in a data center. Server racks rise on both sides, densely hung with black cables and blue and yellow connectors, and two men stand in the aisle under a ribbed metal ceiling.](assets/figure-p010-1.jpg)\
+![Photograph of a long, narrow aisle in a data center. Server racks rise on both sides, densely hung with black cables and blue and yellow connectors, and two men stand in the aisle under a ribbed metal ceiling.](assets/figure-p010-1.jpg){width=315.6pt}\
 Figure 2: A photograph taken inside a Microsoft data center in Half Moon Bay, California. Two men stand in a narrow hallway between two high walls of cables and cords plugged into server boxes that tower over them. Image is titled “Microsoft Bing Maps’ datacenter” by Robert Scoble (https://flic.kr/p/8qm3fE) and is licensed under CC BY 2.0.
 
 Data centers are places that store high-performance servers and networking equipment that are used to power things like search engines and artificial intelligence. As you can see in the above image, these spaces are tightly packed with wires, towering boxes of servers and routers, and blinking lights. When you search for something or interact with generative AI, you are most likely not thinking about the physical warehouses that make these interactions possible. These data centers use a tremendous amount of energy to power, cool, and maintain this digital hardware. Part of the reason for this massive energy consumption is due to the long chain of failsafes put in place to prevent system failure. This relies on a massive network of power systems like diesel generators and redundant servers ready to take over computational processes should others suddenly be unavailable.
@@ -118,7 +117,7 @@ Understanding how search engines and AI-generated search results function is not
 
 While online research can provide helpful resources and information, these technologies lack transparency in their decision-making process. This lack of transparency is what many refer to as “black boxing.” When a process is too complicated to explain, or when the intricate work done by technology is hidden from view, the user is left with a simple input and output, without a detailed understanding of how that result was found (see Figure 3).
 
-![A simple diagram: an arrow labelled Input points into a black square labelled Black Box (processes you can’t see), and a second arrow labelled Output leads out of it to the right.](assets/figure-p013-1.png)\
+![A simple diagram: an arrow labelled Input points into a black square labelled Black Box (processes you can’t see), and a second arrow labelled Output leads out of it to the right.](assets/figure-p013-1.png){width=315.0pt}\
 Figure 3: A diagram of a black-boxed process. An arrow labeled “Input” points toward a black square labeled “Black Box: Processes You Can’t See.” An arrow labeled “Output” point away from the box. Diagram created by Katherine Mavridou-Hernandez.
 
 Bruno Latour, a sociologist and anthropologist who established many key theories in science and technology studies, emphasized that the black boxing of technology often occurs when a “scientific and technical work is made invisible by its own success” (304). This leads to an interesting paradox; the technologies we rely on often become the ones we understand the least. Think for a moment about the app you open most often on your phone. Do you understand how that app works, or what processes run when you interact with it? As search engines and AI get more streamlined for users, these technologies also become harder to fully examine and understand.
@@ -127,39 +126,39 @@ The danger of black-boxed technology is that it discourages critical questioning
 
 # Works Cited
 
-Berlatsky, Noah. “Google search algorithms are not impartial. they can be biased, just like their designers.” *NBC News*, 2018. https://www.nbcnews.com/think/opinion/google-search-algorithms-are-not-impartial-they-are-biased-just-ncna849886.
+Berlatsky, Noah. “Google search algorithms are not impartial. they can be biased, just like their designers*.*” *NBC News*, 2018. [https://www.nbcnews.com/think/opinion/google-search-algorithms-are-not-impartial-they-are-biased-just-ncna849886.]{color="#3474ba" cmyk="81 52 0 0"}
 
 Bogost, Ian. *Persuasive Games: The Expressive Power of Videogames*. 1st ed., MIT Press, 2007.
 
-Broussard, Meredith. *More than a Glitch : Confronting Race, Gender, and Ability* *Bias in Tech*. The MIT Press, 2023.
+Broussard, Meredith. *More than a Glitch : Confronting Race, Gender, and Ability Bias in Tech*. The MIT Press, 2023.
 
-CBS Mornings. “How AI and data centers impact climate change.” YouTube, uploaded by CBS Mornings, 19 July 2024, https://youtu.be/ SkWzwoDIGmE?si=JKLILesTLG3H5Fv9.
+CBS Mornings. “How AI and data centers impact climate change.” YouTube, uploaded by CBS Mornings, 19 July 2024, [https://youtu.be/ SkWzwoDIGmE?si=JKLILesTLG3H5Fv9.]{color="#3474ba" cmyk="81 52 0 0"}
 
-Cheng, Myra, et al. “AnthroScore: A Computational Linguistic Measure of Anthropomorphism.” *arXiv.org*, 2024.
+Cheng, Myra, et al. “AnthroScore: A Computational Linguistic Measure of Anthropomorphism.” *arXiv.org*, 2024*.*
 
-Crider, Jason, et al. “Digital Daimons: Algorithmic Rhetorics of Augmented Reality.” *Computers and Composition*, vol. 57, 2020. https://doi.org/10.1016/j.compcom.2020.102579.
+Crider, Jason, et al. “Digital Daimons: Algorithmic Rhetorics of Augmented Reality.” *Computers and Composition*, vol. 57, 2020. [https://doi.org/10.1016/j.compcom.2020.102579.]{color="#3474ba" cmyk="81 52 0 0"}
 
 Datta, Amitt, et al. “Discrimination in Online Advertising: A Multidisciplinary Inquiry.” *Proceedings of Machine Learning Research,* vol. 81, 2018, pp. 1-15.
 
 Deroy, Ophelia. “The Ethics of Terminology: Can We Use Human Terms to Describe AI?” *Topoi*, vol. 42, no. 3, 2023, pp. 881--89.
 
-Ellis, Sydney. “We’re Tech Experts. Here’s What You Should Know Before Trusting Google’s AI Overview.” *HuffPost, 10 Feb. 2025.* https://www.huffpost.com/entry/google-ai-overview_l_67993f17e4b0535cbc5f7402.
+Ellis, Sydney. “We’re Tech Experts. Here’s What You Should Know Before Trusting Google’s AI Overview.” *HuffPost, 10 Feb. 2025.* [https://www.huffpost.com/entry/google-ai-overview_l_67993f17e4b0535cbc5f7402.]{color="#3474ba" cmyk="81 52 0 0"}
 
 Gibbons, Michelle G. “Persona 4.0.” *The Quarterly Journal of Speech*, vol. 107, no. 1, 2021, pp. 49--72.
 
-Grant, Nico. “Google’s AI Search Errors Cause a Furor Online.” *The New York* *Times,* 24 May 2024, https://www.nytimes.com/2024/05/24/technology/google-ai-overview-search.html.
+Grant, Nico. “Google’s AI Search Errors Cause a Furor Online.” *The New York Times,* 24 May 2024, [https://www.nytimes.com/2024/05/24/technology/google-ai-overview-search.html]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Gonzalez Monserrate, Steven. “The Staggering Ecological Impacts of Computation and The Cloud.” *The MIT Press Reader,* 14 Feb. 2022. https://thereader.mitpress.mit.edu/.the-staggering-ecological-impacts-ofcomputation-and-the-cloud/.
+Gonzalez Monserrate, Steven. “The Staggering Ecological Impacts of Computation and The Cloud.” *The MIT Press Reader,* 14 Feb. 2022. [https://thereader.mitpress.mit.edu/.the-staggering-ecological-impacts-ofcomputation-and-the-cloud/.]{color="#3474ba" cmyk="81 52 0 0"}
 
 Lakoff, George and Mark Johnsen. *Metaphors We Live By.* University of Chicago Press, 2003.
 
 Latour, Bruno. *Pandora’s Hope: Essays On The Reality Of Science Studies.* Harvard University Press, 1999, p. 304.
 
-Nicoletti, Leonardo and Dina Bass. “Humans Are Biased. Generative AI Is Even Worse.” *Bloomberg Technology,* 9 June 2023, https://www.bloomberg.com/graphics/2023-generative-ai-bias/.
+Nicoletti, Leonardo and Dina Bass. “Humans Are Biased. Generative AI Is Even Worse.” *Bloomberg Technology,* 9 June 2023, [https://www.bloomberg.com/graphics/2023-generative-ai-bias/]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Noble, Safiya Umoja. *Algorithms of Oppression: How Search Engines Reinforce* *Racism*. New York University Press, 2018.
+Noble, Safiya Umoja. *Algorithms of Oppression: How Search Engines Reinforce Racism*. New York University Press, 2018.
 
-United Nations. *Emissions Gap Report 2021: The Heat Is On,* 2021, https://www.unep.org/resources/emissions-gap-report-2021.
+United Nations. *Emissions Gap Report 2021: The Heat Is On,* 2021, [https://www.unep.org/resources/emissions-gap-report-2021]{color="#3474ba" cmyk="81 52 0 0"}.
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces usage guidelines, visit https://writingspaces.org.
 

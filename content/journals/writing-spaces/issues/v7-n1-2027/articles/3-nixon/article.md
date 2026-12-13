@@ -4,10 +4,10 @@ author:
 - name: Burke Nixon
 abstract: 'This essay explores the importance of considering our readers’ thoughts and feelings as we write and argues that empathy is an essential ingredient of academic writing.[^1] The author reflects on some embarrassing writing feedback he received in graduate school and what that feedback ultimately taught him about writing empathetically. Reflecting on the differences between empathizing “in real life” versus empathizing on the page, the essay urges writers to imagine the possible reactions of their readers, including the possibility that the reader will be bored or confused. Critiquing a “rulebased” approach to writing, the essay reframes academic writing as a series of ethical and empathetic choices a writer makes on behalf of one’s readers. Ultimately, the author suggests that empathy in writing is like empathy in other areas of life: complex, difficult to achieve, but absolutely necessary.'
 short-title: “Why Am I Reading This?”
-short-authors: Nixon
+short-authors: Burke Nixon
 volume: 7
 year: 2027
-start-page: 33
+start-page: 30
 end-page: 41
 chapter-number: 3
 reading-order:
@@ -21,13 +21,13 @@ license: This work is licensed under the Creative Commons Attribution-NonCommerc
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 toc-section: Rhetoric, Reading, and Writing Studies
+start-page-locked: true
 ---
-
 # Part 1: In Which I Receive Some Very Negative Feedback
 
 Let me start by telling you about the most humiliating writing experience I’ve ever had. Years ago, I was in my first semester of grad school, taking a creative writing class taught by a cranky, funny, brilliant, aging fiction writer who was one of my literary heroes. I’d applied to this school almost entirely because of him. Naturally, when it was my turn to submit a story for the class to discuss, I wrote the entire thing the night before it was due, in a caffeine-fueled burst of genius. I knew my professor would love it.
 
-When we workshopped my story in class the next week, I had to listen to my classmates talk about it first. Although they were trying to be polite, it was obvious that none of them liked it. They asked a series of impertinent questions: *Who are these people? What is the point of this story? Why* *doesn’t anything actually happen?* I took notes on everything they said, while secretly disregarding all their advice. These people clearly weren’t capable of appreciating my art. But I knew our professor would appreciate it. He’d set them straight.
+When we workshopped my story in class the next week, I had to listen to my classmates talk about it first. Although they were trying to be polite, it was obvious that none of them liked it. They asked a series of impertinent questions: *Who are these people? What is the point of this story? Why doesn’t anything actually happen?* I took notes on everything they said, while secretly disregarding all their advice. These people clearly weren’t capable of appreciating my art. But I knew our professor would appreciate it. He’d set them straight.
 
 My hero, however, did not set them straight. Not only did he agree with my classmates---he seemed truly baffled by the story. Even worse, he seemed baffled that the writer of such a story could be a student in his graduate creative writing program. Feeling increasingly nauseated, I waited for the conversation to shift to the story’s strong points, but it never did. At the end of class, he returned his copy of the story with his writing all over it. Maybe he’d said something nice in his notes, something that he forgot to say in class? Maybe there was a silver lining in his comments?
 
@@ -61,7 +61,7 @@ So what can we do about it? How can we empathize with an audience who isn’t th
 
 The first and most important step, I’d argue, is simply being aware of your reader. Unless you’re writing something that’s just meant for yourself---notes, a diary, etc.---*someone* will be reading what you write. What do you want to *do* for that reader? What reaction do you want them to have? What can you do to make the reading experience a positive one?
 
-The best writers are never oblivious to the needs of their audience, even if that audience is separated from them by time and space. And they understand that different audiences might require different things. They ask themselves: *Who am I actually writing this for? What will they be expecting?* *What can I do to impact them in a way that helps me achieve my purpose?* Considering these questions is a great first step for anything you’re writing---from an email to a research paper to a crime novel. Understanding our particular audience can shape what we decide to say and how we decide to say it.
+The best writers are never oblivious to the needs of their audience, even if that audience is separated from them by time and space. And they understand that different audiences might require different things. They ask themselves: *Who am I actually writing this for? What will they be expecting? What can I do to impact them in a way that helps me achieve my purpose?* Considering these questions is a great first step for anything you’re writing---from an email to a research paper to a crime novel. Understanding our particular audience can shape what we decide to say and how we decide to say it.
 
 Empathetic writing also requires another important kind of awareness: the awareness that any piece of writing can go wrong. This requires us to look honestly at what we’ve written and consider it through the eyes of our intended audience: Will this part bore my reader? Will that part confuse them? Does this part actually add anything? Will this part be hard to read? Will my reader be able to see how I got from *there* to *here* or do I need to make the connection clearer? Will my reader understand *why* I’m talking about this?
 
@@ -107,7 +107,7 @@ And, of course, the way you express your particular interests, passions, or pers
 
 We don’t want to lose our audience, but we don’t want to lose *ourselves*, either. And striking that balance is one of the trickiest parts of writing. The legendary scholar and activist bell hooks once wrote about the importance of communicating in a way that recognizes the “particularity and uniqueness” of one’s audience (11). What she’s describing isn’t just good communication---it’s empathy. But it’s important to remember that what makes hooks such a special writer herself is her ability to recognize each individual audience while also expressing her own “particularity and uniqueness.” To truly connect with others, we have to be willing to offer our distinctive perspective.
 
-Genuine empathy also requires humility. In her book *Changing the* *Subject: A Theory of Rhetorical Empathy*, scholar and teacher Lisa Blankenship acknowledges that “empathy can be boiled down to a focus on audience and trying to best anticipate what communicative approach will be most effective,” but she suggests that it can also mean much more than that (115). In her view, empathizing with our audience might mean actually listening to them, or sharing our own personal experiences, or being willing to change our minds, rather than just trying to change the minds of others. This deeper kind of empathy “goes beyond audience analysis and considering audience and instead asks that we become vulnerable enough to consider our own motives, our blind spots, and our prejudice” (11). We can’t truly empathize with our audience if we think we’re always right.
+Genuine empathy also requires humility. In her book *Changing the Subject: A Theory of Rhetorical Empathy*, scholar and teacher Lisa Blankenship acknowledges that “empathy can be boiled down to a focus on audience and trying to best anticipate what communicative approach will be most effective,” but she suggests that it can also mean much more than that (115). In her view, empathizing with our audience might mean actually listening to them, or sharing our own personal experiences, or being willing to change our minds, rather than just trying to change the minds of others. This deeper kind of empathy “goes beyond audience analysis and considering audience and instead asks that we become vulnerable enough to consider our own motives, our blind spots, and our prejudice” (11). We can’t truly empathize with our audience if we think we’re always right.
 
 Likewise, we can’t empathize with our audience if we’re merely trying to impress them or demonstrate our own intellectual superiority. Writing empathetically means aiming to understand our audience and be understood by them. As my student Akina observes:
 
@@ -139,7 +139,7 @@ Batson, C. Daniel. “These Things Called Empathy: Eight Related but Distinct Ph
 
 Blankenship, Lisa. *Changing the Subject: A Theory of Rhetorical Empathy*. Utah State University Press, 2019.
 
-Ede, Lisa, and Andrea Lunsford. “Audience Addressed/Audience Invoked: The Role of Audience in Composition Theory and Pedagogy.” *College* *Composition and Communication*, vol. 35, no. 2, May 1984, pp. 155--171.
+Ede, Lisa, and Andrea Lunsford. “Audience Addressed/Audience Invoked: The Role of Audience in Composition Theory and Pedagogy.” *College Composition and Communication*, vol. 35, no. 2, May 1984, pp. 155--171.
 
 Gibson, Richard Hughes. “Past Lives of the Paragraph.” *The Hedgehog Review*, 14 July 2022, www.hedgehogreview.com/issues/re-enchantment/articles/ past-lives-of-the-paragraph.
 

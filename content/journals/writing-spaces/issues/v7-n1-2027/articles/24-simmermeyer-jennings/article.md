@@ -5,10 +5,10 @@ author:
 - name: Alex Jennings
 abstract: In this new reality where it seems like being immersed in the AI-scape to some degree is simply *inescapable*, we wanted to draw from general conversations about AI and writing to develop ways to frame such conversations to student users.[^1] We created the activity we share with you in this chapter to help illustrate how generative AI tools work and to examine the relationships among voice, authorship, and autonomy. We acknowledge that this conversation is packed with a variety of nuances when it comes to degree of use, however, and posit that it is something that should be carefully considered when determining levels of engagement. In a world where AI use is being discussed as a tool to in some ways “replace” or do writing for us, we hope this chapter invites you to think deeper about how you decide to engage (or not) with generative AI.
 short-title: Whose Voice Is It Anyway?
-short-authors: Simmermeyer and Jennings
+short-authors: Megan Simmermeyer and Alex Jennings
 volume: 7
 year: 2027
-start-page: 329
+start-page: 294
 end-page: 305
 chapter-number: 24
 source-file: 24Simmermeyer-Jennings.pdf
@@ -21,15 +21,15 @@ images-of-text:
 - figure-p010-1.png
 teacher-resources: separate
 toc-section: Algorithms and AI
+start-page-locked: true
 ---
-
 # Introduction
 
 As two college writing instructors, we ask our students, “What do you know about ChatGPT?”, initiating what will end up being an ongoing semester-long conversation about generative AI (GenAI) tools and writing. Before you read on, take a brief moment to inventory and think about what you know about ChatGPT. Recall your instructors’ policies about generative AI usage on their syllabi. What are they? Does each class have a policy? What are your general attitudes toward AI?
 
 Whether we like it or not, we’ve all been thrown into this new and evolving generative AI landscape, and it isn’t going away anytime soon. IBM says GenAI will continue “to reshape the way we interact with technology and access information, making [it] a pivotal part of the modern digital landscape,” so it only makes sense that we take some time to understand what that landscape looks like and what interacting with it means for our own voices as writers and how they show up in our future personal and professional relationships and workforces. In this chapter, we will pull back the curtain on how GenAI writing tools like ChatGPT actually work. As we learn and become informed users, we can better evaluate our GenAI use, benefits, and what may be at stake when we use it for certain types of writing situations over others.
 
-To start, Peter Elbow, a well-established Writing Studies scholar, offers an easy way of thinking about voice and writing. He says, “With practice, people can learn to write prose that ‘has a voice’ and ‘sounds like a person,’ and interestingly, when they do, their words are more effective at *carrying* *meaning*” (176). This is important to think about, especially when GenAI is thrown into the frame. We will establish later how human connection and understanding goes hand in hand with our writerly voice, and how ChatGPT may be good at generating language, but it has some glaring limitations when it comes to its own “voice” because of its inability to understand language like we as humans do.
+To start, Peter Elbow, a well-established Writing Studies scholar, offers an easy way of thinking about voice and writing. He says, “With practice, people can learn to write prose that ‘has a voice’ and ‘sounds like a person,’ and interestingly, when they do, their words are more effective at *carrying meaning*” (176). This is important to think about, especially when GenAI is thrown into the frame. We will establish later how human connection and understanding goes hand in hand with our writerly voice, and how ChatGPT may be good at generating language, but it has some glaring limitations when it comes to its own “voice” because of its inability to understand language like we as humans do.
 
 In both the classroom and beyond, we are asking for you to engage in the process of writing and consider how your personal voice can lead you along unexpected, delightful paths. In “Large Language Models Write Answers,” professor and Writing Studies scholar, Annette Vee, reminds us that in composition, “We ask students to generate ideas, form questions, examine their own experiences, and ‘make productive use of uncertainty’” (177). Rather than seeking definitive answers in the early stages of a writing process, we are asking for that questioning, that uncertainty. S. Scott Graham, professor of rhetoric and writing, points out, too, “This is part of the reason [author] Ann Lamott’s “Shitty First Drafts” is such a popular assigned reading in writing education: It’s a colorful way to encourage students to get literally any text on paper so that they can actually start practicing the more robust and recursive revision/drafting practices that lead to high quality writing” (166--67). It is in the process that we discover ourselves, and it is in the process that we begin to uncover our unique voices and ways of approaching writing.
 
@@ -61,7 +61,7 @@ Similarly, Royster, a Black scholar, echoes Tan’s experiences about how non-do
 
 The other woman had formed an opinion about how she believed Royster *should* sound as a Black woman, and when Royster’s speech in this particular setting matched the woman’s stereotyped perception, she praised Royster for it. In reality, as Royster points out, she has “a range of voices” and she values being able to shift between them based on her purpose and audience. Rather than “appropriat[ing] academic language,” as the audience member believes, Royster is utilizing her range of voices, and her essay calls to mind what it means for us to be heard and really listened to when we speak in a multitude of ways that feel comfortable and authentic to us based on where and to whom we speak.
 
-*Take a moment to pause and consider your own voice. When do you feel like* *your voice is most heard whether that be in conversation or in your writing?*
+*Take a moment to pause and consider your own voice. When do you feel like your voice is most heard whether that be in conversation or in your writing?*
 
 When posed to our students, they shared that they feel most heard at times when people give them verbal and nonverbal listening cues, offering things like head nods and eye contact. Others mentioned they felt most heard in one-on-one or small group environments, suggesting connection was important to feel they were being taken seriously. These types of rhetorical transactions are important to keep in mind as we consider what we value within our own voices.
 
@@ -81,13 +81,13 @@ So far, we’ve looked at how LLMs work and how our voices appear in writing, an
 
 To begin, please respond the prompt below:
 
-> *Tell me why your favorite artist is such an amazing musician. Give* *examples. You can approach the prompt however you wish, but make* *it personal and highlight the elements of your chosen artist that make* *them the most special to you, whether that lies in the realm of their* *talent, their performances on stage, interviews, etc. We’re essentially asking you to advocate for your artist as if you were recommending them.*
+> *Tell me why your favorite artist is such an amazing musician. Give examples. You can approach the prompt however you wish, but make it personal and highlight the elements of your chosen artist that make them the most special to you, whether that lies in the realm of their talent, their performances on stage, interviews, etc. We’re essentially asking you to advocate for your artist as if you were recommending them.*
 
 After responding to the prompt, take note and think about your tone, style, the formality of the language you used, the memories and personal experiences you chose to weave in.
 
 Our students pointed out distinct elements related to their audience, tone, and structure. One student said they always try to incorporate humor or satire into their writing, no matter what it is they’re writing about, always using witty and snappy prose. Others pointed out that they were naturally writing informally and that the tone of their responses felt casual and conversational. Another common element across a number of responses was the way they wrote about their favorite artists. Many of the students included memories and explained the feelings the artist’s music elicited and recalled how the music influenced parts of their lives, making for a variety of chronological approaches and structures.
 
-For example, in my response (Alex), I wrote about Chappel Roan and the first time I heard “Pink Pony Club.” I was in my garage and literally just parked my tractor after cutting the grass on a really hot July day. The song elicited so much queer joy (and pain) and was just such a good time. I opened my response with “My favorite artist is your favorite artist’s favorite artist,” (https://www.youtube.com/watch?v=L94zTNhLnXo&t=229s) which famously circulated on TikTok after Jimmy Fallon asked her about the statement which she explained was a play on Sasha Colby saying “I’m your favorite drag queen’s favorite drag queen,” further adding a layer of queer whimsy. Many of these characteristics closely aligned with things the students valued when it came to identifying when they felt their writerly voices were most apparent and heard.
+For example, in my response (Alex), I wrote about Chappel Roan and the first time I heard “Pink Pony Club.” I was in my garage and literally just parked my tractor after cutting the grass on a really hot July day. The song elicited so much queer joy (and pain) and was just such a good time. I opened my response with [“]{color="#1155cc"}[My favorite artist is your favorite artist’s favorite artist]{color="#3474ba" cmyk="81 52 0 0"}[,”]{color="#1155cc"} (https://www.youtube.com/watch?v=L94zTNhLnXo&t=229s) which famously circulated on TikTok after Jimmy Fallon asked her about the statement which she explained was a play on Sasha Colby saying “I’m your favorite drag queen’s favorite drag queen,” further adding a layer of queer whimsy. Many of these characteristics closely aligned with things the students valued when it came to identifying when they felt their writerly voices were most apparent and heard.
 
 Now we invite you to interact with a LLM. Open a new browsing tab and navigate to your chosen LLM. Input our initial prompt, and ask it to tell you why the artist you chose to write about is its favorite. Once you’ve done this, read its response and compare it to yours. Take note of the things we identified in our own written responses like tone, audience, chronology, structure, and style. What did it do well? What didn’t it do well? Did anything feel odd about it? Ask it about another artist or two and take a look at what it says about them.
 
@@ -97,7 +97,7 @@ Several students said it responded with hits, singles, and lyrics that were made
 
 Students also noticed that ChatGPT’s responses were standardized, always followed the same structure, and used the same repetitive adjectives, concluding that there was a major lack of emotion, uniqueness, and personal connection across the text that GPT generated. In my (Megan) example that I modeled for my students, I examined these moments of repetition and made-up songs. When a LLM produces information that is inaccurate or misleading, this is known as a “hallucination.” This happens because the LLM does not know what is true; remember, it is only producing predicted text based on the data it has been trained on. Writing about the lead singer of the band Motionless in White, Chris Motionless, I shared my personally written response with my students, and followed with a preview of what GPT wrote about Motionless. In the figure below, I highlighted themes that continuously appeared no matter how many questions I prompted GPT with, and I noticed that the responses often contained hallucinations, like the incorrect song and album pairing below, as well as other instances where GPT produced themes for music videos that didn’t quite match.
 
-![A slide headed Give me examples. showing part of a ChatGPT answer about the musician Chris Motionless, with repeated words highlighted in yellow and one song and album pairing boxed in red; the slide’s text is given in full below.](assets/figure-p010-1.png)\
+![A slide headed Give me examples. showing part of a ChatGPT answer about the musician Chris Motionless, with repeated words highlighted in yellow and one song and album pairing boxed in red; the slide’s text is given in full below.](assets/figure-p010-1.png){width=315.0pt}\
 Figure 1: Screenshot of a slide I (Megan) shared with my class to illustrate the flaws in ChatGPT’s responses. With the highlighted words/phrases, I found that GPT often repeated them despite further prompting, often without deviating from the original information. In the boxed section, GPT hallucinated an incorrect song and album pairing, the correct album for “Puppets 3” being *Reincarnate.* (Image by Megan Simmermeyer)
 
 In examining the differences between their writing and that of ChatGPT’s generated content, students asked questions that were informed both by the activity and the Royster, Tan, and Vee readings, like:
@@ -114,15 +114,15 @@ However, when we dig deeper into what we value about writing, we are left with a
 
 # Works Cited
 
-Bailey, Kristin DeMint; An Ha; and AJ Outlar. “What Color Is My Voice? Academic Writing and the Myth of Standard English.” *Writing* *Spaces: Readings on Writing*, vol. 5, edited by Trace Daniels-Lerberg, Dana Driscoll, Mary Stewart, and Matthew Vetter, vol. 5, Parlor Press, 2023, pp. 63--86, https://parlormultimedia.com/writingspaces/what-color-is-my-voice-academic-writing-and-the-myth-of-standard-english/.
+Bailey, Kristin DeMint; An Ha; and AJ Outlar. “What Color Is My Voice? Academic Writing and the Myth of Standard English.” *Writing Spaces: Readings on Writing*, vol. 5, edited by Trace Daniels-Lerberg, Dana Driscoll, Mary Stewart, and Matthew Vetter, vol. 5, Parlor Press, 2023, pp. 63–86, [https://parlormultimedia.com/writingspaces/what-color-is-my-voice-academic-writing-and-the-myth-of-standard-english/]{color="#3474ba" cmyk="81 52 0 0"}.
 
 Bender, Emily M.; Timnit Gebru; Angelina McMillan-Major; and Shmargaret Shmitchell. “On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?” Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (FAccT), 2021, pp. 610--23.
 
-Byrd, Antonio. “Where We Are: AI and Writing Truth-Telling: Critical Inquiries on LLMs and the Corpus Texts That Train Them.” *Composition* *Studies,* vol. 51.1, pp. 135--42, Spring 2023, https://compstudiesjournal.com/wp-content/uploads/2023/06/byrd.pdf.
+Byrd, Antonio. “Where We Are: AI and Writing Truth-Telling: Critical Inquiries on LLMs and the Corpus Texts That Train Them.” *Composition Studies,* vol. 51.1, pp. 135–42, Spring 2023, [https://compstudiesjournal.com/wp-content/uploads/2023/06/byrd.pdf]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Elbow, Peter. “Voice in Writing Again: Embracing Contraries.” *College* *English*, vol. 70, no. 2, 2007, pp. 168--88. JSTOR, http://www.jstor.org/stable/25472259. Accessed 14 Mar. 2025.
+Elbow, Peter. “Voice in Writing Again: Embracing Contraries.” *College English*, vol. 70, no. 2, 2007, pp. 168--88. JSTOR, http://www.jstor.org/stable/25472259. Accessed 14 Mar. 2025.
 
-Graham, S. Scott. “Post-Process but Not Post-Writing: Large Language Models and a Future for Composition Pedagogy.” *Composition Studies*, vol. 51.1, pp. 162--68, Spring 2023, https://compstudiesjournal.com/wp-content/uploads/2023/06/graham.pdf. IBM. “What Are Large Language Models (LLMs)?” *ibm.com*, 2 Nov. 2023, www.ibm.com/think/topics/large-language-models.
+Graham, S. Scott. “Post-Process but Not Post-Writing: Large Language Models and a Future for Composition Pedagogy.” *Composition Studies*, vol. 51.1, pp. 162–68, Spring 2023, [https://compstudiesjournal.com/wp-content/uploads/2023/06/graham.pdf]{color="#3474ba" cmyk="81 52 0 0"}. IBM. “What Are Large Language Models (LLMs)?” *ibm.com*, 2 Nov. 2023, www.ibm.com/think/topics/large-language-models.
 
 Jennings, Alex. “Chat(GPT)-ing about the Affordances Generative AI Tools Offer for ADHD Writers.” *Xchanges*, vol. 19, issue 1, Spring 2025.
 
@@ -130,9 +130,9 @@ Lester, Glenn; Taylor Lucas; Sydney Doyle; and Alison Overcash. “We Write Beca
 
 Royster, Jacqueline Jones. “When the First Voice You Hear Is Not Your Own.” *College Composition and Communication*, vol. 47, no. 1, 1996, pp. 29--40. JSTOR, www.jstor.org/stable/358272. Accessed 19 Nov. 2020.
 
-Tan, Amy. “Mother Tongue.” University of Missouri-St. Louis, 1990, https:// www.umsl.edu/~alexanderjm/Mother%20Tongue%20by%20Tan.pdf.
+Tan, Amy. “Mother Tongue.” University of Missouri-St. Louis, 1990, [https:// www.umsl.edu/\~alexanderjm/Mother%20Tongue%20by%20Tan.pdf.]{color="#3474ba" cmyk="81 52 0 0"}
 
-Vee, Annette. “Large Language Models Write Answers.” *Composition Studies*, vol. 51.1, pp. 176--81, Spring 2023, https://compstudiesjournal.com/wp-content/uploads/2023/06/vee.pdf.
+Vee, Annette. “Large Language Models Write Answers.” *Composition Studies*, vol. 51.1, pp. 176–81, Spring 2023, [https://compstudiesjournal.com/wp-content/uploads/2023/06/vee.pdf]{color="#3474ba" cmyk="81 52 0 0"}.
 
 ---. “Why ‘Just Right’ Is Wrong.” Substack.com, *Computation & Writing*, 4 Aug. 2024, annettevee.substack.com/p/why-just-right-is-wrong.
 

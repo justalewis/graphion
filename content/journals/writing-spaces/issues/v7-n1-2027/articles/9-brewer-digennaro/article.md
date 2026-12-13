@@ -5,10 +5,10 @@ author:
 - name: Kristen di Gennaro
 abstract: The word *jargon* tends to be used negatively, as something to avoid.[^1] Teachers advise students against using jargon, with the reason that people only use jargon to appear smarter or to make others feel left out for not understanding them. But as academics who often use jargon in our own writing, we argue in favor of jargon in certain contexts. In this chapter, we first present common critiques of jargon, and then offer some definitions and reasons for using jargon. We suggest that, when writers learn the jargon (or specialized language) of their disciplines and other communities, they go from being novices to experts and develop a sense of belonging through their use and understanding of jargon. We conclude by encouraging students to become aware of the contexts where you find jargon and, rather than dismiss it as useless, consider why and when speakers and writers use it.
 short-title: Pretentious or Precise?
-short-authors: Brewer and di Gennaro
+short-authors: Meaghan Brewer and Kristen di Gennaro
 volume: 7
 year: 2027
-start-page: 118
+start-page: 104
 end-page: 115
 chapter-number: 9
 source-file: 9Brewer-diGennaro.pdf
@@ -17,8 +17,8 @@ license: This work is licensed under the Creative Commons Attribution-NonCommerc
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 toc-section: Source-Based Writing, Academic Language, and Peer Review
+start-page-locked: true
 ---
-
 One of the authors of this chapter, Meaghan, was in the office of a friend who worked for a graphic design firm when she overheard the following exchange:
 
 Amy: Hey, can you send me the code for that lockup?
@@ -45,17 +45,17 @@ As writers who use jargon in our own writing, we think there is room, and even a
 
 3. begin using jargon yourself as you advance in your major or other expert communities
 
-4. and finally, give yourself a break or ask for help when reading you do for school (or elsewhere) is difficult because of the author’s use of jargon Significantly, what one person calls jargon could be what someone else
+4. and finally, give yourself a break or ask for help when reading you do for school (or elsewhere) is difficult because of the author’s use of jargon
 
-sees as everyday language used among peers. For example, here’s a typical conversation between two teachers of composition (also the authors of this chapter) talking about our class activities:
+Significantly, what one person calls jargon could be what someone else sees as everyday language used among peers. For example, here’s a typical conversation between two teachers of composition (also the authors of this chapter) talking about our class activities:
 
-> Kristen: I really like how you scaffolded the activities in your class!
+> Kristen: I really like how you [scaffolded]{.underline} the activities in your class!
 
-> Meaghan: Thanks! I think it’s helpful for students to get comfortable with those lexical bundles in the reading before they use them in their own writing. Kristen: Yes! And the same for conventions in writing. The idea of including a blueprint in the introduction is probably something they’ve seen before but may not have included in their own writing.
+> Meaghan: Thanks! I think it’s helpful for students to get comfortable with those [lexical bundles]{.underline} in the reading before they use them in their own writing. Kristen: Yes! And the same for [conventions]{.underline} in writing. The idea of including a [blueprint]{.underline} in the introduction is probably something they’ve seen before but may not have included in their own writing.
 
-> Meaghan: Especially if they’re more accustomed to writing reflective papers in the expressivist tradition.
+> Meaghan: Especially if they’re more accustomed to writing [reflective]{.underline} papers in the [expressivist tradition]{.underline}.
 
-> Kristen: Exactly! Your approach really helps prepare them for the other genres they’ll encounter across the disciplines.
+> Kristen: Exactly! Your approach really helps prepare them for the other [genres]{.underline} they’ll encounter [across the disciplines.]{.underline}
 
 Readers who are also composition instructors will find nothing unusual about the underlined words in the dialogue above, yet a college professor from another discipline who overheard this conversation commented about our use of jargon. This example illustrates the outsider vs. insider perspective in how we define *jargon*. While we may be quick to use the label *jargon* to refer to the specialized vocabulary that others use but that we don’t, we fail to identify the jargon-y nature of our own insider language. In short, we could say that jargon is in the eye, or the ear, of the beholder. In the following sections, we’ll examine criticisms of jargon to analyze how they’re defining it and what their specific objections are. We’ll then define jargon from the perspective of linguistics, which is the field that studies language, to decide whether we need jargon at all, and, if so, when.
 
@@ -117,27 +117,27 @@ That’s why we end by stating that the onus isn’t just on you, the student, t
 
 # Works Cited
 
-Hock, Hans Henrich, and Brian D. Joseph. *Language History, Language Change,* *and Language Relationship: An Introduction to Historical and Comparative* *Linguistics*. 3rd ed., Mouton de Gruyter, 2019.
+Hock, Hans Henrich, and Brian D. Joseph. *Language History, Language Change, and Language Relationship: An Introduction to Historical and Comparative Linguistics*. 3rd ed., Mouton de Gruyter, 2019.
 
-Hyland, Ken, and Tse, Polly. “Is There an ‘Academic Vocabulary’?” *TESOL* *Quarterly,* vol. 41, no. 2, 2007, pp. 235-53.
+Hyland, Ken, and Tse, Polly. “Is There an ‘Academic Vocabulary’?” *TESOL Quarterly,* vol. 41, no. 2, 2007, pp. 235-53.
 
-Neem, Johann N. “Coming Down From the Clouds: On Academic Writing.” In *A Guide to Writing Good Academic Prose, Chronicle of Higher* *Education,* 2016, pp. 18-20. https://chronicle.brightspotcdn.com/08/6f/ac1fe70fb853dc70e254f7303c60/chronfocus-academicwriting-i.pdf.
+Neem, Johann N. “Coming Down From the Clouds: On Academic Writing.” In *A Guide to Writing Good Academic Prose, Chronicle of Higher Education,* 2016, pp. 18-20. [https://chronicle.brightspotcdn.com/08/6f/ac1fe70fb853dc70e254f7303c60/chronfocus-academicwriting-i.pdf.]{color="#3474ba" cmyk="81 52 0 0"}
 
-Pinker, Steven. “Why Academics Stink at Writing.” In *A Guide to Writing* *Good Academic Prose, Chronicle of Higher Education*, 2016, pp. 4-10. https:// chronicle.brightspotcdn.com/08/6f/ac1fe70fb853dc70e254f7303c60/ chronfocus-academicwriting-i.pdf.
+Pinker, Steven. “Why Academics Stink at Writing.” In *A Guide to Writing Good Academic Prose, Chronicle of Higher Education*, 2016, pp. 4-10. [https:// chronicle.brightspotcdn.com/08/6f/ac1fe70fb853dc70e254f7303c60/ chronfocus-academicwriting-i.pdf.]{color="#3474ba" cmyk="81 52 0 0"}
 
 Rentoul, John. *The Banned List: A Manifesto Against Jargon and Cliché.* Elliott and Thompson, 2011.
 
-Schmenk, Barbara, et al. *Sloganization in Language Education Discourse:* *Conceptual Thinking in the Age of Academic Marketization*, Bristol, Blue Ridge Summit: Multilingual Matters, 2018. https://doi.org/10.21832/9781788921879.
+Schmenk, Barbara, et al. *Sloganization in Language Education Discourse: Conceptual Thinking in the Age of Academic Marketization*, Bristol, Blue Ridge Summit: Multilingual Matters, 2018. [https://doi.org/10.21832/9781788921879.]{color="#3474ba" cmyk="81 52 0 0"}
 
-Shapiro, Shawna, and Laura Aull. “Plain Language Is Key to DEI in Academe.” *Chronicle of Higher Education*, 13 Oct. 2023, https://www.insidehighered.com/opinion/views/2023/10/13/plain-language-key-dei-academe-opinion.
+Shapiro, Shawna, and Laura Aull. “Plain Language Is Key to DEI in Academe.” *Chronicle of Higher Education*, 13 Oct. 2023, [https://www.insidehighered.com/opinion/views/2023/10/13/plain-language-key-dei-academe-opinion.]{color="#3474ba" cmyk="81 52 0 0"}
 
 “Sokal Affair.” *Wikipedia*, Wikimedia Foundation, 1 Mar. 2025, https:// en.wikipedia.org/wiki/Sokal_affair.
 
 Strunk, William, and E. B White. *The Elements of Style.* 4th ed., Longman, 2000.
 
-Sword, Helen. *Stylish Academic Writing*, Harvard UP, 2012. Thonney, Teresa. “Teaching the Conventions of Academic Discourse.” *Teaching* *English in the Two-Year College*, vol. 38, no. 4, 2011, pp. 347--62.
+Sword, Helen. *Stylish Academic Writing*, Harvard UP, 2012. Thonney, Teresa. “Teaching the Conventions of Academic Discourse.” *Teaching English in the Two-Year College*, vol. 38, no. 4, 2011, pp. 347--62.
 
-Woodward-Kron, Robyn. “More Than Just Jargon---The Nature and Role of Specialist Language in Learning Disciplinary Knowledge.” *Journal of* *English for Academic Purposes*, vol. 7, no. 4, 2008, pp. 234--49. https://www.sciencedirect.com/science/article/abs/pii/S1475158508000799.
+Woodward-Kron, Robyn. “More Than Just Jargon—The Nature and Role of Specialist Language in Learning Disciplinary Knowledge.” *Journal of English for Academic Purposes*, vol. 7, no. 4, 2008, pp. 234–49. [https://www.sciencedirect.com/science/article/abs/pii/S1475158508000799.]{color="#3474ba" cmyk="81 52 0 0"}
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces usage guidelines, visit https://writingspaces.org.
 
