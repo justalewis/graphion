@@ -2334,6 +2334,12 @@ def render_epub(article_path: Path, journal_slug: str) -> Path:
     fig_filter = tpl / "figures-filter.lua"
     if fig_filter.exists():
         extra.extend(["--lua-filter", str(fig_filter)])
+    # The journal filter is not run here, so a run print sets in colour
+    # (`{color=... cmyk=...}`) would reach the XHTML as a bare `color`
+    # attribute, which epubcheck rejects; the colour step runs on its own.
+    colour_filter = tpl / "colour-filter.lua"
+    if colour_filter.exists():
+        extra.extend(["--lua-filter", str(colour_filter)])
     extra.extend(_fig_alt_filter_args())
     extra.extend(_heading_levels_filter_args())
     extra.extend(_long_description_filter_args())

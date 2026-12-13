@@ -133,6 +133,21 @@ def test_grouped_chapters_get_their_group_heads(tmp_path):
     assert _markers(out)["ua_part"] == "1"
 
 
+def test_a_dedication_gets_a_page_of_its_own_before_the_contents(tmp_path):
+    """Writing Spaces 1 is dedicated "For Wendy Bishop", on a page of its own
+    between the title pages and the contents."""
+    issue = _issue_folder(tmp_path, dedication="For Wendy Bishop")
+
+    out = conversion.render_front_matter(ISSUE, JOURNAL, _articles(issue), None, issue)
+
+    pages = _text(out)
+    assert len(pages) == 3, "cover, dedication, contents"
+    # pypdf reads the italic W's kerning as a space ("W endy")
+    assert "".join(pages[1].split()) == "ForWendyBishopii"
+    assert "Contents" in pages[2]
+    assert _markers(out)["ua_part"] == "1"
+
+
 def test_contents_numbered_false_leaves_the_numbers_off(tmp_path):
     issue = _issue_folder(tmp_path, **{"contents-numbered": False})
 

@@ -898,7 +898,16 @@ def strip_furniture(lines: list, layout: Layout) -> tuple:
     test than matching their wording: a running head carries the author
     names or the short title, and either can be mistaken for body copy by
     any content-based rule.
+
+    The block's top is learned from where most pages start, and a page can
+    start a few points higher: Writing Spaces 1 sets eight pages 4.3 to
+    4.5pt above the rest, and a fixed 4pt allowance threw away each one's
+    first line, a heading among them. A running head stands at least a
+    line clear of the text (18.9pt or more across Writing Spaces 1-7), so
+    a line less than half a line above the block is the block's own.
     """
+    pitch = layout.line_pitch or layout.body_size * 1.2
+    slack = max(4.0, pitch / 2)
     kept, dropped = [], []
     for line in lines:
         # Furniture is always set small. Without this guard the chapter
@@ -907,7 +916,7 @@ def strip_furniture(lines: list, layout: Layout) -> tuple:
         # gets thrown away with it.
         small = line.size <= layout.body_size + 0.5
         is_folio = bool(re.fullmatch(r"[\divxlcDIVXLC]+", line.plain.strip()))
-        above_block = line.top < layout.body_top - 4
+        above_block = line.top < layout.body_top - slack
         below_block = line.top > layout.body_bottom + 4
         if small and (above_block or (below_block and is_folio)):
             dropped.append(line)
@@ -1486,8 +1495,12 @@ def assemble(lines: list, layout: Layout, vocab: set, compounds: set,
                 and last_body[1][-1].page < line.page
                 and not _ENDS_SENTENCE_RE.search(blocks[last_body[0]][1])):
             flush()
-            index, held, opened_on_initial = last_body
-            if index < len(blocks) and blocks[index][0] == "body":
+            # Putting out what stood between can forget the paragraph: a
+            # figure caption set in note type was held as a note, and is
+            # no note. The line then opens a paragraph of its own.
+            resumable = last_body
+            index, held, opened_on_initial = resumable or (len(blocks), [], False)
+            if resumable and index < len(blocks) and blocks[index][0] == "body":
                 blocks.pop(index)
                 buffer = held
                 kind = "body"

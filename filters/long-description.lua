@@ -29,6 +29,12 @@
 
 local descriptions = {}
 local count = 0
+-- An issue re-typeset to match a printed original can ask for its PDF
+-- descriptions to be set without ink (`long-descriptions-print: hidden`
+-- in `_issue.yaml`): the original printed none, and a paragraph it did not
+-- have moves every page after it. The text is still there and tagged, for
+-- a screen reader; HTML and EPUB keep the visible disclosure.
+local hidden_in_print = false
 
 local function basename(path)
   return (path or ""):gsub("^.*[/\\]", "")
@@ -63,6 +69,10 @@ local function described_blocks(blocks, id)
     end
   end
   local para = pandoc.Para(inlines)
+  if FORMAT == "typst" and hidden_in_print then
+    return {pandoc.RawBlock("typst", "#hidden-description[" ..
+      pandoc.write(pandoc.Pandoc({para}), "typst"):gsub("%s+$", "") .. "]")}
+  end
   -- The EPUB keeps the image's aria-describedby, so the paragraph has to
   -- carry the id it names. Without it epubcheck fails the container
   -- (RSC-005), which is what every Writing Spaces 7 chapter with a long
@@ -81,6 +91,8 @@ local function links_description()
 end
 
 function Meta(meta)
+  local print_mode = meta["long-descriptions-print"]
+  hidden_in_print = print_mode ~= nil and pandoc.utils.stringify(print_mode) == "hidden"
   local held = meta["long-descriptions"]
   if held then
     for key, value in pairs(held) do

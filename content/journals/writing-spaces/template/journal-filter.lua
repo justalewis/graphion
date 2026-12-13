@@ -75,15 +75,20 @@ local function split_pipes_to_linebreaks(inlines)
 end
 
 local function is_references_heading(header)
+  if header.classes and header.classes:includes("references") then
+    return true
+  end
   local txt = pandoc.utils.stringify(header):lower()
-  return txt:match("^works cited") ~= nil
+  -- "Work Cited" is how three chapters' print heads the list
+  return txt:match("^works? cited") ~= nil
       or txt:match("^references") ~= nil
       or txt:match("^bibliography") ~= nil
 end
 
 local function _is_notes_text(header)
   local txt = pandoc.utils.stringify(header):lower()
-  return txt:match("^notes%s*$") ~= nil or txt:match("^endnotes%s*$") ~= nil
+  -- "Note" where a chapter has just the one
+  return txt:match("^notes?%s*$") ~= nil or txt:match("^endnotes%s*$") ~= nil
 end
 
 -- Pipe-to-linebreak: split the inline content of every heading on
@@ -105,7 +110,9 @@ function Header(el)
   if is_references_heading(el) then
     el.level = 1
     el.identifier = "works-cited"
-    table.insert(el.classes, "references")
+    if not el.classes:includes("references") then
+      table.insert(el.classes, "references")
+    end
     return el
   end
   if _is_notes_text(el) then
@@ -176,7 +183,7 @@ local function inject_typst_dropcap(blocks)
       -- and the drop-cap block is not one, so the paragraph after it would
       -- start flush left. Give it the body indent explicitly.
       if wrap_para(block) and blocks[i + 1] and blocks[i + 1].t == "Para" then
-        blocks[i + 1].content:insert(1, pandoc.RawInline("typst", "#h(18pt)"))
+        blocks[i + 1].content:insert(1, pandoc.RawInline("typst", "#h(14.4pt)"))
       end
       break
     end
@@ -208,7 +215,8 @@ end
 -- references heading doesn't carry classes through to the body.
 local function is_notes_heading(header)
   local txt = pandoc.utils.stringify(header):lower()
-  return txt:match("^notes%s*$") ~= nil or txt:match("^endnotes%s*$") ~= nil
+  -- "Note" where a chapter has just the one
+  return txt:match("^notes?%s*$") ~= nil or txt:match("^endnotes%s*$") ~= nil
 end
 
 -- Opening raw blocks for the two end sections. Each opens a Typst content
@@ -228,18 +236,20 @@ end
 -- em. Notes set 9.5pt against the references' 10pt, so equal em values would
 -- have produced visibly different indents; the two sections sit one after the
 -- other and any difference reads as a mistake.
-local HANGING_INDENT = "15pt"
+-- Measured off the printed series: entries at 10pt on 12pt baselines,
+-- turn lines hanging 13.5pt, justified.
+local HANGING_INDENT = "13.5pt"
 
 local REFERENCES_OPEN = table.concat({
   "#block(width: 100%, breakable: true)[",
-  "#set par(first-line-indent: 0pt, hanging-indent: " .. HANGING_INDENT .. ", justify: true)",
-  "#set text(hyphenate: true)",
+  "#set par(first-line-indent: 0pt, hanging-indent: " .. HANGING_INDENT .. ", justify: true, leading: 2pt, spacing: 2pt)",
+  "#set text(size: 10pt, hyphenate: true)",
 }, "\n")
 
 local NOTES_OPEN = table.concat({
   "#block(width: 100%, breakable: true)[",
-  "#set par(first-line-indent: 0pt, hanging-indent: " .. HANGING_INDENT .. ", leading: 0.55em, justify: true)",
-  "#set text(size: 9.5pt, hyphenate: true)",
+  "#set par(first-line-indent: 0pt, hanging-indent: " .. HANGING_INDENT .. ", leading: 2pt, spacing: 2pt, justify: true)",
+  "#set text(size: 10pt, hyphenate: true)",
 }, "\n")
 
 local BLOCK_CLOSE = "]"
@@ -269,9 +279,7 @@ local function inject_typst_hanging_indent(blocks, is_review)
     end
 
     if opener then
-      if not is_review then
-        table.insert(out, pandoc.RawBlock("typst", "#pagebreak()"))
-      end
+      -- Writing Spaces runs its end matter on from the text: no forced page.
       table.insert(out, block)
       table.insert(out, pandoc.RawBlock("typst", opener))
       i = i + 1
@@ -308,7 +316,7 @@ local function has_explicit_notes_heading(blocks)
   for _, block in ipairs(blocks) do
     if block.t == "Header" then
       local txt = pandoc.utils.stringify(block):lower()
-      if txt:match("^notes%s*$") or txt:match("^endnotes%s*$") then
+      if txt:match("^notes?%s*$") or txt:match("^endnotes%s*$") then
         return true
       end
     end
@@ -316,11 +324,46 @@ local function has_explicit_notes_heading(blocks)
   return false
 end
 
+local function typst_of(blocks)
+  local out = pandoc.write(pandoc.Pandoc(blocks), "typst")
+  return (out:gsub("%s+$", ""))
+end
+
+local function is_licence_note(content)
+  local txt = pandoc.utils.stringify(content)
+  return txt:match("^%s*This work is licen[cs]ed") ~= nil
+end
+
+-- Volumes 1 to 4 mark the licence note with an asterisk, outside the
+-- numbered sequence; volumes 5 to 7 number it 1 like any other note.
+local ASTERISK_DESIGNS = { ws1 = true, ws2 = true, ws3 = true, ws4 = true }
+
+local function mark_licence_note(doc)
+  local design = doc.meta.design and pandoc.utils.stringify(doc.meta.design) or ""
+  if not ASTERISK_DESIGNS[design] then return doc end
+  return doc:walk({
+    Note = function(el)
+      if is_licence_note(el.content) then
+        return pandoc.RawInline("typst",
+          '#footnote(numbering: "*")[' .. typst_of(el.content) .. ']'
+          .. "#counter(footnote).update(n => n - 1)")
+      end
+    end,
+  })
+end
+
 local function collect_typst_endnotes(doc)
+  -- The series sets notes at the foot of the page. Only a chapter that
+  -- printed its own Notes section gathers them there, and its licence note
+  -- still foots the opening page.
+  if not has_explicit_notes_heading(doc.blocks) then
+    return doc
+  end
   -- First pass: walk and rewrite Note inlines.
   local idx = 0
   doc = doc:walk({
     Note = function(el)
+      if is_licence_note(el.content) then return nil end
       idx = idx + 1
       table.insert(collected_notes, el.content)
       -- Emit a Typst-native superscript so the marker matches the
@@ -372,7 +415,7 @@ local function collect_typst_endnotes(doc)
       table.insert(new_blocks, block)
       if block.t == "Header" then
         local txt = pandoc.utils.stringify(block):lower()
-        if txt:match("^notes%s*$") or txt:match("^endnotes%s*$") then
+        if txt:match("^notes?%s*$") or txt:match("^endnotes%s*$") then
           for _, b in ipairs(emit_notes_blocks()) do
             table.insert(new_blocks, b)
           end
@@ -571,7 +614,9 @@ local function breakable_url(text)
   local parts = {}
   if FORMAT == "typst" then
     for _, seg in ipairs(url_segments(text)) do
-      table.insert(parts, "#box(" .. typst_string(seg) .. ")")
+      -- baseline: a box sits its bottom on the baseline; lowering it by the
+      -- text's depth keeps the URL on the line instead of 2.5pt above it.
+      table.insert(parts, "#box(baseline: 0.25em, " .. typst_string(seg) .. ")")
     end
     return pandoc.RawInline("typst", table.concat(parts, "#sym.zws"))
   end
@@ -598,6 +643,11 @@ local url_filter = {
     end
   end,
 }
+
+-- A run the printed book sets in colour (`colour-filter.lua`, beside this
+-- file, so the EPUB render can run it without the rest of this filter).
+local colour_filter = dofile(pandoc.path.join({
+  pandoc.path.directory(PANDOC_SCRIPT_FILE), "colour-filter.lua"}))[1]
 
 -- The template's title block carries the document's only <h1>. Body heads
 -- arrive from the Markdown at level 1, and the references head is promoted
@@ -636,6 +686,138 @@ local function demote_headings(blocks)
   }).content
 end
 
+local EM_DASH = "—"
+
+local function typst_epigraphs(blocks)
+  return pandoc.walk_block(pandoc.Div(blocks), {
+    Div = function(el)
+      if not el.classes:includes("epigraph") then return nil end
+      local body, source = {}, nil
+      for i, b in ipairs(el.content) do
+        local txt = pandoc.utils.stringify(b)
+        if i == #el.content and i > 1
+            and (txt:find("^%s*" .. EM_DASH) or txt:match("^%s*%-%-%-")) then
+          source = b
+        else
+          table.insert(body, b)
+        end
+      end
+      local args = {}
+      if el.attributes["align"] == "center" then table.insert(args, "centered: true") end
+      if el.attributes["source-gap"] then
+        table.insert(args, "source-gap: " .. el.attributes["source-gap"])
+      end
+      if source then table.insert(args, "source: [" .. typst_of({ source }) .. "]") end
+      return pandoc.RawBlock("typst",
+        "#epigraph(" .. table.concat(args, ", ") .. ")[" .. typst_of(body) .. "]")
+    end,
+  }).content
+end
+
+-- A boxed tip (::: {.tip}), as Technical Writing Spaces prints "Useful
+-- tip:" boxes. Written as a call with its body in parentheses, so
+-- table_lock.py finds it the way it finds a table and holds it to the
+-- print's drawing.
+local function typst_tips(blocks)
+  return pandoc.walk_block(pandoc.Div(blocks), {
+    Div = function(el)
+      local kind = el.classes:includes("tip") and "tip"
+        or el.classes:includes("callout") and "callout" or nil
+      if not kind then return nil end
+      -- a callout (a comment on a sample text) says so; a tip is the default
+      local open = kind == "tip" and "#tip-box([" or '#tip-box(kind: "callout", ['
+      return pandoc.RawBlock("typst", open .. typst_of(el.content) .. "])\n")
+    end,
+  }).content
+end
+
+-- An image set with its caption beneath it, as ingest writes it: the image,
+-- a hard line break, then "Figure 3. ..." in the same paragraph. Typst gets
+-- a figure with that caption, so the caption is set as the series sets it
+-- (10pt, flush) and tagged as the figure's caption rather than as body text.
+local function typst_captioned_images(blocks)
+  local out = pandoc.List()
+  for _, b in ipairs(blocks) do
+    local c = b.t == "Para" and b.content or nil
+    local ok = c and #c >= 3 and c[1].t == "Image"
+    local brk
+    if ok then
+      brk = 2
+      while c[brk] and (c[brk].t == "Space" or c[brk].t == "SoftBreak") do brk = brk + 1 end
+      ok = c[brk] and c[brk].t == "LineBreak" and c[brk + 1] ~= nil
+    end
+    if ok then
+      local caption = pandoc.List()
+      for k = brk + 1, #c do caption:insert(c[k]) end
+      while caption[1] and (caption[1].t == "Space" or caption[1].t == "SoftBreak") do
+        caption:remove(1)
+      end
+      out:insert(pandoc.Figure({ pandoc.Plain({ c[1] }) },
+        { long = { pandoc.Plain(caption) } }))
+    else
+      out:insert(b)
+    end
+  end
+  return out
+end
+
+-- Typst indents a paragraph only when it follows another paragraph. The
+-- series indents every body paragraph but the first after a head, so a
+-- paragraph after a list, a quotation, a figure or a table takes the indent
+-- explicitly. (line_lock's fitted layout corrects any the original sets
+-- otherwise.)
+local INDENT_AFTER = { BulletList = true, OrderedList = true, BlockQuote = true,
+                       Figure = true, Table = true, DefinitionList = true }
+local function is_caption_para(b)
+  return b and b.t == "Para" and b.content[1] and b.content[1].t == "RawInline"
+    and b.content[1].text == "#caption-para["
+end
+local function typst_indent_after_blocks(blocks)
+  for i = 2, #blocks do
+    if blocks[i].t == "Para" and not is_caption_para(blocks[i])
+        and (INDENT_AFTER[blocks[i - 1].t] or is_caption_para(blocks[i - 1])
+             or (blocks[i - 1].t == "Div" and (blocks[i - 1].classes:includes("tip")
+                                                or blocks[i - 1].classes:includes("callout")))) then
+      blocks[i].content:insert(1, pandoc.RawInline("typst", "#h(14.4pt)"))
+    end
+  end
+  return blocks
+end
+
+-- A caption set apart from its picture or table ("Table 2. Transition words
+-- and their functions.") is printed at 10pt, flush, like the captions under
+-- pictures; it is a paragraph of its own in the source.
+local function typst_caption_paras(blocks)
+  for i, b in ipairs(blocks) do
+    if b.t == "Para" then
+      local txt = pandoc.utils.stringify(b)
+      -- beside a table, a figure, or a box held to print's drawing
+      local function held(x)
+        return x and (x.t == "Table" or x.t == "Figure"
+          or (x.t == "Div" and (x.classes:includes("tip") or x.classes:includes("callout"))))
+      end
+      local near = held(blocks[i - 1]) or held(blocks[i + 1])
+      -- APA's form, "Table 1" with the title after it (on the next line in
+      -- print) and no stop, is a caption only beside its table or figure
+      if #txt < 400 and (txt:match("^Figure %d+[%.:]") or txt:match("^Table %d+[%.:]")
+          or txt:match("^Figures %d+ and %d+[%.:]") or txt:match("^Tables %d+ and %d+[%.:]")
+          or (near and (txt:match("^Table %d+$") or txt:match("^Figure %d+$")))
+          or txt:match("^Image %d+[%.:]") or (near and txt:match("^Fig%. %d+"))
+          or (near and (txt:match("^Table %d+%s") or txt:match("^Figure %d+%s")))) then
+        -- a caption takes no body indent
+        if b.content[1] and b.content[1].t == "RawInline" and b.content[1].text:match("^#h%(") then
+          b.content:remove(1)
+        end
+        b.content:insert(1, pandoc.RawInline("typst", "#caption-para["))
+        b.content:insert(pandoc.RawInline("typst", "]"))
+      end
+    end
+  end
+  return blocks
+end
+
+local DROP_CAP_DESIGNS = { ws3 = true, ws4 = true, ws5 = true, ws6 = true, ws7 = true }
+
 function Pandoc(doc)
   doc.meta = split_pipes_in_meta(doc.meta)
   local kind_str = doc.meta.kind and pandoc.utils.stringify(doc.meta.kind) or ""
@@ -648,18 +830,35 @@ function Pandoc(doc)
     -- through the licence URL, which then arrived broken in an href.
     doc.blocks = pandoc.walk_block(pandoc.Div(doc.blocks), url_filter).content
   end
+  if FORMAT == "typst" or FORMAT:match("^html") or FORMAT:match("^epub") then
+    doc.blocks = pandoc.walk_block(pandoc.Div(doc.blocks), colour_filter).content
+  end
   -- Which half of a split chapter this render is. A dropped initial opens a
   -- chapter; the teacher material behind it is a separate document that the
   -- printed series sets plainly, with no cap.
   local part = doc.meta["graphion-part"]
       and pandoc.utils.stringify(doc.meta["graphion-part"]) or "chapter"
   if FORMAT == "typst" then
+    local design = doc.meta.design and pandoc.utils.stringify(doc.meta.design) or ""
+    doc = mark_licence_note(doc)
     doc = collect_typst_endnotes(doc)
-    if part ~= "teacher" then
+    doc.blocks = typst_captioned_images(doc.blocks)
+    -- Volumes 1 and 2 print no drop cap.
+    if part ~= "teacher" and (design == "" or DROP_CAP_DESIGNS[design]) then
       doc.blocks = inject_typst_dropcap(doc.blocks)
     end
     doc.blocks = inject_typst_hanging_indent(doc.blocks, is_review)
-    doc.blocks = adapt_typst_tables(doc.blocks)
+    doc.blocks = typst_caption_paras(doc.blocks)
+    doc.blocks = typst_indent_after_blocks(doc.blocks)
+    doc.blocks = typst_epigraphs(doc.blocks)
+    doc.blocks = typst_tips(doc.blocks)
+    -- A body that opens with a head sets it on the opener's spacing.
+    if doc.blocks[1] and doc.blocks[1].t == "Header" then
+      doc.blocks:insert(1, pandoc.RawBlock("typst", "#first-head.update(true)"))
+    end
+    -- Tables stay on the page, upright, as the series prints them; the
+    -- landscape and 8pt treatment adapt_typst_tables gives LiCS is not
+    -- this series' design.
   elseif FORMAT:match("^html") or FORMAT:match("^epub") then
     if part ~= "teacher" then
       doc.blocks = wrap_html_opening_para(doc.blocks)

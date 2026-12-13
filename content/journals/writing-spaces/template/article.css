@@ -275,6 +275,13 @@ blockquote {
 blockquote p { text-indent: 0; margin: 0 0 0.6rem; }
 blockquote p:last-child { margin-bottom: 0; }
 
+/* An epigraph: indented, with its source set flush right beneath it, as
+   the printed chapters set them (centred where the chapter centred it). */
+.epigraph { margin: 0 2.5rem 1.2rem; }
+.epigraph p { text-indent: 0; margin: 0; }
+.epigraph p:last-child:not(:first-child) { text-align: right; }
+.epigraph[data-align="center"] p:first-child { text-align: center; }
+
 /* ---------- lists ---------- */
 
 ol, ul { margin: 1.1rem 0; padding-left: 1.9em; }

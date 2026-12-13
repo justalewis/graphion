@@ -273,6 +273,17 @@ def test_teacher_front_matter_titles_itself():
     assert out["short-title"] == "Teacher Resources"
 
 
+def test_teacher_pages_keep_the_chapter_s_running_head_and_printed_folios():
+    """The printed volumes run the chapter's heads over its teaching
+    resources and number them on from the chapter."""
+    out = conversion._teacher_front_matter(
+        {"title": "A Chapter", "short-title": "A Chapter", "start-page": 17,
+         "teacher-start-page": 27})
+    assert out["short-title"] == "A Chapter"
+    assert out["start-page"] == 27
+    assert "teacher-start-page" not in out
+
+
 def test_a_quoted_chapter_title_nests_its_quotes():
     """Writing Spaces 7 printed ““This Changes Everything. Again”: …” as
     the teacher galley's title. The printed teaching resources nest them."""
@@ -357,3 +368,9 @@ def test_asking_for_a_part_that_does_not_exist_says_why(tmp_path):
         assert "teacher-resources: separate" in str(exc)
     else:
         raise AssertionError("expected a ValueError")
+
+
+def test_a_galley_print_sets_without_a_licence_prints_none():
+    import conversion
+    fm = {"license": "This work is licensed under CC BY-NC-ND 4.0.", "print-license": False}
+    assert conversion.should_print_license(fm, "Plain body text.") is False

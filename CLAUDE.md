@@ -2307,6 +2307,819 @@ startup. Two probe shapes exist; match the one already used by the module:
 Anything touching Claude (`stylize.py`, `llm_cleanup.py`) requires
 `ANTHROPIC_API_KEY` in the environment and must stay optional.
 
+## Fidelity to a printed original
+
+A collection re-typeset from published PDFs is held to the original's look,
+not to the series' general style, and two modules measure and enforce that.
+
+**`visual_diff.py` compares a rebuilt galley with its original** page by
+page: text missing or added, words that overprint (how "14" landed on the W
+of a title), style and size changes, indents, folios, running heads, margin
+tabs, rules, page and line starts, and the share of ink in the same place,
+with an overlay image of every page that has a defect.
+`python visual_diff.py <issue dir> --originals <folder> --out <dir>` finds each
+article's original by its `source-file`. A defect is wrong whatever the
+typesetting; drift (a page or line breaking elsewhere) is scored but does not
+put a page in the report by itself.
+
+**`line_lock.py` holds a rebuild to the original's line breaks.**
+`python line_lock.py <issue dir> --originals <folder>` writes `layout.json`
+beside each `article.md`: the original's word tokens, which begin a line,
+where a word was hyphenated at a line end, and the title's lines; the same
+for its footnotes under `notes`; a `teacher` record covers Teacher Resources
+the book printed. `render_pdf` aligns those tokens with the generated Typst
+and writes `#lockbreak;` (a justified break where the paragraph is justified)
+before each matched line start, in the body and inside footnote bodies.
+Breaks are never written inside code, strings or tables, or where a
+paragraph, head, list item or cell already begins one. Text an editor has
+changed simply loses the breaks around the change. A drop cap's paragraph
+gets `#dropcap-split;` where its third line ends; the template sets the lines
+before it beside the 50.8pt initial.
+
+The record also carries the chapter's own opener (`opener`: the title's
+first baseline, the title-to-byline and byline-to-Overview gaps, or a Teacher
+Resources title's baseline), which `apply_opener` writes into the template's
+`opener-fit`, and whether and where the original sets a drop cap
+(`dropcap`, `dropcap_at`): the cap is moved to that paragraph or removed,
+since the series' chapters differ and the filter can only guess the first
+paragraph. Text with held lines is set without automatic hyphenation (every
+break and its hyphen is the original's) and may tighten its letterspacing by
+up to 0.025em (`justification-limits`), as InDesign did: a printed line can
+be 2% narrower than the face's own widths, and Typst otherwise breaks it
+early. A chapter set on other margins than its volume's gives
+`geometry-top`/`geometry-bottom` in its front matter.
+
+**`table_lock.py` holds tables to the original's drawing of them.** It finds
+each table's region in the original (by the printed words of its cells, or
+as the picture between the paragraphs around it when the original pasted in
+a screenshot), crops it at 600 dpi into `assets/held/`, and records it under
+`held` in `layout.json`. The template's `held-table` shows the crop as an
+artifact and sets the Markdown table over it with no ink, scaled to the
+region, so screen readers, search and copy get the real cells. A table the
+original prints away from where the Markdown has it is reported; move it in
+the Markdown. Typst cannot embed PDF pages in PDF/UA mode, hence raster.
+
+**`idml_styles.py` holds a chapter to the styling of the book's InDesign
+layout**, where the publisher's IDML is to hand (volume 7's, from the
+"WritingSpaces7-Accessibility Check Folder" package: the `.indd` needs
+InDesign, its `.idml` twin is plain XML).
+`python idml_styles.py <issue dir> --idml <file.idml> [--only NAME]
+[--report out.json] [--apply]` reads every story's paragraphs with each
+character's look resolved through character style, paragraph style and
+local overrides; gives each chapter the stories whose words its body holds
+(60% or more of the story's); aligns the two texts word by word; and marks
+in `article.md` the bold, italic, underline, strike-through and colour the
+layout sets, wherever they differ from the paragraph style's own look (a
+head's weight and an italic paragraph's slope are the template's). Heads
+take the layout's level (Header A, B, C are 1, 2, 3): the fit sets their look
+from print either way, but the level is the tag. Without `--apply` it only
+reports. Each rewritten paragraph is read back and refused unless its words
+and styling come out as meant.
+  - Only the paragraphs whose styling changes are rewritten (pandoc, JSON in
+    and Markdown out, one run per article); note references are held as
+    placeholders so a paragraph can be read without its notes. Tables,
+    figures, fenced blocks and indented continuations are left alone.
+  - Colour is `[text]{color="#3474ba" cmyk="81 52 0 0"}`: the journal filter
+    fills the Typst glyphs with the process colour and gives HTML the sRGB
+    (MuPDF's rendering of it, which is what the audit reads print as).
+    Word's pasted near-blacks (#424242) count as black. A URL is coloured
+    whole, or the filter that lets it break would see pieces.
+  - What the layout cannot give: line and page breaks (InDesign composes
+    them on opening; they stay `line_lock`'s, from the PDF), the Teacher
+    Resources (not in volume 7's layout), and text where the layout is a
+    later revision than the printed PDFs (volume 7's differs on 23 pages:
+    words that disagree are left as they are).
+  - It showed the template setting volume 7's second-level heads in small
+    caps; the layout's Header B is upper and lower case, and no head in the
+    book overrides that.
+  - InDesign's own PDF of volume 7 fails PDF/UA-1 (1,745 checks: untagged
+    content, links without descriptions, notes without IDs), so the layout
+    is a source of facts for the pipeline, never its output.
+  - A URL the PDF broke at a line end is two words in the Markdown and one
+    in the layout: the words are paired by their letters run together.
+  - What the layout settled for the other volumes, checked against their
+    print and applied to all seven (December 2026):
+    - Body text sets no ligatures (`Ligatures="false"`): print in every
+      volume joins none of its fi and fl pairs. The template had "liga" in
+      `features`, which overrides `ligatures: false`; heads keep theirs.
+    - Print's figures are proportional in every volume (a 1 is 4.7pt, a 0
+      5.7pt), not the tabular 5.5pt the template set: `number-width`.
+    - The same word measures 0.0042em a letter pair wider in print than in
+      Typst (roman; about 0.0055em italic), in every volume: InDesign kerns
+      optically. The template tracks body text by that much. Punctuation
+      goes the other way (InDesign sets a full stop or parenthesis
+      0.2-0.4pt tighter than the font's pairs), which tracking cannot mend.
+    - The composer justified with word spacing 80/100/133% and letter
+      spacing 0/0/0, and print agrees (a line's letter gaps do not move with
+      its word gaps in volumes 1-5 and 7; volume 6 was set with letter
+      spacing on). Typst shares any tightening between spaces and letters
+      by how far each may go, never letters last, so taking the letters'
+      room away entirely lost 20 page starts in volume 7: lines the rebuild
+      sets differently from print (a first line indented where print is
+      flush) no longer fit. The spaces now go down to 50% and the letters
+      keep a 2.5% reserve, so a tight line closes mostly in its spaces.
+    - InDesign's underline is one unbroken rule 0.1em under the baseline;
+      Typst's evaded descenders by default, so an underlined "danger" came
+      out as two rules, neither under 60% of the word, and the audit
+      reported it lost. `#show underline: set underline(evade: false, ...)`.
+    - The contributors' bios are flush (Body Copy Flush Left) in volumes 3,
+      4, 5 and 7, not 6: front matter `first-line-indent: 0pt`. The fit had
+      corrected one or two bios a chapter and the letter squeeze had
+      crammed the rest in.
+    - Volume 7's PDF ingest set 13 of the layout's Header A heads at level
+      2, all centred in print as only a top-level head is. `idml_styles.py
+      --print` gives volumes 1-6 the same reading from print: 15 heads.
+    - The ingest never read bold. `--print` reads each glyph's face, fill
+      and rules from the printed PDF (the audit's page model) and marks
+      the bold, italic, colour, underline and strike-through it shows; a
+      word's look is not enough (the comma after an italic word is often
+      roman). Volume 5's Miller prints a revision's insertions and
+      deletions in colour, underlined and struck through.
+    - The letter squeeze had also hidden ingest errors that only show once
+      a line cannot close up: a body paragraph glued onto the list item
+      before it (volume 4's Taczak lost seven page starts to it), and 25
+      paragraphs or list items split mid-sentence where print turned a page
+      (a screen reader announces a new paragraph there; a list item loses
+      its second half). They are joined in the Markdown; one that is meant
+      to break (an address) is not. Before joining a list item to the text
+      after it, look at print: seven items had swallowed the opening
+      sentence of the body paragraph after them (a sentence that starts a
+      print line at the body indent, 72.9pt), and those are split out
+      instead. Volume 7's King had print's centred "***" as a stray "*" at
+      an item's end; it is a `* * *` scene break now.
+    - The filter caps only a first paragraph that opens on a letter, so a
+      chapter opening on bold words (volume 6's Lanius and Weber,
+      "**Scenario 1:**") had no cap for line_lock to move. line_lock now sets
+      it where the original does (`_place_initial`).
+    - A printed colour under WCAG's 4.5:1 on white keeps its hue and is
+      darkened only as far as 4.5:1 (journal-filter's `readable`): volume
+      5's Miller prints insertions in orange (3.3:1) and comments in teal
+      (4.3:1). The underline and strike-through print draws with them stay,
+      so colour is never the only sign.
+    - The audit's heading-tag count reads a line set wholly in bold as a
+      head, so print's Semibold passages (volume 1's student examples) now
+      count as untagged heads. The rebuild matches print there.
+    - The audit judged a word visible if any of its characters fell outside
+      every hidden span, and a soft hyphen has no width: on the edge of a
+      held table's invisible text it read as visible, and volume 2's
+      Critical Thinking reported text printed over its tables. A character
+      with no width no longer decides it.
+    - Not yet done: the layout pulls a few text frames a line or two taller
+      (about 11 in volume 7; volume 5's print has 9 such pages, 7 beside a
+      page-start finding), and the fit has no taller frame for one page.
+    - Not causes, though they looked likely: the 198 passages tracked +20
+      hold 924 characters in all, and the stretched lines fall in body
+      text, not the Works Cited (which the layout sets ragged at 10pt).
+
+**`layout_fit.py` fits the rest, chapter by chapter.** It renders, compares
+every line and picture with the original (true baselines from the text
+matrix, not the font descriptor's bounding boxes, which two embeddings of one
+face disagree on) and records corrections under `fit` in `layout.json`:
+space before a block (`v`) or picture (`image`), a paragraph's indent
+(`indent`), a page break held before a line (`page`; `#pagelock;` inside a
+paragraph, `#blockbreak` before a block, both spacing a page tall, which
+unlike a column break is allowed inside quotations and list items), and
+styles written before a block (`pre`: a head's face, size, weight, small
+caps, alignment and `track`, the tracking that sets it to the original's
+width; a quotation's insets; a list's marker and text positions). A head's
+width is measured whole, its lines end to end: a stand-in face a percent
+wide turns a full-measure head onto a second line, and that line's first
+half alone would pass as the right width (this is also how small caps are
+told from upper and lower case). It loops until nothing moves, or for at
+most `--rounds`, and keeps the best round it measured (most pages starting
+right, then most lines placed; never one that overprinted): a chapter that
+does not settle would otherwise end on a round nobody measured, which can
+be its worst. Space is
+measured relative to the line before and only on pages that already start
+where the original's do, so a page that broke elsewhere is not mistaken for
+space to take out; and a block whose correction made lines overprint is
+listed under `blocked` and never pulled up again. That includes two blocks
+pulled so close that they read back as one line, words overprinting
+inside it. Run the three in order: `line_lock.py`, render, `table_lock.py`,
+`layout_fit.py`.
+
+Smaller fits it makes along the way: a figure's caption is set at the
+original's distance under the picture (`figure` → `cap`; the series varies
+it from 12.8pt to 18pt in a single volume, and 3pt too much is enough to
+send a figure at a page's foot over to the next page). A held page break
+between top-level blocks is weak spacing (`blockbreak`), so one that falls
+at the very top of a page, the page before having filled exactly, vanishes
+instead of leaving that page empty. Inside a list item or content block it
+is plain spacing (`hardbreak`; `_page_break` picks): weak spacing at a
+container's edge is dropped with it, and the page would not break at all.
+A break before a paragraph that opens with an indent or an emphasis
+goes before all of that markup, or the indent alone sets a blank line at the
+top of the page. An indent goes before the dash that opens an epigraph's
+attribution ("---Name"), never between the two, and is never fitted past
+60pt: one that wants more is in the wrong place, and adding to it only grows
+it. A chapter whose original prints its title with no byline (contributors,
+editors, acknowledgments) is recorded with `byline: false` in its opener,
+and the template drops the byline and runs the title in both running heads,
+as those printed pages do.
+
+**Running heads, chapter by chapter.** The verso names sit on a tab stop the
+series moved from chapter to chapter (18pt, 27.5pt and 29.9pt from the folio's
+left edge in volume 7 alone, with no rule in the folio's width), so
+`line_lock.build` measures it off the original's versos into the opener as
+`verso-at`, and the template uses it over its 18pt/27.5pt default. Every page
+after the opening one carries running head and margin tab: where the opener
+fills its page exactly, the state that says the body has begun is updated
+just below the next page's header, and gating on it alone left that page
+bare. "Past the opening page" is `p > start-page-val`, not `!=`: on the
+opening page the page counter has not yet been set when the header and
+background are drawn.
+
+**Ink and rules, as printed.** Text is solid black. The furniture's tint
+(`grey` in a design: the margin tab's label and rule, the footnote rule, the
+Overview rule where it is a single one) is RGB 50.3/51/52% from volume 3 on,
+60% black in volume 6, black in volumes 1 and 2; the tab rule is 0.5pt,
+122.4pt long (137.4pt in volume 6). Volumes 5 and 7 rule off the Overview
+with two black hairlines 0.042pt thick and 0.21pt apart
+(`overview-hairlines`), not a 0.5pt rule.
+
+**Nested lists.** `layout_fit.py` positions a list nested in an item as well
+as a top-level one, measuring its indent from the text of the item it hangs
+from (where Typst measures it from). Pandoc indents a nested list as far as
+its parent's text, so the item above, or its run-on text at the same
+depth, is what marks a nested list's first item. Word's open-circle
+second-level bullet (Wingdings, or Courier "o") is drawn by the template as
+`ring`: no body face carries the glyph.
+
+**Originals with bleed.** `visual_diff.read_pdf` and its renders work on the
+trim box: volume 7's contributors file is a printer's file, its pages set
+21pt in on a larger sheet with crop marks, and read raw every line of it
+compared 21pt out.
+
+**A chapter that changes text block after its first page.** The
+contributors' pages in volumes 3, 4, 5 and 7 open on the volume's block and
+run on in the 2010 one (297pt at x 67.5, first baseline 75.5).
+`line_lock.build` records that as `continuation`, and `apply_opener` writes
+a `#set page(...)` with those margins where the original's second page
+begins, when a block begins there (a page setting breaks the page, so inside
+a paragraph it would cut it in two).
+
+**The opening page's note.** A few chapters set the licence note on their
+opening page higher or lower than their volume does (12pt higher in three
+of volume 2's, 10pt lower in volume 5's Tremain). The opener records the
+original's last note baseline there (`note-last`) when the page has one
+note, and the template pads that entry so it and its rule land there: a
+negative pad hangs it below the frame's foot, which is how the printed page
+fits a body line the rule would otherwise push over.
+
+**Tables held across pages.** A table run on over several printed pages
+repeats its heads and common words, so the next table's text matches those
+pages too. `table_lock.find_regions` gives each printed page to the one
+table with the most of its words there, never to two; before, a continued
+table and the next one could both claim a page, which was then drawn twice.
+
+**Title breaks.** `apply_title` breaks each title line at its word count
+through the lines before it, falling back to a search for the whole line. A
+search for a line's first two words alone found "to Be" in "Last to Be
+Written, First / to Be Read" a line early.
+
+**A figure pushed to the next page** has the space above it closed to the
+original's, measured from the last line printed above it in the original,
+not the last line the record starts (the second half of a hyphenated word
+is not one).
+
+**The text frame's foot.** InDesign lets a line onto the page when its
+baseline is within the frame, so an original's 11pt body line and its 9pt
+note both end at a 589.5 baseline (volumes 3 on). Typst wants the line's
+depth inside the frame too, so the frame is cut for the deeper body line,
+with 0.1pt to spare (a line the original sets at 589.48 comes out at 589.51
+and would otherwise miss), and each footnote entry stands `note-foot` (0.6pt)
+above what follows it, taken
+out of the gap between entries: the notes keep their printed baselines, and
+a body line at 589.3 is no longer pushed to the next page.
+
+**`fidelity_audit.py`: what a reader would see differ.** `visual_diff.py`
+scores how closely line and page starts follow the original and how much ink
+lands in place. Those scores stay high when the line breaks are held, even on
+a page that is plainly wrong, so spot checks in December 2026 found faults it
+ranked low or missed: a drop cap on the wrong word with the Overview cut to
+one line (Vetter and Moroz), heads run together and a rule struck through a
+table row (Cecil-Lemkin and Gluck), a held table set over its caption
+(Laflen), a page left with one line (Blakesley), a quotation pushed down by
+extra space and its attribution squeezed (DeMint Bailey et al.). The audit
+looks for such faults directly, page by page (pages paired by folio), each
+finding graded critical, major or minor:
+
+- content: runs of text missing or added; words in another role (the
+  Overview's text set as body, a head set as text); heads run together or set
+  in another weight, case, size or alignment; drop caps missing, extra, on
+  another letter or moved.
+- layout: page starts and nearly empty pages; lines breaking elsewhere;
+  space between lines and blocks (before a quotation, after a head);
+  indents; alignment (centred, flush, right); stretched lines; reference
+  lists' hanging indents; list markers; text past the measure or into the
+  margins; text printed over text.
+- type: italic and bold lost or gained; faces other than print's and
+  fallback faces; missing glyphs; colour; size; letters set tighter or looser
+  than print (a line squeezed to fit).
+- pictures and rules: a rule through text or across tight lines; rules the
+  original does not draw; text over a picture; pictures and tables missing,
+  placed off, scaled or with other content; captions' lines, weight and room;
+  no space after a table; resolution.
+- notes, furniture (folios, running heads, margin tab), and accessibility:
+  words in the text layer print does not have (letters out of order, words
+  run together), heading tags (missing, flattened to one level, skipping),
+  figures without a real description, tables without header cells, lists not
+  tagged, language and title.
+- a catch-all: ink compared tile by tile on pages that start where print's
+  do, reported where no other check names the difference.
+
+Run it on a pair, an issue or the corpus (`--corpus issues --originals-root
+"writing spaces"`); it writes `report.json` and `index.html` (galleys worst
+first, every finding with crops of both pages). The words are read in each
+span's own order: a ligature's second letter has no width and shares its x
+with the next letter, so sorting by x reads "The" as "Teh". The spot-check
+PDFs live in `Desktop\writing spaces\audit-fixtures`; `tests/test_fidelity_audit.py`
+runs them when present.
+
+**Run to run, and the canary set.** Each of these came from a fault a fix
+pass found by hand that no check had caught:
+- **`--compare <earlier report.json>`** lists per-galley changes (critical,
+  major, page starts, the fitter's lines placed, tag counts) and flags a
+  galley that gains a critical finding, loses two or more page starts, whose
+  fit newly stops on an error, or whose tags change (`compare_reports`;
+  `compare.json` and a section at the top of `index.html`). Run 2 of the fix
+  pass cost 15 chapters page starts, found only by comparing runs by hand.
+- **A fit that stops on an error is critical.** `layout_fit` writes each
+  galley's result into the layout record (`fit_report`, with `error` and
+  `error_round` where a round would not compile; "the fit did not finish"
+  until it does), and the audit reads it (`fit_record`, `note_fit`). A
+  `#set enum(...) #v(4.5pt)` line that did not compile left so-you've-got
+  and Smith–Saxman at 1 and 5 page starts without a word.
+- **Page starts are the audit's own count** (`page_starts` on each galley),
+  and a page counts only if nothing on it prints over anything else
+  (`page_starts_overprinted` counts the rest).
+- **Where drift starts** (`drift` on each galley): the first line of each
+  stretch where print's lines and the rebuild's part by a line or more, how
+  (lower, a page later), and the block just before it (a head, a caption, a
+  picture, an indented block, a long page). "Page start wrong on six pages"
+  becomes one cause.
+- **Long pages**: a page whose last line print sets below the deepest line
+  the rebuild sets anywhere (the median of its three deepest feet) is one
+  `long page` finding; the template cannot lengthen a page, so the line goes
+  over. Print's own feet vary by a line or more, so print's commonest foot
+  is no measure.
+- **Styling lost either way**: colour print has that the rebuild sets black
+  (Miller's revision markup), strike-through and underline print draws that
+  the rebuild loses (`decoration`), and coloured text under WCAG's 4.5:1
+  (`contrast`).
+- **Markup on the page**: a Typst call, Pandoc attribute or link the
+  rebuild's text layer carries and print's does not is critical (`_LEAK`).
+  It found `\#h(21.60pt)` printed in five galleys (below).
+- **Tag counts** per galley (`structure`: H and each level, L, LI, Table,
+  Figure, Caption, Note, BlockQuote), for the compare's parity check.
+- **Width calibration** (`width` on each galley): each face's median width
+  ratio, word for word, rebuild over print. The rebuild's Adobe Garamond
+  sets about 1% narrower than print's and its italic about 1.6% narrower,
+  in every galley; `letter fit` measures a line against its face's ratio,
+  so a face's metrics are not reported as squeezed lines (a minor `fonts`
+  finding notes a face 1.5% or more off).
+- **The Markdown against print** (`check_ingest`, given the galley's
+  Markdown). Each pattern is judged by print's layout, because the text
+  alone misleads:
+  - A list item that runs past where print ends it. The item's first word
+    must open its print line (after a marker), or its opening words may be
+    another sentence's ("What have you learned" asked twice in one list).
+    The out line must be shaped like a paragraph's first line: it sits at
+    the paragraph indent, or at the margin after lines the item hung. It
+    opens with a capital, and either the line before ends a sentence or
+    the lines after it sit further out. A line that opens with a marker is
+    another item, and so is not "further out" evidence: print wraps a
+    lettered sub-item ("b. … in the United / States.") back under its
+    letter, and the next numbered item sits further out below it.
+  - A paragraph ending mid-sentence that goes on in a quotation, flagged
+    only where print sets the quotation's first line at the text's own
+    leading under it (a hung turn). A block quotation set into a sentence
+    ("as Handa puts it, > rhetoric's …") has print's space round it, and
+    all five such text-only findings were that.
+  - One caption holding two caption labels ("Fig. 1. …", "Figs. 2–6. …",
+    a capital after each) where print starts the second on a line of its
+    own.
+
+  It catches every fault the fix pass found by hand in the backups (the
+  hung turns in Westfall, Writing with Your Peers and DeMint et al.; the
+  item splits; why-blog's caption). It also found three items still
+  swallowing a paragraph (below). Across the corpus it found 41 more in 30
+  galleys, now fixed, plus one false alarm (the lettered sub-item above).
+
+`ws_canary.py` records, fits and audits only the chapters
+`content/journals/writing-spaces/canary.yaml` names, one per feature that
+has broken a run (a drop cap before a list, a held table under its caption,
+hung turns, a long page, revision markup, footnotes, a table across two
+pages ...), and compares with its last run (`previous.json` beside
+`report.json`). It exits 1 on a flag, a fit error or a failed step. The
+audit alone (`--audit-only`) takes 15 seconds. Add a chapter when a fix
+pass finds a new way to break. Its `--only` names must be unique as
+substrings within their issue (the lock scripts match substrings);
+`ws_canary.check` refuses one that is not.
+
+What the audit does not count as a fault, and why:
+- **Words read in another order nearby.** Print reads a table row by row
+  across its cells; the rebuild's text over a held drawing reads cell by
+  cell. A run counts as missing or added only if fewer than 80% of its
+  words are among the other side's unmatched words within 350 words of it
+  (`REORDER_SPAN`), a table a page off print's included: the page checks
+  report the page. Within a table on the paired page, words matched in
+  another order are not "set elsewhere". (Sorting table words instead
+  failed: a held box's unseen text counts as table text in the rebuild
+  while print reads the same words as body.)
+- **A word print breaks mid-row in a cell** ("Com-" ending the first cell's
+  line, "position" under the cell's first word) is joined (`cell_hyphens`),
+  in visible text only; and words joined by a slash are two words, whether
+  set "Composition/Communication" or "Composition / Communication".
+- **A table drawn as frames stacked edge to edge** (a head row's frame on
+  the body's) is one table (`_stacked`); a picture inside a table is one of
+  its cells; a print picture inside a rebuild block (a table held whole) is
+  there.
+- **Underlines** are neither a table's rules (a form's stacked "Initial
+  response:" read as one) nor a rule across text, nor is any rule print
+  draws in the same place.
+
+**Fixes the audit drove (December 2026).**
+- A held break after a line print leaves short is a plain `#linebreak();`
+  (`ragged` in the layout record, body and notes; `#pagelock-ragged;` where
+  a page breaks there). Where the Markdown runs a paragraph's or list item's
+  end on into the next (a lettered sub-list flattened into its item, a lost
+  paragraph break), the justified break spread that short line across the
+  measure.
+- The accessible table over a held drawing hides Pandoc's `table.hline()`
+  with `set table.hline(stroke: none)`: a show rule does not remove it, and
+  it struck through the drawing's second row.
+- Volume 3 titles its teaching resources "Teacher Resources for Title by
+  Author", unquoted; `_teacher_front_matter` takes that form from the
+  Markdown heading when the heading has it.
+- An APA caption ("Table 1", then the title on its own line, bold or italic
+  in print) is a caption beside its table though it has no stop after the
+  number, and its Markdown carries the line break and the emphasis.
+- Heading levels follow print: the chapter's first section head is level 1,
+  and styles less prominent than it are its subsections (a centred Works
+  Cited is a design, not a level above the sections). Every head tagged H1
+  gave screen readers a flat outline in 63 galleys.
+- Italic and bold print has were restored to the Markdown where the phrase
+  occurs once (contributors' names, run-in heads, list lead-ins, bold
+  sentences), a list's number kept outside the emphasis.
+- Lists are numbered as print numbers them (a., A), i.), not always 1.
+- A quotation whose first words are emphasised ("**Quote 1**:") still
+  takes its measured inset: `_container_start` reads past `#strong[`.
+- The fitter keeps its best round, a round with corrections counting one
+  page start more than the first, uncorrected render (its indents, insets
+  and head styles do not depend on where a page broke). Only one: given an
+  outright lead, a corrected round that lost the opener and every page after
+  it (Seeley, 20 of 400 lines placed against 187) beat the render it broke.
+- Quotations are always justified. A line print leaves short is held with a
+  ragged break; a ragged quotation (`justify: false`) lost the space
+  tightening a print-full line needs, and turned it a word early.
+- A list inside a quotation takes its indent from the quotation's inset (the
+  last fitted `quote-fit` before it, else the volume's), which is where
+  Typst measures it from; measured from the margin it sat 18pt too far in.
+- The alignment of print's words to the source's (`line_lock._align`) runs a
+  second pass, `_align_moved`: a stretch of six or more words the first pass
+  left out because the two hold it in another order (a side box, read after
+  the page in print, mid-page in the source) is matched where it is. Without
+  it every break after a side box on the page was lost.
+- **Footnotes sit under a separator rule.** `visual_diff._mark_notes` takes
+  small type at a page's foot as notes only under a short rule drawn just
+  above it (print's 72pt rule; the rebuild draws its own in the same place).
+  Without the rule, a Works Cited set at 10pt under its 12pt head, every
+  entry below the page's last larger line, read as footnotes and was never
+  line-locked; a picture's caption at a page's foot likewise.
+- **No correction moves a line up over another.** `layout_fit` caps an
+  upward pull at the room the rebuild leaves under the line above it (1.1
+  times the type size, `_room_above`): an entry the rebuild turns once more
+  than print ("Ac-cessed") had the next entry pulled 12pt over its last line.
+- **Code before a block never goes inside its first words' markup.**
+  `_block_slot` counts brackets with escaped ones (`\[Teens]`) and inline
+  markup openers (`#strong[`, `#emph[`, ...) set aside; it put a block's
+  space inside the bracket, and its indent was skipped.
+- A word print breaks in capitals ("COMMU-/NICATE") is joined like one
+  broken in lower case (`line_lock.continues`).
+- The fitter's small-caps flip is judged only once the head has been set in
+  the face measured for it; in the first round a level-3 head still has the
+  template's italic and measured narrow, and flipped to small caps.
+- A drop cap after a long opening (an Overview and a picture, Molloy's on
+  its fourth page) is kept: the record's `dropcap` follows the cap its
+  tokens find, where it looked at the first two pages and, finding none,
+  unwrapped the rebuild's.
+- A drop cap takes in an opening quotation mark, as print cuts “P of
+  “Peer review” at the cap's size. A starred footnote
+  (`#footnote(numbering: "*")[`) inside the drop-cap paragraph is skipped
+  when the third line's end is marked, as a plain one was.
+- **A held table under its caption** sits as far under the caption's last
+  baseline as print sets it (3 to 7pt; the caption paragraph keeps 13.2pt
+  below it). `table_lock.caption_gap` records `capgap` on a region with a
+  "Table N"/"Figure N" caption over it; `line_lock` writes it only when the
+  Markdown's caption paragraph is straight before the table; the template
+  sets `v(capgap - 15.7pt)` before it. At a page's top the extra 9pt carried
+  a full-page region to the next page and every page after it (Zhou). The
+  fitter's close-up for a picture pushed a page on skips these regions,
+  which have print's space already; it doubled the pull.
+- A held region ending at the text frame's foot hangs its last point below
+  it: fitted spacing rounded to hundredths of a point carried a table ending
+  exactly at the foot to the next page.
+- A ruled table's region is clipped to its rules: matched words clear of
+  them (a line of the next paragraph whose common words match the table's),
+  if a tenth of the words or fewer, are dropped (`table_lock._inside_rules`).
+  The region took in the line, and print's drawing of it overprinted the
+  rebuild's.
+- A held table's text is set unhyphenated, and print's hyphens are not
+  written into it: unseen, they only reached the text a screen reader gets
+  ("hence- forth").
+- Space or a page break before a list item goes at the end of the item
+  before it, its last line indented even where that line opens with markup
+  (`#emph[...]`, a URL's `#box(...)`). Taken for code, it went on a line of
+  its own, which ended the list, and the numbering started again ("1.
+  Vulture" in why-blog). Not after an item's `#set`, `#show` or `#let`,
+  which must end its line: `#set enum(...) #v(4.5pt)` does not compile, and
+  the fitter kept the uncorrected render (so-you've-got and Smith–Saxman
+  fell to 1 and 5 page starts).
+- A quotation's insets come from every printed line down to the next
+  block, not from the record's line starts, which leave out a line that
+  continues a hyphenated word. DePeter's second quoted paragraph (v3) has
+  two such lines in three; one line was measured, the right inset fell back
+  to the left (36pt), and its first line broke after "small".
+- A drop-cap paragraph of one or two lines with a list after it is marked
+  `#dropcap-float;`: the template places the cap, taking no room, and the
+  list's first items run beside it as print sets them (Slattery, v6). The
+  grid gave the cap its full height, the list started a line late, and
+  every later page was a line behind. A paragraph after such a cap still
+  starts under it: print wraps it round the cap, which the template cannot.
+- A page held to open on a caption breaks before `#caption-para[`, not
+  inside it: page-tall spacing in the caption's block made the block a page
+  tall and left a blank page (Southergill's Table 2, v7, went from 10 to 16
+  page starts). Quotations already broke before themselves.
+- Ingest's hung paragraphs: a paragraph whose lines after the first are
+  indented further (a dialogue or interview turn, an option "D)") comes out
+  as a paragraph of its first line and a one-line quotation of the rest,
+  often splitting a word ("under-" / "stood"). Found and rejoined in
+  Writing with Your Peers (v4), DeMint et al. (v5) and the v1 introduction;
+  look for a paragraph ending mid-sentence with `> ` and a lower-case or
+  continuing line after it. Turns go in one quotation where print insets
+  them, a paragraph each; the fitter measures the hang.
+- Ingest's hung list items: a numbered list's last item that took the
+  first line of the paragraph after it, the paragraph's other lines
+  starting a new paragraph mid-word ("3. Idiolects, … As a teacher of
+  writing, I have talked about these two myths (mono-" / "lingualism and
+  standard language) …"). Print sets that first line at the paragraph
+  indent after the item ends. Ended the item there and joined the word in
+  ten places (so-you've-got, Pennell, Beyond Language Difference ×3,
+  Zhou, Surtees et al. …). Not every item that ends mid-word is hung: an
+  item whose next print line sits at the item's text indent runs on
+  (finding-the-good-argument "organic farm-ing", Frandsen's question 1),
+  and there the join is the whole fix. Check print's indent before
+  joining: joining a hung item into one item set its paragraph as list
+  text, and Pennell fell from 8 page starts to 2.
+- The audit's text-layer check does not count words a dash joins
+  ("for—studying") as run together when print has each part: print's text
+  layer reads "for— studying", the rebuild's "for—studying", and both read
+  as two words. Pennell (v6) carried a false critical for it.
+- A head whose first line print sets flush to the right edge is justified
+  (`head-fit` `justify: true`, from layout_fit): print closed its spaces to
+  fit, and set ragged the held line overran the measure, turning its last
+  word onto a line of its own (Catchmark and Palmeri's "Lens: What
+  unstated values … to hold", v7; 7 page starts to 8).
+- A galley whose print states no licence sets `print-license: false` in its
+  front matter (Thaiss and Wade, volume 7's contributors); the volume's
+  licence stays in its metadata, and no colophon is added.
+- Captions: "Figures 2 and 3:" and "Tables 1 and 2:" are captions; a bare
+  "Table 3" (APA, the title on the next line) is one beside its table; and
+  "Fig. N" beside a held box (`{.tip}`, `{.callout}`) as beside a table or
+  figure. A head classed `{.references}` is a reference list's head,
+  whatever its words.
+- The opening's rule-to-text gap is measured per chapter
+  (`opener-fit.after-rule`, from `line_lock._after_rule`, the short rule's
+  top on `Page.seps`): Seeley prints 22.4pt where the volume prints 26.9pt,
+  and her drop cap did not fit the opening page.
+- A fall in page starts after the room-above cap is not always a loss:
+  pulls the cap now blocks (a paragraph start already one line under the
+  text above it) were made before by overprinting, and the audit counted
+  those pages right. The fix is upstream, where the text above it set an
+  extra line.
+- A fitted indent never goes between an escape and the character it
+  escapes. Pandoc writes a paragraph that opens "6. In this case" as
+  `\6. In`; the indent went after the backslash, and `\#h(21.60pt)` printed
+  as text in notes in five galleys (everything-changes ×2, googlepedia,
+  complexity-of-simplicity, reflective-writing, reinventing-invention).
+  Line breaks already stepped back over an escape; indents and inline code
+  now do too.
+- Three more list items swallowed a paragraph print sets apart, found by
+  the ingest check: Pennell's "3. The Reviewer" ("Each step in the
+  process …") and "2. Use timely sources." ("This last point …"), and
+  so-you've-got's item 4 in the quoted assignment ("Research should be
+  properly documented …"). These split mid-sentence, not mid-word, so the
+  split-word scan missed them.
+- Then 41 more in 30 galleys, all of one kind: the paragraph after a list
+  lost its first line or lines into the last item, and the rest became a
+  block of its own after print's page break. Each fix ends the item where
+  print does and joins the paragraph back together. The exception is
+  DePeter's "In Jack's case …", a whole paragraph the item had taken in.
+  Rice–Aquino–Sterling's "Adaptation:" follows print: print sets it as a
+  paragraph, not as item 5, and the rebuild now does too. The fixes are in
+  `article.md`. `.chapter.md` is generated from it and gitignored, so an
+  edit there is lost at the next render. Keep each file's line endings when
+  editing: most chapters are CRLF. After the re-lock every one of the 30
+  kept its page starts, and the corpus went 1,750 → 1,633 major with no
+  page start lost.
+- Heads set in small caps print does not use. Jones's "Activity: …" heads
+  are plain upper and lower case in print but level 1 in the Markdown, so
+  they took volume 1's small caps and set 10–15% wide. Making them `##`
+  would have matched the look but tagged an H2 before any H1, which
+  PDF/UA-1 fails, so the fitter sets the style instead.
+  - Two things in `layout_fit` stopped it doing so. A head was judged only
+    from the second round, so the switch out of small caps showed in the
+    third, and Jones's fit swings round to round and keeps its second.
+    Now a head the template already sets in print's face, size and weight
+    is judged from the first round.
+  - `SC_TOL` was 10% where wrong small caps run 9–15% wide (Jiang's "Step
+    3" was 9.3%); it is now 6%. The stand-in faces come within 2% of print,
+    and the audit reports 8%.
+  - When the fitter keeps an earlier round, it now tries that round with
+    the latest round's head styles. It keeps them if they cost no page
+    start and no line; head styles do not depend on where a page broke.
+  - Jones's five heads now match print (165.1pt against 165.1pt), and
+    Jiang's six and two of Donate's switched too. Donate's "FightCamp
+    Blog" sits directly under another head, and the fitter records no
+    style for the second of two stacked heads.
+- Lost text: lines print has and the Markdown does not, found by reading
+  every print line (outside running heads, folios, captions, tables and
+  pictures) and searching the chapter's Markdown for its middle words.
+  The first pass found 583. Leaving out table cells (read across columns)
+  and reading past link targets, footnote marks and attributes left 77.
+  Most of those were print's superscripts ("21st"), ligatures, mid-word
+  italics print sets, and columns of annotated samples read across. Ten
+  were real, and two earlier findings (Rose, Bennett) were checked:
+  - `strip_furniture` dropped any line more than 4pt above the learned
+    text block, and eight Writing Spaces 1 pages start 4.3–4.5pt above the
+    rest. Each page lost its first line: navigating-genres ("ventions.
+    These similarities within genres help us to communicate suc-"),
+    why-visit (a paragraph's first line), i-need-you, finding-your-way-in,
+    wikipedia, finding-the-good-argument (the head "10. The Usage Rule"),
+    taking-flight ("Debbie Antlitz at 6:33pm April 24") and
+    reinventing-invention (the second "Step 6"). The allowance is now half
+    a line pitch. No running head in volumes 1–7 sits closer than 18.9pt.
+  - Storytelling's "And Maxwell and Dickman believe passion …" was split
+    after "And" into a one-item list "1."; Diab's "accessibilit Use" had
+    lost "y.".
+  - Rose's Work Cited was one paragraph after the teacher part; it is 26
+    entries under its head again, with the URL breaks print made mended.
+    Back under the head, they set at 11pt with no hanging indent and ran
+    the chapter a page past print's: the filter knew "Works Cited" and not
+    the singular "Work Cited" that Rose, Sayed and murder-rhetorically
+    print. `is_references_heading` now matches both.
+  - Bennett's Kress entry is right where it is. Print sets it on p.303
+    above "Teacher Resources", and the audit's teacher galley starts at that
+    page, so it read the entry as teacher text.
+  - Mending the ingest showed `assemble` crashing on three v1 chapters
+    (jones, purdy, lessner-and-craig): a figure caption between a
+    paragraph's two halves was put out as a caption, which forgets the
+    paragraph, and the reopen rule unpacked what it had forgotten. It now
+    checks again after putting the caption out.
+- Front and back matter the books print and the rebuild did not have. The
+  book front matter is the cover and the contents by design; the half-title,
+  series editors, title and copyright pages stay out of every volume.
+  - Acknowledgments: volumes 1, 2 and 7 print them in the front matter and
+    none was rebuilt (volume 5's was, after the chapters). Each is now an
+    article after the last one, as volume 5's is: `acknowledgments-volume-N`,
+    read with `matter=True` from `acknowledgments.pdf`, cut from the volume
+    PDF (v1, v2) or `front.pdf` (v7) into the originals folder so the audit
+    finds it. Print states no licence on them, so each has `print-license:
+    false`; v7's sign-off is two paragraphs, since print sets both its lines
+    at the paragraph indent.
+  - Volume 1's dedication ("For Wendy Bishop") is `dedication:` in its
+    `_issue.yaml`, set on a page of its own between cover and contents.
+  - Volume 5 numbered its acknowledgments and its contributors both from
+    392, so the bound volume printed 392–394 twice. Contributors keeps
+    print's 392 and the acknowledgments follow it.
+  - Volume 7's contributors were locked at 520, the folio of the
+    `contributors.pdf` in the originals (an earlier draft's numbering), so
+    the bound volume jumped from 420 to 520. Print's contents has 421, and
+    so does the rebuild now.
+- Volume 7's print reference is the revised interior Parlor Press sent in
+  December 2026 (`9781643176338_Int_Rev.pdf`, InDesign, 438 pages). The
+  originals folder for v7 is `writingspaces7-rev`, beside `writingspaces7`:
+  the old chapter files, with six replaced by pages split from the revised
+  interior (its README lists them). Every other page matches the old files
+  word for word; the revised file sets soft hyphens (U+00AD) at line ends,
+  which `line_lock.HYPHENS` and the audit already read as hyphens.
+  - Surtees-Harms-Vanshika resets its "Hot tip" paragraph and the Vanshika
+    and Keith dialogue to the full measure and moves two page breaks; Li
+    and Frandsen move page breaks; Stewart-Ahlers-Bateman repeats its
+    table's header row on p. 204; the contributors rewrite five bios
+    (Jennings, Kelenyi, Nora, Tekin, Wrench), taken into `article.md`.
+  - Williams' Figure 1 (a podcast script) is a picture in print. The old
+    file carried a hidden OCR text layer over it, ingest read that as a
+    six-paragraph block quote, and the line lock held the quote to the OCR's
+    breaks: gappy lines and a twelfth page. It is a figure now, listed in
+    `images-of-text`, with the script in full as its long description
+    (inkless in the PDF, a disclosure in HTML and EPUB); 11 of 11 pages.
+  - Stewart's demographics table had been ingested as two tables split at
+    print's page break, the second headed by its first data row (Hannah, as
+    TH). It is one table; `held-table` shows a region per page, and the
+    audit reports the repeated header on p. 204 as words in a picture, which
+    is what a repeated header is in a tagged PDF.
+  - Refitting a chapter after its line record changes can settle far worse
+    than the fit it replaced: Surtees went to 6 of 14 page starts and an
+    extra page, from 13. Seeding `fit` from the previous `layout.json`, with
+    `fit.page` swapped to the new page starts, brought it back to 13.
+- EPUB takes no journal filter (it would demote headings and re-cut the
+  chapters), so the colour marks `idml_styles.py` writes reached EPUB as a
+  bare `color` attribute, which epubcheck rejects. The colour step is
+  `template/colour-filter.lua`: `journal-filter.lua` loads it, and
+  `render_epub` runs it on its own.
+- A region placed beside the text (a callout) takes no picture correction:
+  drawn where print has it, it takes no room, so space before its mark moved
+  only the text after it, and the fitter, never seeing the picture move,
+  pulled the text 66pt up over the page.
+
+**Boxes and callouts: `::: {.tip}` and `::: {.callout}`.** A ruled box
+("Useful tip:" in Technical Writing Spaces) is a `{.tip}` div; a comment
+set in a box beside a sample text (Diab's memo) is a `{.callout}` div. The
+filter writes either as `#tip-box([...])` (a callout as
+`#tip-box(kind: "callout", [...])`), and `table_lock.py` holds it as it holds
+a table (`line_lock.held_spans` covers both openers): the print's drawing is
+shown, the tip's text is tagged and set invisibly over it. Place the div in
+the Markdown where print has the box. Three rules:
+- A held tip sits 9.4pt under the baseline above and 18.6pt over the next
+  baseline, as Slattery's boxes do (weak spacing, dropped at a page's top).
+- A box print sets *beside* text (the text wraps round it: `_beside_text`
+  finds a printed word level with it, left or right) is **placed**: it takes
+  no room in the flow, and the page foreground draws it where print does,
+  on the page its mark lands on. So its div goes after a paragraph printed
+  on the same page, never between pages. The text's held short lines leave
+  the room for it.
+- Several held blocks may share a page; two compete for a place only where
+  their regions overlap (`_overlaps`). Where one drawn shape holds most of
+  a block's matched words, the words outside it (a common word matched in
+  the text beside) are dropped. A picture inside the region a table's words
+  cover is one of its cells, not the table.
+
+How a side box is read and set:
+- **Reading order.** `visual_diff._group_lines` and the audit's
+  `reading_runs` read a box beside the text as one column after the page's
+  text. A box line is one of smaller type (1pt or more) right of a text line
+  past a gap that stands out from the spaces of the text before it (8pt and
+  1.5 times their median; 14pt after a single word: `vd.side_splits`). It is
+  split off where it shares the text's line, taken whole where it is merely
+  level with one (8pt clear), and the box's other lines (its size, within
+  its width, within 15pt) join it. A fixed gap failed both ways: print's
+  text beside a box is justified with 9pt spaces (box 18.5pt on), the
+  rebuild's tip box sets its text 4.4pt in where print's is 9.2pt (13.7pt).
+  Read level by level instead, its lines interleave with the text's, and a
+  word it hyphenates joins the text's next word. Smaller type to the *left*
+  is not taken (a table's 10pt number beside its 14pt sample text).
+  `Line.side` marks these lines. A note the text's own size is taken where
+  a vertical rule stands in the gap and every word past it is italic
+  (`vd.rule_splits`; Stedman's margin notes in volume 2, 11pt italic past a
+  rule at x 258.7), and a line of italic standing whole past such a rule.
+  table_lock keeps such a note's region to the words of those lines when
+  most of its matched words are there: the note repeats the head beside it
+  ("Armadillo Roadkill"), and the region took in the head and the text.
+- **Narrowed lines.** Print justifies the text beside a box to the box's
+  edge. `_narrow_starts` records, per box on a page, each full line of that
+  narrowed column (its right edge the column's, within 2pt) as `narrow`
+  (`narrow_splits` for a word hyphenated at its end): how far short of the
+  measure it ends. `apply` writes the break as `#h(<that>pt)#lockbreak;`, so
+  Typst justifies the line to the measure less the fixed space; Typst drops
+  the word space beside `h()`. A narrowed line set ragged, or justified
+  across the measure, ran under the box.
+- **Its tagged text** is placed (`context` + `here().position()`) at the
+  region's own position, over the drawing, not at the container's top-left,
+  where it lay over the text and read into it for selection and the audit.
+- **No frame of its own**: a `tip-box` inside a held table (`held-ink`
+  state true) draws no rule; its 0.75pt frame, shorter than print's, showed
+  over the drawing.
+
+**Long descriptions in print.** `filters/long-description.lua` prints a
+figure's long description visibly, on purpose. An issue rebuilt to match a
+printed original that had none sets `long-descriptions-print: hidden` in
+`_issue.yaml`: the PDF then carries it as 1pt text with no ink, taking no
+room (tagged, so a screen reader reaches it; `visual_diff` ignores type
+under 2.5pt), and HTML and EPUB keep the disclosure.
+
+**One template, several designs.** `_issue.yaml`'s `design:` picks a profile
+in the Writing Spaces template (`ws1`, `ws2`: the 2010-2011 design with no
+chapter number, roman heads and no margin tab; `ws3`-`ws6`; `ws7`), and
+`margin-tab:` overrides the tab's text. Every value in a profile is a measured
+baseline or offset, documented where it is set. The text block is 297pt wide
+at x 67.5 (2010) and 315pt at x 58.5 (2020): measured from justified lines'
+right edges, not from margins. A box in Typst sits its bottom edge on the
+baseline, so with this template's 0.75em/0.25em line metrics every inline box
+(URL segments, list markers) is lowered by `baseline: 0.25em`, or it rides
+2.5pt high and makes its line taller.
+
+**The printed faces.** The series is set in Adobe Garamond Pro (body, and
+titles and heads in volumes 1 and 7), Minion Pro (titles and heads in 2 to 6)
+and Lora (volume 7's chapter numbers). `conversion._issue_design_args` passes
+`faces: original` only when Typst can find Adobe Garamond Pro and Minion Pro
+(`TYPST_FONT_PATHS` or the system font folders); otherwise the template falls
+back to EB Garamond tracked 0.0091em to the same widths. Volume 7's heads are
+Adobe Garamond Pro Semibold small caps; without that weight installed
+(`garamond-semibold: true` when it is), they are drawn from the Bold, capitals
+at 0.76em tracked 0.03em (within 1.2% of the printed widths).
+
 ## Layout notes
 
 - `app.py` (3327 lines) is the whole HTTP surface. `conversion.py` (2937) is the

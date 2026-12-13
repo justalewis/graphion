@@ -1975,6 +1975,24 @@ def test_a_heading_between_stops_the_paragraph_resuming():
     assert len(bodies) == 2
 
 
+def test_a_figure_caption_between_stops_the_paragraph_resuming():
+    """A caption set in note type is held like a note until the next line
+    arrives, and putting it out forgets the paragraph before it. The rule
+    went on to unpack what it had forgotten, and three Writing Spaces 1
+    chapters (Finding the Good Argument, Wikipedia Is Good for You, Finding
+    Your Way In) could not be read at all."""
+    lines = [
+        _line("On news shows, we encounter a version of argument that",
+              x0=76.5, top=520, page=1),
+        _line("Figure 2. A mock up of a typical news show.", size=9.0,
+              top=240, page=2),
+        _line("troubling is the fact that participants do not even",
+              top=340, page=2),
+    ]
+    blocks = pdf_ingest.assemble(lines, LAYOUT, set(), set())
+    assert [k for k, _ in blocks] == ["body", "note", "body"]
+
+
 # ---------- a block set inset as a whole ----------
 
 def test_an_inset_box_is_one_paragraph_not_one_per_line():
@@ -2240,6 +2258,40 @@ def test_small_type_with_only_a_caption_below_it_stays_in_place():
 def _page_of_body(page, top, n=3):
     return [_line(f"Body line {i} on page {page}.", top=top + i * 13.2, page=page)
             for i in range(n)]
+
+
+def test_a_page_set_a_little_above_the_block_keeps_its_first_line():
+    """Writing Spaces 1 starts eight pages 4.3 to 4.5pt above the rest, and
+    each one's first line went out with the running heads: "ventions. These
+    similarities within genres..." on Navigating Genres' p.259, the head "10.
+    The Usage Rule" on Finding the Good Argument's p.177. The running head
+    above it, a line and more clear of the text, still goes."""
+    lines = [l for p in range(2, 6) for l in _page_of_body(p, 68.4)]
+    lines += _page_of_body(6, 63.9)
+    lines += [_line(f"25{p} Kerry Dirk", size=9.0, top=36.7, page=p) for p in range(2, 7)]
+
+    layout = pdf_ingest.learn_layout(lines, 432.0)
+    kept, dropped = pdf_ingest.strip_furniture(lines, layout)
+
+    assert layout.body_top == 68.4 and layout.line_pitch == 13.2
+    assert "Body line 0 on page 6." in [l.plain for l in kept]
+    assert sorted(l.plain for l in dropped) == [f"25{p} Kerry Dirk" for p in range(2, 7)]
+
+
+def test_a_line_a_whole_line_above_the_block_is_still_furniture():
+    """Half a line is the allowance. A body-size line set a line above every
+    page's text is a running head, whatever size it is set in."""
+    layout = pdf_ingest.Layout(
+        body_size=11.0, body_left=67.5, body_right=364.5, body_top=68.4,
+        body_bottom=560.0, page_centre=216.0, line_pitch=13.2)
+    lines = [_line("Navigating Genres", top=68.4 - 13.2),
+             _line("ventions. These similarities within genres", top=63.9),
+             _line("help us to communicate successfully;", top=77.1)]
+
+    kept, dropped = pdf_ingest.strip_furniture(lines, layout)
+
+    assert [l.plain for l in dropped] == ["Navigating Genres"]
+    assert len(kept) == 2
 
 
 def test_a_short_document_learns_its_text_block_from_the_later_pages():

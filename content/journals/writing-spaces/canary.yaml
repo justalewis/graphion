@@ -1,0 +1,20 @@
+# The canary set: one chapter for each feature that has broken a run before.
+# ws_canary.py locks, fits and audits these alone, in a few minutes, before
+# a corpus run of twenty-odd, and compares the result with the last canary
+# run. Add a chapter when a fix pass finds a new way to break.
+- {volume: 6, chapter: 8-slattery, feature: a drop cap with a list after it}
+- {volume: 7, chapter: 7-southergill, feature: a table held under its caption}
+- {volume: 7, chapter: 2-catchmark-palmeri, feature: a two-line head print justifies}
+- {volume: 3, chapter: how-to-write-meaningful-peer-response-praise, feature: quotation lines that continue a hyphenated word}
+- {volume: 4, chapter: writing-with-your-peers, feature: hung dialogue turns}
+- {volume: 5, chapter: 5-demint-bailey-ha-outlar, feature: an interview transcript}
+- {volume: 6, chapter: 2-pennell, feature: list items print ends where a paragraph starts}
+- {volume: 7, chapter: 28-donate, feature: a caption with a URL}
+- {volume: 5, chapter: 6-tremain, feature: a page print sets long}
+- {volume: 5, chapter: 20-miller, feature: coloured revision markup}
+- {volume: 2, chapter: why-blog-searching-for-writing-on-the-web, feature: two captions in one}
+- {volume: 1, chapter: so-you-ve-got-a-writing-assignment-now-what, feature: a set rule inside a list}
+- {volume: 2, chapter: annoying-ways-people-use-sources, feature: margin notes past a rule}
+- {volume: 6, chapter: 7-welhausen, feature: footnotes}
+- {volume: 5, chapter: 22-thaiss-wade, feature: a table across two pages}
+- {volume: 2, chapter: everything-changes-or-why-mla-isn-t-always-right, feature: notes that open on an escaped number}

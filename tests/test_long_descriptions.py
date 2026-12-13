@@ -264,3 +264,16 @@ def test_the_filter_is_where_conversion_looks_for_it():
     assert FILTER.exists()
     assert conversion._long_description_filter_args() == [
         f"--lua-filter={FILTER}"]
+
+
+@needs_pandoc
+def test_an_issue_that_prints_no_descriptions_keeps_them_in_the_pdf_without_ink():
+    """A re-typeset original printed none: the PDF carries the description
+    as text a screen reader reaches, in the template's hidden call, and the
+    HTML keeps its disclosure."""
+    doc = DOC.replace("---\n\n!", "long-descriptions-print: hidden\n---\n\n!", 1)
+    typ = render(doc, "typst")
+    assert "#hidden-description[" in typ
+    assert "names the problem.]" in typ
+    html = render(doc, "html")
+    assert "<details" in html
