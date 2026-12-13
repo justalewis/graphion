@@ -4,66 +4,40 @@ author:
 - name: Michelle D. Trim
 - name: Megan Lynn Isaac
 short-title: Reinventing Invention
-short-authors: Trim and Isaac
+short-authors: Michelle Trim and Megan Isaac
 volume: 1
 year: 2010
-start-page: 110
+start-page: 107
 source-file: trim-and-isaac--reinventing-invention.pdf
 volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivs 3.0 United States License (CC BY-NC-ND 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-nd/3.0/us/
 chapter-number: 8
+start-page-locked: true
 ---
 
 # Part 1: What Is Invention and Why Do We Care?
 
-Invention can be understood as a process of discovery (Conley 317) and creation (Welch 169).* This can mean that you will discover something new about an existing idea or create a new way of looking at something. That seems pretty straightforward on the surface. Writers invent texts the way engineers invent new gadgets. But invention in the rhetorical sense is about a lot more than just coming up with ideas. Invention is also a way to describe what happens when a writer searches for a topic, develops a specific idea about that topic, and then strategizes a plan for fitting that specific idea to the writing situation at hand. In other words, invention is about coming up with something shiny, new, and unique, but it is also about brainstorming, synthesizing, and learning.
+Invention can be understood as a process of discovery (Conley 317) and creation (Welch 169).[^licence] This can mean that you will discover something new about an existing idea or create a new way of looking at something. That seems pretty straightforward on the surface. Writers invent texts the way engineers invent new gadgets. But invention in the rhetorical sense is about a lot more than just coming up with ideas. Invention is also a way to describe what happens when a writer searches for a topic, develops a specific idea about that topic, and then strategizes a plan for fitting that specific idea to the writing situation at hand. In other words, invention is about coming up with something shiny, new, and unique, but it is also about brainstorming, synthesizing, and learning.
 
 You use invention without realizing it every time you solve a problem. When presented with the dilemma of how to complete an assignment after spilling cola all over her new laptop, a student might engage in the following thought process.
 
 She could begin by brainstorming ideas for actions she could take. Some of those might include:
 
-• Call tech support for help.
-
-• Go use a public terminal.
-
-• Handwrite the essay.
-
-• Ask a friend to loan his computer.
-
-• Request an extension from the professor.
-
-Once she has several possible ideas to work with, she has to evaluate her options to see which might best fit the situation. Her evaluation process might go something like this:
-
-• Call tech support for help. “Not enough time; the assignment
-
-> is due tomorrow.”
-
-• Go use a public terminal. “The nearest lab closes in two hours;
-
-> that is not enough time to begin again and complete the essay.”
-
-• Handwrite the essay. “This is possible, but the syllabus says the
-
-> professor accepts only typed work.”
-
-• Ask a friend to loan his computer. “This might work; Sam is
-
-> next door and enrolled in a different English class.”
-
-• Request an extension from the professor. “This might work,
-
-> but the professor has a strict policy on late work.”
+- Call tech support for help.
+- Go use a public terminal.
+- Handwrite the essay.
+- Ask a friend to loan his computer.
+- Request an extension from the professor. Once she has several possible ideas to work with, she has to evaluate her options to see which might best fit the situation. Her evaluation process might go something like this: • Call tech support for help. “Not enough time; the assignment is due tomorrow.”
+- Go use a public terminal. “The nearest lab closes in two hours; that is not enough time to begin again and complete the essay.”
+- Handwrite the essay. “This is possible, but the syllabus says the professor accepts only typed work.”
+- Ask a friend to loan his computer. “This might work; Sam is next door and enrolled in a different English class.”
+- Request an extension from the professor. “This might work, but the professor has a strict policy on late work.”
 
 Now that she has evaluated her options, she can refine the selection to reflect new ideas. That refinement process might result in the following results:
 
-• Sam loaned his computer, but it did not have the same word
-
-> processing software on it.
-
-• In discussing the problem with Sam, he suggested combining
-
-> two ideas by handwriting the essay and submitting it while also requesting an extension.
+- Sam loaned his computer, but it did not have the same word processing software on it.
+- In discussing the problem with Sam, he suggested combining two ideas by handwriting the essay and submitting it while also requesting an extension.
 
 As with this example, invention activities can and do occur at any stage of the writing process. Writers can brainstorm ideas, hone in on a topic, and refine that topic continually, no matter how much drafting, researching, or revising has already occurred.
 
@@ -96,33 +70,19 @@ While on the surface the following activity may appear like a survey for finding
 Respond in writing to the following questions.
 
 1. What new place would you most like to visit?
-
 2. What form of technology or invention do you value most?
-
 3. What famous person (alive or dead) would you most like to meet?
-
 4. What is your favorite astral body? (planet, moon, star, etc.)
-
 5. What hands on skill would you like to learn (sailing a boat, making stained glass windows, etc.)?
-
 6. What two qualities do you admire most in a leader?
-
 7. What profession is the most rewarding?
-
 8. What law would you change and why?
-
 9. What one thing should all children learn?
-
 10. What is the most unjust event in history?
-
 11. What historical incident would you most like to witness?
-
 12. What is the most important book written in your lifetime?
-
 13. What is the highest honor a person can achieve?
-
 14. What difference in people do you find most troubling?
-
 15. What product would you take off the market if you could?
 
 (You can add other questions to this list, because the exact formulation of the questions is less important than their potential for stimulating your thinking in unexpected ways.)
@@ -172,18 +132,13 @@ While Activity 1 asks you to interact with others about your ideas and responses
 Oscar decided that he wanted to develop a paper idea based on his answer to the question about a leader’s qualities. He believed that a leader should be open-minded and have integrity. In order to try to see how these ideas could become a topic, he had to ask himself the following questions:
 
 1. Who did he have in mind when naming these qualities? Oscar did not have a specific person in mind when generating this answer.
-
 2. What kind of leader needed these qualities? These qualities might have applied to any leadership position, but Oscar was thinking of the recent undergraduate student government meeting he had attended.
-
 3. When would these qualities matter the most? There had been some student protesting lately over the school’s policies regarding its observation of certain religious holidays. That kind of conflict seemed to need leadership from a person with these qualities.
-
 4. Where would a leader like this exist? Oscar did not have a specific place in mind, but he wasn’t thinking of someplace unknown or unfamiliar.
-
 5. Why this answer? Oscar assumed that the recent happenings on his campus combined with the discussion at the last student government meeting had triggered this response. The current president was stepping down due to problems with academic achievement, and the representatives had to decide if the current vice president would take her place or if there would be an election. Oscar was concerned that the vice president seemed to see only one side to the current problem and tended to make fun publically of the opposition.
+6. How would these qualities take shape? Oscar believed that an open-minded leader would listen to all sides before responding and that a sign of integrity would be when she/he treated constituents with respect, no matter her/his side on an issue.
 
-6. How would these qualities take shape? Oscar believed that an open-minded leader would listen to all sides before responding and that a sign of integrity would be when she/he treated constituents with respect, no matter her/his side on an issue. In this instance, Oscar discovered that he wanted to write about
-
-the need for a leader to be open-minded and have integrity. The assignment had asked students to make an argument that was supported by examples or reasons. Specifically, after the above exercise, he discovered that he wanted to argue for the importance of these two qualities above all else and connect that argument to times of conflict and disagreement. He decided he would use examples from the current undergraduate student government dilemma in order to make his points clear to his readers.
+In this instance, Oscar discovered that he wanted to write about the need for a leader to be open-minded and have integrity. The assignment had asked students to make an argument that was supported by examples or reasons. Specifically, after the above exercise, he discovered that he wanted to argue for the importance of these two qualities above all else and connect that argument to times of conflict and disagreement. He decided he would use examples from the current undergraduate student government dilemma in order to make his points clear to his readers.
 
 Group Activity 2: Inventing for Genre, Audience, and Purpose
 
@@ -197,39 +152,21 @@ This activity works well either in a group or as an individual writing activity.
 
 Develop a plan for responding to each of the following five writing activities:
 
-• Write a letter to your parents informing them about the situ-
-
-> ation.
-
-• Write a letter to a close friend from high school informing him
-
-> or her about the situation.
-
-• Write a letter to the college president about the situation.
-
-• Write a letter to the Honor Board about the situation in prepa-
-
-> ration for the upcoming hearing.
-
-• Write a letter to your insurance agent explaining the situation.
+- Write a letter to your parents informing them about the situation.
+- Write a letter to a close friend from high school informing him or her about the situation.
+- Write a letter to the college president about the situation.
+- Write a letter to the Honor Board about the situation in preparation for the upcoming hearing.
+- Write a letter to your insurance agent explaining the situation.
 
 Then, select one plan to follow and write the letter using the plan you devised.
 
 Next, you might join a small group and share your different approaches with each other, discussing the following topics:
 
-• What strategies did the writer employ to make this letter ap-
-
-> propriate to the audience?
-
-• What purpose does this letter serve?
-
-• What strategies does the writer employ to further its specific
-
-> purpose?
-
-• How does each writer portray himself or herself?
-
-• Which letter seems most likely to be successful?
+- What strategies did the writer employ to make this letter appropriate to the audience?
+- What purpose does this letter serve?
+- What strategies does the writer employ to further its specific purpose?
+- How does each writer portray himself or herself?
+- Which letter seems most likely to be successful?
 
 Finally, each group might analyze the writing strategies that enabled each writer to address her/his audience and purpose effectively.
 
@@ -243,37 +180,18 @@ Consider the following scenario:
 
 Develop a plan for how you might craft one of the following:
 
-• Write the text for a new college brochure on fire safety to be
-
-> distributed to all occupants of the campus residence halls.
-
-• Write a news article for the college paper.
-
-• Write an email from a student whose room was destroyed by
-
-> fire to a faculty member requesting an extension on a research paper.
-
-• Write a letter from the President of the university to alumni
-
-> asking for emergency contributions to repair and refurbish the residence hall.
-
-• Write a letter from the Fire Chief to the Director of the campus
-
-> residence halls.
+- Write the text for a new college brochure on fire safety to be distributed to all occupants of the campus residence halls.
+- Write a news article for the college paper.
+- Write an email from a student whose room was destroyed by fire to a faculty member requesting an extension on a research paper.
+- Write a letter from the President of the university to alumni asking for emergency contributions to repair and refurbish the residence hall.
+- Write a letter from the Fire Chief to the Director of the campus residence halls.
 
 Next, share your plans with others and discuss the following questions about each of the five writing assignments’ situations:
 
-• What purposes does this text serve?
-
-• How does the intended audience for this text affect the strate-
-
-> gies that the writer should employ?
-
-• What constraints does the genre of this text impose on the
-
-> writer?
-
-• What kinds of information does this genre convey best?
+- What purposes does this text serve?
+- How does the intended audience for this text affect the strategies that the writer should employ?
+- What constraints does the genre of this text impose on the writer?
+- What kinds of information does this genre convey best?
 
 In generating plans for these writing situations, you can perhaps see more clearly some of the ways that genre, audience, and purpose affect how a topic can best be articulated. In this exercise, writers had to decide basic things like length, style of writing (informal versus scholarly), and use of support (reasons or examples). They also had to have an idea of what information, or message, they wanted to convey, what ideas worked to their best advantage, and what ones could be left out. When the audience, purpose, and genre of a text are taken into account at any stage of writing, invention takes place.
 
@@ -294,13 +212,9 @@ Step 2
 With others, very briefly share your topic, audience, and text ideas. Afterwards, each member of the group should answer in writing the following set of questions about the topics being proposed by all the other group members. You should expect to spend around ten minutes writing about each of the topics introduced by your fellow writers.
 
 1. What do you already know about this topic? (Simply make a list of facts or claims brainstorming as quickly as possible.)
-
 2. Where have you seen information about this topic in the past? (What kinds of texts have you seen that discuss it?)
-
 3. What should a writer exploring this topic do to make it interesting to you as a potential audience member? (Be as specific as possible and provide as many possibilities as you can think of.)
-
 4. What background information, questions, or facts should someone exploring this topic make sure to cover for an audience already interested in the topic? For an audience unfamiliar with the topic?
-
 5. What kinds of sources or authorities do you think the author should consult while researching this topic?
 
 Step 4
@@ -309,7 +223,11 @@ Have everyone in the group give their responses back to the original authors of 
 
 Step 5
 
-With others, discuss your topics with the goal of helping each other understand how to refine each topic, shape it to appeal to the selected audience, develop research strategies, and account for differences in background knowledge between the writer and the chosen audience. Thinking about the experience of your group, you should reflect on what you have learned about the kinds of things that writers should take into account when developing a topic for a specific audience. You should invite other writers to discuss the activity further, focusing on what aspects of topic generation you found most challenging and/or surprising.
+With others, discuss your topics with the goal of helping each other understand how to refine each topic, shape it to appeal to the selected audience, develop research strategies, and account for differences in background knowledge between the writer and the chosen audience.
+
+Step 6
+
+Thinking about the experience of your group, you should reflect on what you have learned about the kinds of things that writers should take into account when developing a topic for a specific audience. You should invite other writers to discuss the activity further, focusing on what aspects of topic generation you found most challenging and/or surprising.
 
 Student Response to “Refining Topics for Research”
 
@@ -328,9 +246,7 @@ Invention, like every other aspect of the writing process, is neither a single-f
 # Discussion
 
 1. How would you describe the invention process? In other words, what are writers doing when they are inventing?
-
 2. Why might some students find generating their own writing topics to be stressful or challenging? List as many reasons as you can.
-
 3. What are the goals of the group-based invention activities? In other words, what are they trying to help students learn about invention?
 
 # Notes
@@ -341,14 +257,14 @@ Conley, Thomas M. *Rhetoric in the European Tradition*. Chicago: U of Chicago P,
 
 Emig, Janet. “Writing as a Mode of Learning.” *College Composition and Communication* 28.2 (1977): 122--28.
 
-Hillocks, George, Jr. “Fighting Back: Assessing the Assessments.” *English* *Journal* 92.4 (2003): 63--70.
+Hillocks, George, Jr. “Fighting Back: Assessing the Assessments.” *English Journal* 92.4 (2003): 63--70.
 
 LeFevre, Karen Burke. *Invention as a Social Act*. Carbondale and Edwardsville: Southern Illinois UP, 1987.
 
 Welch, Kathleen E. *The Contemporary Reception of Classical Rhetoric: Appropriations of Ancient Discourse*. Hillsdale: Erlbaum, 1990.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
-
 [^1]: Direct quotes from student work are cited using students’ first names according to the students’ stated directives to use their actual first names or pseudonyms.
 
 [^2]: References to student conversations use pseudonyms only.
+
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

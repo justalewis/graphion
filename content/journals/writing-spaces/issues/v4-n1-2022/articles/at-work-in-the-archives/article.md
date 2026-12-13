@@ -3,23 +3,22 @@ title: 'At Work in the Archives: Place-Based Research and Writing'
 author:
 - name: Lynée Lewis Gaillet
 - name: Jessica Rose
-abstract: 'This chapter outlines a plan for incorporating primary and archival research into first year writing course designs.* Correlating directly with recent college initiatives and composition best practices, archival research asks students to see themselves as experts, engage in rhetorical activism, and take on college-to-career projects. At its core, writing with archives not only encourages, but insists upon, interdisciplinary topic selection and research. Because all projects focus upon local communities, archive building and assessment, and stakeholders’ interests in the collected materials, this pedagogical method organically guides students through traditional rhetorical elements: audience consideration, articulation of the writer’s relationship with the subject matter, and blending primary and secondary evidence to craft a convincing (and in many cases, quite passionate) message. This chapter offers students a fundamental understanding of archiving practices and research methods, providing tools that prepare them for interdisciplinary research and writing practices that characterize academic, community, and workplace communication.'
+abstract: 'This chapter outlines a plan for incorporating primary and archival research into first year writing course designs.[^licence] Correlating directly with recent college initiatives and composition best practices, archival research asks students to see themselves as experts, engage in rhetorical activism, and take on college-to-career projects. At its core, writing with archives not only encourages, but insists upon, interdisciplinary topic selection and research. Because all projects focus upon local communities, archive building and assessment, and stakeholders’ interests in the collected materials, this pedagogical method organically guides students through traditional rhetorical elements: audience consideration, articulation of the writer’s relationship with the subject matter, and blending primary and secondary evidence to craft a convincing (and in many cases, quite passionate) message. This chapter offers students a fundamental understanding of archiving practices and research methods, providing tools that prepare them for interdisciplinary research and writing practices that characterize academic, community, and workplace communication.'
 short-title: At Work in the Archives
-short-authors: Gaillet and Rose
+short-authors: Lynée Lewis Gaillet and Jessica Rose
 volume: 4
 year: 2022
-start-page: 101
+start-page: 124
 chapter-number: 8
 source-file: gaillet.pdf
 volume-title: Writing Spaces 4
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 137
 ---
-
-What do you imagine when you hear the term “archives”? Do you think of obscure documents or fragile artifacts, dusty attics or damp basements filled with shelves of paper? Although sometimes true, these stereotypes present an incomplete picture of archival work. *Archives* house physical evidence of the past and offer direct links to
-
-community histories. We define archives as both (1) collections of materials related to a person, family, or organization that have continuous social and cultural value, and (2) the places in which these collections are preserved and stored for future use. Many of the materials housed in archives are considered *primary sources*---direct materials created by or around the research topic and uninterpreted by others. Typical primary archival materials include official documents, letters, photographs, and memorabilia. Strong archival research projects blend primary archival research with *secondary research*---the published findings of experts---to produce a comprehensive exploration of a research question.
+What do you imagine when you hear the term “archives”? Do you think of obscure documents or fragile artifacts, dusty attics or damp basements filled with shelves of paper? Although sometimes true, these stereotypes present an incomplete picture of archival work. *Archives* house physical evidence of the past and offer direct links to community histories. We define archives as both (1) collections of materials related to a person, family, or organization that have continuous social and cultural value, and (2) the places in which these collections are preserved and stored for future use. Many of the materials housed in archives are considered *primary sources*---direct materials created by or around the research topic and uninterpreted by others. Typical primary archival materials include official documents, letters, photographs, and memorabilia. Strong archival research projects blend primary archival research with *secondary research*---the published findings of experts---to produce a comprehensive exploration of a research question.
 
 Archives and archival research have recently enjoyed a renaissance and are recognized as important sources supporting a range of exciting commercial, public, and scholarly projects. Historical novels and genealogy projects, biopic movies and public memorials, human rights marches and copyright law all rely upon archival investigation. Archival research can be highly personal, and projects often stem from the writer/researcher’s interests. For example, you might want to learn more about your family’s history, a possible career or a hobby, a social movement issue, or a local legend or public figure. You may want to correct a common misconception, bring to light a neglected person or issue, or illustrate how a local event connects to a larger initiative. In these instances where secondary research may be limited, over-interpreted, or missing, archival research can bridge connections and encourage new scholarship. In this chapter, we introduce concepts of archival investigation and provide ideas and suggestions for researching diverse and fascinating archival materials such as monuments, clothing, letters, photographs, and maps.
 
@@ -31,7 +30,15 @@ Within this chapter, we provide guidance for initiating archival research, offer
 
 In our current technological moment, where posts, tweets, and even our Internet searches are “archived,” understanding exactly what the term *archive* means for academic research is critical. Here, we refer to archives as formal acts of gathering and organizing materials, the collections themselves, and the spaces where preservation occurs. Archival research can take place at a variety of locations, including:
 
-> • college and university archives • corporate archives • government archives • historical societies • museums • religious archives • special collections • community archives • digital archives
+- college and university archives
+- corporate archives
+- government archives
+- historical societies
+- museums
+- religious archives
+- special collections
+- community archives
+- digital archives
 
 Specific goals govern each of the archives listed above, which determines what materials reside in their repositories as well as collection practices. Understanding how collections are collated (or assembled) can sometimes, although not always, help direct your research process. For instance, examining a government archive for what is missing---what is not present in the archive but seems logical to be included---could be as important as discovering what is available. In defining your research goals, knowledge of these differences will help you decide where materials might live and which repositories to consult.
 
@@ -43,7 +50,7 @@ Archival projects may also be deeply personal and familial. Such projects might 
 
 Archival research requires you to arrive at interpretations of events and ideas independently, rather than solely relying on the interpretations of others or published scholarship. In doing this work, you become the expert on the topics you investigate. However, archival research can initially be confusing for those who are unfamiliar with the process. As you gain experience developing projects that include or prioritize archives, however, the process becomes easier. Archives-based research can be hugely rewarding but requires flexibility and some working knowledge of archival tools. In this section, we introduce those tools and describe ways in which you can prepare for this kind of research.
 
-# Topics
+## Topics
 
 Students beginning archival research for the first time often ask, “Where do I begin?” Likely, up to now, your research projects have been assigned and relied heavily upon secondary sources; the published research and claims of experts may have guided both your research process and conclusions. Archival research, however, gives you the chance to choose your own topic, state your own claims, and even make new knowledge based on your research trajectory.
 
@@ -59,7 +66,7 @@ Table 1: Topic Idea Chart
 
 As you brainstorm, you will find that research paths begin to appear. To demonstrate, let’s consider an example: you want to explore the origins of an old family recipe, a source of family pride. Let’s say you are interested in learning more about the original version of the recipe, which includes an unfamiliar ingredient, Carolina gold rice. After quickly researching Carolina gold rice, you discover it is an heirloom rice tied to historic Southern coastal culture, which leads you to hypothesize how the recipe and your family might connect. With additional secondary research, you discover that the rice was brought to the Carolinas from West Africa and was important to the history of antebellum commerce and low-country Creole life. With this information, you can now begin searching for archival collections that feature that specific strain of rice or similar recipes to draw further connections. You might also decide to do some genealogical research to locate where recipe originators likely lived, and you will probably develop additional research questions that arise from findings. Regardless of what you discover, you may gain both a better understanding of your family recipe and expertise in the cultural, commercial, and political facets of Lowcountry foodways---all from a family recipe.
 
-# Archival Evidence
+## Archival Evidence
 
 Archival research always blends traditional secondary research with primary investigation. Archival holdings frequently include documents, artifacts, and ephemera (described below). Documents refer to organized papers that relate to a person or institution and may include office memos, patient records, press releases, accounting ledgers, journals and calendars, and legal papers. Artifacts---physical items---may be related to a donor’s life or work and could include items as rare as a lost sketch or as mundane as a collection of protest buttons. Ephemera---an item that is temporary or has a short shelf life---may include documents or artifacts, but what makes them so exciting is that they are accidental. These objects were not necessarily meant to be saved and were important only in the moment; examples include receipts, tickets, and advertisements. Ephemera are often collected as reminders and souvenirs of an event. Given these diverse examples of archival evidence and the information they can provide, we encourage you to rethink what counts as evidence. Consider items you have collected or saved: birthday cards, concert tickets, a diary, a favorite doll. If future researchers encounter your collection of ephemera, what might they deduce about you and the time in which you lived? How might they count your materials as evidence?
 
@@ -67,11 +74,11 @@ In addition to documents, artifacts, and ephemera, many archives also collect or
 
 Oral history interviews take many forms. Interviewers may submit written questions ahead of time to interviewees, who then answer either in writing, in person, or via phone conversations. Depending on the purpose and occasion, accounts also may be gathered on location from witnesses to an event or through legal depositions, for example. Think about ways in which Ken Burns’ documentaries (“The Films”) and NBC/Ancestry’s “Roots Less Traveled” series incorporate oral histories and archival materials, which bring their topics to life for contemporary audiences. However, oral histories are part of a longer oral tradition, recounted in the past by troubadours and travelling storytellers who repeated historical accounts far and wide to ensure they were kept in the public memory. Currently, through the recordings and transcriptions of the interviews, oral histories remain as living artifacts long after the participants pass away or memories of the events discussed begin to fade. If you are researching familial subjects, consider conducting an oral history interview with a family member. Our students have interviewed relatives to learn more about immigration narratives, experiences living in occupied territories during wartimes, and gentrification of neighborhoods. In our research, we have consulted oral histories to learn first-hand about domestic labor unions and women who worked in traditional male occupations. Thorough information about preparing for, conducting, and storing oral histories can be found on the “Best Practices” page of the Oral History Association website.
 
-# Special Considerations
+## Special Considerations
 
 As you prepare to work with archives, keep in mind that collected materials are the natural result of human activity and exist within specific cultural circumstances. How we describe, support, and cite archives responds to those contexts.
 
-# Archival Description
+## Archival Description
 
 The process of archival description is important for both archivists and researchers. Because archives have a significant, physical component, the information those materials share is partly physical as well. For archivists, description is “the creation of an accurate representation of the archival material” and is tied to a collection’s provenance (the record of ownership) and finding aid (*Describing Archives* xvi). Archivist’s in-depth rules of description are uniform across collections, regardless of material or donor. Layered descriptions reveal relationships between the materials and their sources, as well as among other items found in the same collection.
 
@@ -85,13 +92,13 @@ William first frames the object he is observing before describing the object’s
 
 Practice crafting an artifact description. Select a single object and write a detailed objective description--leaving out your assessment or opinions. Then, thicken your description by adding personal, historical or cultural details. Challenge yourself and see how detailed you can be. In writing archival descriptions, try using your senses to flesh out your analysis: How does your object feel? What is its temperature? Does it have a smell? What are its dimensions? What is the condition of the piece? How is it constructed? Once you feel you have exhausted your pure description, contextualize the object: What do you think the object represents? For whom might it have significance (originally and now)? Do some quick research to discover historical and cultural backstories of the artifact.
 
-# Triangulating Evidence
+## Triangulating Evidence
 
 “Triangulating evidence,” a common research term, means testing or corroborating a study. To ensure the reliability of findings, you need to seek additional sources that verify your claims. For example, a classroom teacher might design a new teaching strategy to help students get better results on timed exams. In addition to creating a control group for testing findings, the instructor may also conduct interviews with student participants and ask another teacher to observe the classes and students, as well as comparing the final test scores after the two groups receive results. This validation process is less formulaic in archival research since primary projects can vary widely.
 
 In archival research methods, triangulation seeks to establish validity of findings by consulting multiple accounts of an event obtained from sources, such as individual accounts, public records, community artifacts, corporate records, or private holdings. Think about sources you might use to corroborate, or double- and triple-check findings, for your projects. For example, in archival educational research, you might examine the literary influences of a famous author by starting with the writer’s letters or journal entries in which they allude to a reading history or favorite writings. Next steps in determining works from which the author drew inspiration could include consulting printed catalogs, university calendars, or published professor testimonies that discuss the school curriculum where the author studied. To further verify a list of possible early influences, you might find an inventory of the contents of the author’s personal library. Collectively, these sources provide an overview of possible works the young artist may have encountered. Citing multiple sources serves to authenticate your claims, particularly when readers don’t have direct access to the original artifacts and ephemera that you found and consulted.
 
-# Citing Archival Sources
+## Citing Archival Sources
 
 Academic research always requires acknowledging the materials you consult and investigate. The specific guidelines for citing and formatting bibliographical information depends upon your teacher’s preference or the adopted guidelines of your discipline (e.g., Modern Language Association, American Psychological Association, or Chicago Manual of Style). While you likely are quite familiar with requirements for citing printed materials, such as books, journal articles, and newspapers, documenting archival materials may be new to you. For example, when faced with quoting and citing information found in a file folder contained in a larger box that also houses photographs, letters, and perhaps artifacts such as diaries or military ribbons, how do you begin to cite? Oft-visited reference sources, such as the Purdue OWL and library resources, include information for getting started (see for example “Primary Sources in Archives & Special Collections: Citing Archival Sources”), but in archival documentation, one size doesn’t fit all. In recent years, as archival research has become more prevalent, the major style guidelines have revised and improved the citation information for primary sources. Begin with the available information found in your teacher’s recommended style guide, but be aware that citing archival materials may require a bit more attention to detail---both in adequately citing references but also in pointing to the actual content of your sources.
 
@@ -109,7 +116,7 @@ Bahde, Anne, et al, editors. *Using Primary Sources: Hands-On Instructional Exer
 
 Catey, William. “The Psyche of The ACT UP Movement.” *The Catey Post*, http:// williamjcatey.gsucreate.org/introduction/. Accessed August 30, 2020.
 
-Comer, Katie, et al, editors. *The Archive as Classroom: Pedagogical Approaches to* *Digital Archive of Literacy Narratives*. Utah State UP, 2019.
+Comer, Katie, et al, editors. *The Archive as Classroom: Pedagogical Approaches to Digital Archive of Literacy Narratives*. Utah State UP, 2019.
 
 Daniel-Wariya, Joshua and Lynn C. Lewis. “The Possibilities of Uncertainty: Digital Archives as Cunning Texts in a First Year Composition Curriculum.” *Pedagogy*, vol. 20, no. 1, 2020, pp. 141-48.
 
@@ -117,11 +124,11 @@ Daniel-Wariya, Joshua and Lynn C. Lewis. “The Possibilities of Uncertainty: Di
 
 Driscoll, Dana. “Introduction to Primary Research: Observations, Surveys, and Interviews.” *Writing Spaces: Readings on Writing*, Vol. 2. Parlor Press, 2011.
 
-Enoch, Jessica and Pamela VanHaitsma. “Archival Literacy: Reading the Rhetoric of Digital Archives in the Undergraduate Classroom.” *College Composition and* *Communication*, vol. 62, no. 2, 2012, pp. 216-42.
+Enoch, Jessica and Pamela VanHaitsma. “Archival Literacy: Reading the Rhetoric of Digital Archives in the Undergraduate Classroom.” *College Composition and Communication*, vol. 62, no. 2, 2012, pp. 216-42.
 
-Gaillet, Lynée Lewis and Michelle F. Eble. *Primary Research: People, Places, and* *Spaces.* Routledge, 2016.
+Gaillet, Lynée Lewis and Michelle F. Eble. *Primary Research: People, Places, and Spaces.* Routledge, 2016.
 
-Graban, Tarez Samra, and Wendy Hayden, editors. *Teaching through the Archives:* *Text, Collaboration, and Activism.* Southern Illinois UP, 2021.
+Graban, Tarez Samra, and Wendy Hayden, editors. *Teaching through the Archives: Text, Collaboration, and Activism.* Southern Illinois UP, 2021.
 
 Greer, Jane and Laurie Grobman, editors. *Teaching Writing and Rhetoric at Museums, Memorials, and Archives*. Routledge, 2016.
 
@@ -145,17 +152,32 @@ Hayden, Wendy. “Gifts of the Archives: A Pedagogy for Undergraduate Research.�
 
 Teaching undergraduates to write with archives is rewarding and pedagogically sound. Benefits for students include strengthening critical thinking skills and developing greater awareness of how scholars use sources to make meaning. Archival research has benefits for teachers as well, providing unique opportunities to learn from and alongside your students. While this shift in pedagogical roles may seem a bit alienating initially, we’ve found engaging in archival research and writing to be quite liberating. Teachers and students worry less about plagiarism and disinterest in assigned topics. Additionally, teachers don’t face burnout because each term brings a new set of students with widely divergent interests. Pretty quickly, students take on roles as subject matter experts and begin to see vital connections between their personal lives and academic work. As archival researchers ourselves, we share our experiences working in the archives with our students---stories of serendipity and curiosity, moments of blending our personal interests with rhetorical activism---in ways that invite and encourage students to join ongoing scholarly conversations.
 
-The recent surge in scholar-teacher works dedicated to writing with archives provides good starting places for considering how you might add archival research to existing courses or redesign curriculum to focus on primary research. See, for example, *The Archive as Classroom: Pedagogical* *Approaches to Digital Archive of Literacy Narratives* (edited by Katie Comer, et al), an open access collection of scholarly essays, assignments and exercises associated with the *Digital Archive of Literacy Narratives* (DALN) ---a collection of over 7000 distinct oral history narratives. The teacher-authored chapters in this unique digital-born collection address storytelling, globalization, digital composition, building a vertical writing curriculum, allowing research subjects their own voices, literacy sponsorship, research methods, performance, serendipity, and researcher positionality. Jane Greer and Laurie Grohman’s *Teaching Writing and Rhetoric at Museums,* *Memorials, and Archives* likewise offers a collection of articles penned by teachers experienced in designing archival assignments; the contributors address pedagogy affiliated with local, public collections and artifacts. And Lynée Lewis Gaillet and Michelle Eble’s *Primary Research and Writing: People, Places, and Spaces* is a first-year writing textbook completely grounded in archival and primary praxis. (See also works by Bahde, et al; Enoch and VanHaitsma; Graban and Hayden; Hayden; and Daniel-Wariya and Lewis).
+The recent surge in scholar-teacher works dedicated to writing with archives provides good starting places for considering how you might add archival research to existing courses or redesign curriculum to focus on primary research. See, for example, *The Archive as Classroom: Pedagogical Approaches to Digital Archive of Literacy Narratives* (edited by Katie Comer, et al), an open access collection of scholarly essays, assignments and exercises associated with the *Digital Archive of Literacy Narratives* (DALN) ---a collection of over 7000 distinct oral history narratives. The teacher-authored chapters in this unique digital-born collection address storytelling, globalization, digital composition, building a vertical writing curriculum, allowing research subjects their own voices, literacy sponsorship, research methods, performance, serendipity, and researcher positionality. Jane Greer and Laurie Grohman’s *Teaching Writing and Rhetoric at Museums, Memorials, and Archives* likewise offers a collection of articles penned by teachers experienced in designing archival assignments; the contributors address pedagogy affiliated with local, public collections and artifacts. And Lynée Lewis Gaillet and Michelle Eble’s *Primary Research and Writing: People, Places, and Spaces* is a first-year writing textbook completely grounded in archival and primary praxis. (See also works by Bahde, et al; Enoch and VanHaitsma; Graban and Hayden; Hayden; and Daniel-Wariya and Lewis).
 
 Specifically, first year writing classes grounded in archival research:
 
-> • ask students to see themselves as experts and share their passion and knowledge; • avoid plagiarism and patchwork writing; • blend community writing and service learning with original research effortlessly; • invite students to research local artifacts, business and government records, and workplace collections; • introduce students to library investigation in engaging ways---through special collections and with digital materials; • encourage students to research writing in the disciplines through exploration of oral histories, conducting interviews and surveys, and in analyzing commercial holdings; • correlate primary research with digital research and writing; • provide opportunities for students to engage in local rhetorical activism; • introduce undergraduate students early in their college careers informally to a variety of research methodologies/lenses; • poise students to examine the ethics of preservation and research; • explore the implications of researcher credibility and potential claims to speak in community spaces; • exercise critical thinking skills and bridges the gap between synthesis of knowledge and development of new ideas; and • stretch students’ acumen of the terms “evidence” and “expertise.”
+- ask students to see themselves as experts and share their passion and knowledge;
+- avoid plagiarism and patchwork writing;
+- blend community writing and service learning with original research effortlessly;
+- invite students to research local artifacts, business and government records, and workplace collections;
+- introduce students to library investigation in engaging ways---through special collections and with digital materials;
+- encourage students to research writing in the disciplines through exploration of oral histories, conducting interviews and surveys, and in analyzing commercial holdings;
+- correlate primary research with digital research and writing;
+- provide opportunities for students to engage in local rhetorical activism;
+- introduce undergraduate students early in their college careers informally to a variety of research methodologies/lenses;
+- poise students to examine the ethics of preservation and research;
+- explore the implications of researcher credibility and potential claims to speak in community spaces;
+- exercise critical thinking skills and bridges the gap between synthesis of knowledge and development of new ideas; and
+- stretch students’ acumen of the terms “evidence” and “expertise.”
 
 Primary and archival research does not dilute traditional research and writing goals. For us, the class goals and outcomes remain the same as in traditional first year writing courses. Students learn to form research questions, evaluate secondary sources, develop rhetorical strategies designed to inform and persuade target audiences, test hypotheses and data, and construct arguments written in convincing prose. Yet, in this approach, they move beyond canned assignments that ask them to engage in patchwork research and writing on topics that may not interest them. Instead, students begin every project by considering their own interests and knowledge---writing as insiders and community members. We have found that the panicky feeling to get up to speed and say something original about a topic dissipates, drastically reducing plagiarism incidents.
 
 Archivist-teachers reiterate this overview in their disciplinary conversations about the merits of introducing students to working with primary materials, noting that “users who encounter primary sources gain a unique perspective on the subject they are studying,” and identifying several “core concepts” students encounter, including:
 
-> • analytical concepts, including hypothesis, analysis and critical thinking; • theoretical concepts surrounding evidence, power, authenticity, materiality, context, and authority; • ethical concepts around privacy, intellectual property, culture, and copyright; and • practical skills that reinforce other forms of research and include “finding, accessing, gathering, and handling of materials” in various contexts. (SAA-ACRL/RBMS)
+- analytical concepts, including hypothesis, analysis and critical thinking;
+- theoretical concepts surrounding evidence, power, authenticity, materiality, context, and authority;
+- ethical concepts around privacy, intellectual property, culture, and copyright; and
+- practical skills that reinforce other forms of research and include “finding, accessing, gathering, and handling of materials” in various contexts. (SAA-ACRL/RBMS)
 
 At its heart, writing with archives not only encourages but insists upon interdisciplinary topic selection and research (given the range of student experiences). Because all projects focus upon local communities, questions of archive building and assessment, as well as stakeholders’ interests in the collected materials, this pedagogical method inherently and organically guides students through the rhetorical processes of audience consideration, articulation of the writer’s relationship with the subject matter, and evidence for crafting a convincing (and in many cases, quite passionate) message. Below, you will find first a list of questions and heuristics that are designed to help students understand the unique nature of archival sources and research methods, to take on the role of expert investigator, and to get started selecting topics to investigate. Next, we offer several sample assignments that you can easily adapt for different locales, to accommodate available physical and digital collections, to adjust for students’ level of expertise, and to encourage integration of primary and secondary research. These assignments may be scaffolded in courses completely grounded in archival investigation or adopted within traditional first year writing standard curriculum as stand-alone projects.
 
@@ -183,32 +205,32 @@ At its heart, writing with archives not only encourages but insists upon interdi
 
 4. Look at the JFK Oral Histories collections and select an oral history to investigate (“Oral Histories”). Listen to the first 25 minutes of the oral history and make notes about the covered topics. List names of people the interviewee mentions, biographical data, and other items of interest. Write a paragraph that summarizes your observations and concludes with one research question.
 
-# Activities
+## Activities
 
 The following activities introduce concepts, skills, and frameworks associated with archival investigation. These scaffolded assignments are designed to support skills-building, culminating in a final project. Assignments echo and reinforce primary research skills across the course curriculum. However, teachers who wish to incorporate archival investigation as one tenet of a writing course may find these exercises useful for introducing primary research into the curriculum and broadening students’ understanding of what counts as a text, the relationship between sources and communities, and the role of the researcher.
 
-# Site Visit
+## Site Visit
 
 One way to introduce students to archival research is to schedule a class visit to a local collection. Many institutional libraries will provide a guided tour of special collection holdings. Following this group visit, then ask students to begin thinking about a specific collection they might like to visit individually. They can research the target site online to gain an initial understanding of what resources might be available locally or call a reference librarian or curator to learn more about research opportunities. Then ask students to turn in a preliminary memo stating the proposed location they plan to visit, strategies for gaining admission, plan of study, and research questions. You will likely need to make time early in the term to consult individually with students about their project interests and possible local sources. The time spent early in the term in 1:1 consultation pays big dividends later in the semester; students leave these early meetings focused and excited. Following the site visit, students turn in a follow-up report, describing and detailing what they found in the archive and exhibiting more fully developed research questions based on available materials.
 
-# Ethnographic Assignment
+## Ethnographic Assignment
 
 This assignment asks students to describe research sites, noting details such as colors, weather, physical space layout, artifacts, as well as participants’ appearances and body language, and actions, etc. Field notes are the essence of any observational project, and for this assignment, you can ask students to conduct two (2) site observations, turning in both observational field notes and their narrative/analytical reflections on their observations. After they demonstrate observation and transcription skills, students can next explore interpretative techniques, such as coding and analysis, and then draw conclusions from the patterns they find. The students’ field notes become a primary source for determining research questions. For a robust discussion of observation techniques, we recommend consulting Dana Driscoll’s “Introduction to Primary Research: Observations, Surveys, and Interviews,” featured in *Writing Spaces: Readings on Writing*, Volume 2.
 
-# Interview
+## Interview
 
 Oral histories lie at the heart of many archival projects. You can ask your students to listen to digitized oral histories to become familiar with this format, instructing them how to read transcripts and listen to recordings with their research questions in mind. Depending on their research interests, we next ask students to conduct a short interview with a “person of interest” ---archivist, researcher, community member, event organizer, or expert. This exercise can serve multiple functions, such as: introduce students to new communities, provide a first-hand account of a local event, corroborate archival findings, or contextualize information. Students often include information gleaned from the interviews in their final papers---and sometimes they invite the interviewee to attend the final project presentation event (described below).
 
-# Digital Archives Analysis
+## Digital Archives Analysis
 
 Increasingly, historical and current materials are digitized, granting wider access to a wealth of materials. Additionally, many student projects may rely on government documents, community archives, and workplace information that is now readily available online. Ask students to first provide a thick description of the digital archive and then to outline their plan or methods for incorporating this material into their project, stipulating the limitations of this online collection and identifying needed supplementary secondary sources to contextualize what they find within cultural, educational, historical, or political contexts. Finally, students can list emerging research questions prompted by the collection, answering how they will use the discovered information to support a claim, illustrate a point, or shed light on an existing problem.
 
-# Final Project
+## Final Project
 
 Discuss possible project formats with students during the first two weeks of the class. As in prior assignments, students submit memos for end-of-semester work, which may include a culmination/synthesis of the term’s research. In classes grounded in archival research, final projects may take many different forms, including finding aids (for uncatalogued materials), commonplace books (for collecting and connecting related materials addressing a narrow subject), mapping projects (associated with ethnographic observation and community investigation), and artifact analysis---in addition to traditional research papers. These final assignments all include written project justifications, research narratives, and reflections about their experiences working in the archives. Students “write up” findings in the format appropriate for interested communities
 
-# Presentation of Final Projects
+## Presentation of Final Projects
 
 At the end of the term, consider planning a symposium where students present their final projects in a poster board session, discussion panel, conference talk, paper, or other genre as appropriate to the project. We’ve had great success inviting other teachers and students from the department to the event, as well as community participants who contributed to the projects.
 
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

@@ -3,11 +3,11 @@ title: 'Thinking across Modes and Media (and Baking Cake): Two Techniques for Wr
 author:
 - name: Crystal VanKooten
 abstract: 'Using the metaphor of baking a cake, this chapter offers students in college writing courses two techniques for writing with video, audio, and images: *integration* and *juxtaposition*.[^1] Knowing more about these techniques enables students to approach the analysis and composition of their own and others’ multimodal texts with more specificity and control. Drawing on work from writing professors and digital designers, the essay defines and discusses integration and cross-modal reinforcement, as well as sequential and simultaneous juxtaposition, using one student-authored video composition as an example. Overall, students are encouraged to think critically and concretely about *integration* and *juxtaposition* in the multimodal texts they consume and create as they work to become more skilled and rhetorically-sensitive digital writers.'
-short-title: Thinking across Modes and Media (and Baking Cake)
-short-authors: VanKooten
+short-title: Thinking Across Modes and Media (and Baking Cake)
+short-authors: Crystal VanKooten
 volume: 5
 year: 2023
-start-page: 246
+start-page: 266
 chapter-number: 16
 source-file: 16VanKooten.pdf
 volume-title: Writing Spaces 5
@@ -18,13 +18,12 @@ images-of-text:
 - figure-p007-1.png
 - figure-p010-1.png
 - figure-p010-2.png
+start-page-locked: true
+teacher-start-page: 279
 ---
-
 # Introduction
 
-When it comes to dessert, who doesn’t love cake? It’s soft, rich, and sweetly decadent. But if you’ve ever made a cake from scratch, you know that there are many elements that a baker uses to put together and finish the cake: flour, butter, sugar, eggs, salt,
-
-filling, and frosting. These elements are combined---or *integrated*---differently depending on how the baker wants the cake to turn out. Put another way, what goes into the mix makes a difference in how the cake tastes in the end. Much like cake, multimodal texts such as videos, websites, posts on social media, and podcasts involve a variety of elements that are combined to make a final product: words, images, sound recordings, music, voices, and video clips, for example. Like master bakers, skilled digital writers know how to combine these elements strategically, sometimes layering several of them together to compose a new whole or sometimes emphasizing one particular mode. This chapter will introduce you to two writing techniques, *integration* and *juxtaposition*, that can help you better understand and describe different combinations of media in a multimodal text, and also help you to compose your own digital product that audiences will really enjoy---to bake your own delicious cake!
+When it comes to dessert, who doesn’t love cake? It’s soft, rich, and sweetly decadent. But if you’ve ever made a cake from scratch, you know that there are many elements that a baker uses to put together and finish the cake: flour, butter, sugar, eggs, salt, filling, and frosting. These elements are combined---or *integrated*---differently depending on how the baker wants the cake to turn out. Put another way, what goes into the mix makes a difference in how the cake tastes in the end. Much like cake, multimodal texts such as videos, websites, posts on social media, and podcasts involve a variety of elements that are combined to make a final product: words, images, sound recordings, music, voices, and video clips, for example. Like master bakers, skilled digital writers know how to combine these elements strategically, sometimes layering several of them together to compose a new whole or sometimes emphasizing one particular mode. This chapter will introduce you to two writing techniques, *integration* and *juxtaposition*, that can help you better understand and describe different combinations of media in a multimodal text, and also help you to compose your own digital product that audiences will really enjoy---to bake your own delicious cake!
 
 But let’s be real here: I’m a professor. I’m no master baker, and you probably aren’t either. If I’m baking a cake, I’m going to read and follow the directions on the back of the box, and those directions will help me to put the cake ingredients together in a way that---I hope---is really tasty! This chapter is kind of like one set of simple directions on the back of the cake box for your digital writing, a place to start when considering how to describe the modes and media that others put together, *and* how to use those same modes and media to compose your own work. I’ll draw from writing professors and digital designers to talk about what *integration* and *juxtaposition* are in relation to writing with video, audio, and images, and I’ll show you what these two techniques can look and sound like in one student-authored video made for a writing class. Ultimately, knowing how to recognize, describe, and use these techniques will help you approach the analysis and composition of your own and others’ multimodal texts with more specificity, confidence, and control.
 
@@ -34,7 +33,7 @@ At this point, you may be wondering what exactly a multimodal text is, and why i
 
 This concept of combining elements strategically is useful for cake baking *and* for composing multimodal texts, which of course is why we’re spending so much time in this chapter on cake. But what is a multimodal text, anyway? The term *mode* is embedded in the word *multimodal*, and when I talk about a mode, I’m referring to what writing professors Kristin Arola, Jennifer Shepherd, and Cheryl Ball describe as “a way of communicating” (3). When you compose a multimodal text like a video, you blend together images (the visual mode), sounds (the aural mode), and written words (the linguistic mode), much like you mixed together the ingredients for your sister’s cake. *Writing Spaces* volume 3 author Melanie Gagich clarifies that *text* is a broad term in writing studies that refers to “a piece of communication that can take many forms” (66). So a multimodal text is a piece of communication that uses multiple ways---or modes---to get its message across.
 
-Arola, Shepherd, and Ball, along with Gagich, also point out that there are many different kinds of multimodal texts that are both digital and non-digital: movies, memes, posters, online articles, slide decks, whole websites, and more. And just as a baker might vary the amount of different cake ingredients to get a different texture or taste, the modes in each different kind of multimodal text can be blended together in various ways. But in baking, you can’t experiment with blending if you aren’t aware of the ingredients and the effects they can have on cake-eaters, and the same applies for digital media composition. You can’t become an advanced digital media author if you don’t know how to see and hear past a media product’s “all-there-at-onceness.” Halbritter advises that we need “an ability to break apart the components” of digital media texts, along with “terminology that identifies and names the relationships within and between the rhetorical elements of a complex piece of audio-visual writing” (108). This is where concepts like *modes, integration,* and *juxtaposition* are helpful. They give us language to talk about how digital texts are composed and how they affect audiences.
+Arola, Shepherd, and Ball, along with Gagich, also point out that there are many different kinds of multimodal texts that are both digital and non-digital: movies, memes, posters, online articles, slide decks, whole websites, and more. And just as a baker might vary the amount of different cake ingredients to get a different texture or taste, the modes in each different kind of multimodal text can be blended together in various ways. But in baking, you can’t experiment with blending if you aren’t aware of the ingredients and the effects they can have on cake-eaters, and the same applies for digital media composition. You can’t become an advanced digital media author if you don’t know how to see and hear past a media product’s “all-there-at-onceness.” Halbritter advises that we need “an ability to break apart the components” of digital media texts, along with “terminology that identifies and names the relationships within and between the rhetorical elements of a complex piece of audio-visual writing” (108). This is where concepts like *modes*, *integration,* and *juxtaposition* are helpful. They give us language to talk about how digital texts are composed and how they affect audiences.
 
 # Integration
 
@@ -50,14 +49,14 @@ Cross-modal reinforcement has a place, then, when done for a rhetorical purpose 
 
 Once you watch the video, you know that “A College Collage” is pretty awesome. For the video’s first minute, we hear different voices speaking about mental illness and its effects along with a low driving beat and a crackling, static sound that replays each time a speaker finishes a phrase. We see an empty black screen that switches between various black and white images: notebooks and textbooks falling off of a desk, a person lying on a bed seen through a small window, stacked pill bottles, a man holding the side of his head. In this sequence, Evan has mixed together some cake ingredients---he’s integrated various media elements such as spoken words, images, video clips, and sound effects.
 
-![A still from a student video, paused at 3:09 of 5:14: a tower of empty amber prescription bottles with white caps, stacked six rows high on a dark shelf against a bare wall.](assets/figure-p006-1.png)\
+![A still from a student video, paused at 3:09 of 5:14: a tower of empty amber prescription bottles with white caps, stacked six rows high on a dark shelf against a bare wall.](assets/figure-p006-1.png){width=315.0pt}\
 Figure 1. “A College Collage” by Evan Kennedy on YouTube, showing an image of stacked pill bottles. Please access Evan’s video at https://youtu.be/RgX4U7Z25c0. Screenshot by the author.
 
 Evan effectively uses reinforcement in this opening sequence with the sounds and images. The excerpt from 0:44-0:51 is a good example. A female voice speaks, saying, “Fighting yourself to wake up, get up, take a shower, try and breathe, try and smile, try and act like you believe you have something to live for.” Through words, the speaker describes one kind of daily mental health struggle, and reinforcing this spoken message is the image sequence that Evan chose to put with it: a female figure, shadowed, who walks slowly toward us down a hall (see Figure 2). But the image sequence doesn’t *exactly* double the content of the spoken words; it adds a feel and tone, along with more information that allows us to interpret the words. The visual is dark, shadowy, somber. We can’t see the woman’s face. We imagine her struggle to “wake up, get up” as she teeters down the hospital hallway. Together, the words and the image help to communicate the message: that for this woman, it’s difficult to wake up and start the day.
 
 The way Evan mixes his ingredients together in this opening sequence to reinforce one another works for me as an audience member. I see it and I hear it; I get it and I feel it---mental illness is a difficult struggle. I wonder what Evan is going to say next about mental health, and I look and listen for more images, words, and sounds to help me better understand the message.
 
-![A still from the same video at 0:47, in black and white: a woman seen from behind, blurred, walking down an institutional corridor toward a bright barred window. The closed caption reads, as a woman's voice, that it is fighting yourself to wake up, get up, take a shower, try and breathe, try and smile.](assets/figure-p007-1.png)\
+![A still from the same video at 0:47, in black and white: a woman seen from behind, blurred, walking down an institutional corridor toward a bright barred window. The closed caption reads, as a woman's voice, that it is fighting yourself to wake up, get up, take a shower, try and breathe, try and smile.](assets/figure-p007-1.png){width=315.0pt}\
 Figure 2. “A College Collage” by Evan Kennedy on YouTube. Evan reinforces the use of spoken words with an image of a woman. Text reads “Woman’s voice: Fighting yourself to wake up, get up, take a shower, try and breathe, try and smile.” Please access Evan’s video at https://youtu.be/RgX4U7Z25c0. Screenshot by the author.
 
 # Juxtaposition
@@ -78,10 +77,10 @@ From 1:34-1:51, Evan uses Lovato’s lyrics to start to tell a story of persever
 
 This fifteen-second sequence ends as the music transitions from verse to chorus. Within the song at 1:41, an ascending electronic scale grows louder, building in volume and pitch to the first line of the chorus. Evan juxtaposes this musical shift with a video clip that zooms in on a lone figure at the end of a hallway (see Figure 3). According to Kratz, one way juxtaposition works is to coordinate elements to heighten the audience’s attention (30), and we notice Evan using the music and the clip’s zooming movement to do just that---to get us to look and listen closely. As the beat of the chorus drops dramatically, we then see a black and white clip of Evan himself, punching toward the camera on the downbeat, and the visual quickly flips to a red screen with the date “2010.”
 
-![A still from the same video at 1:43: a lone figure silhouetted in a bright barred window at the end of a dark corridor. The closed caption attributes four lines of singing to Demi Lovato.](assets/figure-p010-1.png)\
+![A still from the same video at 1:43: a lone figure silhouetted in a bright barred window at the end of a dark corridor. The closed caption attributes four lines of singing to Demi Lovato.](assets/figure-p010-1.png){width=315.0pt}\
 Figure 3. A lone figure illuminated by light from a window at the end of a hallway. Closed captioning shows Demi Lovato lyrics. Please access Evan’s video at https:// youtu.be/RgX4U7Z25c0. Screenshot by the author.
 
-![The same shot two seconds later at 1:45, the figure now seated in the window with hands on hips and the corridor more sharply lit, the same sung caption still on screen.](assets/figure-p010-2.png)
+![The same shot two seconds later at 1:45, the figure now seated in the window with hands on hips and the corridor more sharply lit, the same sung caption still on screen.](assets/figure-p010-2.png){width=315.0pt}
 
 There’s a lot going on here. Evan is both juxtaposing and integrating, using images, clips, music, lyrics, and movement to tell the story of his journey through college with mental health. The juxtapositions are sequential (different images one after another) and simultaneous (music with image); they are within and across visual and aural modes, and they help to make watching this video a captivating and persuasive experience. And the purposes of these juxtapositions are various and align with Kratz’s list, working to imply a narrative (of Evan’s experiences across time), to heighten attention (to a transition point in the story), or to point out similarities (between Lovato’s lyrics and Evan’s experiences).
 
@@ -113,9 +112,7 @@ Kratz, Corinne A. “*Red* Textures and the Work of Juxtaposition.” *Kronos*, 
 
 Morey, Sean. *The Digital Writer*. Fountainhead Press, 2017. Stedman, Kyle D. “How Music Speaks: In the Background, In the Remix, In the City.” *Currents in Electronic Literacy*, 2011, http://currents.cwrl.utexas. edu/2011/howmusicspeaks.
 
-# Teacher Resources for “Thinking across Modes and Media (and Baking Cake): Two Techniques
-
-# for Writing with Video, Audio, and Images”
+# Teacher Resources for “Thinking across Modes and Media (and Baking Cake): Two Techniques for Writing with Video, Audio, and Images”
 
 # Overview and Teaching Strategies
 

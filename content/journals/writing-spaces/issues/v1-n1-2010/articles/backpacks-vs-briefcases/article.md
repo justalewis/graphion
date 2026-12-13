@@ -2,25 +2,23 @@
 title: 'Backpacks vs. Briefcases: Steps toward Rhetorical Analysis'
 author:
 - name: Laura Bolin Carroll
-short-title: Backpacks vs. Briefcases
-short-authors: Carroll
+short-title: Steps toward Rhetorical Analysis
+short-authors: Laura Bolin Carroll
 volume: 1
 year: 2010
-start-page: 47
+start-page: 45
 source-file: carroll--backpacks-vs-briefcases.pdf
 volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 5
+start-page-locked: true
 ---
-
 # First Impressions
 
-Imagine the first day of class in first year composition at your university.* The moment your professor walked in the room, you likely began analyzing her and making assumptions about what kind of teacher she will be. You might have noticed what kind of bag she is carrying---a tattered leather satchel? a hot pink polka-dotted backpack? a burgundy brief case? You probably also noticed what she is wearing---trendy slacks and an untucked striped shirt? a skirted suit? jeans and a tee shirt?
+Imagine the first day of class in first year composition at your university.[^licence] The moment your professor walked in the room, you likely began analyzing her and making assumptions about what kind of teacher she will be. You might have noticed what kind of bag she is carrying---a tattered leather satchel? a hot pink polka-dotted backpack? a burgundy brief case? You probably also noticed what she is wearing---trendy slacks and an untucked striped shirt? a skirted suit? jeans and a tee shirt?
 
-It is likely that the above observations were only a few of the observations you made as your professor walked in the room. You might have also noticed her shoes, her jewelry, whether she wears a wedding ring, how her hair is styled, whether she stands tall or slumps, how quickly she walks, or maybe even if her nails are done. If you don’t tend to notice any of these things about your professors, you certainly do about the people around you---your roommate, others in your residence hall, students you are assigned to work with in groups, or a
-
-prospective date. For most of us, many of the people we encounter in a given day are subject to this kind of quick analysis.
+It is likely that the above observations were only a few of the observations you made as your professor walked in the room. You might have also noticed her shoes, her jewelry, whether she wears a wedding ring, how her hair is styled, whether she stands tall or slumps, how quickly she walks, or maybe even if her nails are done. If you don’t tend to notice any of these things about your professors, you certainly do about the people around you—your roommate, others in your residence hall, students you are assigned to work with in groups, or a prospective date[.]{color="#3366ff"} For most of us, many of the people we encounter in a given day are subject to this kind of quick analysis.
 
 Now as you performed this kind of analysis, you likely didn’t walk through each of these questions one by one, write out the answer, and add up the responses to see what kind of person you are interacting with. Instead, you quickly took in the information and made an informed, and likely somewhat accurate, decision about that person. Over the years, as you have interacted with others, you have built a mental database that you can draw on to make conclusions about what a person’s looks tell you about their personality. You have become able to analyze quickly what people are saying about themselves through the way they choose to dress, accessorize, or wear their hair.
 
@@ -88,25 +86,12 @@ Logos is commonly defined as argument from reason, and it usually appeals to an 
 
 That audience can see a continuation of the argument on the Ad Council’s webpage, and again much of the argument appeals to logos and draws on extensive research that shows that the arts do these things:
 
-• Allow kids to express themselves creatively and bolster their
-
-> self-confidence.
-
-• Teach kids to be more tolerant and open.
-
-• Improve kids’ overall academic performance.
-
-• Show that kids actively engaged in arts education are likely
-
-> to have higher SAT scores than those with little to no arts involvement.
-
-• Develop skills needed by the 21st century workforce: critical
-
-> thinking, creative problem solving, effective communication, teamwork and more.
-
-• Keep students engaged in school and less likely to drop out.
-
-> (“Arts”)
+- Allow kids to express themselves creatively and bolster their self-confidence.
+- Teach kids to be more tolerant and open.
+- Improve kids’ overall academic performance.
+- Show that kids actively engaged in arts education are likely to have higher SAT scores than those with little to no arts involvement.
+- Develop skills needed by the 21st century workforce: critical thinking, creative problem solving, effective communication, teamwork and more.
+- Keep students engaged in school and less likely to drop out. (“Arts”)
 
 Each bullet above is meant to intellectually persuade parents that they need to be more intentional in providing arts education for their children.
 
@@ -130,51 +115,28 @@ Beginning to Analyze
 
 Once you have established the context for the rhetoric you are analyzing, you can begin to think about how well it fits into that context. You’ve probably been in a situation where you arrived way underdressed for an occasion. You thought that the dinner was just a casual get together with friends; it turned out to be a far more formal affair, and you felt very out of place. There are also times when discourse fails to respond to the situation well---it doesn’t fit. On the other hand, successful discourses often respond very well to the context. They address the problem, consider the audience’s needs, provide accurate information, and have a compelling claim. One of the reasons you work to determine the rhetorical situation for a piece of discourse is to consider whether it works within that context. You can begin this process by asking questions like:
 
-• Does the rhetoric address the problem it claims to address?
-
-• Is the rhetoric targeted at an audience who has the power to
-
-> make change?
-
-• Are the appeals appropriate to the audience?
-
-• Does the rhetor give enough information to make an informed
-
-> decision?
-
-• Does the rhetoric attempt to manipulate in any way (by giving
-
-> incomplete/inaccurate information or abusing the audience’s emotions)?
-
-• What other sub-claims do you have to accept to understand
-
-> the rhetor’s main claim? (For example, in order to accept the Ad Council’s claim that the arts boost math and science scores, you first have to value the boosting of those scores.)
-
-• What possible negative effects might come from this rhetoric?
+- Does the rhetoric address the problem it claims to address?
+- Is the rhetoric targeted at an audience who has the power to make change?
+- Are the appeals appropriate to the audience?
+- Does the rhetor give enough information to make an informed decision?
+- Does the rhetoric attempt to manipulate in any way (by giving incomplete/inaccurate information or abusing the audience’s emotions)?
+- What other sub-claims do you have to accept to understand the rhetor’s main claim? (For example, in order to accept the Ad Council’s claim that the arts boost math and science scores, you first have to value the boosting of those scores.)
+- What possible negative effects might come from this rhetoric?
 
 Rhetorical analysis asks how discourse functions in the setting in which it is found. In the same way that a commercial for denture cream seems very out of place when aired during a reality television show aimed at teenagers, rhetoric that does not respond well to its context often fails to persuade. In order to perform analysis, you must understand the context and then you must carefully study the ways that the discourse does and does not respond appropriately to that context.
 
 The bottom line is that the same basic principles apply when you look at any piece of rhetoric (your instructor’s clothing, an advertisement, the president’s speech): you need to consider the context and the argument. As you begin to analyze rhetoric, there are lots of different types of rhetoric you might encounter in a college classroom, such as
 
-• Political cartoon
-
-• Wikipedia entry
-
-• Scholarly article
-
-• Bar Graph
-
-• Op-Ed piece in the newspaper
-
-• Speech
-
-• YouTube video
-
-• Book chapter
-
-• Photograph
-
-• PowerPoint Presentation
+- Political cartoon
+- Wikipedia entry
+- Scholarly article
+- Bar Graph
+- Op-Ed piece in the newspaper
+- Speech
+- YouTube video
+- Book chapter
+- Photograph
+- PowerPoint Presentation
 
 All of the above types of discourse try to persuade you. They may ask you to accept a certain kind of knowledge as valid, they may ask you to believe a certain way, or they may ask you to act. It is important to understand what a piece of rhetoric is asking of you, how it tries to persuade you, and whether that persuasion fits within the context you encounter it in. Rhetorical analysis helps you answer those questions. Implications of Rhetorical Analysis, Or Why Do This Stuff Anyway?
 
@@ -200,7 +162,7 @@ One final example: in November 2000, Campbell’s Soup Company launched a campai
 
 “Become an Ad Council Campaign.” *Ad Council.* Ad Council. n.d. Web. 27 July 2009. <http://www.adcouncil.org/default.aspx?id=319>.
 
-Bitzer, Lloyd. “The Rhetorical Situation.” *Philosophy and Rhetoric* 1 (1968): 1--14. Rpt. in Martin J. Medhurst and Thomas W. Benson, eds. *Rhetorical* *Dimensions in Media.* Dubuque, IA: Kendall/Hunt, 1991. 300--10. Print.
+Bitzer, Lloyd. “The Rhetorical Situation.” *Philosophy and Rhetoric* 1 (1968): 1--14. Rpt. in Martin J. Medhurst and Thomas W. Benson, eds. *Rhetorical Dimensions in Media.* Dubuque, IA: Kendall/Hunt, 1991. 300--10. Print.
 
 Burke, Kenneth. *A Rhetoric of Motives.* Berkeley: U of California P, 1969. Print.
 
@@ -210,6 +172,6 @@ Leonard, Annie. “Fact Sheet.” *The Story of Stuff with Annie Leonard.* n.d. 
 
 “The Media’s Influence.” *Perfect Illusions: Eating Disorders and the Family.* PBS. 2003. Web. 27 July 2009. <http://www.pbs.org/perfectillusions/eatingdisorders/preventing_media.html>.
 
-“Why Some People Say ‘D’oh’ When You Say ‘Homer.’” *Ad Council: Arts* *Education.* Ad Council. n.d. Web. 27 July 2009. <http://www.adcouncil. org/files/arts_home_mag.jpg>.
+“Why Some People Say ‘D’oh’ When You Say ‘Homer.’” *Ad Council: Arts Education.* Ad Council. n.d. Web. 27 July 2009. <http://www.adcouncil. org/files/arts_home_mag.jpg>.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.

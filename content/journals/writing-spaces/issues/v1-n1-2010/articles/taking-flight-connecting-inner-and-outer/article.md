@@ -2,24 +2,23 @@
 title: 'Taking Flight: Connecting Inner and Outer Realities during Invention'
 author:
 - name: Susan E. Antlitz
-abstract: One of the toughest challenges beginning writers face is figuring out what to write about.* Connecting personal identity and purpose to more public contexts and subjects can play a significant role in helping people to write confidently. Also, since writing anxiety is a common cause of difficulty getting started, strategies for reducing anxiety including movement, sound, intentional distraction, role playing, journaling, and prayer and meditation can help the invention process to unfold more smoothly. Electronic media such as email, messaging or texting, and presentation software also provide avenues for generating ideas. By exploring these methods, you can also increase your satisfaction with writing, and you can find new ways to build bridges between the ideas and purposes that are meaningful to you and the writing you produce for others.
-short-title: Taking Flight
-short-authors: Antlitz
+short-title: Connecting Inner and Outer Realities during Invention
+short-authors: Susan E. Antlitz
 volume: 1
 year: 2010
-start-page: 88
+start-page: 82
 source-file: antlitz--taking-flight.pdf
 volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 7
+start-page-locked: true
 ---
+One of the toughest challenges beginning writers face is figuring out what to write about.[^licence] Connecting personal identity and purpose to more public contexts and subjects can play a significant role in helping people to write confidently. Also, since writing anxiety is a common cause of difficulty getting started, strategies for reducing anxiety including movement, sound, intentional distraction, role playing, journaling, and prayer and meditation can help the invention process to unfold more smoothly. Electronic media such as email, messaging or texting, and presentation software also provide avenues for generating ideas. By exploring these methods, you can also increase your satisfaction with writing, and you can find new ways to build bridges between the ideas and purposes that are meaningful to you and the writing you produce for others.
 
 # Understanding the Connection between the Personal and the Social
 
-Some college writers see the writing that is done for classes as separate or different from one’s personal goals and interests. It can be easy to slip into the mindset that those personal activities, commitments, and
-
-convictions are off-topic or not relevant to class-work. But it doesn’t have to be that way.
+Some college writers see the writing that is done for classes as separate or different from one’s personal goals and interests. It can be easy to slip into the mindset that those personal activities, commitments, and convictions are off-topic or not relevant to class-work. But it doesn’t have to be that way.
 
 Instead of writing being driven either by individual identity or by outside criteria, both of these facets of identity are interwoven, and used in conjunction with one another, these influences act as the two wings that can help get a writing project off the ground. The sense of personal identity and having one’s own goals when writing (something that waits to take flight) can play a significant role in a writer’s motivation and ability to write confidently. However, a text also needs to connect with the rest of the world in ways the audience can understand if it is to be effective.
 
@@ -45,14 +44,14 @@ While thinking about an idea and devising a way to write about it, you may find 
 
 In Figure 1, I’ve outlined some key areas that will generally fall under each category. You might think of other key areas to include. Figure 2 shows an example of what your actual diagram might look like.
 
-![A bird drawn in ink from the front, wings spread. Words run out along the left wing under the heading Personal: goals, motivation, emotions, reflection, experience. Along the right wing, under Social: communities, conversations, policies, fields of study, action.](assets/figure-p004-1.png)\
+![A bird drawn in ink from the front, wings spread. Words run out along the left wing under the heading Personal: goals, motivation, emotions, reflection, experience. Along the right wing, under Social: communities, conversations, policies, fields of study, action.](assets/figure-p004-1.png){width=298.9pt}\
 Figure 1. Diagram of Personal and Social Topical Aspects
 
 This diagram can be used with either a list of interests you are using to try to find an idea, or it can be used to focus or develop an idea once you have a general direction.
 
 Here is the diagram I made that lists several possible ideas:
 
-![The same winged diagram with the author's handwriting filling it in. On the personal side: sadness and anger at animals dying in shelters, community and belonging, using and developing her gifts, peace and building bridges, empathy. On the social side each becomes a question: what strategies make no-kill shelters successful and how more shelters could use them, how a community is built or encouraged, how education can help students find directions that fit their gifts and goals.](assets/figure-p005-1.png)\
+![The same winged diagram with the author's handwriting filling it in. On the personal side: sadness and anger at animals dying in shelters, community and belonging, using and developing her gifts, peace and building bridges, empathy. On the social side each becomes a question: what strategies make no-kill shelters successful and how more shelters could use them, how a community is built or encouraged, how education can help students find directions that fit their gifts and goals.](assets/figure-p005-1.png){width=306.0pt}\
 Figure 2. Diagram of Personal Interests and Social Components.
 
 Here, I listed a few of the ideas or causes that are personally important to me, and then tried to pair those with the issues in the outside world by asking questions that I could explore in the process of building an essay. For example, an issue that I have a strong personal and emotional response to is the killing of healthy and potentially adoptable animals in shelters and animal control facilities. To link this to a context beyond myself, I listed the issue of kill versus no-kill shelters in the right-hand column, and in the left-hand column, I asked how the strategies used by no-kill shelters could also help other shelters to increase adoption rates and reduce euthanasia. I now have a question I can research and write about.
@@ -117,14 +116,14 @@ During invention, no aspect of who you are is off limits, though you need to dec
 
 I have learned that feelings and ideas are very closely related during invention, and so it’s a good idea to pay attention to them. One of my hobbies is collecting gemstones and crystals, which are to me an inspiring form of natural artwork. Part of what gives me such a sense of delight when looking at stones comes from seeing them through an artist’s eye. Consider, for instance, a polished stone made from polychromatic jasper and how my observations led me to think about writing.
 
-![A polished oval stone photographed against black, its face crossed by broad curving bands of light and dark that meet along a ridge.](assets/figure-p010-1.jpg)\
+![A polished oval stone photographed against black, its face crossed by broad curving bands of light and dark that meet along a ridge.](assets/figure-p010-1.jpg){width=299.0pt}\
 Figure 3. Polychromatic Jasper.
 
 One day, I picked up this stone and took a careful look at it. The bands of color reminded me of the seashore and a beach of pink sand. Since it was late at night, I imagined what it would be like to stand on such a beach, silhouetted by the twilight, and stare out to sea, an endless dark sky stretching into the distance with a single bright star illuminating the silent silvery waves. The scene, if one could touch it, would be soft and even soothing, like velvet. The meaning of this scene to me is one of potential waiting to be explored. It felt like standing on the shores of a world that was waiting to be created, imagined into being. And I thought about people who write stories, and how they create, in their imagination, the worlds they write into being---which in some sense is always what we do when we write. We are creating a picture of the world for our audience, and it is colored and stylized by how it emerges from our own perspectives.
 
 The artist in me also wanted to try to paint this scene. And this is one of the most natural forms of invention of all---we see something and our imagination responds. We feel a desire to create something in response to what we have seen, whether that creation is a painting, a poem, or an essay. Often in a writing class, we are responding to texts, but our response could really be to anything.
 
-![A loose painting in greys: a spiral of brushstrokes high at the right against a dark sky, and a wide pale band of horizontal strokes running across the lower half.](assets/figure-p011-1.jpg)\
+![A loose painting in greys: a spiral of brushstrokes high at the right against a dark sky, and a wide pale band of horizontal strokes running across the lower half.](assets/figure-p011-1.jpg){width=297.0pt}\
 Figure 4. Landscape Painting Inspired by Polychromatic Jasper.
 
 My quick painting is far from photorealistic, and if you saw the painting by itself, I very much doubt that “polychromatic jasper” would spring to mind. But that is the beauty of invention. As an artist, photorealism is not, and likely never will be, my style. I accept that about myself, and instead of seeing it as a limitation, I choose to celebrate my own unique style. One of my art teachers back in high school once told the class that if a perfect recreation of reality was the goal, then one might as well take a photograph, because painting is more about interpreting the world through the artist’s vision and way of seeing. I’d like to suggest the same principle to you: your writing is not about trying to recreate what is out there in the world, or to write what someone else---some imaginary perfect writer---could write, but rather to see the subject of your writing through your own vision of it. Even when we write non-fiction, we are recreating a vision of the world with our words and putting that portrayal out there to share with our audience. As my art teacher told the class that day, what you create will be unique because you are unique.
@@ -185,9 +184,9 @@ Even though you may not think of writing as fun, try to enjoy it and role-play h
 
 4. Let yourself be over-the-top with the ideas you share, and have a good time.
 
-5. Dress up in pretentious or obnoxious clothing and pretend to be more eccentric than you actually are if this helps to create the mood and make you feel more outgoing. If you are anything like me, you and your friends will likely find
+5. Dress up in pretentious or obnoxious clothing and pretend to be more eccentric than you actually are if this helps to create the mood and make you feel more outgoing.
 
-yourselves laughing at some point during this activity. Laughter is a great way to beat anxiety and build a positive attitude. You’ll be retraining your gut response to writing tasks, and you may even find yourself looking forward to these sorts of fun interactions with your friends or classmates during the early stages of writing. Take turns being the star and audience. A more serious peer review can be done later, after you actually have a completed draft.
+If you are anything like me, you and your friends will likely find yourselves laughing at some point during this activity. Laughter is a great way to beat anxiety and build a positive attitude. You’ll be retraining your gut response to writing tasks, and you may even find yourself looking forward to these sorts of fun interactions with your friends or classmates during the early stages of writing. Take turns being the star and audience. A more serious peer review can be done later, after you actually have a completed draft.
 
 If You Can’t Avoid Distractions, Use Them
 
@@ -195,10 +194,10 @@ I find that being slightly distracted helps with invention, and that sometimes, 
 
 I do find that activities involving sound can help. I have a Bodhran, which is an Irish frame drum, and a singing bowl. If I seriously need to de-stress, I go and bang on my drum. Both of these instruments require movement to produce the sound. The drum has to be stuck with fast, rhythmic movements using a stick called a cipin or beater, and the singing bowl is made to sing, or produce harmonic tones, by rubbing the outside rim of the bowl with a suede covered striking tool or mallet. Listening to the drumbeat or whirring of the bowl is calming, giving the mind one thing to focus on, and the arm movement releases tension by using up excess adrenaline.
 
-![A close-up of a shallow frame drum. A ring of Celtic knotwork is printed on the skin head, tacks run round the rim, and a wooden beater lies across the face.](assets/figure-p018-1.jpg)\
+![A close-up of a shallow frame drum. A ring of Celtic knotwork is printed on the skin head, tacks run round the rim, and a wooden beater lies across the face.](assets/figure-p018-1.jpg){width=299.3pt}\
 Figure 5. Bodhran
 
-![A hammered metal bowl resting on a dark cushion, with a wooden mallet standing inside it.](assets/figure-p018-2.jpg)\
+![A hammered metal bowl resting on a dark cushion, with a wooden mallet standing inside it.](assets/figure-p018-2.jpg){width=294.3pt}\
 Figure 6. Singing Bowl
 
 Once you’ve indulged in a few of these methods of intentional distraction, bring yourself back to the page or screen. I have found that it is important to make the very small step of writing something, even if it is not much. Even if it is only a word or two, or one sentence, write it down. Take a break, and come back in five minutes and write down another few words or another line. Eventually, you’ll find you have more to say.
@@ -239,7 +238,7 @@ Email or instant messaging can be used as part of this planning and reflecting. 
 
 > Debbie Antlitz at 5:30pm April 21
 
-> My feeling on RTDs stuff is he is never talking so much about what the technology makes us do or not. And in many instances it is not the *technilogy* but the concept behind the technology which is just a carrier (a magic potion would fit the same bill if he were writing Harry Potter). For example, Cybermen are not about ear buds, but about emotionless conformity.
+> My feeling on RTDs stuff is he is never talking so much about what the technology makes us do or not. And in many instances it is not the technilogy but the concept behind the technology which is just a carrier (a magic potion would fit the same bill if he were writing Harry Potter). For example, Cybermen are not about ear buds, but about emotionless conformity.
 
 > The bliss patch that killed the senate in [the episode Gridlock] was not about drug abuse, but about mood-motivation detached from a community sense. The general gist of RTD is that humans are/should be responsible for their own actions---never say the technology, or the Devil, or the Doctor made you do it . . . Susan Antlitz at 5:34pm April 21
 
@@ -267,7 +266,11 @@ Email or instant messaging can be used as part of this planning and reflecting. 
 
 > Susan Antlitz at 9:18am April 22
 
-> The group dynamics are interesting. Like at the end of *Journey’s End* you have a very happy and dynamic family group bringing the Earth Home. Then they peel off one by one leaving him alone, like the whole group was “about” him but not about “him” Except for the one with Wilfred at the end. At the end, community comes down to the resonance of the person.
+> The group dynamics are interesting.
+
+> Debbie Antlitz at 6:33pm April 24
+
+> Like at the end of *Journey’s End* you have a very happy and dynamic family group bringing the Earth Home. Then they peel off one by one leaving him alone, like the whole group was “about” him but not about “him” Except for the one with Wilfred at the end. At the end, community comes down to the resonance of the person.
 
 I began with the idea about the way the technology relates to humanity, but by the end of the Facebook thread, I realized what I was really interested in was the social dynamics among the characters. Exchanges like this can happen through message boards, Instant Messenger, text messages, email, Twitter, or other social networking tools.
 
@@ -279,35 +282,14 @@ Using PowerPoint as an Invention Space
 
 Presentation software such as PowerPoint can also be used as a space for invention. If you find you have a vague idea of what to write about, or if you have many ideas but aren’t sure how to bring them together into enough focus for a rough draft, creating a slide show presentation of your ideas may help.
 
-• Put each main idea as a heading on a slide
-
-• List your thoughts about each point, using more than one slide
-
-> per point when needed.
-
-• Add images, audio, or video when these capture an idea you
-
-> haven’t yet put into words but want to eventually address in your rough draft.
-
-• Add Web links to your slides if there is online content you
-
-> think you may want to eventually cite within your document. Since school libraries often provide students with free access to full-text databases for professional journals and other periodicals, you are likely to find that a good many of your sources can be linked to. This way, you will be able to find them quickly when you need to.
-
-• If you aren’t sure what order to put the points in, or which
-
-> points should be main or sub-points, that’s okay for now. PowerPoint makes it easy to reorder slides and move the content around later.
-
-• While not directly related to the content of your writing,
-
-> choosing a slide design template or color scheme can make your presentation-draft look more visually appealing and help to reinforce a certain tone or mood while you are generating your ideas and sense of direction.
-
-• Making your ideas literally look good on the screen may help
-
-> to boost confidence for anxious writers or provide a welcome change from the typical black text on a white screen.
-
-• While the traditional background and text color will be re-
-
-> quired in the final draft that you turn in to your instructor (unless your assignment guidelines specify otherwise), your behind-scenes invention work can be much more flexible.
+- Put each main idea as a heading on a slide
+- List your thoughts about each point, using more than one slide per point when needed.
+- Add images, audio, or video when these capture an idea you haven’t yet put into words but want to eventually address in your rough draft.
+- Add Web links to your slides if there is online content you think you may want to eventually cite within your document. Since school libraries often provide students with free access to full-text databases for professional journals and other periodicals, you are likely to find that a good many of your sources can be linked to. This way, you will be able to find them quickly when you need to.
+- If you aren’t sure what order to put the points in, or which points should be main or sub-points, that’s okay for now. PowerPoint makes it easy to reorder slides and move the content around later.
+- While not directly related to the content of your writing, choosing a slide design template or color scheme can make your presentation-draft look more visually appealing and help to reinforce a certain tone or mood while you are generating your ideas and sense of direction.
+- Making your ideas literally look good on the screen may help to boost confidence for anxious writers or provide a welcome change from the typical black text on a white screen.
+- While the traditional background and text color will be required in the final draft that you turn in to your instructor (unless your assignment guidelines specify otherwise), your behind-scenes invention work can be much more flexible.
 
 PowerPoint or other software designed for presentation has potential as an invention tool because it helps us to work with the overall points or ideas in a text rather than becoming focused on the minute details. If you haven’t used PowerPoint before, or if you are unfamiliar with some of its features, there are several free tutorial videos available on YouTube.
 
@@ -325,4 +307,4 @@ When I am inventing, I don’t try to make my notes fit into any particular form
 
 3. What strategies have you used to generate ideas in the past? What has worked or not worked for you? Try several of the strategies discussed in this essay. Which ones appeal to you most, and why?
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.

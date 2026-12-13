@@ -4,35 +4,38 @@ author:
 - name: Marjorie Stewart
 abstract: “Warp and Weft” uses the metaphor of weaving to demonstrate one way of using personal and narrative writing within academic essays. Rather than debate whether narrative is appropriate for academic writing, it addresses the question of when is it appropriate and how it can be done effectively, focusing on helping writers decide when the use of personal experience is appropriate for their purpose, how to make personal experience and narrative pull its weight in the essay, and how the ability to incorporate personal experience can translate into the ability to incorporate research.
 short-title: Weaving Personal Experience into Academic Writing
-short-authors: Stewart
+short-authors: Marjorie Stewart
 volume: 3
 year: 2020
-start-page: 145
+start-page: 162
 chapter-number: 11
 source-file: stewart.pdf
 volume-title: Writing Spaces 3
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 173
 ---
-
 The essay is structured as an example of the use of personal experience as well as a how-to guide. “Warp and Weft” contains a discussion of three students who incorporated narrative in their essays in three ways: as a structural frame, as an example when the research topic and personal experience overlap, and as a tool for discovery. Students will benefit from the peer-written examples as well as the use of the personal in the essay itself.
 
-Like many students, I worked my way through college with a retail job.* I was luckier than many of my classmates: I found a job at a hip little boutique called Rebecca: A Gallery of Wearable Art in the trendy part of town. We carried many styles of hand-made clothing, jewelry, and accessories, but our most important merchandise was that made by Rebecca herself. Rebecca was a weaver who made hand-woven clothing and scarves. Her loom took up half of the back room and she wove while I waited on customers. When one fabric came off the loom, Anne, the
-
-seamstress, would begin to cut and sew while Rebecca set up the loom for the next design. She created her patterns then transferred them into a computer program that told her how to thread the yarn onto the loom to produce the pattern. She threaded the warp, the yarn that runs lengthwise, onto the loom. The weft (formerly known as woof) was placed on bobbins that fed the shuttle. The act of weaving was moving the shuttle with the weft through the warp to create the weave.
+Like many students, I worked my way through college with a retail job.[^licence] I was luckier than many of my classmates: I found a job at a hip little boutique called Rebecca: A Gallery of Wearable Art in the trendy part of town. We carried many styles of hand-made clothing, jewelry, and accessories, but our most important merchandise was that made by Rebecca herself. Rebecca was a weaver who made hand-woven clothing and scarves. Her loom took up half of the back room and she wove while I waited on customers. When one fabric came off the loom, Anne, the seamstress, would begin to cut and sew while Rebecca set up the loom for the next design. She created her patterns then transferred them into a computer program that told her how to thread the yarn onto the loom to produce the pattern. She threaded the warp, the yarn that runs lengthwise, onto the loom. The weft (formerly known as woof) was placed on bobbins that fed the shuttle. The act of weaving was moving the shuttle with the weft through the warp to create the weave.
 
 So what, you might well ask. So what does this have to do with writing?
 
 Many of you have been taught not to use the word “I” in your academic writing; not to include anything that does not directly relate to that mysterious thing called a “thesis statement;” and not to include anything personal in your writing. The opening of this essay has broken all of those so-called rules -- it contains a personal story, told in the first person, that at first glance seems unrelated to the topic of writing. However, in this essay, I -- yes, “I” -- am here to help you step away from those rules and to use personal stories effectively in your academic writing.
 
-The first consideration is whether using personal narrative is appropriate for your project. My story of working in Rebecca’s shop is useful here -- it is intended to attract the attention of the readers and to establish and explain the extended metaphor of weaving. However, if I were writing an essay for my art history class about the evolution of weaving techniques and equipment, my story would seem out of place, as I only have experience with one step in that evolution, and that experience is of an observer rather than a participant.
+The first consideration is whether using personal narrative is appropriate for your project. My story of working in Rebecca’s shop is useful here --
+
+- it is intended to attract the attention of the readers and to establish and explain the extended metaphor of weaving. However, if I were writing an essay for my art history class about the evolution of weaving techniques and equipment, my story would seem out of place, as I only have experience with one step in that evolution, and that experience is of an observer rather than a participant.
 
 Your composition professor will likely talk to you about the rhetorical situation of any piece of writing. Stated simply (perhaps too simply), the rhetorical situation -- the writer, the audience, and the purpose of the writing -- affects the way the message is presented. In my hypothetical art history essay, the narrative would confuse the reader as to the purpose of the project and distract from the actual message of the paper. Often in writing classes it seems that your audience is specifically your professor and secondarily, perhaps, your classmates. Given the essays you will read about in this chapter, imagine the larger audiences that the student writers might have been addressing. Consider carefully whether personal narrative belongs in papers you are writing for history, biology, or business classes.
 
 In addition to your specific rhetorical situation, of course, you should always comply with your professors’ guidelines for each assignment. “No first-person narratives” is a clear statement that personal stories are not appropriate in that classroom.
 
-However, once you have established that your narrative is appropriate for your purpose and audience, what next? It is my purpose to help you incorporate narrative effectively, and to do that, I will use examples from three of my students in a first-year course, a course designed to help writers bridge the gap between high school and college writing. I am also using the example of this essay itself. Consider my story about Rebecca. I am using her weaving, her design of warp and weft, as a metaphor for the kind of writing this essay is going to talk about. I will also use the story as a frame -- talking about weaving in the introduction, the conclusion, and perhaps in the transitions.
+However, once you have established that your narrative is appropriate for your purpose and audience, what next? It is my purpose to help you incorporate narrative effectively, and to do that, I will use examples from three of my students in a first-year course, a course designed to help writers bridge the gap between high school and college writing. I am also using the example of this essay itself. Consider my story about Rebecca. I am using her weaving, her design of warp and weft, as a metaphor for the kind of writing this essay is going to talk about. I will also use the story as a frame --
+
+- talking about weaving in the introduction, the conclusion, and perhaps in the transitions.
 
 # Personal Story As Frame
 
@@ -60,7 +63,14 @@ Callie then moves very nicely into her research on how to encourage religious to
 
 As I was studying Callie’s essay, I took three highlighters and circled each paragraph: pink for Callie’s personal story; yellow for Callie’s presentation and discussion of her research, and green for the information from her interview with her mother. This is the result:
 
-> • Paragraphs 1-3 -- Callie’s personal story • Paragraphs 4-6 -- discussion of research • Paragraph 7 -- Callie’s story • Paragraphs 8-9 -- discussion of research • Paragraph 10 -- Callie’s interview with her mother • Paragraph 11 -- Callie’s story • Paragraph 12 -- Callie’s interview with her mother • Paragraphs 13-14 -- Callie’s personal story
+- Paragraphs 1-3 -- Callie’s personal story
+- Paragraphs 4-6 -- discussion of research
+- Paragraph 7 -- Callie’s story
+- Paragraphs 8-9 -- discussion of research
+- Paragraph 10 -- Callie’s interview with her mother
+- Paragraph 11 -- Callie’s story
+- Paragraph 12 -- Callie’s interview with her mother
+- Paragraphs 13-14 -- Callie’s personal story
 
 It wasn’t until I did that exercise with the markers that I realized how smoothly Callie had incorporated the three elements of her writing. As I’ve done in this essay, Callie framed her story with the personal. She also used it within the essay to focus and reflect on her research findings. Marking your essay the same way can help you see if you have the right balance between the personal and the more traditionally academic portions of your paper.
 
@@ -80,7 +90,7 @@ Melynda tells the story in a straightforward, chronological way from the evening
 
 This ending refocuses Melynda’s readers on the personal meaning of the impersonal statistic.
 
-In his book *Living the Narrative Life: Stories as a Tool for Meaning Making,* Gian Pagnucci writes, “I think, actually, that stories can help us get at the truth even if there isn’t a firm truth to be had.” (51) And in *Writing to* *Change the World,* Mary Phipher says:
+In his book *Living the Narrative Life: Stories as a Tool for Meaning Making,* Gian Pagnucci writes, “I think, actually, that stories can help us get at the truth even if there isn’t a firm truth to be had.” (51) And in *Writing to Change the World,* Mary Phipher says:
 
 > Research shows that storytelling not only engages all of the senses, it triggers activity on both the left and the right sides of the brain . . . . People attend, remember, and are transformed by stories which are meaning-filled units of ideas, the verbal equivalent of mother’s milk. (11)
 
@@ -114,11 +124,17 @@ The examples from my students’ essays can help you understand how to use perso
 
 If your composition professor has asked you to read this chapter, it’s a pretty safe bet that you may use personal experiences in your writing for that class. Even in that setting, however, there are times when it is more effective than others. Using the examples of the essays I’ve quoted from and the guidelines given in the beginning of this chapter, here are some tips on when to use your personal experience in your essays:
 
-> • When, like Callie and Melynda, your experiences have inspired a passionate opinion on your topic • When, like Ethelin, your personal experiences constantly point back to your central idea • When, like me, your personal experiences provide a strong and extended metaphor for your subject • When, like all of the writers, your personal experience provides a structure or framework for your essay
+- When, like Callie and Melynda, your experiences have inspired a passionate opinion on your topic
+- When, like Ethelin, your personal experiences constantly point back to your central idea
+- When, like me, your personal experiences provide a strong and extended metaphor for your subject
+- When, like all of the writers, your personal experience provides a structure or framework for your essay
 
 The expression “tying up the loose ends” comes from weaving and other fabric arts. When the yarn in the shuttle is changed, the new yarn is tied to the old at the selvage. Those threads are later woven into the fabric so that they don’t show, and so that the connection is tight. When your rough draft is done, it’s time to take the fabric off the loom and make sure your weave is tight. At that point, ask yourself these questions to be sure you are using your experience appropriately and effectively in your essay:
 
-> • What percentage of your essay is personal experience, and how does that match up with the nature of the assignment? Callie’s essay was written in response to an assignment that required more research than the one Ethelin was responding to, so it included less personal writing. • Have you included only the personal stories that directly relate to your topic, your attitude towards your topic, or your controlling idea? • Are your selvages tight? Do the moves you make between personal story and research and analysis make sense, or is the fabric of your essay likely to unravel? • Is the resulting pattern appropriate to your project? Are you working in large blocks of color, like Callie and Melynda, or the subtler tweed of Ethelin’s essay?
+- What percentage of your essay is personal experience, and how does that match up with the nature of the assignment? Callie’s essay was written in response to an assignment that required more research than the one Ethelin was responding to, so it included less personal writing.
+- Have you included only the personal stories that directly relate to your topic, your attitude towards your topic, or your controlling idea?
+- Are your selvages tight? Do the moves you make between personal story and research and analysis make sense, or is the fabric of your essay likely to unravel?
+- Is the resulting pattern appropriate to your project? Are you working in large blocks of color, like Callie and Melynda, or the subtler tweed of Ethelin’s essay?
 
 I started this essay in Rebecca’s shop and tried to weave the metaphor inspired there through this essay. In the process, I realized another advantage to using personal stories in academic writing: I hadn’t thought about Rebecca and Anne, about Mike and Tony’s gyros, about the bright creative atmosphere in the gallery and in the neighborhood for a long time. Accessing those stories from the filing cabinet in my brain was inspirational. My stories from Rebecca are mostly fun or funny. Your stories, like mine and the writers quoted here, are a mix of light and dark, funny and serious. I encourage you to open the file cabinet and find the stories that will make your readers remember similar times.
 
@@ -160,4 +176,4 @@ Often the attitude towards personal narrative, held by teachers and students ali
 
 If you have a favorite example of a well-mixed narrative research essay, by all means, use it. If you are using a book with good examples, you might assign one as companion reading to “Warp and Weft.” I also recommend many essays published as creative nonfiction, especially those from The Creative Nonfiction Foundation, at creativenonfiction.org. One of my favorites is “Rachel at Work: Enclosed, A Mother’s Report” by Jane Bernstein, published in *Creative Nonfiction* and anthologized in their collection *True Stories, Well Told*.
 
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and are subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and are subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

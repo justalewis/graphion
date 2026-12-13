@@ -3,28 +3,27 @@ title: What Can I Add to Discourse Communities? How Writers Use Code-Meshing and
 author:
 - name: Lisa Tremain
 abstract: This essay explores how discourse communities change over time and through participation, and it shows how we can negotiate the expectations for discourse through translanguaging and code-meshing.[^1] As discourse community members learn and practice the language rules of a community, they also act as agents to develop, change, or resist these rules. The essay traces iterations of a popular internet meme to show how creative approaches to language, changing memberships, and modes of communication help negotiate and revise discourse community expectations. Translanguaging and code-meshing are two frameworks writers and speakers can use to understand, interrogate, and negotiate discourse community expectations as they establish agency as members in them.
-short-title: What Can I Add to Discourse Communities? How Writers Use
-short-authors: Tremain
+short-title: What Can I Add to the Discourse Community?
+short-authors: Lisa Tremain
 volume: 5
 year: 2023
-start-page: 81
+start-page: 87
 chapter-number: 6
 source-file: 6Tremain.pdf
 volume-title: Writing Spaces 5
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 99
 ---
-
 # Introduction
 
-Let’s say you’re having a meal with your closest family members or friends. And let’s say the conversation at the table is about a recent topic in the news, something everyone has been talking about and about which folks have a wide range of opinions. Pause to imagine how language might be used in this conversation. Who is there? Would some
-
-folks at the table use specific words or phrases, hand gestures or voices in ways that only the group might understand? Are there inside jokes that only this group knows? Would there be more than one language spoken or a blend across languages in the conversation? Which individuals would likely lead the conversation and how?
+Let’s say you’re having a meal with your closest family members or friends. And let’s say the conversation at the table is about a recent topic in the news, something everyone has been talking about and about which folks have a wide range of opinions. Pause to imagine how language might be used in this conversation. Who is there? Would some folks at the table use specific words or phrases, hand gestures or voices in ways that only the group might understand? Are there inside jokes that only this group knows? Would there be more than one language spoken or a blend across languages in the conversation? Which individuals would likely lead the conversation and how?
 
 Now imagine you’re having a conversation about the same topic, but you’re in a classroom where you are a student; maybe it’s your first-year writing course. To what extent does your sense of how you’d use language, voice, or gesture about the topic change in this community? How do the people in the classroom make choices about how to add to this conversation---and what would make them feel invited to add to it---or not? How many languages are spoken or blended during the classroom conversation? What kinds of language styles would be valued there, and how are these language styles different from or similar to the conversation at the dinner table?
 
-In this chapter, we’ll look at how we use language in different ways across different discourse communities---and we’ll consider the degree of agency we have to negotiate the expectations for language in these spaces. In his essay “Understanding Discourse Communities” (*Writing Spaces* Vol. 3), Dan Melzer explains that we can apply the concept of *discourse* *community* to “describe a community of people who share the same goals, the same methods of communicating, the same genres, and the same lexis (specialized language)” (102). Melzer’s definition of discourse community anchors this chapter’s exploration of why dinner table and classroom conversations can feel different. This chapter also explores how specialized language (the lexis) works in discourse communities, and how a lexis can change over time and through negotiated participation. Because we all belong to and move into and out of various discourse communities, we’ll take up (and slightly modify) Melzer’s closing question in his chapter: *What can* *I add to discourse communities?*
+In this chapter, we’ll look at how we use language in different ways across different discourse communities---and we’ll consider the degree of agency we have to negotiate the expectations for language in these spaces. In his essay “Understanding Discourse Communities” (*Writing Spaces* Vol. 3), Dan Melzer explains that we can apply the concept of *discourse community* to “describe a community of people who share the same goals, the same methods of communicating, the same genres, and the same lexis (specialized language)” (102). Melzer’s definition of discourse community anchors this chapter’s exploration of why dinner table and classroom conversations can feel different. This chapter also explores how specialized language (the lexis) works in discourse communities, and how a lexis can change over time and through negotiated participation. Because we all belong to and move into and out of various discourse communities, we’ll take up (and slightly modify) Melzer’s closing question in his chapter: *What can I add to discourse communities?*
 
 As members of different discourse communities, we *can* and *do* change discourses through the choices we make with language, but the types of language we use (or feel we are able to use) often depend upon power structures, our positionalities, and our type of membership in them. Perhaps, you are a leader in one discourse community and more of a listener in another. Maybe you’re louder and more opinionated with your family or friends (aren’t we all?) and more quiet or formal in the classroom. At some time, you have probably felt like a novice in one community and an expert in another. No matter what identities we take on across the communities we belong to, we help to shape and change the discourses in them---sometimes to a great extent and sometimes in ways that are hardly noticeable, but that are more powerful than we might think.
 
@@ -42,16 +41,16 @@ The term *meme* is derived from the Greek word *memeia* - that which is imitated
 
 Consider the (now pretty ancient) LOLcat meme (fig. 1).
 
-![A meme: a small grey and white kitten stands on its hind legs looking up at the camera, with CAN I HAZ across the top and CHEEZBURGER PLZ across the bottom in white block capitals.](assets/figure-p004-1.jpg)\
+![A meme: a small grey and white kitten stands on its hind legs looking up at the camera, with CAN I HAZ across the top and CHEEZBURGER PLZ across the bottom in white block capitals.](assets/figure-p004-1.jpg){width=171.4pt}\
 Figure 1. An image of a small, gray and white kitten standing on its hind legs and looking up at the photographer, with the words “CAN I HAZ” placed at the top of the photo, and “CHEEZBURGER PLZ” at the bottom of the photo.
 
-So, why the cat? Why does the cat ask to *haz* as opposed to *have* a *cheezburger*? What does this meme *mean*? Though we know that cats don’t really eat cheeseburgers (or *cheez*burgers), there are literally thousands of cat memes with “haz” in place of “have” in them, including memes of cats asking, “I can haz cat memes?” This genre is culturally known as the LOLcats meme (https://en.wikipedia.org/wiki/Lolcat), and this particular image was made with a meme generator for a burger restaurant (https:// tinyurl.com/274akjmh). LOLcats memes are cousins of (or intertextual with) other genres, such as viral cat videos and cute kitten images and gifs---and they are one of the earliest examples of the internet meme.
+So, why the cat? Why does the cat ask to *haz* as opposed to *have* a *cheezburger*? What does this meme *mean*? Though we know that cats don’t really eat cheeseburgers (or *cheez*burgers), there are literally thousands of cat memes with “haz” in place of “have” in them, including memes of cats asking, “I can haz cat memes?” This genre is culturally known as the [[LOLcats]{.underline}]{color="#0563c1"} meme (https://en.wikipedia.org/wiki/Lolcat), and this particular image was made with a meme generator for a burger restaurant (https:// tinyurl.com/274akjmh). LOLcats memes are cousins of (or intertextual with) other genres, such as viral cat videos and cute kitten images and gifs—and they are one of the earliest examples of the internet meme.
 
 A function of the LOLcats is that they present us with an archive of early internet aesthetic, a genre where writers designed and posted digitized blasts of communication through images and words, usually for comic effect. LOLcats memes capture and interpret cultural practices at one point in time, and they present us with the expectations for language in this meme-specific genre and discourse. We immediately know this is an LOLcats meme not only because it shows a cat, but because it uses the internet language forms of *plz* and *haz*. The LOLcats memes are an example of how a discourse community uses language, including visual and linguistic patterns to reveal, develop, contribute, or change a cultural practice or to establish a user’s membership in the community.
 
-Other discourse communities have taken up the genre of the LOLcat meme to speak internally to their members. In fact, while the first LOLcats memes appeared long before there were meme generator sites, now we can play Minecraft in LOLcat language (https://www.youtube.com/ watch?v=Nbgjaoww4Rs). We can also see how specific discourse communities with specialized languages (the lexis) meshed their discourses with the language of the LOLcats, like this example (fig. 2):
+Other discourse communities have taken up the genre of the LOLcat meme to speak internally to their members. In fact, while the first LOLcats memes appeared long before there were meme generator sites, now we can [play Minecraft in LOLcat language]{color="#0563c1"} ([https://www.youtube.com/ watch?v=Nbgjaoww4Rs]{color="#0563c1"}). We can also see how specific discourse communities with specialized languages (the lexis) meshed their discourses with the language of the LOLcats, like this example (fig. 2):
 
-![A meme: a brown cat pokes its head out of an open computer tower, with REDUNDANT VARIABLE CAT IZ IN UR DATASET above and BOOSTIN UR R^2 below.](assets/figure-p006-1.png)\
+![A meme: a brown cat pokes its head out of an open computer tower, with REDUNDANT VARIABLE CAT IZ IN UR DATASET above and BOOSTIN UR R^2 below.](assets/figure-p006-1.png){width=171.4pt}\
 Figure 2. A brown cat who has apparently crawled inside of a computer tower pokes its head out, with the words “REDUNDANT VARIABLE CAT IZ IN UR DATASET” placed at the top of the photo, and “BOOSTIN UR R^2” at the bottom of the photo (https://tinyurl.com/mr3fxudy).
 
 Whether you understand the specialized language in this LOLcat meme or not (which uses the lexis of statistics), you can see the LOLcat language conventions of *iz* and *ur*. This meme is also highly representative of the statistics discourse community. It uses the disciplinary terms *redundant variable, dataset,* and *r^2*, and the joke in it makes little sense to those of us outside of its membership.
@@ -76,7 +75,7 @@ As Meltzer tells us at the end of his essay, “Discourse community norms can si
 
 *Translanguaging* and *code-meshing* are two frameworks that can help us see language in negotiation. These frameworks can help us understand our various linguistic resources as we navigate---and potentially challenge or change---the expectations of discourse communities. Translanguaging and code-meshing are especially useful in helping us see the ways that language, identity, and power intersect---and how much linguistic agency we have in the discourse communities that we are (or hope to be) part of.
 
-*Translanguaging* can be understood in part by looking at the Latin root *trans* (to cross); when we cross or blend languages in order communicate, we are translanguaging. Hybridized cultural languages, such as Spanglish, are examples of how translanguaging works. Examples like “*Actualmente, I* *will join you,”* or *“Wacha le”* show translanguaging in action. We also commonly see translanguaging in internet speak, like “I *googled* it” or “It was *gr8* to see you.” People don’t use translanguaging without purpose; rather, we translanguage to help us communicate creatively and accurately with others. When we translanguage, we create and co-construct new meanings for and values about how language works in discourse communities.
+*Translanguaging* can be understood in part by looking at the Latin root *trans* (to cross); when we cross or blend languages in order communicate, we are translanguaging. Hybridized cultural languages, such as Spanglish, are examples of how translanguaging works. Examples like “*Actualmente, I will join you,”* or *“Wacha le”* show translanguaging in action. We also commonly see translanguaging in internet speak, like “I *googled* it” or “It was *gr8* to see you.” People don’t use translanguaging without purpose; rather, we translanguage to help us communicate creatively and accurately with others. When we translanguage, we create and co-construct new meanings for and values about how language works in discourse communities.
 
 While translanguaging blends languages, *code-meshing* occurs when we mesh dialects (or codes) of one language as we speak or write. In English, for example, we might consider *y’all* as a regional term associated with Southern United States dialects. Code-meshing is similar to translanguaging in that when we use it, we are performing a type of membership. If I write in this essay that I hope *y’all* are able to observe or use translanguaging and code-meshing in college, I’ve meshed the sentence to include a regional southern English dialectical term with the more academic English language I’ve primarily used to shape it. Yet I am almost sure you’ve had a teacher that would correct you if you used *y’all* or *gr8* or *actualmente* in an essay or research paper for school; you also probably wouldn’t use *sick* or *tight* as an appreciative term in an academic text. In other words, we often consider and do our best to apply the rules of “acceptable” discourse in each situation, and what’s “acceptable” is generally the discourse that we recognize as dominant in the community. This is because we understand that many discourse communities, including academic or college-level disciplinary communities, require highly specific forms of language of their members. Meeting these requirements means knowing the right terms (or *lexis*) to use, but also the right kind of English.
 
@@ -108,7 +107,7 @@ Another way to think about the balancing act of negotiating discourse: as the ex
 
 Anzaldúa, Gloria. *Borderlands = La Frontera: The New Mestiza*. Aunt Lute Books, 2007.
 
-Grayson, Mara Lee. “Writing toward Racial Literacy.” *Writing Spaces: Readings* *on Writing, Volume 4,* edited by Dana Lynn Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter. Parlor Press, 2021, pp. 166-183.
+Grayson, Mara Lee. “Writing toward Racial Literacy.” *Writing Spaces: Readings on Writing, Volume 4,* edited by Dana Lynn Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter. Parlor Press, 2021, pp. 166-183.
 
 “Can I Haz Cheezburger Plz?” *The Salted Cracker Sandwich Shop Facebook Page* https://tinyurl.com/274akjmh. Accessed 4 June, 2022.
 
@@ -118,11 +117,11 @@ Krall-Lanoue, Aimee. “‘And Yea I’m Venting, but Hey I’m Writing Isn’t 
 
 “Lolcats.” *Wikipedia, The Free Encyclopedia*. https://en.wikipedia.org/wiki/Lolcat. Accessed 1 June, 2022.
 
-Melzer, Dan. “Understanding Discourse Communities.” *Writing Spaces: Readings* *on Writing, Volume* 3, edited by Dana Lynn Driscoll, Mary K. Stewart, and Matthew Vetter, Parlor Press, 2020, pp. 100-115.
+Melzer, Dan. “Understanding Discourse Communities.” *Writing Spaces: Readings on Writing, Volume* 3, edited by Dana Lynn Driscoll, Mary K. Stewart, and Matthew Vetter, Parlor Press, 2020, pp. 100-115.
 
 “Redundant Variable Cat Iz In Ur Data Set.” *Keynesian Cat Facebook Page.* https:// tinyurl.com/mr3fxudy. Accessed 4 June, 2022.
 
-Sánchez-Martín, Cristina. “Beyond Language Difference in Writing: Investigating Complex and Equitable Language Practices.” *Writing Spaces: Readings on* *Writing, Volume 4,* edited by Dana Lynn Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter. Parlor Press, 2021, pp. 269-280.
+Sánchez-Martín, Cristina. “Beyond Language Difference in Writing: Investigating Complex and Equitable Language Practices.” *Writing Spaces: Readings on Writing, Volume 4,* edited by Dana Lynn Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter. Parlor Press, 2021, pp. 269-280.
 
 Young, Vershawn Ashanti. “Keep Code-Meshing.” *Literacy as Translingual Practice, edited by A. Suresh Canagarajah,* Routledge, 2013, pp. 139-146.
 
@@ -134,9 +133,10 @@ This essay can be used when teaching students about the concept of discourse com
 
 The claims in this text regarding the characteristics of translanguaging, code-meshing and language as negotiation are presented as companion *and* counterpoint to the discourse community characteristic of *lexis* or specialized language. As students explore discourse communities, including academic disciplines or majors, and as they notice how language expectations establish or uphold goals, values, and beliefs, they can turn to investigating how translanguaging or code-meshing appears or might be part of negotiating discourse community expectations. Students might analyze: 1) the extent to which a specific discourse community values monolingual and/or multilingual language practices; 2) the potentialities of translingualism and/or code-meshing as tools to challenge the dominant language practices of the discourse communities in which they are (or want to be) members; 3) the possible risks and benefits of using these practices in relationship to their membership in a given discourse community. In addition to the questions for discussion for students shared below, instructors might consider specific questions in the context of this essay for their own teaching, such as:
 
-> • How can writing instructors consider concepts like monolingualism, Whiteness and/or White language supremacy, in our teaching of writing, or of discourse community as a concept? • How can instructors explore or allow translingual and/or code-meshing practices in students’ language work (talk or text) as a viable and visible way to promote linguistic justice?
+- How can writing instructors consider concepts like monolingualism, Whiteness and/or White language supremacy, in our teaching of writing, or of discourse community as a concept?
+- How can instructors explore or allow translingual and/or code-meshing practices in students’ language work (talk or text) as a viable and visible way to promote linguistic justice?
 
-# Questions, Activities and Prompts for Discussion
+## Questions, Activities and Prompts for Discussion
 
 1. Find and evaluate a meme as representative of a discourse community. ○ Justify the extent to which the meme is or is not representative of a particular discourse community and explain your rationale. ○ Analyze language expectations of the discourse community by comparing the meme to another genre from the discourse community. ○ Evaluate the meme use (if present) of translanguaging or code-meshing. If no translanguaging or code-meshing is present, evaluate how well the meme adheres to its discourse community’s language expectations.
 

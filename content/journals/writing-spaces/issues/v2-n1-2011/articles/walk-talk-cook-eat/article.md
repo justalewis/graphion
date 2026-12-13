@@ -2,18 +2,19 @@
 title: 'Walk, Talk, Cook, Eat: A Guide to Using Sources'
 author:
 - name: Cynthia R. Haller
-abstract: '*Marvin, a college student at Any University, sits down at his computer. *He logs in to the “Online Professor,” an interactive advice site for students.* *After setting up a chat, he begins tapping the keys.* Marvin: Hi. I’m a student in the physician assistant program. The major paper for my health and environment class is due in five weeks, and I need some advice. The professor says the paper has to be 6--8 pages, and I have to cite and document my sources. O-Prof: Congratulations on getting started early! Tell me a bit about your assignment. What’s the purpose? Who’s it intended for? Marvin: Well, the professor said it should talk about a health problem caused by water pollution and suggest ways to solve it. We’ve read some articles, plus my professor gave us statistics on groundwater contamination in different areas. O-Prof: What’s been most interesting so far? Marvin: I’m amazed at how much water pollution there is. It seems like it would be healthier to drink bottled water, but the plastic bottles hurt the environment.'
-short-title: Walk, Talk, Cook, Eat
-short-authors: Haller
+short-title: 'Walk, Talk, Cook, Eat: A Guide to Using Sources'
+short-authors: Cynthia R. Haller
 volume: 2
 year: 2011
-start-page: 192
+start-page: 193
 source-file: haller--walk-talk-cook-eat.pdf
 volume-title: Writing Spaces 2
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 12
+start-page-locked: true
 ---
+*Marvin, a college student at Any University, sits down at his computer. He logs in to the “Online Professor,” an interactive advice site for students.[^licence] After setting up a chat, he begins tapping the keys.* Marvin: Hi. I’m a student in the physician assistant program. The major paper for my health and environment class is due in five weeks, and I need some advice. The professor says the paper has to be 6–8 pages, and I have to cite and document my sources. O-Prof: Congratulations on getting started early! Tell me a bit about your assignment. What’s the purpose? Who’s it intended for? Marvin: Well, the professor said it should talk about a health problem caused by water pollution and suggest ways to solve it. We’ve read some articles, plus my professor gave us statistics on groundwater contamination in different areas. O-Prof: What’s been most interesting so far? Marvin: I’m amazed at how much water pollution there is. It seems like it would be healthier to drink bottled water, but the plastic bottles hurt the environment.
 
 O-Prof: Who else might be interested in this?
 
@@ -21,7 +22,7 @@ Marvin: Lots of people are worried about bad water. I might even get questions a
 
 O-Prof: OK. So what information do you need to make a good recommendation?
 
-Marvin thinks for a moment.
+*Marvin thinks for a moment.*
 
 Marvin: I don’t know much about the health problems caused by contaminated drinking water. Whether the tap water is safe depends on where you live, I guess. The professors talked about arsenic poisoning in Bangladesh, but what about the water in the U.S.? For my paper, maybe I should focus on a particular location? I also need to find out more about what companies do to make sure bottled water is pure.
 
@@ -31,7 +32,7 @@ Marvin: When my professors talk about sources, they usually mean books or articl
 
 O-Prof: Books and articles do make good sources, but you might think about sources more generally as “forms of meaning you use to make new meaning.” It’s like your bottled water. The water exists already in some location but is processed by the company before it goes to the consumer. Similarly, a source provides information and knowledge that you process to produce new meaning, which other people can then use to make their own meaning.
 
-A bit confused, Marvin scratches his head.
+*A bit confused, Marvin scratches his head.*
 
 Marvin: I thought I knew what a source was, but now I’m not so sure.
 
@@ -51,13 +52,13 @@ Marvin: Wait a minute. For the article on student clubs, maybe I could save some
 
 O-Prof: Yes, the Internet has cut down on the amount of physical walking you need to do to find sources. Before the Internet, you had to either travel to a source’s physical location, or bring that source to your location. Think about your project on bottled water. To get information about the quality of a city’s tap water in the 1950s, you would have had to figure out who’d have that information, then call or write to request a copy or *walk* to wherever the information was stored. Today, if you type “local water quality” into Google, the Environmental Protection Agency page comes up as one of the first hits. Its home page links to water quality reports for local areas.
 
-Marvin pauses for a second before responding, thinking he’s found a good short cut for his paper.
+*Marvin pauses for a second before responding, thinking he’s found a good short cut for his paper.*
 
 Marvin: So can I just use Google or Bing to find sources?
 
 O-Prof: Internet search engines can help you find sources, but they aren’t always the best route to getting to a good source. Try entering the search term “bottled water quality” into Google, without quotation marks around the term. How many hits do you get?
 
-Marvin types it in.
+*Marvin types it in.*
 
 Marvin: 5,760,000. That’s pretty much what I get whenever I do an Internet search. Too many results.
 
@@ -67,7 +68,7 @@ Marvin: Yeah, I know. Sometimes I add extra words in and it helps weed down the 
 
 O-Prof: By combining search terms with certain words or symbols, you can control what the search engine looks for. If you put more than one term into a Google search box, the search engine will only give you sites that include both terms, since it uses the Boolean operator AND as the default for its searches. If you put OR between two search terms, you’ll end up getting even more results, because Google will look for all websites containing either of the terms. Using a minus sign in front of a term eliminates things you’re not interested in. It’s the Google equivalent of the Boolean operator NOT. Try entering bottled water quality health -teeth.
 
-Marvin types in the words, remembering suddenly that he has to make an appointment with the dentist.
+*Marvin types in the words, remembering suddenly that he has to make an appointment with the dentist.*
 
 Marvin: 329,000 hits. O-Prof: Still a lot. You can also put quotation marks around groups of words and the search engine will look only for sites that contain all of those words in the exact order you’ve given. And you can combine this strategy with the other ways of limiting your search. Try “bottled water quality” (in quotation marks) health teeth.
 
@@ -83,7 +84,7 @@ Marvin: So that would make peer-reviewed articles pretty reliable. Where do I fi
 
 O-Prof: Google’s got a specialized search engine, Google Scholar, that will search for scholarly articles that might be useful (www. googlescholar.com). But often the best place is the college library’s bibliographic databases. A database is a collection of related data, usually electronic, set up for easy access to items in the collection. Library bibliographic databases contain articles from newspapers, magazines, scholarly journals, and other publications. They can be very large, but they’re a lot smaller than the whole Internet, and they generally contain reliable information. The Internet, on the other hand, contains both good and bad information.
 
-Marvin looks down at his feet.
+*Marvin looks down at his feet.*
 
 Marvin: Sounds sort of like looking for shoes. When I was buying my running shoes, I went to a specialty running shop instead of a regular shoe store. The specialty shop had all the brands I was looking for, and I didn’t have to weed through sandals and dress shoes. Is that kind of like a library’s bibliographic database?
 
@@ -119,37 +120,7 @@ Marvin: Well, I need to know if bottled water is truly healthier, like the bever
 
 O-Prof: To answer this question, you’ll want to find out who’s *talking* about these issues. As Kenneth Burke put it, you can think of sources as voices in an ongoing conversation about the world:
 
-Imagine that you enter a parlor. You come late. When you
-
-arrive, others have long preceded you, and they are en-
-
-gaged in a heated discussion, a discussion too heated for
-
-them to pause and tell you exactly what it is about. In fact,
-
-the discussion had already begun long before any of them
-
-got there, so that no one present is qualified to retrace
-
-for you all the steps that had gone before. You listen for a
-
-while, until you decide that you have caught the tenor of
-
-the argument; then you put in your oar. Someone answers;
-
-you answer him; another comes to your defense; another
-
-aligns himself against you, to either the embarrassment or
-
-gratification of your opponent, depending upon the qual-
-
-ity of your ally’s assistance. However, the discussion is in-
-
-terminable. The hour grows late, you must depart. And
-
-you do depart, with the discussion still vigorously in prog-
-
-ress. (110--111) The authors of texts aren’t speaking aloud, of course, but they’re making written statements that others can “listen” and “respond” to. Knowing which texts you can trust means understanding which authors you can trust.
+Imagine that you enter a parlor. You come late. When you arrive, others have long preceded you, and they are engaged in a heated discussion, a discussion too heated for them to pause and tell you exactly what it is about. In fact, the discussion had already begun long before any of them got there, so that no one present is qualified to retrace for you all the steps that had gone before. You listen for a while, until you decide that you have caught the tenor of the argument; then you put in your oar. Someone answers; you answer him; another comes to your defense; another aligns himself against you, to either the embarrassment or gratification of your opponent, depending upon the quality of your ally’s assistance. However, the discussion is interminable. The hour grows late, you must depart. And you do depart, with the discussion still vigorously in progress. (110--111) The authors of texts aren’t speaking aloud, of course, but they’re making written statements that others can “listen” and “respond” to. Knowing which texts you can trust means understanding which authors you can trust.
 
 Marvin: How do I figure that out?
 
@@ -159,7 +130,7 @@ Marvin: Yeah, and I took a quick look at one of them. But some of my professors 
 
 O-Prof: That’s because the quality of information in Wikipedia varies. It’s monitored by volunteer writers and editors rather than experts, so you should double-check information you find in Wikipedia with other sources. But Wikipedia articles are often good places to get background info and good places to connect with more reliable sources. Did anything in the Wikipedia article seem useful for finding sources on bottled water?
 
-Marvin clicks back to the Wikipedia site.
+*Marvin clicks back to the Wikipedia site.*
 
 Marvin: It does mention that the National Resources Defense Council and the Drinking Water Research Foundation have done some studies on the health effects of bottled water (“Bottled Water”).
 
@@ -167,9 +138,9 @@ O-Prof: So, you could go to the websites for these organizations to find out mor
 
 Marvin: Maybe doctors and other health professionals? But I don’t know any I could ask. O-Prof: You can look in the library’s subject guides or ask the librarian about databases for health professionals. The Cumulative Index to Nursing & Allied Health Literature (CINAHL) database is a good one. Are you logged in to the library? Can you try that one?
 
-Marvin logs in, finds the database, and types in “bottled water AND health.”
+*Marvin logs in, finds the database, and types in “bottled water AND health.”*
 
-Marvin: Here’s an article called “Health Risks and Benefits of Bottled Water.” It’s in the journal *Primary Care Clinical Office* *Practice* (Napier and Kodner).
+Marvin: Here’s an article called “Health Risks and Benefits of Bottled Water.” It’s in the journal *Primary Care Clinical Office Practice* (Napier and Kodner).
 
 O-Prof: If that’s a peer-reviewed journal, it might be a good source for your paper.
 
@@ -177,7 +148,7 @@ Marvin: Here’s another one: “Socio-Demographic Features and Fluoride Technol
 
 O-Prof: And pretty narrow, too. When you start using sources written by experts, you move beyond the huge porch of public discourse, where everyone *talks* about all questions on a general level, into some smaller conversational parlors, where groups of specialists *talk* about more narrow questions in greater depth. You generally find more detailed and trustworthy knowledge in these smaller parlors. But sometimes the conversation may be too narrow for your needs and difficult to understand because it’s experts *talking* to experts.
 
-Way ahead of the professor, Marvin’s already started reading about the health risks and benefits of bottled water.
+*Way ahead of the professor, Marvin’s already started reading about the health risks and benefits of bottled water.*
 
 Marvin: Here’s something confusing. The summary of this article on risks and benefits of bottled water says tap water is fine if you’re in a location where there’s good water. Then it says that you should use bottled water if the purity of your water source is in question. So which is better, tap or bottled?
 
@@ -191,57 +162,59 @@ Marvin: Kind of like chili cheese fries? I can taste the flavor of the chili, th
 
 O-Prof: Yes. But other food preparation processes can change the character of the various ingredients. You probably wouldn’t enjoy gobbling down a stick of butter, two raw eggs, a cup of flour, or a cup of sugar (well, maybe the sugar!). But if you mix these ingredients and expose them to a 375-degree temperature, chemical reactions transform them into something good to eat, like a cake.
 
-Marvin reaches into his backpack and pulls out a snack.
+*Marvin reaches into his backpack and pulls out a snack.*
 
 Marvin: You’re making me hungry. But what do chili cheese fries and cakes have to do with writing?
 
 O-Prof: Sometimes, you might use verbatim quotations from your sources, as if you were throwing walnuts whole into a salad. The reader will definitely “taste” your original source. Other times, you might paraphrase ideas and combine them into an intricate argument. The flavor of the original source might be more subtle in the latter case, with only your source documentation indicating where your ideas came from. In some ways, the writing assignments your professors give you are like recipes. As an apprentice writing *cook,* you should analyze your assignments to determine what “ingredients” (sources) to use, what “cooking processes” to follow, and what the final “dish” (paper) should look like. Let’s try a few sample assignments. Here’s one:
 
-Assignment 1: Critique (given in a human development course)
+**Assignment 1: Critique** (given in a human development course)
 
 We’ve read and studied Freud’s theory of how the human psyche develops; now it’s time to evaluate the theory. Read at least two articles that critique Freud’s theory, chosen from the list I provided in class. Then, write an essay discussing the strengths and weaknesses of Freud’s theory.
 
 Assume you’re a student in this course. Given this assignment, how would you describe the required ingredients, processes, and product?
 
-Marvin thinks for a minute, while chewing and swallowing a mouthful of apple.
+*Marvin thinks for a minute, while chewing and swallowing a mouthful of apple.*
 
 Marvin: Let’s see if I can break it down:
 
-Ingredients:
+**Ingredients**:
 
-• everything we’ve read about Freud’s theory • our class discussions about the theory • two articles of my choice taken from the list provided by
+- everything we’ve read about Freud’s theory
+- our class discussions about the theory
+- two articles of my choice taken from the list provided by
 
 > the instructor
 
-Processes: I have to read those two articles to see their criticisms of Freud’s theory. I can also review my notes from class, since we discussed various critiques. I have to think about what aspects of Freud’s theory explain human development well, and where the theory falls short---like in class, we discussed how Freud’s theory reduces human development to sexuality alone.
+**Processes**: I have to read those two articles to see their criticisms of Freud’s theory. I can also review my notes from class, since we discussed various critiques. I have to think about what aspects of Freud’s theory explain human development well, and where the theory falls short—like in class, we discussed how Freud’s theory reduces human development to sexuality alone.
 
-Product: The final essay needs to include both strengths and weaknesses of Freud’s theory. The professor didn’t specifically say this, but it’s also clear I need to incorporate some ideas from the two articles I read---otherwise why would she have assigned those articles? O-Prof: Good. How about this one?
+**Product**: The final essay needs to include both strengths and weaknesses of Freud’s theory. The professor didn’t specifically say this, but it’s also clear I need to incorporate some ideas from the two articles I read—otherwise why would she have assigned those articles? O-Prof: Good. How about this one?
 
-Assignment 2: Business Plan (given in an entrepreneurship course)
+**Assignment 2: Business Plan** (given in an entrepreneurship course)
 
 As your major project for this course, your group will develop a business plan for a student-run business that meets some need on this campus. Be sure to include all aspects of a business plan. During the last few weeks of class, each group will present the plan to the class, using appropriate visuals.
 
 Marvin: I’ll give it a try.
 
-Ingredients: Hmm . . . It’s hard to tell the sources I’ll need. Obviously, whatever the teacher teaches us about business plans in the course will be important---hope she goes into detail about this and provides examples. What if she doesn’t? What sources could my group use? Our textbook has a chapter on business plans that will probably help, and maybe we can go to the library and look for books about writing business plans. Some sample business plans would be helpful---I wonder if the Center for Small Business Support on our campus would have some?
+**Ingredients**: Hmm . . . It’s hard to tell the sources I’ll need. Obviously, whatever the teacher teaches us about business plans in the course will be important—hope she goes into detail about this and provides examples. What if she doesn’t? What sources could my group use? Our textbook has a chapter on business plans that will probably help, and maybe we can go to the library and look for books about writing business plans. Some sample business plans would be helpful—I wonder if the Center for Small Business Support on our campus would have some?
 
-Processes: Well, maybe we could have each member of the group look for sources about business plans and then meet together to discuss what we need to do, or talk online. Don’t know how we’ll break down the writing---maybe we could divide up the various sections of the plan, or discuss each section together, then someone could write it up?
+**Processes**: Well, maybe we could have each member of the group look for sources about business plans and then meet together to discuss what we need to do, or talk online. Don’t know how we’ll break down the writing—maybe we could divide up the various sections of the plan, or discuss each section together, then someone could write it up?
 
-Product: It’s clear that we have to include all the information that business owners put in a business plan, and we’ll have to follow the organization of a typical plan. But we can’t tell exactly what that organization should be until we’ve done some research.
+**Product**: It’s clear that we have to include all the information that business owners put in a business plan, and we’ll have to follow the organization of a typical plan. But we can’t tell exactly what that organization should be until we’ve done some research.
 
 O-Prof: Here’s one last assignment to try out.
 
-Assignment 3: Research Paper (given in a health and environment course)
+**Assignment 3: Research Paper** (given in a health and environment course)
 
 Write a 6--8-page paper in which you explain a health problem related to water pollution (e.g., arsenic poisoning, gastrointestinal illness, skin disease, etc.). Recommend a potential way or ways this health problem might be addressed. Be sure to cite and document the sources you use for your paper.
 
 Marvin: Oho, trick question! That one sounds familiar.
 
-Ingredients: No specific guidance here, except that sources have to relate to water pollution and health. I’ve already decided I’m interested in how bottled water might help with health where there’s water pollution. I’ll have to pick a health problem and find sources about how water pollution can cause that problem. Gastrointestinal illness sounds promising. I’ll ask the reference librarian where I’d be likely to find good articles about water pollution, bottled water, and gastrointestinal illness.
+**Ingredients**: No specific guidance here, except that sources have to relate to water pollution and health. I’ve already decided I’m interested in how bottled water might help with health where there’s water pollution. I’ll have to pick a health problem and find sources about how water pollution can cause that problem. Gastrointestinal illness sounds promising. I’ll ask the reference librarian where I’d be likely to find good articles about water pollution, bottled water, and gastrointestinal illness.
 
-Process: There’s not very specific information here about what process to use, but our conversation’s given me some ideas. I’ll use scholarly articles to find the connection between water pollution and gastrointestinal problems, and whether bottled water could prevent those problems.
+**Process**: There’s not very specific information here about what process to use, but our conversation’s given me some ideas. I’ll use scholarly articles to find the connection between water pollution and gastrointestinal problems, and whether bottled water could prevent those problems.
 
-Product: Obviously, my paper will explain the connection between water and gastrointestinal health. It’ll evaluate whether bottled water provides a good option in places where the water’s polluted, then give a recommendation about what people should do. The professor did say I should address any objections readers might raise---for instance, bottled water may turn out to be a good option, but it’s a lot more expensive than tap water. Finally, I’ll need to provide in-text citations and document my sources in a reference list.
+**Product**: Obviously, my paper will explain the connection between water and gastrointestinal health. It’ll evaluate whether bottled water provides a good option in places where the water’s polluted, then give a recommendation about what people should do. The professor did say I should address any objections readers might raise—for instance, bottled water may turn out to be a good option, but it’s a lot more expensive than tap water. Finally, I’ll need to provide in-text citations and document my sources in a reference list.
 
 O-Prof: You’re on your way. Think for a minute about these three assignments. Did you notice that the “recipes” varied in their specificity?
 
@@ -259,15 +232,7 @@ Marvin: Not always. It’s hard for me to remember the things I learn in class u
 
 O-Prof: Of course. We all forget a lot of the things we learn, especially those we seldom or never use again; but what you learn and use over a long period of time will affect you deeply and shape the way you see the world. Take a look at this quote from Mark Twain in *Life on the Mississippi*, where the narrator’s talking about his apprenticeship as a steamboat pilot. When he first began his apprenticeship, the Mississippi River looked the same as any other river. But after he made many long trips up and down it, with the captain and others explaining things along the way, he began to see it in all its complexity.
 
-The face of the water, in time, became a wonderful
-
-book---a book that was a dead language to the unedu-
-
-cated passenger, but which told its mind to me without
-
-reserve, delivering its most cherished secrets as clearly as
-
-if it uttered them with a voice. (77--78)
+The face of the water, in time, became a wonderful book---a book that was a dead language to the uneducated passenger, but which told its mind to me without reserve, delivering its most cherished secrets as clearly as if it uttered them with a voice. (77--78)
 
 Eventually, the narrator could identify each of the river’s bends, knew how its currents were running, and could estimate how deep it was just by looking at the surface. It was the same river, but he was a different man. Your bottled water project isn’t as involved as learning to pilot a steamship. But once you start reading your sources, your experience of bottled water will shift. It’ll still be the same water you used to drink, but it won’t be the same you.
 
@@ -275,7 +240,7 @@ Marvin: I can sort of see that already. I’ve learned a lot about anatomy and p
 
 O-Prof: Right. And a journalism major, who takes courses on beat reporting and feature writing, thinks about what will make a good story. A geology major does field work, looks at maps, learns about geological history, and sees rocks everywhere. Over time, through much exposure to a field and practice in it, a person’s identity gradually becomes intertwined with his or her profession. Not entirely, of course. All of us are many things. A doctor may have an interest in calligraphy. A business manager might study poetry in her spare time. In both work and leisure activities, you’ll keep on learning and making meaning from sources like other people, writing, books, websites, videos, articles, and your own experience. College is about learning *how* to make meaning. Learn how to *walk* (find the sources you need); *talk* (converse with source authors); *cook* (integrate sources to make new meaning); and *eat* (allow sources to change your life). You won’t ever finish using sources to make meaning---not in your health and environment course, not while you’re in college, not even after you’ve been working and living for a long time.
 
-Marvin glances at his watch.
+*Marvin glances at his watch.*
 
 Marvin: Speaking of time, I should probably grab some dinner before the cafeteria closes. Thanks, Professor, for all your help.
 
@@ -289,4 +254,4 @@ O-Prof: Anytime. Good luck with your paper, and with the rest of your writing li
 
 “Bottled Water.” *Wikipedia*. Web. 12 Sept. 2009. Burke, Kenneth. *The Philosophy of Literary Form.* Berkeley: U of California P, 1941. Print. Maupome, G., et al. “Socio-Demographic Features and Fluoride Technologies Contributing to Higher Fluorosis Scores in Permanent Teeth of Canadian Children.” *Caries Research* 37.5 (2003): 327--334. CINAHL. Web. 10 Oct. 2010. Napier, Gena, and Charles Kodner. “Health Risks and Benefits of Bottled Water.” *Primary Care Clinical Office Practice* 35.4 (2008): 789--802. CI-NAHL. Web. 10 Oct. 2010. Twain, Mark. *Life on the Mississippi.* New York: Harper & Row, 1951. Print.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.

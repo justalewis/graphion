@@ -2,22 +2,21 @@
 title: Murder! (Rhetorically Speaking)
 author:
 - name: Janet Boyd
-abstract: 'The college where I first started teaching writing called its freshman composition course “Logic and Rhetoric” after two of the three arts of discourse in the classical tradition (the third being grammar).* While the students could easily explain what logic is, they struggled with the definition of rhetoric; most of their responses were more or less a politer version of this succinct definition offered by one brave student: “bullshit.” While I was surprised that he dared say such a word in class, and I am equally surprised that our publishers have so kindly agreed to print it, this offensive word so directly and memorably brings us to the crux of the matter: that choosing *how* to express your meaning is every bit as important as the message itself, which is really what rhetoric is. Every time you go to write anything (and every time you open your mouth), whether actively conscious of the purpose or not, you are making decisions about which words to use and what tone to establish as you order your thoughts based upon what is appropriate for your intended audience in that context.'
 short-title: Murder! (Rhetorically Speaking)
-short-authors: Boyd
+short-authors: Janet Boyd
 volume: 2
 year: 2011
-start-page: 85
+start-page: 87
 source-file: boyd--murder-rhetorically-speaking.pdf
 volume-title: Writing Spaces 2
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 6
+start-page-locked: true
 ---
+The college where I first started teaching writing called its freshman composition course “Logic and Rhetoric” after two of the three arts of discourse in the classical tradition (the third being grammar).[^licence] While the students could easily explain what logic is, they struggled with the definition of rhetoric; most of their responses were more or less a politer version of this succinct definition offered by one brave student: “bullshit.” While I was surprised that he dared say such a word in class, and I am equally surprised that our publishers have so kindly agreed to print it, this offensive word so directly and memorably brings us to the crux of the matter: that choosing *how* to express your meaning is every bit as important as the message itself, which is really what rhetoric is. Every time you go to write anything (and every time you open your mouth), whether actively conscious of the purpose or not, you are making decisions about which words to use and what tone to establish as you order your thoughts based upon what is appropriate for your intended audience in that context.
 
-Determined as I was to enlighten the class about the more positive and powerful aspects of rhetoric, we used no textbook in the program that could edify us. This turned out to be a good thing, for, out of necessity, I invented a simple, little exercise[^1] for them that you will participate in here, now, and dazzle yourself with the rhetorical skills
-
-you *already* possess, skills that are crucial for your development as an academic writer. For purposes of comparison, I have also included responses from other student writers for you to consider---all of whom surprised themselves with their own rhetorical range and ability. First, I will give you five simple facts, nothing but the facts, as I did my students:
+Determined as I was to enlighten the class about the more positive and powerful aspects of rhetoric, we used no textbook in the program that could edify us. This turned out to be a good thing, for, out of necessity, I invented a simple, little exercise[^1] for them that you will participate in here, now, and dazzle yourself with the rhetorical skills you *already* possess, skills that are crucial for your development as an academic writer. For purposes of comparison, I have also included responses from other student writers for you to consider---all of whom surprised themselves with their own rhetorical range and ability. First, I will give you five simple facts, nothing but the facts, as I did my students:
 
 > Who: Mark Smith What: Murdered Where: Parking garage When: June 6, 2010; 10:37 p.m. How: Multiple stab wounds
 
@@ -29,23 +28,12 @@ Take a moment to visualize the five facts, and then pick up a pen or turn to you
 
 Welcome back. While it is usually the detective who asks all the questions, we will proceed first with me grilling you not about the murder but about your report:
 
-• How does it begin? Where does it end?
-
-• What types of details did you find yourself adding? Why?
-
-> What details did you omit? Why?
-
-• What kind of words did you choose?
-
-• What tone did you take? (I will admit, *tone* can be a tricky
-
-> thing to describe; it is best done by searching for a specific adjective that describes a feeling or an attitude such as “pretentious,” “somber,” “buoyant,” “melancholic,” “didactic,” “humorous,” etc.).
-
-• How did you order your information?
-
-• And, since I am working under the assumption that no un-
-
-> dergraduates have yet had careers in law enforcement, how did you know how to write like a detective would in the first place?
+- How does it begin? Where does it end?
+- What types of details did you find yourself adding? Why? What details did you omit? Why?
+- What kind of words did you choose?
+- What tone did you take? (I will admit, *tone* can be a tricky thing to describe; it is best done by searching for a specific adjective that describes a feeling or an attitude such as “pretentious,” “somber,” “buoyant,” “melancholic,” “didactic,” “humorous,” etc.).
+- How did you order your information?
+- And, since I am working under the assumption that no undergraduates have yet had careers in law enforcement, how did you know how to write like a detective would in the first place?
 
 The answer I get to my last question invariably is “from television, of course,” nowadays particularly from shows such as the fictitious *CSI: Crime Scene Investigation* and reality-based *The First 48.* From such shows, and from detective movies or fiction, we get a glimpse not only into the work detectives are likely to do but also the language they choose. Gradually, and ever so subtly, we internalize this detectivespeak, which is more than just the jargon they use. *Jargon* is the terminology used by those in a particular profession or group to facilitate clear and precise communication, but this rhetorical tool is not limited just to the professional world. For example, anyone who participates in a sport uses the lingo specific to that sport, which is learned by doing. Doctors use medical jargon and lawyers use legal jargon, and they go to school specifically to learn the terms and abbreviations of their professions; so do detectives. If you use any kind of *slang* words, you, too, use jargon, but if you studied these words in a book, they are probably not very hip or at least not very *au courant.* For slang is different in that it maintains a currency in a dual sense: it strives to be current, and it circulates among a select network of users. Jargon does not fall victim to fashion so easily as slang does, but it does have a similar effect in that they both exclude those outside of the community who do not understand the meanings of the words. And so purposefully in the case of slang and not necessarily purposefully in the case of jargon, the initiated constitute an “insiders club” for whom they themselves are their intended and best audience. When *you* write an academic paper, you are practicing how to use the jargon you have internalized through studying that discipline as you write for professors and students within that field.
 
@@ -129,12 +117,12 @@ Here I offer my definition: *rhetoric* is what allows you to write (and speak) a
 
 # Work Cited
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.
-
 [^1]: Oddly enough, my moment of inspiration came when I got on a bus to commute to New York City and found myself sitting next to the famous author and columnist Anna Quindlen. Thanks, Anna!
 
 [^2]: While coroners are forensic scientists, the terms are not exactly synonymous, for forensic actually means “legal,” and a forensic scientist can be anyone in the discipline who gathers evidence of interest in legal matters.
 
 [^3]: And I would add, unfortunately for Mark, too!
 
-“Rhetoric.” *The American Heritage Dictionary of the English Language, Fourth* *Edition.* 2003. Houghton Mifflin Company, n.d. Web. 24 July 2009.
+“Rhetoric.” *The American Heritage Dictionary of the English Language, Fourth Edition.* 2003. Houghton Mifflin Company, n.d. Web. 24 July 2009.
+
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.

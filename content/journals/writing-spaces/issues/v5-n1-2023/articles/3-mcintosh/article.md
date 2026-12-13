@@ -3,19 +3,20 @@ title: “Is This for a Grade?” Understanding Assessment, Evaluation, and Low-
 author:
 - name: Jason McIntosh
 abstract: Grades are an important part of school.[^1] Among other things, they tell students how well they met assignment outcomes, whether they are on track to pass their courses and graduate, and if they qualify for certain scholarships and extracurricular activities. However, grades are also the cause of a great deal of stress and anxiety, especially when the stakes are high. This essay examines low-stakes writing, a broad category of assignments and activities that are designed to shift students’ focus away from grades and towards their writing and learning. The goal of this essay is to encourage discussion between teachers and students about the role of grades in the context of low and high-stakes writing assignments. It does so by discussing the differences between low-stake and high-stakes writing, why low-stakes writing is minimally graded or not graded at all, and how low-stakes and high-stakes writing relate to assessment and evaluation. The essay concludes with four recommendations for how students can change their mindset toward low-stakes writing.
-short-title: “Is This for a Grade?” Understanding Assessment, Evaluation
-short-authors: McIntosh
+short-title: Is This for a Grade?
+short-authors: Jason McIntosh
 volume: 5
 year: 2023
-start-page: 27
+start-page: 28
 chapter-number: 3
 source-file: 3McIntosh.pdf
 volume-title: Writing Spaces 5
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 41
 ---
-
 # Introduction
 
 I often waited until the last minute to complete writing assignments when I was a college student. I usually started the day before the assignment was due and wrote late into the night. I didn’t reread or revise. I worried that revising would slow me down, that I would realize how bad my writing was, get discouraged, and lose momentum. On the rare occasions that I got an early start, I still completed writing assignments without rereading, revising, or even proofreading typos. Completing writing assignments at the last minute and trying to “get it right” the first time meant that my *final* drafts, the ones that were graded, were really *first* drafts.
@@ -36,17 +37,17 @@ Other kinds of low-stakes writing assignments you might encounter in school incl
 
 In her article “Breaking Free: The Benefits of Non-expository, Low-stakes Writing Assignments in Psychology Courses,” professor Dr. Rebecca D. Foushée surveys more than twenty years of empirical research about low-stakes writing assignments. Her research suggests that low-stakes writing assignments such as “in-class freewriting, letters, poems, online discussion boards, reflection exercises, journaling, short papers, group writing activities, reaction papers, and problem-solving exercises” benefit students far beyond high-stakes essay writing (40). Her research suggests that low-stakes writing assignments help you:
 
-1. Build your confidence as a writer. Activities like brainstorming, rough drafts, and peer response improve your sense of ownership and agency with writing because you are the one making decisions about the quality and direction of your learning and writing, not the teacher.
+1. **Build your confidence as a writer**. Activities like brainstorming, rough drafts, and peer response improve your sense of ownership and agency with writing because you are the one making decisions about the quality and direction of your learning and writing, not the teacher.
 
-2. Improve your mental and emotional health. While writing isn’t usually assigned as a form of therapy in school, “incorporating assignments which provide opportunities to blog, journal, discuss, or share personal perspectives may promote [your] social and emotional development” in addition to helping you learn new genres (Foushée 42).
+2. **Improve your mental and emotional health**. While writing isn’t usually assigned as a form of therapy in school, “incorporating assignments which provide opportunities to blog, journal, discuss, or share personal perspectives may promote [your] social and emotional development” in addition to helping you learn new genres (Foushée 42).
 
-3. Be more creative. Because the requirements for low-stakes writing assignments are often more loosely defined, they provide you more opportunities to be creative with your thinking and writing. This kind of creative freedom gives you “psychological ‘space’” to make mistakes, process course materials at a deeper level, produce personal insight, and learn from experience” (Foushée 43).
+3. **Be more creative**. Because the requirements for low-stakes writing assignments are often more loosely defined, they provide you more opportunities to be creative with your thinking and writing. This kind of creative freedom gives you “psychological ‘space’” to make mistakes, process course materials at a deeper level, produce personal insight, and learn from experience” (Foushée 43).
 
-4. Better understanding of course content and improve learning. Foushée’s research suggests that assignments like journaling and discussion boards encourage reflection and self-assessment, both of which “facilitate learning” (43). This is why you might encounter low-stakes reflective writing in a math class or personal narratives in psychology and biology, courses that traditionally focus on technical or scientific writing.
+4. **Better understanding of course content and improve learning**. Foushée’s research suggests that assignments like journaling and discussion boards encourage reflection and self-assessment, both of which “facilitate learning” (43). This is why you might encounter low-stakes reflective writing in a math class or personal narratives in psychology and biology, courses that traditionally focus on technical or scientific writing.
 
-5. Develop awareness of self and others. Foushée’s research also suggests that because of its expressive and reflective nature, low-stakes writing helps you better understand yourself and others and builds “interpersonal communication” skills that you will use throughout school and life. Small group activities are a great example of Foushée’s point because they provide a space in which to practice listening, talking, and collaborating. Most of the low-stakes writing assignments Foushée researched were
+5.  **Develop awareness of self and others.** Foushée’s research also suggests that because of its expressive and reflective nature, low-stakes writing helps you better understand yourself and others and builds “interpersonal communication” skills that you will use throughout school and life. Small group activities are a great example of Foushée’s point because they provide a space in which to practice listening, talking, and collaborating.
 
-either ungraded or minimally graded, usually with a completion grade. When you are assigned a low-stakes writing assignment, you might feel like the work is less meaningful than the high stakes assignments that account for much more of your course grade. However, Foushée’s research demonstrates that you will not only improve as a writer and learner, but you will gain the benefits described above. Let’s look at an example of low-stakes writing and consider how grades might negatively affect the goals of that writing.
+Most of the low-stakes writing assignments Foushée researched were either ungraded or minimally graded, usually with a completion grade. When you are assigned a low-stakes writing assignment, you might feel like the work is less meaningful than the high stakes assignments that account for much more of your course grade. However, Foushée’s research demonstrates that you will not only improve as a writer and learner, but you will gain the benefits described above. Let’s look at an example of low-stakes writing and consider how grades might negatively affect the goals of that writing.
 
 # Zero Drafts: An Example of Ungraded Low-Stakes Writing
 
@@ -86,7 +87,7 @@ The second purpose of assessment is “planning and enhancing instruction” (Ci
 
 The third purpose of assessment is “evaluating and making decisions about students” (Cizek 16). Cizek is careful to point out that there is a difference between “evaluation” and the two other forms of assessment. *Evaluation* is an assessment process that involves “making judgments about student performance or ascribing value to the results of [teachers’] observations” (Cizek 17). While the other two forms of assessment are for collecting information about students’ performance in order to modify our teaching, evaluation is about measuring students’ performance against a set of “standards regarding what is acceptable, superior, or good enough” (Cizek 17). Those levels of performance are typically expressed in the form of a grade (Cizek 17).
 
-Sometimes it is difficult to know what standards will be used to measure your writing performance. If you have ever had your writing graded with a rubric, then you have seen one example of how teachers attempt to make those standards transparent. If your teacher doesn’t use rubrics, look for evaluation criteria on the course syllabus or assignment prompt. Jeremey Levine’s essay “What Are We Being Grade On?” in *Writing Spaces* *Volume 4* provides helpful advice on how to read a teacher’s evaluation criteria---even if those criteria aren’t clear.
+Sometimes it is difficult to know what standards will be used to measure your writing performance. If you have ever had your writing graded with a rubric, then you have seen one example of how teachers attempt to make those standards transparent. If your teacher doesn’t use rubrics, look for evaluation criteria on the course syllabus or assignment prompt. Jeremey Levine’s essay “What Are We Being Grade On?” in *Writing Spaces Volume 4* provides helpful advice on how to read a teacher’s evaluation criteria---even if those criteria aren’t clear.
 
 To summarize, teachers collect and communicate assessment information all the time. Some of this information, such as observations of smallgroup work, helps us adapt our teaching to improve student learning. At key points during the semester (e.g. final versions of assignments, midterm and final grades), we evaluate students’ performance and learning by measuring student achievement against a set of standards. That evaluation is communicated in the form of a grade. The important takeaway here is that low-stakes writing assignments aren’t just about improving your writing, creativity, understanding of course material, etc. They also improve instruction by giving teachers a more complete picture of your learning than high-stakes writing alone.
 
@@ -98,9 +99,9 @@ It can be difficult to write without grades at first. That’s why it is importa
 
 2. *Faithfully participate in low-stakes writing assignments.* Not every low-stakes writing assignment or activity will work for you, but you won’t know if you don’t give it an honest try. You might even find a way to adapt the activity to better meet your needs. When I took FYC many years ago, the professor taught us how to write full-sentence outlines for every major essay. The process was tedious and boring; however, I kept at it and eventually found that I like writing outlines because they help me develop ideas and sentences for longer drafts.
 
-3. *Pick one or two low-stakes practices that work for you and use them* *in other classes.* Pay attention to the low-stakes writing assignments that you like the most, especially the ones that help you produce better final drafts, improve your critical thinking, and/or help you understand the content of the class you are taking. These might include activities like journaling, brainstorming activities, writing outlines, reflective writing, annotating assigned readings, and peer response. Chances are that if these assignments help you in one class, they will help you in others. They will probably also help you with writing outside of school.
+3. *Pick one or two low-stakes practices that work for you and use them in other classes.* Pay attention to the low-stakes writing assignments that you like the most, especially the ones that help you produce better final drafts, improve your critical thinking, and/or help you understand the content of the class you are taking. These might include activities like journaling, brainstorming activities, writing outlines, reflective writing, annotating assigned readings, and peer response. Chances are that if these assignments help you in one class, they will help you in others. They will probably also help you with writing outside of school.
 
-4. *Communicate with your teacher about grades, but understand if they* *are reluctant to evaluate your writing at that moment.* Remember that assessment produces feedback, while evaluation produces judgments (e.g., grades). “Is this good enough for an A?” “Am I doing this right?” “Is this what you want?” are all evaluation questions. Not only do these questions invite simple answers, but they also ask readers to judge the quality of your writing. Your teacher may not *want* to judge the quality of your writing while you are still engaging in low-stakes writing. Remember that the goals of low-stakes writing assignments include encouraging creative thought, making deeper connections with course content, and building your confidence as a writer. You can’t focus on those goals if you are also focused on a grade.
+4. *Communicate with your teacher about grades, but understand if they are reluctant to evaluate your writing at that moment.* Remember that assessment produces feedback, while evaluation produces judgments (e.g., grades). “Is this good enough for an A?” “Am I doing this right?” “Is this what you want?” are all evaluation questions. Not only do these questions invite simple answers, but they also ask readers to judge the quality of your writing. Your teacher may not *want* to judge the quality of your writing while you are still engaging in low-stakes writing. Remember that the goals of low-stakes writing assignments include encouraging creative thought, making deeper connections with course content, and building your confidence as a writer. You can’t focus on those goals if you are also focused on a grade.
 
 One of the best ways to get better assessment feedback is to write author’s notes. The next time you share a draft with someone, include a brief note that tells readers: (1) one thing that you like about your draft; (2) one thing that you don’t like; (3) two or three specific questions that you want them to answer about your draft (“Revision Practices”). Writing an author’s note helps you quickly assess your draft and helps readers provide better feedback by drawing their attention to the parts of the draft that you want to talk about.
 
@@ -122,7 +123,7 @@ Drabick, Deborah A. G. “Keeping It Short and Sweet: Brief, Ungraded Writing As
 
 Elbow, Peter. “High Stakes and Low Stakes in Assigning and Responding to Writing.” *New Directions for Teaching and Learning*, no. 69, 1997, pp. 5--13. *Wiley Online Library*, https://doi.org/10.1002/tl.6901.
 
-Foushée, Rebecca D. “Breaking Free: The Benefits of Non-expository, Low-stakes Writing Assignments in Psychology Courses.” *Integrating Writing into* *the Psychology Course: Strategies for Promoting Student Success*, edited by Tara L. Kuther, E-book, Society for the Teaching of Psychology, 2018, pp. 38--50.
+Foushée, Rebecca D. “Breaking Free: The Benefits of Non-expository, Low-stakes Writing Assignments in Psychology Courses.” *Integrating Writing into the Psychology Course: Strategies for Promoting Student Success*, edited by Tara L. Kuther, E-book, Society for the Teaching of Psychology, 2018, pp. 38--50.
 
 Hewett, Beth L. “From Topic to Presentation: Making Choices to Develop Your Writing.” *Writing Spaces Volume 1*, 2010, https://writingspaces.org/?page_id =228.
 
@@ -132,7 +133,7 @@ Levine, Jeremy. “What Are We Being Graded on?” *Writing Spaces Volume 4*, 20
 
 “Revision Practices.” *University of Nebraska-Lincoln Writing Center*. https://www. unl.edu/writing/revision-practices. Accessed 25 March 2022.
 
-Romanowski, Michael H. “Student Obsession with Grades and Achievement.” *Kappa Delta Pi Record*, vol. 40, no. 4, 2004, pp. 149--151. *Taylor & Francis* *Online*, https://doi.org/10.1080/00228958.2004.10516425.
+Romanowski, Michael H. “Student Obsession with Grades and Achievement.” *Kappa Delta Pi Record*, vol. 40, no. 4, 2004, pp. 149--151. *Taylor & Francis Online*, https://doi.org/10.1080/00228958.2004.10516425.
 
 Sasa, Randelle I. “Nursing Care Paper as a Writing Intensive Requirement in Clinical Nursing Courses.” *Teaching and Learning in Nursing*, vol. 15, no. 2, 2020, pp. 137--144, *ScienceDirect*, https://doi.org/10.1016/j.teln.2020.01.008.
 
@@ -142,7 +143,7 @@ Stevenson, Colleen M. “Benefits of a Low Stakes Write-to-Learn Assignment on E
 
 Stewart-Mailhiot, Amy E. “Same Song, Different Verse: Developing Research Skills with Low Stakes Assignments.” *Communications in Information Literacy*, vol. 8, no. 1, 2014, pp. 32--42, 10.15760/comminfolit.2014.8.1.163.
 
-Stommel, Jesse. “How to Ungrade.” *Ungrading: Why Rating Students Undermines* *Learning (and What to Do Instead)*, edited by Susan D. Blum, West Virginia UP, 2020, pp. 25--41.
+Stommel, Jesse. “How to Ungrade.” *Ungrading: Why Rating Students Undermines Learning (and What to Do Instead)*, edited by Susan D. Blum, West Virginia UP, 2020, pp. 25--41.
 
 Tchudi, Stephen. “Introduction: Degrees of Freedom in Assessment, Evaluation, and Grading.” *Alternatives to Grading Student Writing*, edited by Stephen Tchudi, National Council of Teachers of English, 1997. *WAC Clearinghouse*, https://wac.colostate.edu/books/ncte/tchudi/.
 

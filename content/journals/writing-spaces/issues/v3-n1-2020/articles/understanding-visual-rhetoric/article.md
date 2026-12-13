@@ -4,10 +4,10 @@ author:
 - name: Jenae Cohn
 abstract: Visuals can dramatically impact our understanding of a rhetorical situation. In a writing class, students do not always think that they will need to be attentive to visuals, but visual information can be a critical component to understanding and analyzing the rhetorical impacts of a multimodal text. This chapter gives examples of what visual rhetoric looks like in everyday situations, unpacking how seemingly mundane images like a food picture on social media or a menu at a restaurant, can have a persuasive impact on the viewer. The chapter then offers students some terms to use when describing visuals in a variety of situations.
 short-title: Understanding Visual Rhetoric
-short-authors: Cohn
+short-authors: Jenae Cohn
 volume: 3
 year: 2020
-start-page: 14
+start-page: 18
 chapter-number: 2
 source-file: cohn.pdf
 volume-title: Writing Spaces 3
@@ -16,23 +16,24 @@ license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 images-of-text:
 - figure-p007-1.jpg
+start-page-locked: true
+teacher-start-page: 36
 ---
-
 # Introduction
 
-It’s Friday night and you’re hungry.* So, you corral some friends and you all decide that you’d like to go out to eat somewhere new. You hop online to explore your options, and, in the process, you find a wealth of information from menus and visitor reviews to hours and locations. But there’s one factor that has an especially strong influence on your choice: the pictures of the food.
+It’s Friday night and you’re hungry.[^licence] So, you corral some friends and you all decide that you’d like to go out to eat somewhere new. You hop online to explore your options, and, in the process, you find a wealth of information from menus and visitor reviews to hours and locations. But there’s one factor that has an especially strong influence on your choice: the pictures of the food.
 
-![A hand holds a cheeseburger close to the camera against a grey brick wall: a glossy bun, frilled lettuce, tomato, melted orange cheese and a dark patty.](assets/figure-p003-1.jpg)\
+![A hand holds a cheeseburger close to the camera against a grey brick wall: a glossy bun, frilled lettuce, tomato, melted orange cheese and a dark patty.](assets/figure-p003-1.jpg){width=181.2pt}\
 Figure 1. A cheeseburger is held in a close-up shot. Photo by Jenae Cohn.
 
-![A metal tray on a slatted wooden table holding crinkle-cut fries in a paper boat, a cheeseburger in branded wrapping, a small pot of ketchup and a plastic cup of pale beer, shot from above in even daylight.](assets/figure-p003-2.jpg)\
+![A metal tray on a slatted wooden table holding crinkle-cut fries in a paper boat, a cheeseburger in branded wrapping, a small pot of ketchup and a plastic cup of pale beer, shot from above in even daylight.](assets/figure-p003-2.jpg){width=305.0pt}\
 Figure 2. A hamburger and fries meal at Shake Shack in Palo Alto, California. Photo by Jenae Cohn.
 
 You check out a review page for a hamburger joint and find yourself drooling over a close-up shot of a juicy burger with a slice of cheese oozing over the edge (see figure 1). You click to the next shot and see a cascade of golden french fries on a tray with an ombre-tinted iced tea and lemonade (see figure 2). You click one more time and find yet another delectable shot: a frosty milkshake with a mountain of whipped cream on top. You’re feeling increasingly convinced that this restaurant is where you’ll suggest that you and your friends go out to eat.
 
 You decide to click through to see one more picture, expecting to see yet another culinary delight (see figure 3). But this next photo surprises you: it’s a picture of someone’s tray of food, but it’s dimly lit and a little hard to tell what’s there. The hamburger looks squished and flat, the meat greasy and paltry. The french fries curled up next to the burger look a bit dried out. There’s a mysterious puddle of sauce in a bowl next to the plate burger, and it’s not totally clear what’s in it. The meal suddenly doesn’t look so appetizing after all.
 
-![The same meal photographed close and badly lit: the bun creased and squashed, the fries crowding in from the left, the frame tilted and the colours flat.](assets/figure-p004-1.jpg)\
+![The same meal photographed close and badly lit: the bun creased and squashed, the fries crowding in from the left, the frame tilted and the colours flat.](assets/figure-p004-1.jpg){width=307.0pt}\
 Figure 3. A poorly lit, squished hamburger and fries. Photo by Jenae Cohn.
 
 You find yourself confused. All of these pictures are supposedly of food at the same restaurant, but the pictures look so different from each other. Knowing that the images may not accurately reflect the reality of the restaurant experience, you feel angry and misled: how can you possibly know which photos capture the “real” experience at the restaurant? Why trust any photos of restaurant food at all?
@@ -55,7 +56,7 @@ We’ll explore a few more examples of what visual rhetoric can look like in a f
 
 Let’s think back to the restaurant example one more time. You’ve picked a restaurant for your Friday night dinner and now you’re with your friends and are seated at the dining table. A waiter hands you a menu and guess what? You’re seeing yet another example of visual rhetoric in action. This particular menu comes from a real restaurant, called Oren’s Hummus, which has locations around the San Francisco Bay Area in California (see figure 4).
 
-![A restaurant menu for Oren's Hummus on one page. Three columns of dishes grouped under headings: hummus bowls, salads, bourekas, grilled entrees, Israeli specialties, pita sandwiches, dips and sides, and fries, with beer and wine lists along the foot. The restaurant's name and the line Rip, Scoop, Eat! sit in a panel at the top right, and the addresses of three branches run across the bottom.](assets/figure-p007-1.jpg)\
+![A restaurant menu for Oren's Hummus on one page. Three columns of dishes grouped under headings: hummus bowls, salads, bourekas, grilled entrees, Israeli specialties, pita sandwiches, dips and sides, and fries, with beer and wine lists along the foot. The restaurant's name and the line Rip, Scoop, Eat! sit in a panel at the top right, and the addresses of three branches run across the bottom.](assets/figure-p007-1.jpg){width=300.0pt}\
 Figure 4. An image of a menu for Oren’s Hummus with three columns containing various menu items. Menu image courtesy of Mistie Cohen.
 
 This restaurant menu doesn’t have pictures on it, but it makes visual choices that may impact which food items you decide to order. For example, separating certain food items under headers, like “Hummus Bowls” and “Grilled Entrees” gives you some quick visual information about what items you can expect to find in those sections. Even more noticeably, the section titled “Dips & Sides” is separated from the other menu items by a green box. While the words “Dips & Sides” may have helped us understand that the items in that section would be smaller-sized than the menu items outside the green box, the use of the green box is a rhetorical tool; it makes it really obvious to the restaurant goer that if they order an item from the Dips & Sides section, it’s going to be smaller than the items that are not inside the green box.
@@ -78,18 +79,20 @@ The elements of visual design are one way to help us understand more clearly why
 
 Here are six elements of visual design you may want to consider in order to understand how an image is communicating a particular idea.
 
-# Line
+## Line
 
 Lines are visual markers that are often used to divide different sections of an image or document into multiple parts. Lines can create order in something disorderly, offering the eyes a sense of where to go or how to differentiate between different elements. Many artists and graphic designers often rely on grids of lines to help them determine where to place particular elements in a picture or a graphic to ensure that the viewer can understand where to focus their attention or where to differentiate one piece of information from another (see figure 5).
 
-![A red metal railing on a yellow painted kerb, photographed from above at an angle. The uprights throw long diagonal shadows across pale concrete, and a strip of grey asphalt runs behind.](assets/figure-p010-1.jpg)\
+![A red metal railing on a yellow painted kerb, photographed from above at an angle. The uprights throw long diagonal shadows across pale concrete, and a strip of grey asphalt runs behind.](assets/figure-p010-1.jpg){width=273.0pt}\
 Figure 5. The edge of an orange fence casts a shadow on the sidewalk. Image is titled “lines” by Charlotte Kinzie (www.flickr.com/photos/ckinzie/252835206) and is licensed under CC BY-NC-ND 2.0
 
 When you look at a visual, consider asking questions about line in the following ways:
 
-> • What role is the line playing in helping me understand what to emphasize? What to deemphasize? • What role is the line playing in connecting one part of the image with the other? What relationships between the parts of the image are at play? • What kind of pattern do I see in this image or diagram? How does the pattern help shape my understanding of the image, graph, or shape?
+- What role is the line playing in helping me understand what to emphasize? What to deemphasize?
+- What role is the line playing in connecting one part of the image with the other? What relationships between the parts of the image are at play?
+- What kind of pattern do I see in this image or diagram? How does the pattern help shape my understanding of the image, graph, or shape?
 
-# Color
+## Color
 
 Color can help evoke emotions in the viewer while also helping the viewer distinguish what’s important or what should be emphasized. In fact, many designers use resources like color wheels to help them determine what kinds of color combinations complement each other and what kinds of color combinations offer contrast (see figure 6). It is generally agreed upon that particular colors evoke different emotions than others; for example, colors like orange and red tend to convey warmth or passion while colors like blue and purple tend to convey coolness or calm.
 
@@ -99,14 +102,16 @@ Lots of resources online exist to help designers keep particular cultural associ
 
 You may not be able to account for all of the different situations where colors may signify different things to different viewers, but as a reader and composer, you will want to be attentive to how and where color is used, even if the possibilities for interpretation may vary.
 
-![A painted grid of short vertical brushstrokes in four rough bands, running through oranges, deep blues, greens, creams, browns and dusty pinks. The strokes are uneven and the paint is visibly laid by hand.](assets/figure-p012-1.jpg)\
+![A painted grid of short vertical brushstrokes in four rough bands, running through oranges, deep blues, greens, creams, browns and dusty pinks. The strokes are uneven and the paint is visibly laid by hand.](assets/figure-p012-1.jpg){width=296.5pt}\
 Figure 6. An abstract pattern of rectangles in a variety of muted earth tones, ranging from oranges to greens, blues, and browns. Image is titled “color swatches” by Nancy Muller (www.flickr.com/photos/kissabug/2469838932) and is licensed under CC BY-NC-ND 2.0.
 
 When you look at a visual, consider asking questions about color in the following ways:
 
-> • What is color (or the lack of color if the visual is black-and-white) emphasizing here? What is de-emphasized? • Given my understanding of color, what emotions does the color evoke for me? What do the colors in the image remind me of? • How might this visual change if the color scheme was inverted? How would the impact on the viewer be altered?
+- What is color (or the lack of color if the visual is black-and-white) emphasizing here? What is de-emphasized?
+- Given my understanding of color, what emotions does the color evoke for me? What do the colors in the image remind me of?
+- How might this visual change if the color scheme was inverted? How would the impact on the viewer be altered?
 
-# Shape
+## Shape
 
 All visuals contain elements that take on different *shapes* (see figure 7). We probably learned about shapes at some point when we were children, especially if we played with toy blocks. Have you ever seen toy blocks in the shapes of squares, triangles, and circles? If so, congratulations, you’ve had exposure to the three basic shape types that exist in the world!
 
@@ -114,60 +119,70 @@ Many other shapes build off of these three fundamental shape types. For example,
 
 Shapes that come from the real world---like the clouds and trees or the light bulbs and rocket ships---tend to be culturally situated in the same way that colors can have different cultural associations. Yet as readers of visuals, we can analyze the roles that shapes play based on our own understanding of the audience’s needs and purposes when accessing the visual.
 
-![Circles, squares, rectangles and triangles painted in bright pink, blue, green, orange, yellow and white, scattered across black asphalt and photographed at a low angle.](assets/figure-p013-1.jpg)\
+![Circles, squares, rectangles and triangles painted in bright pink, blue, green, orange, yellow and white, scattered across black asphalt and photographed at a low angle.](assets/figure-p013-1.jpg){width=180.6pt}\
 Figure 7. A pattern of circles, squares, and triangles in bright colors contrasted on an asphalt surface. Image is titled “DSC_1384” by Michael Poitrenaud (www. flickr.com/photos/michel_poitrenaud/10595502904) and is licensed under CC BY-NC-SA 2.0.
 
 When you look at a visual, consider asking questions about shapes in the following ways:
 
-> • What does this shape typically signify? Where have I seen this kind of shape before? • Given my understanding of this shape, what emotions does the shape evoke for me? • What might the shape be drawing attention to?
+- What does this shape typically signify? Where have I seen this kind of shape before?
+- Given my understanding of this shape, what emotions does the shape evoke for me?
+- What might the shape be drawing attention to?
 
-# Size
+## Size
 
 In visuals, different elements may be large while other elements may be small. Typically, the elements that are larger sizes than other elements are of greater importance than the elements that are smaller sizes. But larger things are not always more valuable; the other elements in the visual may visually draw attention to smaller-sized items so that we don’t lose sight of the smaller parts of the visual entirely. Large images next to small images may also be used to help us compare two parts so that we can see how they are related to each other (see figure 8).
 
-![Three giraffes stand outside a timber doorway in a stone wall, smallest at the left and tallest at the right, the tallest bending its head down through the doorway. A height scale on the door frame is marked 2.5 metres, 3.0 metres and 4.0 metres.](assets/figure-p014-1.jpg)\
+![Three giraffes stand outside a timber doorway in a stone wall, smallest at the left and tallest at the right, the tallest bending its head down through the doorway. A height scale on the door frame is marked 2.5 metres, 3.0 metres and 4.0 metres.](assets/figure-p014-1.jpg){width=306.0pt}\
 Figure 8. A row of three giraffes, ranging from a small giraffe to a larger one, line up outside of a doorway. Image is titled “Giraffes” by Smallbrainfield (www. flickr.com/photos/smallbrainfield/3378461407) and is licensed under CC BY-NC 2.0.
 
 When you look at a visual, consider asking questions about size in the following ways:
 
-> • Which elements in the visual are larger than the other elements? • How do the sizes of different elements in the visual impact your understanding of what’s in the visual? • What is your reaction to seeing the different sizes in the visual? Do any of the sizes of the elements surprise you? Why or why not?
+- Which elements in the visual are larger than the other elements?
+- How do the sizes of different elements in the visual impact your understanding of what’s in the visual?
+- What is your reaction to seeing the different sizes in the visual? Do any of the sizes of the elements surprise you? Why or why not?
 
-# Space
+## Space
 
 In between or around the elements in a particular visual, there is always some empty space. Some designers call this “white space” or “neutral space.” Space is critical to help distinguish between the different elements in a visual. Without space, particular elements in the visual may be hard to distinguish or may have the effect that the visual is “busy” and, therefore, hard to read and understand.
 
 Even in a document that is mostly text, space signifies meaning. For example, when you split paragraphs into their individual units, the space before and after the paragraph indicates that one thought is about to begin while another thought ends. Similarly, in other kinds of visuals, space might help a certain element stand out from other parts or it might help you understand where one part of the image begins and another part ends (see figure 9).
 
-![Two red apples sit together in the lower right corner of a bare, pale wooden table. The rest of the frame is empty grain.](assets/figure-p015-1.jpg)\
+![Two red apples sit together in the lower right corner of a bare, pale wooden table. The rest of the frame is empty grain.](assets/figure-p015-1.jpg){width=306.0pt}\
 Figure 9. Two red apples are clustered in one corner of a wooden table, drawing attention to the fruit in an open space. Image is titled “apples” by Paul Bausch (*www.flickr.com/photos/pb/6129499766/*) and is licensed under CC BY-NC-SA 2.0.
 
 When you look at a visual, consider asking questions about space in the following ways:
 
-> • How much “white space” or “neutral space” is there in the visual? Is this space evenly distributed or are the spaces uneven? • What effect does the space in this visual have? How does the space break up or distinguish different elements of the visual? • What is your reaction to seeing the space in the visual?
+- How much “white space” or “neutral space” is there in the visual? Is this space evenly distributed or are the spaces uneven?
+- What effect does the space in this visual have? How does the space break up or distinguish different elements of the visual?
+- What is your reaction to seeing the space in the visual?
 
-# Value
+## Value
 
 Value refers to the lightness or darkness of a particular element in a visual. For example, think of a visual that may use different shades of the color blue; the elements that are darker blue than the lighter blue elements convey that the darker blue elements have greater *value* than the lighter blue elements. Just as something that is larger in size may signify greater importance than something that is smaller in size, something that is darker in color tends to signify greater value than something that is lighter in color.
 
 Value is a comparative function by default; a dark color by itself may not mean anything unless a lighter color is present by comparison. Similarly, a “dark” visual may not necessarily have greater value than a “light” visual; however, if there are both dark and light elements in a particular visual, those shades signify differing levels of importance or attention in the visual itself. Sometimes, the dark elements may be meant to obscure information and make the lighter elements more visible. At other times, darker shades of a particular color may draw more attention to them than lighter shades of a color (see figure 10).
 
-![A narrow dirt path curves away through a dark conifer wood. Sunlight falls on the bright moss banking the path and on the trees at the far end; the near trunks are in deep shade.](assets/figure-p017-1.jpg)\
+![A narrow dirt path curves away through a dark conifer wood. Sunlight falls on the bright moss banking the path and on the trees at the far end; the near trunks are in deep shade.](assets/figure-p017-1.jpg){width=304.8pt}\
 Figure 10. Light illuminates a dirt pathway in a forest; the trees around the pathway are shaded. Image is titled “West Highland Way” by tomsflickrfotos2 (flickr. com/photos/tomsflickrfotos2/453754005/) and is licensed under CC BY-NC-SA 2.0.
 
 When you look at a visual, consider asking questions about value in the following ways:
 
-> • How do different values create importance? Depth? What is emphasized? • What effect does value in this visual have? How does value break up or distinguish different elements of the visual? • What is your reaction to seeing different values of visual depth in this visual?
+- How do different values create importance? Depth? What is emphasized?
+- What effect does value in this visual have? How does value break up or distinguish different elements of the visual?
+- What is your reaction to seeing different values of visual depth in this visual?
 
-# Texture
+## Texture
 
 We may think of texture primarily from a tactile perspective initially. When we touch different objects, we tend to notice texture right away: silk tend to be smooth to the touch while burlap tends to be rough and bumpy. But we can look at a picture and detect different surfaces just by the look of it too, and the conveyance of those textures may also impact our orientation and understanding of what the image conveys. For example, a visual that includes lots of tiny dots may convey a bumpy texture while a visual that includes lots of wavy lines and wavy images may convey a smoother or more “watery” texture. Textures might be used to evoke particular sensations in the viewer, but they may also be used to distinguish one visual element from another (see figure 11).
 
-![A single dark, pitted rock sits on grey sand rippled into long soft waves, its shadow thrown to the left. Grains of sand catch the light across the whole frame.](assets/figure-p018-1.jpg)\
+![A single dark, pitted rock sits on grey sand rippled into long soft waves, its shadow thrown to the left. Grains of sand catch the light across the whole frame.](assets/figure-p018-1.jpg){width=306.0pt}\
 Figure 11. A craggy-textured rock is on the rippled sandy shore of a beach. Image is titled “Beach on the Chang Jiang (Yangtze)” by Eul Mulot (https://www.flickr. com/photos/mulot/3315444069) and is licensed under CC BY-NC-SA 2.0.
 
 When you look at a visual, consider asking questions about texture in the following ways:
 
-> • What kinds of textures do I see in this visual? Are textures clearly implied or does the visual just include one kind of texture? • What effect does texture (or the lack of texture) have on understanding what I should focus on in this image? How does texture break up or distinguish different elements of the visual? • What is your reaction to seeing different textures in this visual?
+- What kinds of textures do I see in this visual? Are textures clearly implied or does the visual just include one kind of texture?
+- What effect does texture (or the lack of texture) have on understanding what I should focus on in this image? How does texture break up or distinguish different elements of the visual?
+- What is your reaction to seeing different textures in this visual?
 
 # Concluding Thoughts
 
@@ -183,7 +198,7 @@ Handa, Carolyn. *Visual Rhetoric in a Digital World: A Critical Sourcebook*. Bed
 
 Klein, Michael J., and Kristi L. Shackelford. “Beyond Black on White: Document Design and Formatting in the Writing Classroom.” *Writing Spaces: Readings on Writing*, edited by Charles Lowe and Pavel Zemliansky, vol II, Parlor Press, 201, pp. 333-349. http://writingspaces.org/ klein-schackleford--beyond-black-on-white.
 
-Welch, Kristen, Nicholas Lee, and Dustin Shuman. “Teaching Visual Rhetoric in the First-Year Composition Classroom.” *Teaching English in the Two-Year* *College* vol. 37, no. 3 March 2010, pp. 256-264.
+Welch, Kristen, Nicholas Lee, and Dustin Shuman. “Teaching Visual Rhetoric in the First-Year Composition Classroom.” *Teaching English in the Two-Year College* vol. 37, no. 3 March 2010, pp. 256-264.
 
 # Teacher Resources for Understanding Visual Rhetoric by Jenae Cohn
 
@@ -207,20 +222,20 @@ Here I offer several in-class activities that I regularly use in line with the c
 
 The following are four class activities that can help support students in their development of understanding and interpreting visual rhetoric.
 
-# Three Keywords.
+## Three Keywords.
 
 Pick an image, photograph, or data visualization for the whole class to look at together. You may want to pick something that is related to a topic that the class has been discussing or perhaps something that could act as a source for an upcoming research assignment that the students will conduct. Project or share the visual in a shared space and ask each student to come up with three keywords that they would use to describe the image. Students may submit their three keywords to a polling platform (like PollEverywhere, Google Forms, or a quiz feature in a learning management system) so that all of the results are anonymized and collected in one place. When every student has submitted their three keywords, display or share the results to the class. Use the keywords as conversation points to discuss the different impacts the visuals had on different users. How did the keywords overlap? Where did they differ? How might the keywords that students identified align with how they might analyze and contextualize the impact of the visual? Another discussion point may be to consider how their keywords might have changed if they encountered the visual in a different context or situation.
 
-# Extreme Makeover: Document Edition
+## Extreme Makeover: Document Edition
 
 Ask each student to identify an essay, multimodal project, or class assignment. It can be something that they produced for your class or for a different class. After they’ve picked the project they’ve made, ask them to analyze the design choices for the document. What size fonts did they choose? What kinds of pictures did they include, if any? What were some other choices in terms of the document and visual design that they made? Ask them to name the audience and purpose for the document too so that they recognize and name the full context for creating the document. Then, ask them to consider who else might have had a stake in the document they produced. Is there a different audience that they can imagine being invested in that piece of work? Once the students have each named an alternative or a secondary audience for the document, ask them to take a few minutes to do an extreme “makeover” on the document, considering how they would change the layout, organization, design, and inclusion of visuals to accommodate the new audience’s needs. An alternative for them would be to consider how they would redesign the document for publication in a particular platform or news site aggregate, like Buzzfeed or The Huffington Post. These platforms might also change the way they’re orienting the text as well, but for the purposes of this exercise, you may want to encourage students to think primarily about the visuals. After they’ve done a version of their “extreme makeover,” engage in a conversation about the makeover process. What elements of the design did they decide to change? How did their understanding of audience and purpose impact their visual choices?
 
-# Comparing Data Visualizations
+## Comparing Data Visualizations
 
 Pick a few data visualizations (i.e. infographics) from sites like Information is Beautiful (https://informationisbeautiful.net/) or FlowingData (https:// flowingdata.com/) (both of which have large databases of data visualizations and infographics available). Put students into small groups and ask them to analyze what they notice in the data visualizations. What kind of information is being communicated? What is the purpose of using the infographic? How would the understanding of the information differ if it was displayed in text rather than in visuals? How does seeing the visual alter their understanding of the content? A follow-up activity may be to invite them to visualize an aspect of their own writing projects (or research projects) using one of the techniques in the example data visualizations that they explored.
 
-# Caption Contest: Creating Effective Captions and Alt-Text for Image
+## Caption Contest: Creating Effective Captions and Alt-Text for Image
 
 Asking students to write captions for images can be a really interesting moment for students to interrogate and unpack their assumptions about particular images and what they’re privileging as viewers and authors of multimodal or image-rich projects. A conversation about captions can also be a good opportunity to help students understand accessibility and ways to make images readable for a variety of audiences. To start this class activity, you will want to define two different kinds of image captions that exist for visuals published on the Web: captions and alt text. The caption is the text that displays below an image (much like what you would see in a printed textbook and in this particular textbook chapter for that matter). Alt text, on the other hand, is a short, written description of an image Web authors use to describe an image in a sentence for someone using screen reader software. For a reader using screen reader software, the alt text and the caption are both read to offer clarity on what the visual includes. For this class activity, project an image or photograph in a shared space and ask everyone in the class to write both a caption and alt text for the image. You may find it useful to show a few examples of captions and alt text to help clarify the activity. Alternatively, you could have students start with writing captions (since students may have more exposure to reading captions than alt text) and then move to alt text. After students have written their captions, ask them to share with a partner, comparing how their captions are similar or different. Each pair should then take a few minutes to decide which caption they would use for the photo or image if they were publishing the image themselves, justifying their choice as a pair. The results can then be shared with the class where the instructor can lead a longer class conversation about the impacts of captions and the challenges in writing captions to capture the impacts of visuals on the audience.
 
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and are subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and are subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

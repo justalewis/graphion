@@ -4,10 +4,10 @@ author:
 - name: Craig A. Meyer
 abstract: This chapter focuses on incorporating imitation practices into a student’s writing toolbox. By encouraging students to look more rhetorically at writing through imitation, they learn to recognize that language is more dynamic, and they can approach writing tasks with more contemplative thought instead of as a dreaded task. Through the use of structural and contextual imitation, students gain more insight into how sentences create meaning, how they can be changed, and how the decision-making processes relate to putting certain writing elements in certain locations for specific effects. While this article briefly touches on plagiarism as being distinct from imitation, students should recognize that imitation is not mindlessly copying, but mindfully understanding the rationale and effect of sentence structure, variety, and placement. They also learn how words form meaning within a sentence and, by extension, paragraphs and the overall paper. Imitation helps student writers realize that the more models, authors, and examples they can imitate, the more diverse and expressive their writing will become. Each time they understand how and why another author’s sentence does what it does, they can use that insight in their own writing, which also increases their confidence.
 short-title: The Evolution of Imitation
-short-authors: Meyer
+short-authors: Craig A. Meyer
 volume: 3
 year: 2020
-start-page: 105
+start-page: 116
 chapter-number: 8
 source-file: meyer.pdf
 volume-title: Writing Spaces 3
@@ -17,11 +17,10 @@ teacher-resources: separate
 images-of-text:
 - figure-p009-1.jpg
 - figure-p009-2.jpg
+start-page-locked: true
+teacher-start-page: 126
 ---
-
-Think for a moment on how you have learned most of the things you know.* Sometimes you learned by reading---perhaps from a textbook in history class. Sometimes you learned by doing something, like riding a bike. Sometimes you watched someone else and copied their
-
-movements, such as when you learned to write the alphabet. Oftentimes, we learn by mimicking or imitating others. Consider how you might catch yourself acting like a parent or close loved one---in essence, you are imitating that behavior. Your first reaction might be negative: “I don’t want to imitate anybody!” And I think most people can understand that feeling. We want to be original. However, if we can acknowledge how much we can learn from other people’s writing, then we can incorporate their experience and talent into our writing. In other words, we don’t need to reinvent the wheel. Here, we will learn how to imitate another’s writing and adapt it to our style, thus enhancing our own style to be more flexible and durable across writing tasks.
+Think for a moment on how you have learned most of the things you know.[^licence] Sometimes you learned by reading---perhaps from a textbook in history class. Sometimes you learned by doing something, like riding a bike. Sometimes you watched someone else and copied their movements, such as when you learned to write the alphabet. Oftentimes, we learn by mimicking or imitating others. Consider how you might catch yourself acting like a parent or close loved one---in essence, you are imitating that behavior. Your first reaction might be negative: “I don’t want to imitate anybody!” And I think most people can understand that feeling. We want to be original. However, if we can acknowledge how much we can learn from other people’s writing, then we can incorporate their experience and talent into our writing. In other words, we don’t need to reinvent the wheel. Here, we will learn how to imitate another’s writing and adapt it to our style, thus enhancing our own style to be more flexible and durable across writing tasks.
 
 Learning by imitation gets a bad reputation even though we do it a lot in our lives. Imitation has mistakenly been linked to plagiarism. As you know, plagiarism is the copying of another person’s work and not crediting them with it or taking credit for a piece of writing you did not write. For example, if you purchase a paper online and turn it in for a grade in a class---that’s plagiarism. Likewise, if you copy a paragraph from a website and don’t cite it, that, too, is plagiarism. Imitation is more complex than mindlessly copying down someone’s words. Think of imitation as having a teacher that encourages you to figure out the hows and the whys something is the way it is---how to break it down, put it back together, and learn from that process to enhance your abilities.
 
@@ -53,15 +52,28 @@ Let’s take a look at structural imitation. A writer creates a sentence such as
 
 To help illustrate imitative sentence structure, let’s look at some sentences below. You can also pick sentences from your favorite authors and imitate them for more practice.
 
-> • <Model> Writing with *real voice* has the power to make you pay attention and understand---the words go deep. (Elbow 299) • <Imitation> Movies with great actors have the influence to make us believe and take part---the drama becomes real. • <Model> I stared at the speaker in mute astonishment. (Poe 154) • <Imitation> I smiled at my girlfriend in silent acceptance. • <Model> In autumn, oak and maple and birch set up a blaze of color that flamed and flickered across a backdrop of pines. (Carson 1) • <Imitation> On stage, strings and woodwinds and drums created a harmony of sound that filled and floated through the auditorium into the recesses of my ears.
+- <Model> Writing with *real voice* has the power to make you pay attention and understand---the words go deep. (Elbow 299)
+- <Imitation> Movies with great actors have the influence to make us believe and take part---the drama becomes real.
+- <Model> I stared at the speaker in mute astonishment. (Poe 154)
+- <Imitation> I smiled at my girlfriend in silent acceptance.
+- <Model> In autumn, oak and maple and birch set up a blaze of color that flamed and flickered across a backdrop of pines. (Carson 1)
+- <Imitation> On stage, strings and woodwinds and drums created a harmony of sound that filled and floated through the auditorium into the recesses of my ears.
 
 In looking at these sentences, we probably notice patterns. Patterns are particularly useful and have been used to help many students. In their writing textbook, *They Say/I Say: The Moves that Matter in Academic Writing*, Gerald Graff and Cathy Birkenstein provide what they call “templates” that give us a number of these patterns. You can use these templates too, and, as you gain more experience, you can adjust them to fit your own style. Below are several examples from Graff and Birkenstein:
 
-> • While I understand the impulse to ___________, my own view is _________. (309) • Although X does not say so directly, she apparently assumes that _________. (311) • X claims that __________. (312) • The essence of X’s argument is that __________. (314) • By focusing on __________, X overlooks the deeper problem of __________. (314) • X surely is right about __________ because, as she may not be aware, recent studies have shown that _________. (315) • Although I agree with X up to a point, I cannot accept his overall conclusion that _________. (315) • Yet some readers may challenge the view that _________. (317) • My discussion of X is in fact addressing the larger matter of _________. (320)
+- While I understand the impulse to ___________, my own view is _________. (309)
+- Although X does not say so directly, she apparently assumes that _________. (311)
+- X claims that __________. (312)
+- The essence of X’s argument is that __________. (314)
+- By focusing on __________, X overlooks the deeper problem of __________. (314)
+- X surely is right about __________ because, as she may not be aware, recent studies have shown that _________. (315)
+- Although I agree with X up to a point, I cannot accept his overall conclusion that _________. (315)
+- Yet some readers may challenge the view that _________. (317)
+- My discussion of X is in fact addressing the larger matter of _________. (320)
 
 These templates are more academic in nature than the earlier ones, and as you become more comfortable writing academic prose, you can adapt these to serve you better and more in *your* style and voice. For example, if I imitate the last template, but make it more in my voice, I might write, “This paper’s discussion of X’s argument focuses on the larger issue of ________.” It’s not a copy of the template, but you can see how it, more or less, leads us in the same direction. The point is other sentences give us a foundation on which to build.
 
-These types of exercises drive us to explore how words work together and form a sentence and how that sentence works to create meaning. Sharon Crowley and Debra Hawhee, in *Ancient Rhetorics for Contemporary* *Students,* write that “imitation exercises ask you to try new approaches and to innovate within those approaches” (29). Indeed, imitation *becomes* innovation. One does not build star-shaped houses; they typically build square-shaped ones, partly because there is an abundance of models to mimic and they seem to be the most functional, but that doesn’t mean they are all the same.
+These types of exercises drive us to explore how words work together and form a sentence and how that sentence works to create meaning. Sharon Crowley and Debra Hawhee, in *Ancient Rhetorics for Contemporary Students,* write that “imitation exercises ask you to try new approaches and to innovate within those approaches” (29). Indeed, imitation *becomes* innovation. One does not build star-shaped houses; they typically build square-shaped ones, partly because there is an abundance of models to mimic and they seem to be the most functional, but that doesn’t mean they are all the same.
 
 # Contextual Imitation
 
@@ -71,7 +83,16 @@ Five? Ten? Thirty?
 
 Erasmus generated 195! Some of his examples include:
 
-> • Your letter heaped joy upon me. • After your note was handed to me, my spirit quite bubbled over with joy. • I conceived a wonderful delight from your pages. • All else is utterly repellent compared to your letter. • At the sight of your letter the frown fled from my mind’s brow. • How delighted I was to read your letter! • The happiness occasioned by your communication is greater than I can describe. • I never set eyes on anything more gladly than your letter. • Like clover to the bee, willow leaves to goats, honey to the bear, even so are your letter to me. • Your epistle exudes nothing but joy. (*Collected Works* 349-353)
+- Your letter heaped joy upon me.
+- After your note was handed to me, my spirit quite bubbled over with joy.
+- I conceived a wonderful delight from your pages.
+- All else is utterly repellent compared to your letter.
+- At the sight of your letter the frown fled from my mind’s brow.
+- How delighted I was to read your letter!
+- The happiness occasioned by your communication is greater than I can describe.
+- I never set eyes on anything more gladly than your letter.
+- Like clover to the bee, willow leaves to goats, honey to the bear, even so are your letter to me.
+- Your epistle exudes nothing but joy. (*Collected Works* 349-353)
 
 Each one of these examples is a variation of that original sentence; the context is what we are imitating. Certainly, we can assume that some of these might be unclear or even painful to read, but we can also assume that the context of how each one can be read is also slightly different. Erasmus is taking the original sentence and working through nearly two hundred variations, and in doing so, another sentence presents itself that can be used as a slight variation from the original. As we consider these samples, we see that the length is different, the verbs are different, even the term for *letter* varies. These variations provide more nuance and insight into the meaning of each one---even though, basically, they mean the same thing. By practicing this type of exercise, we flex our sentence-making muscles.
 
@@ -79,10 +100,10 @@ The other aspects of contextual imitation refer to the where and why authors mak
 
 In what follows (see figure 1), we have an excerpt from a short creative nonfiction piece. As we look at the piece, focus on where the author is deciding to *do* certain things---the comments along the side offer some guidance to help us along. He is describing a baseball game during, what we learn is, a critical moment: the last inning, the author’s team is up by one run, and he’s the catcher. We pick up the action with an intimidating and athletic player on first base---called by the author “big boy”---and a batter having let pass two pitches:
 
-![The first page of a creative nonfiction excerpt about a batter at the plate, with phrases highlighted and six comment balloons ranged down the right margin. The comments name the rhetorical move each phrase makes: a short sentence summarising the paragraph, a shift of position from catcher to outfield, active verbs raising tension, a sentence whose tension is powerful but silent.](assets/figure-p009-1.jpg)\
+![The first page of a creative nonfiction excerpt about a batter at the plate, with phrases highlighted and six comment balloons ranged down the right margin. The comments name the rhetorical move each phrase makes: a short sentence summarising the paragraph, a shift of position from catcher to outfield, active verbs raising tension, a sentence whose tension is powerful but silent.](assets/figure-p009-1.jpg){width=315.0pt}\
 Fig. 1. Image of essay with marginal comments explaining some of the writer’s rhetorical choices. Source: Craig A. Meyer, “Finding My Team.”
 
-![The second page of the same annotated excerpt, the batter driving into a linebacker and going down. Five comment balloons name the moves: a distinction quickly dismissed, a violent image of a massive force balancing the narrator's own, the collision as the turn of the paragraph, the diction setting a short sentence against a long one, and a closing line that completes the scene.](assets/figure-p009-2.jpg)
+![The second page of the same annotated excerpt, the batter driving into a linebacker and going down. Five comment balloons name the moves: a distinction quickly dismissed, a violent image of a massive force balancing the narrator's own, the collision as the turn of the paragraph, the diction setting a short sentence against a long one, and a closing line that completes the scene.](assets/figure-p009-2.jpg){width=315.0pt}
 
 This author, as we see by the comments on the right, decided to create almost a mini story at the end of each paragraph. This is a powerful technique (and one you can imitate). Think of it like this: imagine going to a movie that is two hours long. The first 110 minutes are horrible. You consider walking out but your friend insists that you stay, and she has the car keys. So you stay and suffer. But the last ten minutes feature the best piece of cinematography you’ve ever witnessed; it’s exciting---these ten minutes of the movie bring everything together and ends with an unforeseen twist that you find brilliant and unforgettable.
 
@@ -98,15 +119,15 @@ Elbow, Peter. *Writing with Power: Techniques for Mastering the Writing Process*
 
 “The Ensigns of Command.” *Star Trek: The Next Generation*, written by Melinda Snodgrass, directed by Cliff Bole, season 3, episode 2, Paramount Television, 30 Sept. 1989.
 
-Erasmus, Desiderius, and Craig R. Thompson. *Collected Works of Erasmus:* *Literary and Educational Writings 2*. University of Toronto Press, Scholarly Publishing Division, 1978. *EBSCOhost*, search.ebscohost.com/login. aspx?direct=true&db=e000xna&AN=468258&site=ehost-live.
+Erasmus, Desiderius, and Craig R. Thompson. *Collected Works of Erasmus: Literary and Educational Writings 2*. University of Toronto Press, Scholarly Publishing Division, 1978. *EBSCOhost*, search.ebscohost.com/login. aspx?direct=true&db=e000xna&AN=468258&site=ehost-live.
 
 Gorrell, Donna. “Freedom to Write---Through Imitation.” *Journal of Basic Writing,* vol. 6, no. 2, Fall 1987, pp. 53-59.
 
-Graff, Gerald, and Cathy Birkenstein. *They Say/I Say: The Moves that Matter in* *Academic Writing*. 4th ed., W.W. Norton, 2018.
+Graff, Gerald, and Cathy Birkenstein. *They Say/I Say: The Moves that Matter in Academic Writing*. 4th ed., W.W. Norton, 2018.
 
 Meyer, Craig A. “Finding My Team.” *Composing Ourselves: Writing from the Composition Program at Missouri State University*, edited by Lanette Cadle and Lori Feyh, Moon City P, 2007, pp. 103-107.
 
-Poe, Edgar Allan. “The Murders in the Rue Morgue.” *Complete Tales & Poems of* *Edgar Allan Poe*. Vintage, 1975. pp. 141-168.
+Poe, Edgar Allan. “The Murders in the Rue Morgue.” *Complete Tales & Poems of Edgar Allan Poe*. Vintage, 1975. pp. 141-168.
 
 Zinsser, William. *On Writing Well: The Classic Guide to Writing Nonfiction*. 7th ed., HarperCollins, 2006.
 
@@ -132,4 +153,4 @@ While this chapter could be used at any time during a first-year composition (FY
 
 6. As a group or a class, what other techniques could you learn from or imitate from the baseball selection?
 
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and are subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and are subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

@@ -3,26 +3,25 @@ title: Changing Your Mindset About Revision
 author:
 - name: L. Lennie Irvin
 abstract: 'Many freshmen enter college with a one-draft writing process where revision means tidying up errors and then submitting the final product.[^1] This chapter is about changing your thinking about revision as a foundation for changing your practice of revision. The chapter explores the false concepts about writing and revision and replaces them with new mental models of the revision process. Specifically, it details the big picture concept that writing is an inquiry process where *we discover what we mean as we write it*: through revision, we discover ways to get what we mean closer to what we say and what we say closer to what we mean. Writing is ultimately about thinking and developing our thinking, and one-shot drafts cut short this growth in our thinking and the development of a piece of writing. With this new mindset of writing as an inquiry process in mind, the chapter presents four practices to guide your new approach to the writing process: follow a three-draft sequence to write your papers, always get feedback, reflect between drafts to set revision goals, and save editing for last.'
-short-title: Changing Your Mindset About Revision
-short-authors: Irvin
+short-title: Changing your Mindset about Revision
+short-authors: Lennie Irvin
 volume: 5
 year: 2023
-start-page: 297
+start-page: 318
 chapter-number: 19
 source-file: 19Irvin.pdf
 volume-title: Writing Spaces 5
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 331
 ---
-
 # Introduction
 
-What has revision got to do with building a rocket? A lot, it so happens. Perhaps you’ve seen the video about SpaceX’s long drama to develop a rocket that lands successfully. Called “How Not to Land an Orbital Rocket Booster” (https://www.youtube.com/
+What has revision got to do with building a rocket? A lot, it so happens. Perhaps you’ve seen the video about SpaceX’s long drama to develop a rocket that lands successfully. Called “How Not to Land an Orbital Rocket Booster” (https://www.youtube.com/watch?v=bvim4rsNHkQ) and accompanied by the theme music from Monty Python’s Flying Circus, the video shows rocket after rocket crashing and blowing apart: one blows up in mid-air, another lands too hard and explodes, and more land but then tip over into a billowing fireball. Finally, the video shows the first rocket boosters that land successfully. Since that date in 2005, SpaceX has successfully landed its rocket boosters over 200 times (as of 2023). Though writing and revising your college essay, of course, differs from building a rocket (despite sometimes feeling as hard), the process and concepts that drive that process are similar.
 
-watch?v=bvim4rsNHkQ) and accompanied by the theme music from Monty Python’s Flying Circus, the video shows rocket after rocket crashing and blowing apart: one blows up in mid-air, another lands too hard and explodes, and more land but then tip over into a billowing fireball. Finally, the video shows the first rocket boosters that land successfully. Since that date in 2005, SpaceX has successfully landed its rocket boosters over 200 times (as of 2023). Though writing and revising your college essay, of course, differs from building a rocket (despite sometimes feeling as hard), the process and concepts that drive that process are similar.
-
-Writing is a developmental process in which we discover *what we mean* *to say* and *how we actually say it* as we work on and rework a piece of writing. We can’t expect writing one draft and polishing it up will produce dazzling insights, convincing arguments, and error-free writing just as Elon Musk didn’t expect to land his rocket on the first try. Producing a successful piece of writing takes multiple drafts, like SpaceX had to keep building and testing new versions of its rocket after each failure. Revision, it turns out, is about discovery, and growth, and problem-solving.
+Writing is a developmental process in which we discover *what we mean to say* and *how we actually say it* as we work on and rework a piece of writing. We can’t expect writing one draft and polishing it up will produce dazzling insights, convincing arguments, and error-free writing just as Elon Musk didn’t expect to land his rocket on the first try. Producing a successful piece of writing takes multiple drafts, like SpaceX had to keep building and testing new versions of its rocket after each failure. Revision, it turns out, is about discovery, and growth, and problem-solving.
 
 The prospect of revising your writing may seem about as exciting as going to the dentist, but I invite you to keep an open mind and listen to what I have to share about revision. The heart of your growth as a writer depends upon developing your capacity to revise your writing. But revision is not easy. As a once clueless first-year writer myself, and now as a writing teacher with 30 years of experience, I have seen firsthand how difficult revision is. Much has been written about the terror of the blank page, but little attention has been given to the writer’s block of revision. I can’t promise that reading this essay will magically transform you into a master of revision, but I invite you to keep reading because what I share will help you become a better reviser and writer.
 
@@ -32,15 +31,15 @@ Before we explore what this new concept of revision is, we need to dispel false 
 
 # Flawed Concepts about Writing and Revision
 
-# Writing Is about Getting It Down
+## Writing Is about Getting It Down
 
 Sometimes called the transmission or “knowledge telling” model of writing, this belief sees writing in terms of speaking---we say what we have to say, and we are done. Writing is a one-way delivery system of packaging our thoughts and sending them onto the page. With this view, “one shot drafts” are the norm. I’ve said what I want to say---what else is there? Years of writing essays in one sitting at the last minute or for standardized tests also may have reinforced this view of writing.
 
-# Revision Means Tidying up at the End
+## Revision Means Tidying up at the End
 
 Following from the “getting it down” model, the next step after you get it down is to clean it up. You’ve formed the package in your head and painstakingly spit it out on to the page---now that you’ve got it all down, the most important thing to focus on is correcting errors and wording. Because all the real work getting the writing down is done, revision occurs at the end of the writing process and is reduced to editing and proofreading.
 
-# The Most Important Thing about Writing Is Grammar
+## The Most Important Thing about Writing Is Grammar
 
 The “revision means tidying up” model makes sense when we believe grammar is king when it comes to writing. Grammar seems to be the most important thing your teacher wants---right? Years of teachers grading your writing mostly on the basis of grammar may have taught you that. Revision should focus on grammar because grammar is what matters most.
 
@@ -54,9 +53,9 @@ Researchers into concepts have identified two significant aspects about the natu
 
 1. Concepts are like portals to new learning (these are called “threshold concepts”)
 
-2. Concepts are like ships that enable you to carry learning from one context to another (these are called “transfer concepts”) Jan Meyer and Ray Land describe threshold concepts as representing “a
+2. Concepts are like ships that enable you to carry learning from one context to another (these are called “transfer concepts”)
 
-transformed way of understanding, or interpreting, or viewing something without which the learner cannot progress. As a consequence of comprehending a threshold concept there may thus be a transformed internal view of subject matter, subject landscape, or even world view” (“Linkage to Ways of Thinking” 412). Transfer concepts signify knowledge and perspectives that are easy for learners to generalize and apply in a new context, even though it is different. Writing scholars Kathleen Blake Yancey, Liane Robertson, and Kara Taczak have developed a teach for transfer writing curriculum built around “key terms students think with, write with, and reflect with reiteratively during the semester” (5). “Rhetorical situation” is one term they explore as a transfer concept. These key terms represent concepts that enable writers to take what they learn about writing in their first-year writing class and use it in future writing situations.
+Jan Meyer and Ray Land describe threshold concepts as representing “a transformed way of understanding, or interpreting, or viewing something without which the learner cannot progress. As a consequence of comprehending a threshold concept there may thus be a transformed internal view of subject matter, subject landscape, or even world view” (“Linkage to Ways of Thinking” 412). Transfer concepts signify knowledge and perspectives that are easy for learners to generalize and apply in a new context, even though it is different. Writing scholars Kathleen Blake Yancey, Liane Robertson, and Kara Taczak have developed a teach for transfer writing curriculum built around “key terms students think with, write with, and reflect with reiteratively during the semester” (5). “Rhetorical situation” is one term they explore as a transfer concept. These key terms represent concepts that enable writers to take what they learn about writing in their first-year writing class and use it in future writing situations.
 
 So what are better concepts about writing and revision than the misconceptions listed above? How will they work as new and improved ways of thinking about writing that will help you revise your papers better and more confidently now and in the future? I’m going to give you one big threshold concept about revision, but like one of those Russian nesting dolls, you’ll find other related concepts nested inside this larger one. I think you will find this concept both basic and profound.
 
@@ -64,7 +63,7 @@ So what are better concepts about writing and revision than the misconceptions l
 
 Writing is not just about getting it down; writing is a process of inquiry. Certainly, we do a lot of writing that resembles speech where we express ourselves and move on. This type of writing might be an email, social media post, or even a journal entry. You may even do this kind of one-shot writing in your college classes with discussion posts, peer response, or essay exams. This kind of “telling” writing is about getting down what you think in the moment. Once you tell what you have to say, you might (or might not) review it for clarity and small errors. Then you’re done. That’s the “revision is about tidying up at the end” misconception.
 
-But not all writing is simply about knowledge telling, especially in college. Whenever you write something like an essay, a scholarship application, or a report, you are being asked to do something more. Doug Downs and Liane Robertson make this point about writing when they say, “writing is more than transmitting existing information, it is instead a means of *creating new knowledge*” (108). Writing is a “knowledge-making” activity: we discover what we mean as we write it. I want you to sit with that statement for a while and absorb it because as radical as it may seem, I know you have experienced this truth about writing in your past. When we begin to write, we don’t have everything figured out, and as we write, what we mean to say grows, changes and becomes clearer. *We discover what we mean* *as we write it*. And this discovery happens not just while we write, but between drafts when we revise.
+But not all writing is simply about knowledge telling, especially in college. Whenever you write something like an essay, a scholarship application, or a report, you are being asked to do something more. Doug Downs and Liane Robertson make this point about writing when they say, “writing is more than transmitting existing information, it is instead a means of *creating new knowledge*” (108). Writing is a “knowledge-making” activity: we discover what we mean as we write it. I want you to sit with that statement for a while and absorb it because as radical as it may seem, I know you have experienced this truth about writing in your past. When we begin to write, we don’t have everything figured out, and as we write, what we mean to say grows, changes and becomes clearer. *We discover what we mean as we write it*. And this discovery happens not just while we write, but between drafts when we revise.
 
 Ann Berthoff echoes this belief about writing when she states: “Composing […] is a means of discovering what we want to say, as well as being the saying of it. [...] It is a process of discovery and interpretation, of naming and stating, of seeing relationships and making meanings” (20). To say writing is a knowledge-making, inquiry process is to say writing is a thinking process founded on revision---as we write we discover, we think and rethink, we write and rewrite. Because language and thought are so connected, as our thinking evolves, so too does our text, and as our text evolves, so too does our thinking. When we engage in this messy inquiry process, we both push our thinking farther and end with a better finished text.
 
@@ -78,7 +77,7 @@ Dave Anish and David Russell believe even the term “draft” may be a source o
 
 Now let me dig in a bit deeper into why your first version should never be your final version, and why a clean-up of your first version is not enough. The difficulty of writing and why we never write perfect first drafts is found in the simple truth that there is a difference between what we mean and what we say in writing. Researchers Carl Bereiter and Marlene Scardamalia described two spaces writers negotiate as they compose: what we mean (the Content Space which represents the thinking and meaning in the writer’s head) and what we say (the Rhetorical Space which represents the words on the page) (302-303). The miracle of writing and language is that we are able to transfer what we think and feel inside our consciousness and put it into little black marks on a white page.
 
-![Two boxes side by side. The left, headed Content Space, contains What We Mean; the right, headed Rhetorical Space, contains What We Say. Two heavy arrows run between them, one each way.](assets/figure-p007-1.png)\
+![Two boxes side by side. The left, headed Content Space, contains What We Mean; the right, headed Rhetorical Space, contains What We Say. Two heavy arrows run between them, one each way.](assets/figure-p007-1.png){width=272.0pt}\
 Figure 1. The relationship between Content Space and Rhetorical Space. There are two squares. The one on the left has the words “What We Mean” inside of it and the words “Content Space” above it. The one on the right has the words “What We Say” inside of it and “Rhetorical Space” above it. There are two arrows connecting the squares, each pointing to the other to show that the two ideas inform one another.
 
 When we believe writing is just a matter of getting it down in a one-shot draft, we mistake that we can perfectly (or adequately) get down what we mean on the page in one draft. That’s the myth of the 3-D Printing model of writing. But we all know writing does not operate this way. We always experience a gap between what we mean and what we say.
@@ -95,7 +94,8 @@ Donald Murray in his book *The Craft of Revision* talks about this connection of
 
 Perhaps you think I am stating the obvious, but recognizing that when you write you are negotiating these two spaces---what’s in your head and what’s on the page---can help you engage in productive revision. A simple guide for revision is to ask yourself these basic questions:
 
-> • Is what I’ve written really what I mean? • Is what I mean what I’ve really written?
+- Is what I’ve written really what I mean?
+- Is what I mean what I’ve really written?
 
 Understanding this concept helps you see that issues you identify in your writing may come from problems in your thinking. And as you develop and revise your thinking, you can use this re-thinking as your best guide for re-writing the text on the page.
 
@@ -103,7 +103,7 @@ I’ll close this section with a diagram to illustrate how revision is an inquir
 
 > #1: Revision is about developing both our thinking and writing. #2: Revision helps us get closer to saying in writing what we mean and appropriately meeting the writing situation.
 
-![A broad arrow curving upward from left to right with three dots along it, growing larger as they go, labelled draft 1, draft 2 and draft 3. At the right a vertical arrow labelled Thinking runs from a box reading Less Developed up to one reading More Developed.](assets/figure-p009-1.png)\
+![A broad arrow curving upward from left to right with three dots along it, growing larger as they go, labelled draft 1, draft 2 and draft 3. At the right a vertical arrow labelled Thinking runs from a box reading Less Developed up to one reading More Developed.](assets/figure-p009-1.png){width=311.8pt}\
 Figure 2. Growth of thinking and writing with revision. There is a large arrow to the left of this image, pointing in an arch towards the right. Along the arrow, there are dots labeled “draft 1,” “draft 2”, and “draft 3” to demonstrate a progression. The arrow points to an image that has two rectangles, one near the bottom labeled “Less Developed” and one near the top labeled “More Developed.” A second arrow, labeled “Thinking,” points between these two rectangles, showing that “less developed” leads to “more developed.”
 
 # Revision as Troublesome Knowledge
@@ -116,29 +116,30 @@ But accepting the truth of this concept is troublesome---particularly because it
 
 I want to suggest a sequence for your drafting of a piece of writing. While some writing pieces may take many more drafts, the three-draft sequence below can serve you well for college writing.
 
-# Version #1: The Get it Down Draft
+## Version #1: The Get it Down Draft
 
 Whether you painstakingly write your first draft over many days or dash off a freewriting draft in 30 minutes, consider this first version of your essay to be like a first sketch of your thinking on the topic. As you write and then consider your first draft, don’t focus on correctness or perfection. You may not even worry about proper organization or specific support. This draft can be rough and even incomplete. The main goal is to get down your thinking in as complete a draft text as you can. It’s too early to worry about the grammar or any other editing concerns!
 
-# Version #2: The Development Draft
+## Version #2: The Development Draft
 
 As you move from first to second draft, your focus will be on developing your thinking and your text. In some classrooms, this development draft may be submitted to peers for feedback and in others to the instructor (or perhaps both). If the first draft is like a sketch, the second development draft is where you fill in the sketch with paint. It’s in this second version where you work on a clear expression of your thesis, seek to organize your writing clearly and logically, and try to include full support for your thesis. You also seek to fulfill the requirements of the writing task. But at this point, you are still not worried about correct grammar or documentation. You might call this version your first dress rehearsal of your final draft.
 
-# Version #3: The Final Draft
+## Version #3: The Final Draft
 
 This final draft enables you to troubleshoot and improve your content (your approach to the writing task, thesis, organization, and support), but the focus for the final draft is on readability and careful editing and proofreading. You may do more than two drafts to get to this final draft, but at some point the paper is due and you will have to turn it in to be evaluated for a grade. Now this performance is going live before an audience, and you want to make it as good as you can.
 
 To sum up, as you go from first draft to final draft, your focus for re-vision gradually shifts from internal revision (what you mean) to external revision (what you say), from a creative and generative phase to a more critical and evaluative phase. Allowing yourself the space and freedom to let your early drafts be rough and provisional without the high bar of being a final draft enables you to see and be open to the changes to content that represent the true growth of your thinking. But you have to let go being perfect in your first or even second draft.
 
-# Always Get Feedback
+## Always Get Feedback
 
 While reviewing your draft on your own is important, getting feedback to assist you with seeing what needs to be improved in your paper is crucial. Research has shown that peer feedback, especially when provided with a sense of the goals and standards of the writing task, is the best source for helping writers make higher order revisions to their writing (Zhang, Schunn, and Baikadi 699). It seems we need this outside perspective to help us see areas for improvement in our writing, especially big picture things about what we are trying to say and how we are saying it. Your class may engage in peer response on drafts, or your instructor may provide feedback for you, but even if you don’t get feedback in your class, you can seek out tutors or other readers to read and respond to your draft.
 
-# Reflect Between Draft to Set Revision Goals
+## Reflect Between Draft to Set Revision Goals
 
 Between each draft and before starting to revise your essay for the next draft, take a few moments to reflect on your draft. I strongly recommend you do this self-review in writing: get out a pen and piece of paper or open a word processing document and write about where you are with the draft and where you think it needs to go. Review what you’ve written in terms of the feedback you’ve received and the goals of the writing task. Ask those key questions I mentioned earlier:
 
-> • Is what I’ve written really what I mean? • Is what I mean what I’ve really written?
+- Is what I’ve written really what I mean?
+- Is what I mean what I’ve really written?
 
 As you interrogate this relationship between the Rhetorical Space (what you written) and the Content Space (what you mean), keep foremost in your mind what success means for this piece of writing---both in terms of writing a successful essay according to the requirements of the writing task and in terms of saying what you mean and successfully accomplishing your purpose toward your reader (Irvin 18).
 
@@ -146,7 +147,7 @@ This internal understanding of your writing goals and what successfully reaching
 
 The last step in this between-the-draft reflection is to make a plan for what to revise in the next draft. Focus on big picture things first like your thesis, the structure of your essay, the development of your ideas, and how well you are fulfilling the requirements of the writing task. Then use this plan to guide you as you revise your essay for the next draft.
 
-# Save Editing for Last (Really)
+## Save Editing for Last (Really)
 
 It takes something akin to an act of faith not to correct the grammar in your first or second drafts. Many of us are so conditioned to think our text must be perfect that we can feel extremely uncomfortable letting something we’ve written be messy and imperfect. As I mentioned in the three-draft sequence above, I urge you to embrace the messiness and flawed nature of early drafts. Let them be rough. Save the impulse you have for tidying up and perfecting the writing until you truly are at your final draft.
 
@@ -164,17 +165,17 @@ Beach, Richard. “Self-Evaluation Strategies of Extensive Revisers and Nonrevis
 
 Bereiter, Carl and Marlene Scardamalia. *The Psychology of Written Composition*. Hillsdale, N. J.: Lawrence Erlbaum Associates, 1987.
 
-Berthoff, Ann E. *The Making of Meaning: Metaphors, Models, and Maxims for* *Writing Teachers*. Boynton/Cook, 1981.
+Berthoff, Ann E. *The Making of Meaning: Metaphors, Models, and Maxims for Writing Teachers*. Boynton/Cook, 1981.
 
 Downs, Doug and Liane Robertson. “Threshold Concepts in First-Year Composition.” *Naming What We Know: Threshold Concepts of Writing Studies*, edited by Linda Adler-Kassner and Elizabeth A. Wardle. Utah State University Press, 2016, pp. 105-121.
 
 Elbow, Peter. *Writing Without Teachers*. Oxford University Press, 2007. Irvin, L. Lennie. *Reflection between the Drafts*. Peter Lang Publishing Inc., 2020. Meyer, Jan H., and Ray Land. “Threshold Concepts and Troublesome Knowledge (2): Epistemological Considerations and a Conceptual Framework for Teaching and Learning.” *Higher Education*, vol. 49, no. 3, 2005, pp. 373--388, doi: 10.1007/s10734-004-6779-5.
 
----. “Threshold Concepts and Troublesome Knowledge: Linkages to Ways of Thinking and Practicing.” *Improving Student Learning Theory and Practice 10 Years on: Proceedings of the 2002 10TH International Symposium Improving* *Student Learning*, edited by Chris Rust. Oxford Centre for Staff & Learning Development, 2003, pp. 412-424.
+---. “Threshold Concepts and Troublesome Knowledge: Linkages to Ways of Thinking and Practicing.” *Improving Student Learning Theory and Practice 10 Years on: Proceedings of the 2002 10TH International Symposium Improving Student Learning*, edited by Chris Rust. Oxford Centre for Staff & Learning Development, 2003, pp. 412-424.
 
 Murray, Donald M. *The Craft of Revision*, 3rd ed. Harcourt Brace College Publishers, 1998.
 
----. “Internal Revision: A Process of Discovery.” *Research on Composing: Points* *of Departure*, edited by Charles R Cooper and Lee Odell. NCTE, 1978, pp. 85-104.
+---. “Internal Revision: A Process of Discovery.” *Research on Composing: Points of Departure*, edited by Charles R Cooper and Lee Odell. NCTE, 1978, pp. 85-104.
 
 Yancey, Kathleen Blake, Liane Robertson, and Kara Taczak. *Writing across Contexts: Transfer, Composition, and Sites of Writing*. Utah State University Press, 2014.
 
@@ -190,7 +191,11 @@ The goal of this essay is to help you teach your students what revision really i
 
 I have a few suggestions for how this essay might fit successfully into your course.
 
-> • The first one is that you engage your students in a multi-draft writing process which includes peer response (and even reflection) between drafts. Ideally, this includes three drafts to break the pattern of a two-draft sequence which shortcuts the opportunities for writing growth through revision. • You might also make revision a topic of discussion early in the semester as your review the writing process with your students. Ask them to write their definitions of “revision,” “editing,” and “proofreading.” If your students are like mine, only a few will see any difference between revision and editing. As you review their answers with them, work on establishing clear definitions and distinctions between these activities of the writing process. • After the final draft of your students’ first essay, ask them to do a post-draft reflection where they write a process narrative telling the story of their work on the essay and how the text grew and changed. Students struggle grasping what to do for this kind of meta-cognitive task, so I urge you to take time to explain the task, provide prompts, and even provide models to help them. Then have students share their stories of the writing process where the theme of revision can be highlighted. • I recommend that you ask students to read this Writing Spaces essay as they begin to revise for the second draft of Essay #1. You might use one or more of the discussion questions included after the chapter (and below) as a homework or in-class journal response to the reading. Then, as your students begin to review their draft and formulate plans for revision, ask them the key questions from the essay: Is what I’ve written really what I mean? Is what I mean what I’ve really written? • Alternatively, you could ask students to read the essay later in the essay as they are asked to revise a previously graded essay or for a final portfolio where revised essays are submitted.
+- The first one is that you engage your students in a multi-draft writing process which includes peer response (and even reflection) between drafts. Ideally, this includes three drafts to break the pattern of a two-draft sequence which shortcuts the opportunities for writing growth through revision.
+- You might also make revision a topic of discussion early in the semester as your review the writing process with your students. Ask them to write their definitions of “revision,” “editing,” and “proofreading.” If your students are like mine, only a few will see any difference between revision and editing. As you review their answers with them, work on establishing clear definitions and distinctions between these activities of the writing process.
+- After the final draft of your students’ first essay, ask them to do a post-draft reflection where they write a process narrative telling the story of their work on the essay and how the text grew and changed. Students struggle grasping what to do for this kind of meta-cognitive task, so I urge you to take time to explain the task, provide prompts, and even provide models to help them. Then have students share their stories of the writing process where the theme of revision can be highlighted.
+- I recommend that you ask students to read this Writing Spaces essay as they begin to revise for the second draft of Essay #1. You might use one or more of the discussion questions included after the chapter (and below) as a homework or in-class journal response to the reading. Then, as your students begin to review their draft and formulate plans for revision, ask them the key questions from the essay: Is what I’ve written really what I mean? Is what I mean what I’ve really written?
+- Alternatively, you could ask students to read the essay later in the essay as they are asked to revise a previously graded essay or for a final portfolio where revised essays are submitted.
 
 The bulk of the work of fleshing out the model and practices of revision will be up to you. This essay seeks only to re-set students’ mental model and mindset regarding revision. Hopefully, it provides a new framework for your students to begin engaging in productive and substantial revision beyond tidying up errors.
 

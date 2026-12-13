@@ -2,28 +2,27 @@
 title: 'On the Other Hand: The Role of Antithetical Writing in First Year Composition Courses'
 author:
 - name: Steven D. Krause
-abstract: 'Besides my own experiences as a student many years ago in courses similar to the ones you and your classmates are in now, I think the most important influence on how I have approached research and argumentative writing came from academic debate.* Debate taught me at least two ways to approach an argument that were not part of my formal schooling. First, academic policy debate[^1] taught me that argumentation is a contest---a sport, not at all different from tennis or basketball or figure skating or gymnastics, an activity where you have to work with a team, you have to practice, and the goal is to “win.” And winning in academic debate happens: while it is a sport that is judged, it is an activity, like gymnastics or figure skating, where the rules for judging are surprisingly well codified. I will admit that seeing a debate or argument as something “to be won” has not always served me well in life, for there are any number of situations in which the framework for an argument is perhaps better perceived as an opportunity to listen and to compromise than to score points.'
-short-title: On the Other Hand
-short-authors: Krause
+short-title: Antithetical Writing in First Year Composition Courses
+short-authors: Steven D. Krause
 volume: 2
 year: 2011
-start-page: 139
+start-page: 141
 source-file: krause--on-the-other-hand.pdf
 volume-title: Writing Spaces 2
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 9
+start-page-locked: true
 ---
+Besides my own experiences as a student many years ago in courses similar to the ones you and your classmates are in now, I think the most important influence on how I have approached research and argumentative writing came from academic debate.[^licence] Debate taught me at least two ways to approach an argument that were not part of my formal schooling. First, academic policy debate[^1] taught me that argumentation is a contest---a sport, not at all different from tennis or basketball or figure skating or gymnastics, an activity where you have to work with a team, you have to practice, and the goal is to “win.” And winning in academic debate happens: while it is a sport that is judged, it is an activity, like gymnastics or figure skating, where the rules for judging are surprisingly well codified. I will admit that seeing a debate or argument as something “to be won” has not always served me well in life, for there are any number of situations in which the framework for an argument is perhaps better perceived as an opportunity to listen and to compromise than to score points.
 
-Second, because of the way that academic debate is structured, I learned quickly the importance of being able to perceive and argue
-
-multiple and opposing views on the same issue. Not unlike other sports where players play both offense and defense---baseball and basketball immediately come to mind---debaters have to argue both for and against the year’s resolution, which was the broad proposition that framed all of the particular cases debate teams put forward for the entire season. In fact, it was not at all uncommon for a team to strenuously advocate for a controversial position one round---“the U.S. should engage in one-on-one talks with North Korea”---only to strenuously argue the opposite position---“the U.S. should *not* engage in one-on-one talks with North Korea”---the very next round. Seeing “multiple positions” was not simply a good idea; it was one of the rules of the game.
+Second, because of the way that academic debate is structured, I learned quickly the importance of being able to perceive and argue multiple and opposing views on the same issue. Not unlike other sports where players play both offense and defense---baseball and basketball immediately come to mind---debaters have to argue both for and against the year’s resolution, which was the broad proposition that framed all of the particular cases debate teams put forward for the entire season. In fact, it was not at all uncommon for a team to strenuously advocate for a controversial position one round---“the U.S. should engage in one-on-one talks with North Korea”---only to strenuously argue the opposite position---“the U.S. should *not* engage in one-on-one talks with North Korea”---the very next round. Seeing “multiple positions” was not simply a good idea; it was one of the rules of the game.
 
 I’ve brought these past experiences into my current teaching in a number of ways, including one of the exercises I am discussing here, what my students and I call antithesis writing. These exercises will help you gain a better understanding of how to shape an argument, how to more fully explore a topic, and how to think more carefully about your different audiences.
 
-In this essay, I borrow heavily from my own online textbook, *The* *Process of Research Writing,* which is available for free at http://stevendkrause.com/tprw. You might want to visit that site for additional information about this exercise and other exercises I’ve put together for teaching the research writing process.
+In this essay, I borrow heavily from my own online textbook, *The Process of Research Writing,* which is available for free at http://stevendkrause.com/tprw. You might want to visit that site for additional information about this exercise and other exercises I’ve put together for teaching the research writing process.
 
-# Thesis Is Not Doesn’t Have to Be a Bad Thing (Or Why Write Antithesis Essays in the First Place)
+# Thesis ~~Is Not~~ Doesn’t Have to Be a Bad Thing (Or Why Write Antithesis Essays in the First Place)
 
 Somewhere along the way, “thesis” became a dirty word in a lot of writing courses, inherently bound up and attached to all that is wrong with what composition historians and the writing scholars call the “Current-Traditional” paradigm of writing instruction. Essentially, this approach emphasizes the product and forms of writing (in most nineteenth century American rhetoric textbooks, these forms were Exposition, Description, Narration, and Argument), issues of syntax and grammar, correctness, and so forth. It didn’t matter so much what position a writer took; what mattered most was that the writer got the form correct.
 
@@ -81,13 +80,15 @@ Both of the antithetical examples are the opposite of the original working these
 
 Creating antitheses by simply changing the working thesis to its opposite typically demands more explanation. The best place to develop more details with your antithesis is to ask “why.” For example:
 
-> *Why* should drug companies not be allowed to advertise prescription drugs? Because . . .
+> ***Why*** should drug companies not be allowed to advertise prescription drugs? Because . . .
 
-> • The high cost of television advertising needlessly drives up the costs of prescriptions. • Advertisements too often confuse patients and offer advice that contradicts the advice of doctors.
+- The high cost of television advertising needlessly drives up the costs of prescriptions.
+- Advertisements too often confuse patients and offer advice that contradicts the advice of doctors.
 
-> *Why* are the crimes committed by computer hackers not serious? Because . . .
+> ***Why*** are the crimes committed by computer hackers not serious? Because . . .
 
-> • They are usually pranks or acts of mischief. • Computer hackers often expose problems for Internet businesses before serious crimes result.
+- They are usually pranks or acts of mischief.
+- Computer hackers often expose problems for Internet businesses before serious crimes result.
 
 The point here is to dig a little further into your antithetical argument. Asking “why” is a good place to begin that process.
 
@@ -159,10 +160,10 @@ Most academic readers have respect for writers when they successfully argue for 
 
 # Works Cited
 
-Crowley, Sharon. *The Methodical Memory: Invention in Current-Traditional* *Rhetoric.* Carbondale: Southern Illinois UP, 1990. Print.
+Crowley, Sharon. *The Methodical Memory: Invention in Current-Traditional Rhetoric.* Carbondale: Southern Illinois UP, 1990. Print.
 
 Neel, Jasper. *Plato, Derrida, and Writing.* Carbondale: Southern Illinois UP, 1988. Print.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.
-
 [^1]: Explaining “academic policy debate” is not my goal in this essay. But I will say that academic debate bears almost no resemblance to “debates” between political candidates or to the stereotypical way debate tends to be depicted on television shows or in movies. Certainly debate involves a certain intellectual prowess; but I think it’s fair to say that debate is a lot closer to a competitive sport than a classroom exercise. Two excellent introductions to the world of academic debate are the Wikipedia entry for “Policy Debate” (http://en.wikipedia.org/wiki/Policy_debate) and the 2007 documentary movie *Resolved*.
+
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.

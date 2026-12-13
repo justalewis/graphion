@@ -2,27 +2,31 @@
 title: Constructing Scholarly Ethos in the Writing Classroom
 author:
 - name: Kathleen J. Ryan
-abstract: This essay offers a more robust definition of ethos than the typical definition of credibility to teach students more about ethos. I define ethos as the strategic positioning of the rhetor in relationship to the audience and/or community and then discuss four interrelated parts of ethos that can help students construct their scholarly ethos more effectively. The four parts---name your identity, commit to being a responsible writer, bridge gaps between the writer and readers, and locate your perspective---all emphasize ethos as social, relational, and dynamic. The chapter focuses on using these parts of ethos as interrelated heuristics to help students understand and develop their ethos across a range of writing situations. Take a minute and imagine yourself doing each of the following:*
+abstract: This essay offers a more robust definition of ethos than the typical definition of credibility to teach students more about ethos. I define ethos as the strategic positioning of the rhetor in relationship to the audience and/or community and then discuss four interrelated parts of ethos that can help students construct their scholarly ethos more effectively. The four parts---name your identity, commit to being a responsible writer, bridge gaps between the writer and readers, and locate your perspective---all emphasize ethos as social, relational, and dynamic. The chapter focuses on using these parts of ethos as interrelated heuristics to help students understand and develop their ethos across a range of writing situations.
 short-title: Constructing Scholarly Ethos in the Writing Classroom
-short-authors: Ryan
+short-authors: Kathleen J. Ryan
 volume: 3
 year: 2020
-start-page: 115
+start-page: 128
 chapter-number: 9
+geometry-bottom: 51.5pt
 source-file: ryan.pdf
 volume-title: Writing Spaces 3
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 142
 ---
+Take a minute and imagine yourself doing each of the following:[^licence]
 
-> • Meeting your significant other’s parents for the first time and deciding what to wear and what to say to make a good first impression. • Interviewing for a job and trying to frame your prior job experience and demonstrate your work ethic to persuade the interviewer to hire you for a job you either really *want* or really *need*. • Applying for a university scholarship and trying to persuade the committee members in a letter that your academic record and future plans make you the most deserving scholarship applicant.
+- Meeting your significant other’s parents for the first time and deciding what to wear and what to say to make a good first impression.
+- Interviewing for a job and trying to frame your prior job experience and demonstrate your work ethic to persuade the interviewer to hire you for a job you either really *want* or really *need*.
+- Applying for a university scholarship and trying to persuade the committee members in a letter that your academic record and future plans make you the most deserving scholarship applicant.
 
-In each of these scenarios, you have to make decisions about how to present yourself well to others by choosing what aspects of your life, work, and academic experiences to share to make yourself appear likeable, hirable, or
+In each of these scenarios, you have to make decisions about how to present yourself well to others by choosing what aspects of your life, work, and academic experiences to share to make yourself appear likeable, hirable, or deserving of a scholarship. In a sense, you’re changing the face you show the world---emphasizing different aspects of who you are, what you know, what you’ve experienced, and what you believe--- to best meet these different challenges. You’re selecting what to say and how to say it. In each of these scenarios, you might share what you’re majoring in, but you’ll talk about it differently. For instance, you probably won’t tell your partner’s parents what your GPA is, but you may have to include it in your scholarship application letter, or it may come up in your job interview, especially if the job pertains, even loosely, to your major. You’re likely to dress formally for a job interview in an office setting, but less so for one where you’ll be doing landscaping or firefighting. When meeting your significant other’s parents, you may want to look attractive, but probably not provocative. You’re not lying about who you are and what you’ve done, but you are emphasizing different aspects of your character, abilities, and experiences to best suit the situation.
 
-deserving of a scholarship. In a sense, you’re changing the face you show the world---emphasizing different aspects of who you are, what you know, what you’ve experienced, and what you believe---to best meet these different challenges. You’re selecting what to say and how to say it. In each of these scenarios, you might share what you’re majoring in, but you’ll talk about it differently. For instance, you probably won’t tell your partner’s parents what your GPA is, but you may have to include it in your scholarship application letter, or it may come up in your job interview, especially if the job pertains, even loosely, to your major. You’re likely to dress formally for a job interview in an office setting, but less so for one where you’ll be doing landscaping or firefighting. When meeting your significant other’s parents, you may want to look attractive, but probably not provocative. You’re not lying about who you are and what you’ve done, but you are emphasizing different aspects of your character, abilities, and experiences to best suit the situation.
-
-You may not realize it, but you’re thinking about ethos when you’re making these decisions. Ethos often gets defined as good character, credibility, and believability---concepts you may have encountered in a high school writing or literature class. And while these words and the scenarios above offer a pretty good start at defining ethos, figuring out *how* to achieve these qualities in a written text can be challenging, particularly when you’re negotiating college writing expectations. This essay offers you a more robust definition of ethos, as well as specific strategies for constructing ethos as a part of your writing process. More specifically, I’ll introduce you to a definition of ethos that focuses on how the relationships you make with readers in different writing circumstances matter. I define ethos as the *strategic positioning of the rhetor in relationship to the audience* *and/or community*. I use “strategic positioning” to indicate the way you’re making deliberate decisions or taking specific stances in relation to others. I use the words “audience” and “community” to invite you to consider the different relationships you might cultivate with readers. You might imagine yourself writing *to* an audience when writing a research proposal you want approved or you might feel like you’re writing *up* to readers who know more than you about your subject, but you’re always writing *within* the context of a community, whether it’s your actual classmates or an invoked community of writers or perhaps people with a shared interest in an issue or topic. I invite you to use this definition to help you make decisions to best help readers adopt or entertain your purpose more readily.
+You may not realize it, but you’re thinking about ethos when you’re making these decisions. Ethos often gets defined as good character, credibility, and believability---concepts you may have encountered in a high school writing or literature class. And while these words and the scenarios above offer a pretty good start at defining ethos, figuring out *how* to achieve these qualities in a written text can be challenging, particularly when you’re negotiating college writing expectations. This essay offers you a more robust definition of ethos, as well as specific strategies for constructing ethos as a part of your writing process. More specifically, I’ll introduce you to a definition of ethos that focuses on how the relationships you make with readers in different writing circumstances matter. I define ethos as the *strategic positioning of the rhetor in relationship to the audience and/or community*. I use “strategic positioning” to indicate the way you’re making deliberate decisions or taking specific stances in relation to others. I use the words “audience” and “community” to invite you to consider the different relationships you might cultivate with readers. You might imagine yourself writing *to* an audience when writing a research proposal you want approved or you might feel like you’re writing *up* to readers who know more than you about your subject, but you’re always writing *within* the context of a community, whether it’s your actual classmates or an invoked community of writers or perhaps people with a shared interest in an issue or topic. I invite you to use this definition to help you make decisions to best help readers adopt or entertain your purpose more readily.
 
 At the outset, I also want to make two additional points clear, and I turn to Jimmie Killingsworth’s scholarship in rhetoric to help me. He writes, “The author’s position is not simply a personal account of himself or herself. The author is a complex individual who selectively reveals (or creates---or conceals) aspects of character pertinent to the rhetorical work required at the moment” (27).
 
@@ -84,11 +88,11 @@ Consciously practicing strategies for constructing your ethos can, over time, be
 
 Applegarth, Risa. “Genre, Location, and Mary Austin’s *Ethos.” RSQ,* vol. 41, issue1, Winter 2011, pp. 41-63.
 
-Baumlin, Tita French. “‘A good (wo)man skilled in speaking’: Ethos, Self-Fashioning, and Gender in Renaissance England.” *Ethos: New Essays in Rhetorical* *and Critical Theory*, edited by James S. Baumlin and Tita French Baumlin. Southern Methodist UP, 1994, 229-263.
+Baumlin, Tita French. “‘A good (wo)man skilled in speaking’: Ethos, Self-Fashioning, and Gender in Renaissance England.” *Ethos: New Essays in Rhetorical and Critical Theory*, edited by James S. Baumlin and Tita French Baumlin. Southern Methodist UP, 1994, 229-263.
 
 Hyde, Michael J. “Rhetorically, We Dwell.” *The Ethos of Rhetoric*, edited by Michael J. Hyde, U of South Carolina P, 2004, pp. xiii-xxviii.
 
-Killingsworth, M. Jimmie. *Appeals in Modern Rhetoric: An Ordinary-Language* *Approach*. Southern Illinois UP, 2005.
+Killingsworth, M. Jimmie. *Appeals in Modern Rhetoric: An Ordinary-Language Approach*. Southern Illinois UP, 2005.
 
 Pittman, Coretta. “Black Women Writers and the Trouble with Ethos: Harriet Jacobs, Billie Holiday, and Sister Souljah.” *RSQ,* vol. 37, issue 1, Winter 2007, pp. 43-70.
 
@@ -122,7 +126,7 @@ This essay grew out of my experience working with new teachers who largely defin
 
 The following are invention and drafting activities students might do as homework or in class. The activities are drawn from different textbooks I’ve taught as well as scholarship I’ve encountered in my ethos research.
 
-# Invention Activity 1. Naming your identity and locating yourself in the world.
+## Invention Activity 1. Naming your identity and locating yourself in the world.
 
 1. List your racial, gender, ethnic, political, class, age, religious, geographical, and historical identifications.
 
@@ -136,35 +140,53 @@ The following are invention and drafting activities students might do as homewor
 
 Once you’ve gotten started with a current writing assignment, return to this list and note which aspects of your identity most relate to your current project. Do a focused freewrite on those aspects of your identity that tie into the topic, question, or ideas you’re exploring.
 
-# Invention Activity 2. Bridging gaps through audience analysis.
+## Invention Activity 2. Bridging gaps through audience analysis.
 
 This activity is adapted from the audience guide in Janice Lauer, Gene Montague, Andrea Lunsford, and Janet Emig’s *Four Worlds of Writing*, a textbook I used as a doctoral student. I like reframing this audience analysis as an exercise in thinking relationally about writers and their readers.
 
-1. Who are your potential audiences? What do they know and value? • What kind of background and experience do members of my audience or community have? How does this relate to the issue I am exploring? • What does my audience value most? How do these values relate to my issue? To the way I’m naming my identity in this assignment? How strongly does my audience hold them?
+1. Who are your potential audiences? What do they know and value?
 
-2. What reader role will I call forth, or invoke, for my audience? • What knowledge and experience characterize that role? • What are the values connected with that role? • What does my readers’ role help me learn about my research question or the issue I’m studying? About what I need to discuss in my paper?
+    - What kind of background and experience do members of my audience or community have? How does this relate to the issue I am exploring?
+    - What does my audience value most? How do these values relate to my issue? To the way I’m naming my identity in this assignment? How strongly does my audience hold them?
 
-3. What does my role imply for my writing of the paper? • What is my relationship to the audience I will invoke? Am I a peer? An expert? A critic? A student? A concerned member of some shared community? • What gaps between my identity and location and my readers’ will I need to bridge?
+2. What reader role will I call forth, or invoke, for my audience?
 
-# Invention Activity 3. Genre Analysis.
+    - What knowledge and experience characterize that role?
+    - What are the values connected with that role?
+    - What does my readers’ role help me learn about my research question or the issue I’m studying? About what I need to discuss in my paper?
 
-I love Anis Bawarshi’s *Genre and the Invention of the Writer: Reconsidering* *the Place of Invention in Composition*, and this activity is drawn from an activity he modified from a collaborative book he was writing at the time. This adaptation brings in ethos as an aspect of genre study and invites students to consider what aspects of ethos some genres call upon.
+3. What does my role imply for my writing of the paper?
 
-1. Collect and study the situation of a particular genre. • Where does the genre appear? What contexts? What issues, ideas, or questions does this genre address? Who uses this genre? What identities or commitments matter to people using this genre? Why is the genre used? What purposes does the genre fulfill for them?
+    - What is my relationship to the audience I will invoke? Am I a peer? An expert? A critic? A student? A concerned member of some shared community?
+    - What gaps between my identity and location and my readers’ will I need to bridge?
 
-2. Identify and describe patterns in the genre’s features. • What content is included or excluded? What counts as evidence? How are the texts in the genre organized? What are their parts? What layout or appearance is common? How/do writers name their identities? In what ways are writers demonstrating that they are being responsible? What kinds of things do writers reveal about themselves and why? What do you observe about the language?
+## Invention Activity 3. Genre Analysis.
 
-3. Analyze what these patterns reveal about the situation. • What do the patterns show you? Why are the patterns significant? What do participants have to know, value, or believe to understand or appreciate the genre? Who is included/excluded? What values, beliefs, goals, and assumptions are revealed by the patterns? What content is considered most important? What actions do the genre help make possible? What attitude towards readers is implied in the genre? What attitude towards the world?
+I love Anis Bawarshi’s *Genre and the Invention of the Writer: Reconsidering the Place of Invention in Composition*, and this activity is drawn from an activity he modified from a collaborative book he was writing at the time. This adaptation brings in ethos as an aspect of genre study and invites students to consider what aspects of ethos some genres call upon.
 
-4. Explain how the genre patterns shape ethos. • What expectations does the genre set up in regard to the relationship the writer has with readers? What kind and degree of content related to ethos is most/least appropriate to the genre?
+1. Collect and study the situation of a particular genre.
 
-# Drafting Activity 1. Practice Naming Your Identity
+    - Where does the genre appear? What contexts? What issues, ideas, or questions does this genre address? Who uses this genre? What identities or commitments matter to people using this genre? Why is the genre used? What purposes does the genre fulfill for them?
+
+2. Identify and describe patterns in the genre’s features.
+
+    - What content is included or excluded? What counts as evidence? How are the texts in the genre organized? What are their parts? What layout or appearance is common? How/do writers name their identities? In what ways are writers demonstrating that they are being responsible? What kinds of things do writers reveal about themselves and why? What do you observe about the language?
+
+3. Analyze what these patterns reveal about the situation.
+
+    - What do the patterns show you? Why are the patterns significant? What do participants have to know, value, or believe to understand or appreciate the genre? Who is included/excluded? What values, beliefs, goals, and assumptions are revealed by the patterns? What content is considered most important? What actions do the genre help make possible? What attitude towards readers is implied in the genre? What attitude towards the world?
+
+4. Explain how the genre patterns shape ethos.
+
+    - What expectations does the genre set up in regard to the relationship the writer has with readers? What kind and degree of content related to ethos is most/least appropriate to the genre?
+
+## Drafting Activity 1. Practice Naming Your Identity
 
 1. Add one to three sentences to a draft of a persuasive paper to see how you can more strongly position yourself in your text. Share an aspect of yourself that is relevant to the topic at hand and reference a value you share with readers related to your topic as a way to both open your paper and set up your ethos.
 
 2. Try to compose a parenthetical reference like “as a __________” and fill in the blank with a relevant phrase drawn from your listing invention activity (see above) to concisely share with readers some aspect of your experience or background that can help them identify you and consider how who you are helps them engage your text. You might also point to the role you see readers playing using a phrase that cue readers into the kind of role you are asking them to play: “Like readers who care about _______, I _____”. These are two concise ways of placing yourself in text.
 
-# Drafting Activity 2: Getting Ethos Feedback from Readers
+## Drafting Activity 2: Getting Ethos Feedback from Readers
 
 1. How do you describe the relationship I’m trying to create with readers? What in the text makes you think this?
 
@@ -176,4 +198,4 @@ I love Anis Bawarshi’s *Genre and the Invention of the Writer: Reconsidering* 
 
 5. On a scale of 1 to 5 (one being the worst and five the best), how well have I done in constructing a good scholarly ethos for this assignment? Please explain.
 
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and are subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and are subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

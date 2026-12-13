@@ -3,28 +3,26 @@ title: 'Ten Ways To Think About Writing: Metaphoric Musings for College Writing 
 author:
 - name: E. Shelley Reid
 short-title: Ten Ways To Think About Writing
-short-authors: Reid
+short-authors: E. Shelley Reid
 volume: 2
 year: 2011
-start-page: 1
+start-page: 3
 source-file: reid--ten-ways-to-think.pdf
 volume-title: Writing Spaces 2
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 1
+start-page-locked: true
 ---
-
 # 1. A Thousand Rules and Three Principles
 
-Writing is hard.*
+Writing is hard.[^licence]
 
 I’m a writer and a writing professor, the daughter and granddaughter of writers and writing professors, and I still sit down at my keyboard every week and think, *writing is hard.*
 
 I also think, though, that writing is made harder than it has to be when we try to follow too many rules for writing. Which rules have you heard? Here are some I was taught:
 
-> Always have a thesis. *I* before *E* except after *C.* No one-sentence paragraphs. Use concrete nouns. A semi-colon joins two complete sentences. A conclusion restates the thesis and the topic sentences. Don’t use “I,” check your spelling, make three main points, and don’t repeat yourself. Don’t use contractions. Cite at least three sources, capitalize proper nouns, and don’t use “you.” Don’t start a sentence with “And” or “But,” don’t end a sentence with a preposition, give two examples in
-
-> every paragraph, and use transition words. Don’t use transition words too much.
+> Always have a thesis. *I* before *E* except after *C.* No one-sentence paragraphs. Use concrete nouns. A semi-colon joins two complete sentences. A conclusion restates the thesis and the topic sentences. Don’t use “I,” check your spelling, make three main points, and don’t repeat yourself. Don’t use contractions. Cite at least three sources, capitalize proper nouns, and don’t use “you.” Don’t start a sentence with “And” or “But,” don’t end a sentence with a preposition, give two examples in every paragraph, and use transition words. Don’t use transition words too much*.*
 
 When we write to the rules, writing seems more like a chore than a living process that connects people and moves the world forward. I find it particularly hard to cope with all those “Don’ts.” It’s no wonder we get writer’s block, hands poised above the keyboard, worried about all the ways we could go wrong, suddenly wondering if we have new messages or whether there’s another soda in the fridge.
 
@@ -108,7 +106,7 @@ The concept is actually pretty simple, if we step out of the writing arena for a
 
 Writers need to advise their readers in a similar way. That advice doesn’t always need to be in a *thesis statement* or a *topic sentence,* but it does need to happen regularly so that readers don’t miss something crucial.
 
-“But,” you say, “I’m not supposed to repeat things in my essay; it gets boring!” That’s true, up to a point, but there are exceptions. Have you ever noticed how the very same company will run the exact same advertisement for light beer five or six times during one football game? It’s not as if the message they are trying to get across is that complex: *Drink this beer and you will be noticed by this beautiful woman, or get* *to own this awesome sports car, or meet these wonderful friends who will* *never ever let you down.* The ad costs the company hundreds of thousands of dollars each time, but there it is again. Beer: sports car. Beer: sports car. Contemporary Americans have a very high tolerance for repeated messages; we even come to depend on them, like football fans relishing the instant replay. Beer: sports car.
+“But,” you say, “I’m not supposed to repeat things in my essay; it gets boring!” That’s true, up to a point, but there are exceptions. Have you ever noticed how the very same company will run the exact same advertisement for light beer five or six times during one football game? It’s not as if the message they are trying to get across is that complex: *Drink this beer and you will be noticed by this beautiful woman, or get to own this awesome sports car, or meet these wonderful friends who will never ever let you down.* The ad costs the company hundreds of thousands of dollars each time, but there it is again. Beer: sports car. Beer: sports car. Contemporary Americans have a very high tolerance for repeated messages; we even come to depend on them, like football fans relishing the instant replay. Beer: sports car.
 
 If you’d rather think like an artist than an advertising executive, consider popular music. Pick a pop song, any song---“Jingle Bells,” for instance, or whatever song everybody’s listening to this month---and the next time you listen, count the number of times the chorus, or even the title phrase, comes up. Do we get bored by the repetition? Not usually. In fact, the chorus is crucial for audience awareness because it’s often the first (or even the only) part of the song the listener learns and can sing along with. Repeating the chorus helps bring the audience along with you from verse to verse: the audience thinks, “Aha, I *know* this!”
 
@@ -118,7 +116,7 @@ So as you’re revising, add your chorus back into some key middle parts of your
 
 # 6. Fruit Jell-O: Balancing Arguments & Examples
 
-“Great,” you say, “so I’m supposed to have all these examples and to have all these Pink House reminders, but it’s hard to keep it all straight.” That’s a very smart observation---because one of the main challenges writers face, when we can’t read someone’s mind or get them to read ours, is learning how to balance the writing that states our *theories and* *arguments* with the writing that provides our *evidence and examples.* It turns out that it’s easier to do just one of these things at a time when writing, but having theories and arguments without evidence and examples is a recipe for confusion and misunderstanding.
+“Great,” you say, “so I’m supposed to have all these examples and to have all these Pink House reminders, but it’s hard to keep it all straight.” That’s a very smart observation---because one of the main challenges writers face, when we can’t read someone’s mind or get them to read ours, is learning how to balance the writing that states our *theories and arguments* with the writing that provides our *evidence and examples.* It turns out that it’s easier to do just one of these things at a time when writing, but having theories and arguments without evidence and examples is a recipe for confusion and misunderstanding.
 
 I find that it helps sometimes to think about fruit Jell-O™, the kind my mom used to take to family get-togethers: lime Jell-O with mandarin orange slices in it, or berry Jell-O with cherries in it. Fruit Jell-O is a pretty good *balance* of foods to take to an informal family gathering: it meets the needs of the audience.
 
@@ -214,8 +212,8 @@ There aren’t any easy answers: writing is still hard. But the good news is tha
 
 # Works Cited
 
-Blake, E. Michael. “Science Fiction for Telepaths.” *100 Great Science Fiction* *Short Short Stories.* Ed. Isaac Asimov, Martin Greenberg, and Joseph D. Olander. New York: Avon, 1978. 235. Print.
+Blake, E. Michael. “Science Fiction for Telepaths.” *100 Great Science Fiction Short Short Stories.* Ed. Isaac Asimov, Martin Greenberg, and Joseph D. Olander. New York: Avon, 1978. 235. Print.
 
 Larson, Gary. *The Far Side Gallery 5.* Kansas City: Andrews and McMeel, 1995. Print.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.

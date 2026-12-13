@@ -2,25 +2,25 @@
 title: 'Beyond Audience Analysis: Three Stages of User Experience Research for Technical Writers'
 author:
 - name: Joanna Schreiber
-abstract: Writing for your audience is foundational to all technical writing work.[^1] Understanding the audience is particularly important for technical writers who must also advocate for audience’s (users’) needs. You have probably been asked to analyze the intended audience before, especially when crafting a message or writing a paper. But what do you really know about the intended audience and how do you know it? A multi-phase and systematic approach to user research, as described in this chapter, can help you understand audiences and develop effective products and services for them.
 short-title: Beyond Audience Analysis
-short-authors: Schreiber
+short-authors: Joanna Schreiber
 volume: 6
 year: 2024
-start-page: 240
+start-page: 235
 chapter-number: 12
 source-file: 12Schreiber.pdf
 volume-title: Technical Writing Spaces 6
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 250
 ---
+Writing for your audience is foundational to all technical writing work.[^1] Understanding the audience is particularly important for technical writers who must also advocate for audience’s (users’) needs. You have probably been asked to analyze the intended audience before, especially when crafting a message or writing a paper. But what do you really know about the intended audience and how do you know it? A multi-phase and systematic approach to user research, as described in this chapter, can help you understand audiences and develop effective products and services for them.
 
 Advocating for audiences requires “considering our users’ ways of making meaning and privileging our users’ experiences and worldviews by inviting our users into the design process” (Jones 317). Social justice approaches to technical writing and engineering illustrate ways in which design can disenfranchise users (e.g., see Dorpenyo; Gonzales; “Building Access”; Leydens and Lucena; Jones and Williams; Sanchez). Technical writers must position users’ experiences, physical and cognitive abilities, and cultural backgrounds as integral to effective design practices.
 
-As advocates for users, technical writers need to know how to effectively learn about and work with audiences, but many audience analysis exercises rely on assumption rather than research (Lam and Hannah). User experience (UX) research practices provides a range of methods and tools for learning about audiences (groups of users) and how they engage with products and services. As Hackos and Redish explain, going beyond
-
-assumptions about users to actually learning about users is an important skillset for technical writers:
+As advocates for users, technical writers need to know how to effectively learn about and work with audiences, but many audience analysis exercises rely on assumption rather than research (Lam and Hannah). User experience (UX) research practices provides a range of methods and tools for learning about audiences (groups of users) and how they engage with products and services. As Hackos and Redish explain, going beyond assumptions about users to actually learning about users is an important skillset for technical writers:
 
 > We need to study users because users decide whether to use a product, not designers or writers. Even if the users’ supervisors can dictate what they must use, the way people use products is self-determined. We also need to study users because the more we know about them, the better we can design for them. They are people with likes and dislikes, habits and skills, education and training that they bring into play whenever they work with a product. (Hackos and Redish 25)
 
@@ -76,7 +76,11 @@ To begin, technical writers need to identify at least one audience or group of u
 
 For example, a group of users might be adults 65 and older. This is the user group that Donald Norman discusses as being underserved at the beginning of this chapter. It is a very larger user group, spanning multiple generations, and as you conduct background research, you may wish to divide this large user group in to multiple user groups based on what you learn. Possible research questions to get you started conducting background research about adults aged 65 and older and their technology use include:
 
-> • What do adults aged 65 and older value about technology? • Why do adults aged 65 and older adopt technology? • What technologies do adults aged 65 and older adopt? • What accessibility or design features have been developed to serve adults 65 and older? • What accessibility or design features have been tested with adults aged 65 and older?
+- What do adults aged 65 and older value about technology?
+- Why do adults aged 65 and older adopt technology?
+- What technologies do adults aged 65 and older adopt?
+- What accessibility or design features have been developed to serve adults 65 and older?
+- What accessibility or design features have been tested with adults aged 65 and older?
 
 These example research questions address accessibility, technology or service adoption, and value separately. By asking them separately, you will be able to find studies related to each of these items, which may or may not overlap and identify a wider range of key phrases. For example, finding studies about what the audience values about technologies or services may or may not give you information about what makes technologies or services accessible to your audience. The phrase “technology adoption” + adults aged 65 and older may yield different results than “technology values” + adults aged 65 and older. These questions can also be refined to explicitly include services or be more focused on a particular product category.
 
@@ -92,7 +96,13 @@ Conducting background research is a complex process. You’ll want to organize t
 
 Use a spreadsheet to document the following items:
 
-> • Citation information • Methods used in the study • Sampling -- who was included in the study, how were they recruited? • Major findings • Relevance to the project • Relevance to the user group • What can/should be updated about the study?
+- Citation information
+- Methods used in the study
+- Sampling -- who was included in the study, how were they recruited?
+- Major findings
+- Relevance to the project
+- Relevance to the user group
+- What can/should be updated about the study?
 
 You can list other categories, depending on your research questions. For example, the technology or product or service studied alongside the user group might be really important and might require its own column.
 
@@ -154,7 +164,7 @@ Acharya, Keshab Raj. “Promoting Social Justice Through Usability in Technical 
 
 Barnum, Carol M. *Usability Testing Essentials: Ready, Set . . . Test!*. Morgan Kaufmann, 2020.
 
-Broussard, Meredith. *More Than a Glitch: Confronting Race, Gender, and Ability* *Bias in Tech*. MIT Press, 2023.
+Broussard, Meredith. *More Than a Glitch: Confronting Race, Gender, and Ability Bias in Tech*. MIT Press, 2023.
 
 Cardinal, Alison, Laura Gonzales, and Emma J. Rose. “Language As Participation: Multilingual User Experience Design.” *Proceedings of the 38th ACM International Conference on Design of Communication*, 2020.
 
@@ -168,7 +178,7 @@ Hamraie, Aimi. *Building Access: Universal Design And The Politics Of Disability
 
 Hamraie, Aimi. “Universal Design and The Problem Of “Post-Disability” Ideology.” *Design and Culture*, vol. 8, no. 3, 2016, pp. 285-309.
 
-Huntsman, Sherena. “Addressing Workplace Accessibility Practices Through Technical Communication Research Methods: One Size Does Not Fit All.” *IEEE* *Transactions on Professional Communication*, vol. 64, no. 3, 2021, pp. 221-234.
+Huntsman, Sherena. “Addressing Workplace Accessibility Practices Through Technical Communication Research Methods: One Size Does Not Fit All.” *IEEE Transactions on Professional Communication*, vol. 64, no. 3, 2021, pp. 221-234.
 
 Johnson, Robert R. “Audience Involved: Toward A Participatory Model of Writing.” *Computers and Composition,* vol. 14, no. 3, 1997, pp. 361-376.
 
@@ -180,7 +190,7 @@ Leydens, Jon A., and Juan C. Lucena. *Engineering Justice: Transforming Engineer
 
 Norman, D. A. “I Wrote the Book On User-Friendly Design: What I See Today Horrifies Me.” *Fast Company*. 08 May 2019. https://www.fastcompany. com/90338379/i-wrote-the-book-on-user-friendly-design-what-i-see-todayhorrifies-me.
 
-Oswal, S. K. and Palmer, Z. B. “A Critique of Disability and Accessibility Research in Technical Communication Through the Models of Emancipatory Disability Research Paradigm and Participatory Scholarship.” *Assembling* *Critical Components: A Framework for Sustaining Technical And Professional Communication*, edited by Joanna Schreiber and Lisa Melonçon, The WAC Clearinghouse and UP of Colorado, 2022, pp. 243-268. https://doi. org/10.37514/TPC-B.2022.1381.2.09.
+Oswal, S. K. and Palmer, Z. B. “A Critique of Disability and Accessibility Research in Technical Communication Through the Models of Emancipatory Disability Research Paradigm and Participatory Scholarship.” *Assembling Critical Components: A Framework for Sustaining Technical And Professional Communication*, edited by Joanna Schreiber and Lisa Melonçon, The WAC Clearinghouse and UP of Colorado, 2022, pp. 243-268. https://doi. org/10.37514/TPC-B.2022.1381.2.09.
 
 Rose, Emma J., and Joanna Schreiber. “User Experience and Technical Communication: Beyond Intertwining.” *Journal of Technical Writing and Communication*, vol. 51, no. 4, 2021, pp. 343-349.
 
@@ -190,7 +200,7 @@ Sánchez, Fernando. “Racial Gerrymandering and Geographic Information Systems:
 
 Shivers-McNair, Ann, Laura Gonzales, and Tetyana Zhyvotovska. “An Intersectional Technofeminist Framework for Community-Driven Technology Innovation.” *Computers and Composition*, vol. 51, 2019, pp. 43-54.
 
-Smith, Allegra, Nupoor Ranade, and Sweta Baniya. “Local Users, Global Takeaways: Methodological Considerations for Audience Advocacy In Communication Design Research.” *Proceedings of the 39th ACM International* *Conference on Design of Communication*, 2021.
+Smith, Allegra, Nupoor Ranade, and Sweta Baniya. “Local Users, Global Takeaways: Methodological Considerations for Audience Advocacy In Communication Design Research.” *Proceedings of the 39th ACM International Conference on Design of Communication*, 2021.
 
 St.Amant, Kirk. “Of Scripts and Prototypes: A Two-Part Approach to User Experience Design For International Contexts.” *Technical Communication*, vol. 64, no. 2, 2017, pp. 113-125.
 
@@ -200,7 +210,7 @@ Ward, Mark. “What do Prince Charles and Ozzy Osbourne have in common?” *BBC 
 
 # Teacher Resources
 
-# Overview and Teaching Strategies
+## Overview and Teaching Strategies
 
 Audience is infused in technical writing practice and pedagogy. UX research is a formal and systemic approach to audience analysis that can be incorporated into your courses where you would normally focus on audience.
 
@@ -208,12 +218,21 @@ The three stages of UX research are designed to be flexible in practice but are 
 
 UX research and the concepts from this article may be incorporated into the following topics:
 
-> • Introducing rhetorical concepts of audience and audience analysis • Writing complex information for audiences • Biases and assumptions about audiences • Case studies about design failures • Introducing concepts of usability, readability, and accessibility • Introducing ethics and social justice approaches to technical writing • User documentation like use cases and journey maps as project management tools
+- Introducing rhetorical concepts of audience and audience analysis
+- Writing complex information for audiences
+- Biases and assumptions about audiences
+- Case studies about design failures
+- Introducing concepts of usability, readability, and accessibility
+- Introducing ethics and social justice approaches to technical writing
+- User documentation like use cases and journey maps as project management tools
 
-# Discussion Questions
+## Discussion Questions
 
 These discussions and activities can be scaled for class discussion, group activities and projects, or individual assignments.
 
-> • Choose a generation (e.g., Baby Boomers, Gen X, Millennials, or Gen Z) and write down what you know or think you know about them. Conduct background research to check your assumptions. • Create a literature review matrix with at least 6 sources (See Stage One). Write an analytic memo or create a persona based on your findings. For information about creating personas, visit https:// digital.gov/2015/04/06/using-personas-to-better-understand-customers-usa-gov-case-study/. • Read a usability study as a class. Identify and describe the research question(s), method, and sampling approach. What remains relevant about the study and what can be updated? Consider different user groups, technologies, and contexts of use. • Choose a campus process to evaluate. Consider processes associated with transportation, registration, financial aid, the library, or advising. Identify design decisions and how they connect to various stakeholders and audiences. What is assumed about the context of use? Design a card sorting exercise or think aloud protocol to test one of these processes.
+- Choose a generation (e.g., Baby Boomers, Gen X, Millennials, or Gen Z) and write down what you know or think you know about them. Conduct background research to check your assumptions.
+- Create a literature review matrix with at least 6 sources (See Stage One). Write an analytic memo or create a persona based on your findings. For information about creating personas, visit https:// digital.gov/2015/04/06/using-personas-to-better-understand-customers-usa-gov-case-study/.
+- Read a usability study as a class. Identify and describe the research question(s), method, and sampling approach. What remains relevant about the study and what can be updated? Consider different user groups, technologies, and contexts of use.
+- Choose a campus process to evaluate. Consider processes associated with transportation, registration, financial aid, the library, or advising. Identify design decisions and how they connect to various stakeholders and audiences. What is assumed about the context of use? Design a card sorting exercise or think aloud protocol to test one of these processes.
 
-1 This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

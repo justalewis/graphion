@@ -2,12 +2,11 @@
 title: 'Basic Approaches to Creating Accessible Documentation Projects: What Is Accessibility, and What Does It Have to do with Documentation Projects?'
 author:
 - name: Cathryn Molloy
-abstract: As an aspiring technical communicator, you want to learn how to take complex information and make it meaningful and useful for specific audiences and purposes.[^1] Technical communicators transform knowledge about complex products so that people can use them effectively. In this way, technical communicators play a vital role in making sure that products, information, and services reach target audiences. One broad term for a range of technical communication genres is “documentation projects,” or projects that provide instructions for how to use a product and/or projects that describe a technical process.
-short-title: Basic Approaches to Creating Accessible Documentation
-short-authors: Molloy
+short-title: Basic Approaches to Creating Accessible Documentation Projects
+short-authors: Cathryn Molloy
 volume: 6
 year: 2024
-start-page: 269
+start-page: 267
 chapter-number: 14
 source-file: 14Molloy.pdf
 volume-title: Technical Writing Spaces 6
@@ -20,13 +19,14 @@ images-of-text:
 - figure-p010-1.jpg
 - figure-p013-1.jpg
 - figure-p014-1.jpg
+start-page-locked: true
+teacher-start-page: 287
 ---
+As an aspiring technical communicator, you want to learn how to take complex information and make it meaningful and useful for specific audiences and purposes.[^1] Technical communicators transform knowledge about complex products so that people can use them effectively. In this way, technical communicators play a vital role in making sure that products, information, and services reach target audiences. One broad term for a range of technical communication genres is “documentation projects,” or projects that provide instructions for how to use a product and/or projects that describe a technical process.
 
 A key concern for technical communicators working on documentation projects is ensuring that the project is “accessible” or usable by everyone regardless of disability. Since technical communicators help users to comprehend and utilize specialized information and products that would otherwise be unclear, they are in the position to empower those who are too often left behind, such as those with disabilities. In this way, accessibility concerns are central concerns for the field of technical communication.
 
-For most documentation projects you do, such as composing instructions or documenting processes, you have an “end user” (or person who’d use the product) in mind. Diligent technical communicators are very good at researching potential users in advance. Doing so allows them to make strategic decisions as they write and design a wide variety of documents. However,
-
-what can be known about potential audiences is often incomplete, making it important to consider the widest possible range of end users.
+For most documentation projects you do, such as composing instructions or documenting processes, you have an “end user” (or person who’d use the product) in mind. Diligent technical communicators are very good at researching potential users in advance. Doing so allows them to make strategic decisions as they write and design a wide variety of documents. However, what can be known about potential audiences is often incomplete, making it important to consider the widest possible range of end users.
 
 For example, let’s say you’re in a community-based technical communication course and you’ve been tasked with preparing suitable instructions for local middle school students. The assignment does not specify what process(es) or product(s) you need to document. Instead, you are asked to imagine something useful you could document for this group.
 
@@ -38,7 +38,7 @@ Thinking of these preteens also gives you an insight: perhaps many would like to
 
 Thinking about how they won’t want to read anything lengthy, you decide to include lots of screenshots with dialogue bubbles to explain important parts. You’re feeling pretty good about your work here. However, even with all this rich, creative thinking and planning, you’ve left out key parts of the middle school population---those with visual and/or hearing impairments, those with colorblindness, and those with learning disabilities. This is where accessibility in documentation projects becomes very important.
 
-When a documentation project is accessible, it is usable by the widest possible group of people. In many ways, accessibility in technical communication is about basic inclusion. In other ways, thinking about accessibility in documentation projects helps you to make better written products for all users.
+When a documentation project is **accessible**, it is usable by the widest possible group of people. In many ways, accessibility in technical communication is about basic inclusion. In other ways, thinking about accessibility in documentation projects helps you to make better written products for all users.
 
 Let’s return to the Zoom documentation project aimed at middle schoolers. When you imagine the widest possible group that could fall into your target audience, you begin to make decisions differently. Your priorities shift, and you look for ways to make sure that you aren’t leaving anyone out.
 
@@ -50,7 +50,10 @@ What’s more, far from limiting or dampening what can be done in documentation 
 
 In this chapter, you’ll learn basic considerations for accessible documentation projects. The chapter will allow you to begin to approach documentation projects with fundamental accessibly in mind. In order to do so, we’ll cover topics such as:
 
-> • Considering colorblindness, • Considering dyslexia, and other conditions that alter visual abilities, • Creating documents that are compatible with assistive devices, and • Using alternative text for images.
+- Considering colorblindness,
+- Considering dyslexia, and other conditions that alter visual abilities,
+- Creating documents that are compatible with assistive devices, and
+- Using alternative text for images.
 
 Predictably, programs and tools exist to help technical communicators to create accessible documentation projects. However, it is always best to have a baseline understanding of how and why to approach accessible design in technical communication before using tools and templates.
 
@@ -58,9 +61,11 @@ In this chapter, therefore, you’ll hear a bit about common software programs�
 
 # Disability and Accessibility Explained
 
-Before going further with this chapter, it is necessary to take a step back and define two key concepts more carefully: disability and accessibility. Disability is often defined in relation to the “Americans with Disabilities Act” or ADA. Signed into law in 1990 by President George H. W. Bush, the ADA made it a law that persons with disabilities be given equal opportunities to participate in mainstream American life. The ADA, in other words, made it a legal obligation to accommodate those with disabilities in the creation of built environments---think of elevators, wheelchair ramps, and talking crosswalk signs, and in the creation of documents and other deliverables---think of sign language interpreters that are provided during important speeches or Braille (the system of raised dots for those with visual impairments) on automatic teller machines (ATMs).
+Before going further with this chapter, it is necessary to take a step back and define two key concepts more carefully: **disability** and **accessibility**.
 
-Accessibility is related to the idea of accommodating difference. When you make moves to alter or arrange a physical space, a written artifact, a multimodal composition, or a real time experience such that those with physical or mental disabilities can participate meaningfully, you are making moves to be accessible.
+**Disability** is often defined in relation to the “Americans with Disabilities Act” or ADA. Signed into law in 1990 by President George H. W. Bush, the ADA made it a law that persons with disabilities be given equal opportunities to participate in mainstream American life. The ADA, in other words, made it a legal obligation to **accommodate** those with disabilities in the creation of built environments---think of elevators, wheelchair ramps, and talking crosswalk signs, and in the creation of documents and other deliverables---think of sign language interpreters that are provided during important speeches or Braille (the system of raised dots for those with visual impairments) on automatic teller machines (ATMs).
+
+**Accessibility** is related to the idea of **accommodating difference**. When you make moves to alter or arrange a physical space, a written artifact, a multimodal composition, or a real time experience such that those with physical or mental disabilities can participate meaningfully, you are making moves to be accessible.
 
 Importantly, the ADA does not give a list of conditions that are considered disabilities and, instead, defines disability broadly, as “a physical or mental impairment that substantially limits one or more major life activities, a person who has a history or record of such an impairment, or a person who is perceived by others as having such an impairment” (“What Is the Definition of Disability under the ADA? | ADA National Network”). Notice that the ADA’s definition is extremely broad and open to interpretation and is designed to protect the widest group of human persons possible. It also protects a vast variety of aspects of human life, such as transportation, employment, education, health and wellness, housing, and more.
 
@@ -68,7 +73,7 @@ The ADA stipulates that official documents be readable via a screen reader---an 
 
 # Considering Colorblindness
 
-# Why Consider Colorblindness?
+## Why Consider Colorblindness?
 
 When color is used to convey important information, people with color-blindness might miss out on that message. For example, if a background color is too close to a font color, a person with colorblindness may not even be able to tell that there is text on the page, let alone be able to read that text.
 
@@ -76,17 +81,20 @@ For technical communicators, the idea that text would be present, yet not readab
 
 Here are some things you can do to work with color in appropriate and effective ways while being inclusive of those with colorblindness and creating better documentation projects:
 
-> • Use patterns to create contrast; • Keep color palette simple, using a maximum of three colors; • Pay special attention to contrast; and • Do not rely on color alone to communicate important information.
+- Use patterns to create contrast;
+- Keep color palette simple, using a maximum of three colors;
+- Pay special attention to contrast; and
+- Do not rely on color alone to communicate important information.
 
 Using patterns to create contrast is a way to avoid over-relying on color differences to communicate. When color palettes have too many colors and shades, they begin to become more difficult for those with colorblindness to use. A solution is to keep color palettes simple, using no more than three colors. Equally important is making sure that the colors you are using are not so close to each other in shade that they might simply blend together for some viewers.
 
 An easy way to make sure that your documentation project does not run the risk of having colors blend together in the audience’s view is to pay special attention to contrast such that even a black and white version of what you’ve created will communicate the fact that two different colors are indeed different. In the same way, you want to make sure that color alone is not the means through which important information is conveyed. The following example makes these points clearer.
 
-# An Example
+## An Example
 
 Let’s say you’ve just started a new job at a brand-new coffee shop in your town called Campus Coffee. The shop has created a new menu (see Figure 14.1), and as a student in technical communication, you can’t help but notice right away how inaccessible the menu is for many users.
 
-![A coffee shop menu headed Campus Coffee, Coffee for Homework, with the prices centred under two headings. Hot drinks: hot tea 3.50, cappuccino 4.50, espresso 5.00, cafe mocha 4.75, cafe latte 4.50. Cold drinks: cold brew coffee 3.50, herbal iced tea 2.50, iced vanilla latte 4.75, iced mocha 4.75. Three speech balloons float around the edges reading ask about our daily drink specials, we have oat milk, and students get 10 percent off on Fridays. A small coffee cup sits at the foot.](assets/figure-p006-1.jpg)\
+![A coffee shop menu headed Campus Coffee, Coffee for Homework, with the prices centred under two headings. Hot drinks: hot tea 3.50, cappuccino 4.50, espresso 5.00, cafe mocha 4.75, cafe latte 4.50. Cold drinks: cold brew coffee 3.50, herbal iced tea 2.50, iced vanilla latte 4.75, iced mocha 4.75. Three speech balloons float around the edges reading ask about our daily drink specials, we have oat milk, and students get 10 percent off on Fridays. A small coffee cup sits at the foot.](assets/figure-p006-1.jpg){width=237.0pt}\
 Figure 14.1: Original Coffee Shop Menu
 
 The background color and the font color for menu items are close in shade and tone, and nothing offsets important information other than slight color variation. In fact, as you work through your first shifts, some customers ask you to read or to clarify menu items that are difficult to read. After overhearing your new boss lamenting that she has no time to fix the issues with the menu and that she did her best to make it, you volunteer for the job. Why not, you think? It’ll make a nice portfolio piece later on.
@@ -95,12 +103,12 @@ You want to use a consistent font, but you choose a simple pattern of hyphens to
 
 You decide that it will enhance your design to use the teal for the headings, yet you rely on the line of hyphens to do the work of communicating the important information that a new section of the menu has started. Taking these small steps leads to a design you are quite proud of (see Figure 14.2).
 
-![The same menu redesigned: headings ranged left above ruled lines, every item on its own line with the price in an aligned column. Hot drinks and cold drinks as before, then a new Add-Ons section with almond milk and oat milk at 0.50. The three floating balloons are replaced by one boxed panel at the right reading ask about our daily specials and students get 10 percent off every Friday.](assets/figure-p007-1.jpg)\
+![The same menu redesigned: headings ranged left above ruled lines, every item on its own line with the price in an aligned column. Hot drinks and cold drinks as before, then a new Add-Ons section with almond milk and oat milk at 0.50. The three floating balloons are replaced by one boxed panel at the right reading ask about our daily specials and students get 10 percent off every Friday.](assets/figure-p007-1.jpg){width=239.1pt}\
 Figure 14.2: Revised Coffee Shop Menu
 
 Not only are colorblind guests better served, but the menu looks better and is more usable.
 
-# How You Can Apply Considering Colorblindness to Your Schoolwork, Internships, Jobs
+## How You Can Apply Considering Colorblindness to Your Schoolwork, Internships, Jobs
 
 When you are creating documentation projects for your schoolwork, internships, and jobs, professors, internship providers, and employers will expect you to create documents that are clean and readable. In fact, today, making sure that those with colorblindness can access your documents is a baseline expectation. Like many practices related to accessibility, the advice given for how to account for colorblindness as noted---using patterns to create contrast; keeping the color palette simple; paying special attention to contrast; and avoiding using color alone to communicate important information ---makes more visually pleasing and usable designs for all users. Interestingly, there are many types of colorblindness.
 
@@ -108,24 +116,26 @@ For an example, see the Colblindor (https://www.color-blindness.com) free color 
 
 # Considering Dyslexia and Other Conditions that Alter Visual Abilities
 
-# Why consider dyslexia, and other conditions that alter visual abilities?
+## Why consider dyslexia, and other conditions that alter visual abilities?
 
 Learning disabilities that make the part of the brain that processes language work differently can lead to issues and problems deciphering documentation. Dyslexia is a condition that makes it difficult to learn to read and write words, letters, and symbols, yet it does not affect overall intelligence. Dyslexia can interfere with language and the ability to read, write, and speak. While a difficult-to-read font may require some additional concentration for many readers, those with certain conditions, such as dyslexia, may find the document impossible to read if the font is too difficult to decipher. For example, those with dyslexia find serif fonts more difficult to read---especially when the letters are close together. A study by researchers Luz Rello and Ricardo Baeza-Yates found that *Arial italics* is especially difficult for those with dyslexia to read while fonts like Verdana are easier for those with dyslexia to read. For technical communicators, having words that are not readable by some audiences is a real concern, and readers with dyslexia may simply not be able to read text due to its font style. Here are some things you can do to:
 
-> • Choose fonts that work better for those with dyslexia (such as Verdana) • Ensure that the text can easily be changed to a more readable font by the user (Zhu et al.). • Avoid font styles that are known to be difficult for those with dyslexia to read (such as Arial Italics or other italics and serif fonts)
+- Choose fonts that work better for those with dyslexia (such as Verdana)
+- Ensure that the text can easily be changed to a more readable font by the user (Zhu et al.).
+- Avoid font styles that are known to be difficult for those with dyslexia to read (such as Arial Italics or other italics and serif fonts)
 
 Choosing fonts that are easier for the user to manipulate (to change the size or look) can be a way to ensure that most users will be able to access the content of your documentation projects. While some fonts, such as Verdana, are known to be highly readable by those with dyslexia, other fonts, such as EasyReading™, have been developed specifically with dyslexic readers in mind. Even if you don’t want to use a font designed for a specific disability, you can choose fonts that are easier for any user to read.
 
-# An Example
+## An Example
 
 As part of a community-based technical communication course focused on the health sciences, you’ve been tasked with creating a brochure for a local free clinic such that a nearby high school that serves socioeconomically disadvantaged teenagers can be made aware of available services. The client has asked for paper flyers such that they can be placed on a bulletin board with other student-focused information just outside the school’s cafeteria. Knowing that you will not be able to offer readers a version of the flyer where they will be able to easily manipulate the font (change it to a font that they find more readable), and thinking about users with dyslexia for whom some fonts work better than others, you create your flyer using Verdana fonts, you avoid italics, and you also include the website URL on the flyer (see Figure 14.3).
 
 Taking these simple steps has ensured that any students with dyslexia will be able to benefit from learning more about the clinic’s services. Your design is clean and easy to read; a wide variety of students at the high school will be able to get the information they need from reading it on the bulletin board.
 
-![A flyer for the Tidewater City Free Clinic, set over pale circles and dot patterns. Large type reads Free, Confidential Health Services, then Learn more at TWClinic.com, then Text for an appointment, 555-555-1212.](assets/figure-p010-1.jpg)\
+![A flyer for the Tidewater City Free Clinic, set over pale circles and dot patterns. Large type reads Free, Confidential Health Services, then Learn more at TWClinic.com, then Text for an appointment, 555-555-1212.](assets/figure-p010-1.jpg){width=239.1pt}\
 Figure 14.3: Flyer for Health Clinic
 
-# How You Can Apply Considerations of Dyslexia to Your Schoolwork, Internships, Jobs
+## How You Can Apply Considerations of Dyslexia to Your Schoolwork, Internships, Jobs
 
 All of the documentation projects you work on for your schoolwork, internships, and jobs, will require you to tend to everyday communication considerations, such as audience, purpose, occasion, and exigence (or reason you are creating the document). As we learned in the section on considering colorblindness, many clients now expect you to consider disability and difference as a default when you are creating documentation projects.
 
@@ -133,9 +143,9 @@ Creating documents that are clean and readable by the widest group of people, in
 
 # Creating Documents that Are Compatible with Assistive Devices
 
-# What is an Assistive Device?
+## What is an Assistive Device?
 
-Assistive device is a broad term for any device that helps a user to perform a task that would otherwise be inaccessible. Have you ever broken or sprained a leg or ankle and required crutches? If so, you’ve already used an assistive device. According to the World Health Organization, “assistive devices are external devices that are designed, made, or adapted to assist a person to perform a particular task” (Khasnabis et al.).
+**Assistive device** is a broad term for any device that helps a user to perform a task that would otherwise be inaccessible. Have you ever broken or sprained a leg or ankle and required crutches? If so, you’ve already used an assistive device. According to the World Health Organization, “assistive devices are external devices that are designed, made, or adapted to assist a person to perform a particular task” (Khasnabis et al.).
 
 Thinking of accessible documentation projects in technical communication, assistive devices become important when considering how visually impaired or blind users will interact with your documents, yet as the previous section makes clear, if a person with dyslexia encounters a text that is in a font that is difficult for them to read, assistive devices may also be useful. Even if a person has no documented disability, cognitive styles differ, and some people simply prefer hearing to reading. There are a wide range of reasons to wish to use an assistive device, and there are also a wide range of text-to-speech assistive technologies ranging from free and simple web-based applications to sophisticated and complex cameras that will pick up and read a wide range of text.
 
@@ -145,7 +155,10 @@ If you are using a new program, it is worth exploring the accessibility features
 
 Even without thinking about built-in accessibility features, there are some steps you can take to make sure common assistive devices can read your electronically delivered documentation:
 
-> • Use backend properties (also called “metadata” or information about a document that identify it) to tag your document with vital information for readers; • Arrange information in a logical way; • Make strategic arrangement decisions, using headings, lists, and meaningful hyperlinks; and • Don’t get fancy with symbols and punctuation.
+- Use backend properties (also called “metadata” or information about a document that identify it) to tag your document with vital information for readers;
+- Arrange information in a logical way;
+- Make strategic arrangement decisions, using headings, lists, and meaningful hyperlinks; and
+- Don’t get fancy with symbols and punctuation.
 
 One way to make your documentation project easier for a user with a visual impairment to navigate is to use backend properties or metadata---information about a document that can identify key information about that document---to deliver vital contextual information to the reader.
 
@@ -153,21 +166,17 @@ While some properties may be automatically generated at the backend of common pr
 
 Ask yourself: What are the major elements you wish to cover? Consider these worthy of their own headings. Have a big chunk of instructions to get through? Using a list will break up that information into a user-friendly flow. Want to point to a website? Describe and name the website, using a hyperlink in place of the link so that readers won’t have to stumble over what will sound like gibberish to them. Such moves make your writing better organized for the reader. Finally, many text-to-speech assistive devices and programs either stumble through or simply ignore certain punctuation makes and symbols. While most will pause at periods or commas, for example many will not read a plus mark such that if you were to include something like “4 + 4 = 8”, the reader would say “448.” It’s best to spell such things out. Taking these steps are baseline ways that you can make sure that your documentation projects are accessible to those who rely on text-to-speech assistive devices.
 
-# An Example
+## An Example
 
 Imagine your internship provider, a local nonprofit focused on downtown revitalization, has asked you to take notes on how they run their annual fundraiser. Recognizing that they’ll soon be hiring new staff and saying goodbye to two senior staffers, they want to document how they’ve done things in the past such that future leadership teams and interns will have a better idea of the steps, stages, timelines, activities, and roles that will most likely lead to a successful event.
 
 You decide to use Microsoft Word to create a draft of this documentation. You interview the existing team, asking them to work backwards from closing out the event to all the stages and steps that went into getting them there. You go into the document properties to adjust the metadata. The screenshot in Figure 14.4 shows what you see when you go into the property summary in Word, which you can access by selecting “File,” and then “Properties” from the dropdown menu.
 
-![The Summary tab of a word processor's Properties dialog with every field empty: title, subject, author, manager, company, category, keywords, comments and hyperlink base. The template is Normal.dotm and Save preview picture with this document is ticked.](assets/figure-p013-1.jpg)\
+![The Summary tab of a word processor's Properties dialog with every field empty: title, subject, author, manager, company, category, keywords, comments and hyperlink base. The template is Normal.dotm and Save preview picture with this document is ticked.](assets/figure-p013-1.jpg){width=180.0pt}\
 Figure 14.4: Properties Menu in MS Word
 
-![The same dialog filled in. Title: Documentation for Annual Fundraiser. Subject: Ti. Author: Debbie Smith. Company: Tidewater Downtown Revitilization Council. Category: training. Keywords: event planning; fundraising; procedures and roles. Comments: this document helps new users to understand the flow of activities involved in annual fundraising activities.](assets/figure-p014-1.jpg)\
+![The same dialog filled in. Title: Documentation for Annual Fundraiser. Subject: Ti. Author: Debbie Smith. Company: Tidewater Downtown Revitilization Council. Category: training. Keywords: event planning; fundraising; procedures and roles. Comments: this document helps new users to understand the flow of activities involved in annual fundraising activities.](assets/figure-p014-1.jpg){width=181.2pt}\
 Figure 14.5: Filled In Properties Menu in MS Word
-
-![A meme: a cat sits beside a stone cherub statue with an open book between them, one paw raised to the page. Across the lower half, in white block capitals, for the love of God, turn the page, you are like the slowest reader ever.](assets/figure-p016-1.jpg)
-
-![A meme: a kitten lies on its back on a sofa with its paws curled over its chest, head tilted back toward the camera. Across the top, i big scary monster, and across the bottom, raaaar.](assets/figure-p016-2.jpg)
 
 You change the author’s name to your internship coordinator’s name. You add a specific title, such as “Documentation for Annual Fundraiser”; keywords such as: event planning; fundraising; procedures and roles. You fill in the comments with more contextual information for users. You add “training” for the category (see Figure 14.5).
 
@@ -175,7 +184,7 @@ Such moves make your document easier not only for text-to-speech readers, but al
 
 Next, you think about a logical way to arrange all of the information you gathered. You decide that you’ll arrange the information you gathered primarily via the categories: introduction and overview; roles and responsibilities; timelines; contacts; and frequently asked questions. This logical way of organizing the information you gathered allows you to create clear headings for each of these sections. In the roles and responsibilities section, you use a list to delineate each role and to share the responsibilities that go along with those roles. In the timeline section, you spell out key time-related information rather than relying on symbols or punctation. In the contacts section, you create a “frequent donors” list where you use hyperlinks to share local business’s websites where relevant. Your documentation project is now on its way to being more compatible with text-to-speech assistive technology. Again, fortunately, the software and other tools that you’ll likely use for many of your documentation projects will have built in accessibility features such that doing the work of making your projects accessible will be relatively painless.
 
-# How You Can Apply This to Your Schoolwork, Internships, Jobs
+## How You Can Apply This to Your Schoolwork, Internships, Jobs
 
 When you approach documentation projects in your classes, in your internships or, eventually, in your jobs, knowing the basic logics behind how to create documentation projects that are compatible with assistive devices such as text-to-speech readers will allow you to create projects that are accessible to those with visual impairment---a population that is, according to the National Institute of Health, growing.
 
@@ -183,7 +192,7 @@ What’s more, with the boom in popularity of audio media in things like podcast
 
 # Using Alternative Text for Images
 
-# What Is alternative text for images?
+## What Is alternative text for images?
 
 One aspect of making your documentation projects more accessible that falls under making your documents compatible with text-to-speech assistive devices and more usable for visually impaired users can be a bit trickier---using alternative text for images or “alt text.” For that reason, the topic deserves its own section.
 
@@ -191,13 +200,21 @@ Images make powerful statements. Think about how popular memes are. They are abl
 
 The text is an important part of the joke, yet the fact that the cat is hovering over the shoulder of a statue reading a stone book without any pages, and the fact that the cat looks as if he were reading the book, is what makes it funny. Without alt text, though, the entire message is lost to users with visual challenges.
 
+::: {}
+![A meme: a cat sits beside a stone cherub statue with an open book between them, one paw raised to the page. Across the lower half, in white block capitals, for the love of God, turn the page, you are like the slowest reader ever.](assets/figure-p016-1.jpg){width=139.0pt}\ ![A meme: a kitten lies on its back on a sofa with its paws curled over its chest, head tilted back toward the camera. Across the top, i big scary monster, and across the bottom, raaaar.](assets/figure-p016-2.jpg){width=171.0pt}
+:::
+
+Figures 14.6 and 14.7: Cat Memes 1 and 2
+
 Have you ever walked into a room of friends just after the punch line to the joke has been delivered? Everyone’s laughing and giving each other knowing looks. How did it make you feel? This same feeling of being left out is exactly what it feels like for those with visual impairments to find that they are missing out on vital information. Technical communicators developed the idea to add text under or attached to an image such that those with visual impairments can be “in on the joke” for things like memes. For documentation projects, the aim is not always laughter, yet the same principles apply---as a producer of content, you want to make sure that all users are in the know.
 
 Alternative text or alt text is exactly what it sounds like it is: it’s text that is used as an alternative for an image. Alt text, therefore, refers to descriptive text that replaces the image used in a project---usually a web page, and that’s where the term originates---such that those with visual impairments can still benefit from images. In word processing programs such as Microsoft Word, alt text will automatically supply suggested alt text when you add an image to a document, yet these autogenerated alt text descriptions are not always precise or even accurate. Therefore, your job as a technical communicator calls on you to 1) figure out how to insert alt text in a document; and 2) compose compelling alt text such that you are satisfied that those who do not see the image will nonetheless get the message it is meant to convey.
 
 Here are some things you can do to write vibrant alternative text for images:
 
-> • Use the “show, don’t tell” principle. • See if your alt text can pass “the yellow test.” • Gauge the purpose and aim of the image in relation to the project.
+- Use the “show, don’t tell” principle.
+- See if your alt text can pass “the yellow test.”
+- Gauge the purpose and aim of the image in relation to the project.
 
 You may already be familiar with the mandate to “show, don’t tell” from other genres of writing, especially creative genres. At its base, this recommendation asks you to avoid bland descriptions that lack vividness and specificity in favor of rich descriptions that allow readers to see what is in the image. It asks you to do the more difficult work of providing a snapshot of a concept or larger significance for readers. The same rule of thumb can be helpful when you are attempting to write great alt text. Show readers what’s in that image by describing its details rather than just telling them in a basic way what the picture contains.
 
@@ -209,7 +226,7 @@ You can see how trying to make the description action-oriented also does the wor
 
 Finally, a good rule of thumb when writing alt text is to consider the purpose of the image in relation to the project. Decisions on tone and word choice can often be aligned with your purpose. If your topic is serious, a formal tone is warranted. If your tone is playful or lighthearted, a lighter, fun tone is needed.
 
-# An Example
+## An Example
 
 Imagine a local bridal gown seamstress has asked your technical communication class to partner with her this semester. She wants to sell patterns she’s created of custom gowns she’s designed from clients’ mood boards as well as plans for alterations she’s made to heirloom dresses to make them more modern and better fitting. Her target audience is fashion students and aspiring or even amateur seamstresses who’d like to make her gowns or who’d like to do similar work.
 
@@ -217,10 +234,10 @@ After collecting images from your client’s personal files and scanning samples
 
 For one of the gowns, you’ve chosen this image from the client photos the seamstress is allowing your class to use (see Figure 14.8). When you insert the image on WordPress, a plugin generates the alt text: “A person posing for a picture.” However, you want to add something more descriptive. Making use of the “show, don’t tell” principle, you say, “a woman stands with one hand on her hip . . .” Thinking of the yellow test, you add, “she’s staring straight ahead with a lifted chin, confidently.” Thinking back on your purpose---to inspire seamstresses and fashion design students to make these dresses, you add “a woman in an intricate lace, sweetheart neckline, sleeveless bridal gown . . .” Notice how the new alt text in this exercise will do a far better job of conveying the visual information the original photo is meant to communicate to potential audiences.
 
-![A retailer's photograph of a wedding dress: a model stands with one hand on her hip in a lace A-line gown with cap sleeves, a jewelled band at the empire waist and a long train, against a dark panelled wall. A website watermark runs across the middle of the image.](assets/figure-p018-1.jpg)\
+![A retailer's photograph of a wedding dress: a model stands with one hand on her hip in a lace A-line gown with cap sleeves, a jewelled band at the empire waist and a long train, against a dark panelled wall. A website watermark runs across the middle of the image.](assets/figure-p018-1.jpg){width=182.0pt}\
 Figure 14.8: Wedding Dress Image
 
-# How You Can Apply This to Your Schoolwork, Internships, Jobs
+## How You Can Apply This to Your Schoolwork, Internships, Jobs
 
 When a documentation project would be truly remiss to leave out images or when an image will communicate powerful information, you will want to use them. You don’t want to make it impossible for those with visual impairment to know what is on the page. Moreover, the very idea of creating alternative text or alt text dovetails beautifully with the work of a technical communicator. The same interpretative and productive skillsets that technical communicators rely on to render complex or specialized information useful and usable to non-expert audiences can come in handy when preparing appropriate and specific alternative text. In both cases, the writer must attempt to do important transformational work.
 
@@ -236,7 +253,7 @@ As I hope this chapter has demonstrated, knowing a few basic tenets of how to ap
 
 # Works Cited
 
-*“ADA National Network | Information, Guidance and Training on the Americans* *with Disabilities Act.*” https://adata.org/.
+*“ADA National Network | Information, Guidance and Training on the Americans with Disabilities Act.*” https://adata.org/.
 
 Bachmann, Christina, and Lauro Mengheri. “Dyslexia and Fonts: Is a Specific Font Useful?” *Brain Sciences*, vol. 8, no. 5, May 2018. *PubMed Central*, https://doi.org/10.3390/brainsci8050089.
 
@@ -246,7 +263,7 @@ Collinge, Robyn. “How to Design for Color Blindness.” *GetFeedback,* 17 Jan.
 
 Davlin, Ann. “Color Combinations from Hell -- Death Sentence for Your Designs.” *DesignWebKit,* 2019, https://designwebkit.com/web-and-trends/ color-combinations-hell-death-sentence-designs/.
 
-Department of Health and Human Services Office of Communications. “What are some types of assistive devices and how are they used?” *NIH, 24 Oct.* *2018.* https://www.nichd.nih.gov/health/topics/rehabtech/conditioninfo/ device.
+Department of Health and Human Services Office of Communications. “What are some types of assistive devices and how are they used?” *NIH, 24 Oct. 2018.* https://www.nichd.nih.gov/health/topics/rehabtech/conditioninfo/ device.
 
 Khasnabis, Chapal, et al. “Assistive Devices.” Community-Based Rehabilitation: CBR Guidelines. Geneva: World Health Organization, 2010. https://www. ncbi.nlm.nih.gov/books/NBK310951/.
 
@@ -254,7 +271,7 @@ Khasnabis, Chapal, et al. “Assistive Devices.” Community-Based Rehabilitatio
 
 Ma, Melody. “A Brief History of Alt Text.” *Medium.* 17 May 2018, https://medium.com/\@melodyma/a-brief-history-of-alt-text-12cff05a59ff.
 
-Rello, Luz and Ricardo Baeza-Yates. “Good Fonts for Dyslexia.” *Proceedings* *of the 15th International ACM SIGACCESS Conference on Computers and* *Accessibility*. Association for Computing Machinery, 21 Oct. 2013, pp. 1-8. https://doi/10.1145/2513383.2513447.
+Rello, Luz and Ricardo Baeza-Yates. “Good Fonts for Dyslexia.” *Proceedings of the 15th International ACM SIGACCESS Conference on Computers and Accessibility*. Association for Computing Machinery, 21 Oct. 2013, pp. 1-8. https://doi/10.1145/2513383.2513447.
 
 “Visual Impairment, Blindness Cases in U.S. Expected To Double by 2050.” *National Institutes of Health (NIH).* 19 May 2016, https://www.nih.gov/news-events/news-releases/ visual-impairment-blindness-cases-us-expected-double-2050.
 
@@ -264,33 +281,42 @@ Zhu, Xinru, et al. “Analysis of Typefaces Designed for Readers with Developmen
 
 # Teacher Resources
 
-# Overview and Teaching Strategies
+## Overview and Teaching Strategies
 
 Designing documentation projects with accessibility in mind requires a sensitivity to difference and the ability to imagine the widest audience possible, including considerations of visual, cognitive, and aural disabilities. As this chapter shows, there are simple, thoughtful steps you can take to ensure that documentation projects are as accessible as possible. These steps include the following.
 
 # Considering Colorblindness
 
-> • Use patterns to create contrast. • Keep color palette simple, using a maximum of three colors. • Pay special attention to contrast. • Do not rely on color alone to communicate important information.
+- Use patterns to create contrast.
+- Keep color palette simple, using a maximum of three colors.
+- Pay special attention to contrast.
+- Do not rely on color alone to communicate important information.
 
 # Considering Dyslexia and Other Conditions that Alter Visual Abilities
 
-> • Choose fonts that work better for those with dyslexia (such as Verdana). • Ensure that the text can easily be changed to a more readable font by the user (Zhu et al.). • Avoid font styles that are known to be difficult for those with dyslexia to read (such as Arial Italics or other italics and serif fonts).
+- Choose fonts that work better for those with dyslexia (such as Verdana).
+- Ensure that the text can easily be changed to a more readable font by the user (Zhu et al.).
+- Avoid font styles that are known to be difficult for those with dyslexia to read (such as Arial Italics or other italics and serif fonts).
 
 # Creating Documents that are Compatible with Assistive Devices
 
 Use backend properties (also called “metadata” or information about a document) to tag your document with vital information for readers.
 
-> • Arrange information in a logical way. • Make strategic arrangement decisions, using headings, lists, and meaningful hyperlinks. • Don’t get fancy with symbols and punctuation.
+- Arrange information in a logical way.
+- Make strategic arrangement decisions, using headings, lists, and meaningful hyperlinks.
+- Don’t get fancy with symbols and punctuation.
 
 # Using Alternative Text for Images
 
-> • Use the “show, don’t tell” principle. • See if your alt text can pass “the yellow test.” • Gauge the purpose and aim of the image in relation to the project.
+- Use the “show, don’t tell” principle.
+- See if your alt text can pass “the yellow test.”
+- Gauge the purpose and aim of the image in relation to the project.
 
 Gaining mastery of the basics requires students to learn the fundamental idea that creating compelling documentation projects means taking steps to accommodate the widest range of end users they can imagine. Such an approach is more inclusive, but it also makes good business sense given the rather large percentage of the population that has disabilities.
 
 The accessibility framework described here emphasizes that rather than limiting or stifling the work of a technical communicator, though, decision-making with accessibility in mind often opens up creativity and enhances the overall quality of a documentation project. What’s more, focusing on issues of accessibility is important work as the projects a technical communicator creates have the capacity to empower those who are too often left behind.
 
-# Discussion Questions
+## Discussion Questions
 
 To help students explore the ideas in this entry, consider having them address---as individuals, in small groups, or as an overall class---the following questions:
 
@@ -302,10 +328,8 @@ To help students explore the ideas in this entry, consider having them address--
 
 4. Choose any of the main sections of this chapter and find an example of a text that does not adhere to the recommendations. Redesign the document to be more accessible.
 
-5. This chapter makes a clear claim that considering accessibility leads to more innovative and accomplished documentation projects. To what extent do you agree or disagree with this idea, and why or why not? Exploring these topics can help students contemplate and deliberate
+5. This chapter makes a clear claim that considering accessibility leads to more innovative and accomplished documentation projects. To what extent do you agree or disagree with this idea, and why or why not?
 
-over how to apply the ideas presented in the chapter within the context of their own documentation projects in school and beyond.
+Exploring these topics can help students contemplate and deliberate over how to apply the ideas presented in the chapter within the context of their own documentation projects in school and beyond.
 
-1 This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
-
-Figures 14.6 and 14.7: Cat Memes 1 and 2
+[^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

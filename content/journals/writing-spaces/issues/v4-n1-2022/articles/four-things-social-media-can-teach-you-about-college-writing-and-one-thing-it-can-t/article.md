@@ -2,12 +2,12 @@
 title: Four Things Social Media Can Teach You about College Writing---and One Thing It Can’t
 author:
 - name: Ann N. Amicucci
-abstract: Many students are frequent users of social media, and it’s important to recognize the rich rhetorical activity that happens on apps like Twitter, Instagram, Snapchat, and TikTok.* This chapter teaches students how to take rhetorical moves they make on social media and mimic these moves in academic writing, such as riffing off successful example texts, gearing content to specific audiences, choosing how to shape one’s ethos, and making stylistic choices that enhance the message of a piece of writing. By reading this essay, students will better understand the choices they make in composing text and images for social media and how those same choices can be applied to make their academic writing strong.
-short-title: Four Things Social Media Can Teach You about College
-short-authors: Amicucci
+abstract: Many students are frequent users of social media, and it’s important to recognize the rich rhetorical activity that happens on apps like Twitter, Instagram, Snapchat, and TikTok.[^licence] This chapter teaches students how to take rhetorical moves they make on social media and mimic these moves in academic writing, such as riffing off successful example texts, gearing content to specific audiences, choosing how to shape one’s ethos, and making stylistic choices that enhance the message of a piece of writing. By reading this essay, students will better understand the choices they make in composing text and images for social media and how those same choices can be applied to make their academic writing strong.
+short-title: Four Things Social Media Can Teach You about College Writing
+short-authors: Ann N. Amicucci
 volume: 4
 year: 2022
-start-page: 15
+start-page: 18
 chapter-number: 2
 source-file: amicucci.pdf
 volume-title: Writing Spaces 4
@@ -19,25 +19,32 @@ images-of-text:
 - figure-p005-1.jpg
 - figure-p012-1.jpg
 - figure-p013-1.jpg
+start-page-locked: true
+teacher-start-page: 33
 ---
-
-Have you ever had a writing assignment to work on but you find yourself scrolling through social media instead? You might think of social media as completely separate from the writing you do for college, but the truth is, the two aren’t that different. Sure, social media posts aren’t multiple pages long, double-spaced, or in MLA or APA Style. But the choices you make as a composer of text and images online are the same choices you need to make as a college writer. In this essay, I’ll show you how to take what you already know from writing on social media and use it to level up as a writer. I want to make college writing less of a mystery
-
-and help you learn techniques to stand out as a writer by building on what you already know.
+Have you ever had a writing assignment to work on but you find yourself scrolling through social media instead? You might think of social media as completely separate from the writing you do for college, but the truth is, the two aren’t that different. Sure, social media posts aren’t multiple pages long, double-spaced, or in MLA or APA Style. But the choices you make as a composer of text and images online are the same choices you need to make as a college writer. In this essay, I’ll show you how to take what you already know from writing on social media and use it to level up as a writer. I want to make college writing less of a mystery and help you learn techniques to stand out as a writer by building on what you already know.
 
 # Inter-What?
 
 Before we dive into social media, there are two important concepts you need to understand: intertextuality and interdiscursivity. Both of these concepts refer to how writers borrow stuff from other writers:
 
-> • *intertextuality* happens when you *explicitly* borrow ideas or material from another text, which automatically links what you’re writing to something else. Examples of intertextuality include: ○ quoting words or paraphrasing ideas from someone else’s writing. ○ using photos or graphic images like charts or memes that someone else created. ○ calling back or alluding to specific texts like songs, movies, books, or tv shows.
+- *intertextuality* happens when you *explicitly* borrow ideas or material from another text, which automatically links what you’re writing to something else. Examples of intertextuality include:
 
-> • *interdiscursivity* happens when you *implicitly* borrow or riff off the rhetorical choices of another text or writer. Examples of interdiscursivity include: ○ formatting your paper and citations in a certain way because other texts do it. ○ starting your writing with a quote or statistic because you’ve seen articles do this successfully. ○ using features in your writing like funny side jokes or rhetorical questions that play off how other authors use these same features.
+  - quoting words or paraphrasing ideas from someone else’s writing.
+  - using photos or graphic images like charts or memes that someone else created.
+  - calling back or alluding to specific texts like songs, movies, books, or tv shows.
+
+- *interdiscursivity* happens when you *implicitly* borrow or riff off the rhetorical choices of another text or writer. Examples of interdiscursivity include:
+
+  - formatting your paper and citations in a certain way because other texts do it.
+  - starting your writing with a quote or statistic because you’ve seen articles do this successfully.
+  - using features in your writing like funny side jokes or rhetorical questions that play off how other authors use these same features.
 
 So why do intertextuality and interdiscursivity matter? Both these concepts are the ways your writing is networked with other texts and writers. Nothing you write exists in a vacuum. Instead, everything you write builds on ideas and texts that have come before and makes use of rhetorical choices or moves---strategies used to strengthen writing---other writers have had success with.
 
 Here’s what I mean: Let’s say I’m writing a tweet about a restaurant I just tried (see figure 1). The *intertextual* parts of the tweet are the places where I specifically reference something else, like the chef, the tv show *Guy’s Grocery Games*, the name of the restaurant, and the city I live in. If I were to throw in a quote from a judge on the tv show or from the restaurant menu, that would also be intertextual content. Think of how each reference puts what I’m writing into a relationship with other texts in the world. Each makes my piece of writing one point in a big web of information that references these same things.
 
-![A Twitter compose box holding a drafted tweet: no wonder Chef Brenner won #guysgrocerygames, the food at @redgravyco rocks, meatballs and fig pizza ftw, #coloradospringseats. The toolbar and Tweet button sit below.](assets/figure-p003-1.jpg)\
+![A Twitter compose box holding a drafted tweet: no wonder Chef Brenner won #guysgrocerygames, the food at @redgravyco rocks, meatballs and fig pizza ftw, #coloradospringseats. The toolbar and Tweet button sit below.](assets/figure-p003-1.jpg){width=288.0pt}\
 Figure 1. Example drafted tweet with intertextual and interdiscursive content. The text reads: “No wonder Chef Brenner won #guysgrocerygames. Food at @ redgravyco rocks! Meatballs and fig pizza ftw. #coloradospringseats Image credit: Ann N. Amicucci.
 
 The *interdiscursive* parts of the tweet are the places where I use rhetorical moves I’m borrowing from other writers, like using hashtags, tagging the restaurant with its Twitter handle, and using the abbreviation “ftw” in place of “for the win.” These moves also put what I’m writing into a relationship with other texts and writers. Using hashtags shows I’m familiar with Twitter discourse, and using the abbreviation “ftw” might signal that I’m a gamer. Each interdiscursive move is a chance to get “in” with certain groups or to show that I’m not cool enough to be part of them. More on this in a minute.
@@ -54,7 +61,7 @@ Here’s an example. In the 2020 Stand Up Challenge popularized by Demi Bagby, t
 
 When you start working on a college essay, pick an essay you admire to be your “challenge” essay that---like a TikTok challenge---you can replicate and make your own. You might pick a published essay you’ve read for class or an example student essay shared by your teacher. Your job isn’t to copy the essay, but to figure out its moves and meet the challenge by replicating those moves in your own way (see figure 2). As Craig A. Meyer explains, “In studying several authors or samples, we learn from each one’s strengths and weaknesses. Imitation is more than just copying down a selection of writing---it’s digging into the prose, pulling it apart, and understanding why it works the way that it does” (124). When you riff off a challenge essay, you’re still writing your own text---you’re simply using a successful formula to do so. Of course, you don’t want to simply copy a successful formula without considering the context for your writing. As you become more comfortable imitating successful rhetorical choices, you should reflect on how to adapt the rhetorical moves you riff off from other essays to best fit each writing project you take on.
 
-![Five labelled rows of questions for taking apart an essay. Intro: what move does the essay start with, for example an epigraph, a question, an obscure fact. Moves: what is the main thing the essay does again and again, for example tells stories, analyzes examples, makes an argument. Sections: how does the essay break its task into chunks. Your Take: in what ways is the author's personal style evident. Outro: what move does the essay end with, for example a call to action, an unexpected twist, a call back to the intro.](assets/figure-p005-1.jpg)\
+![Five labelled rows of questions for taking apart an essay. Intro: what move does the essay start with, for example an epigraph, a question, an obscure fact. Moves: what is the main thing the essay does again and again, for example tells stories, analyzes examples, makes an argument. Sections: how does the essay break its task into chunks. Your Take: in what ways is the author's personal style evident. Outro: what move does the essay end with, for example a call to action, an unexpected twist, a call back to the intro.](assets/figure-p005-1.jpg){width=315.0pt}\
 Figure 2. Questions to ask to replicate an essay’s rhetorical moves. The text reads: “Intro”: “What move does the essay start with?” “For example: an epigraph, a question, an obscure fact.” “Moves”: “What is the main thing the essay does again and again?” “For example: tells stories, analyzes examples, makes an argument.” “Sections”: “How does the essay break its task into chunks?” “For example: How many ideas does it analyze? How many paragraphs does it spend analyzing each?” “Your Take”: “In what ways is the author’s personal style evidence in the essay?” “For example: humor, talking directly to the reader, or using personal anecdotes.” “Outro”: “What move does the essay end with?” “For example: a call to action, an unexpected twist, a call back to the intro.” Image credit: Ann N. Amicucci.
 
 # Know Your Hashtag Audiences
@@ -71,19 +78,15 @@ Discourse communities work the same way on social media. We use language in spec
 
 For example, in a post about her latest mural, artist Jeresneyka Rose, whose handle is \@ArtByRizzo, selects a series of photos showing herself painting the mural and the completed project (see figure 3). She captions the photo, “Growing & Glowing 🌼 First Mural of 2020 💙.
 
-![An Instagram post by artbyrizzo from Colorado Springs. The photograph shows the artist standing beside her mural of a Black woman growing out of a sunflower, lettered Growing & Glowing. The caption names it her first mural of 2020 and runs fifteen hashtags, among them #blackart, #coloradospringsartist, #blackwomanart and #southsidecolorado.](assets/figure-p007-1.jpg)\
+![An Instagram post by artbyrizzo from Colorado Springs. The photograph shows the artist standing beside her mural of a Black woman growing out of a sunflower, lettered Growing & Glowing. The caption names it her first mural of 2020 and runs fifteen hashtags, among them #blackart, #coloradospringsartist, #blackwomanart and #southsidecolorado.](assets/figure-p007-1.jpg){width=315.0pt}\
 Figure 3. Instagram post showing use of multiple hashtags. Post by \@artbyrizzo (Jeresneyka Rose).
 
 Timelapse uploaded to IGTV!” and includes nineteen hashtags at the end of the caption. Her hashtags include general tags like #indoormural, tags specific to who she is as an artist like #blackwomanart, and tags specific to her community like #coloradospringsartist.
 
 Rose’s post as a whole has a purpose: to celebrate and circulate her art. What’s more, each part of the post involves specific interdiscursive rhetorical choices that have multiple, finer-grained purposes of linking the post with discourse communities. Think about how each hashtag represents a different community and the ways those communities overlap. For example, #blackart represents a huge worldwide community of Black artists, #coloradospringsartist represents a much smaller, local community, and some artists belong to both (see figure 4). When Rose uses multiple hashtags, she is composing content that works in each tag separately as well as in the space where tags intersect.
 
-![A Venn diagram of four overlapping hashtag communities, sized by how many posts each holds: #blackart with 3 million, #coloradoartist with 296,000, #blackwomanart with 30,000 inside #blackart, and #coloradospringsartist with 16,000 in the overlap of #blackart and #coloradoartist.](assets/figure-p008-1.png)\
+![A Venn diagram of four overlapping hashtag communities, sized by how many posts each holds: #blackart with 3 million, #coloradoartist with 296,000, #blackwomanart with 30,000 inside #blackart, and #coloradospringsartist with 16,000 in the overlap of #blackart and #coloradoartist.](assets/figure-p008-1.png){width=315.0pt}\
 Figure 4. A Venn diagram showing how four hashtag communities overlap. Image credit: Ann N. Amicucci.
-
-![A Snapchat story: a woman smiling at the camera indoors, captioned one hour hike in the books, with a cartoon runner sticker and the words I CAN, I WILL in pink and blue, and a date stamp down the left edge.](assets/figure-p010-1.jpg)
-
-![A Snapchat story: the same woman lying back on a sofa with a bear-ears filter, a dripping sticker reading Tired above her head, captioned heading for a nap after that workout.](assets/figure-p010-2.jpg)
 
 The content of Rose’s photo and what she writes in her caption not only need to make sense for the groups she’s connecting to; this content also needs to get those groups’ attention and work within those groups’ shared goals. The positive message of Rose’s mural---which shows a Black woman nourishing herself from a watering can of self love---combined with Rose’s smile, the peace sign she makes with her fingers, and the flower and heart emoji in her caption all show her desire to work toward a goal of empowerment of and positivity among Black women and artists.
 
@@ -99,6 +102,9 @@ Imagine you’re composing a selfie on Snapchat or another app with a range of f
 
 Let’s say I’ve just gotten home from a long hike on a hot day and I create a snap. I could choose a flattering lens, inspirational stickers, and a congratulatory caption to portray myself as a determined go-getter who has just achieved a big goal (see figure 5), or I could use a funny lens and a more honest caption and stickers to reveal how exhausted I am and portray myself as light-hearted and self-deprecating (see figure 6). Each choice I make shapes my ethos: the way I’m constructing my own character through my snap.
 
+![Two Snapchat stories side by side. Left, figure 5: a woman smiling at the camera indoors, captioned one hour hike in the books, with a cartoon runner sticker and the words I CAN, I WILL in pink and blue, and a date stamp down the left edge. Right, figure 6: the same woman lying back on a sofa with a bear-ears filter, a dripping sticker reading Tired above her head, captioned heading for a nap after that workout.](assets/figure-p010-pair.jpg){width=301.5pt}\
+Figures 5. Snapchat rhetorical choices made to portray a determined self. Figure 6. Snapchat rhetorical choices made to portray self-deprecation. Image credits: Ann N. Amicucci.
+
 The same is true when you’re writing a college essay. You have to decide how to present yourself and whether you want to present a simple (no filters) or gussied-up (sparkles and animal ears galore) version of your character in a particular piece of writing. The genre you’re writing in and how much freedom you have within that genre will guide what choices you have in constructing your ethos. If you’re able to include multimedia in your essay, consider how you can send different messages about yourself in your writing by choosing to include a soundtrack, photos that you take of your subject, or a diagram or graph that you draw by hand or create in Power-Point. If multimedia composing isn’t an option, shape your ethos through your language: Choose words, phrases, and sentence types that enable you to be formal or funny or anywhere in between.
 
 Let’s say you’re writing an essay that analyzes the rhetorical strengths of Sojourner Truth’s speech “Ain’t I a Woman?” Truth was a slave who escaped and became a travelling preacher and activist for antislavery and women’s rights (“Sojourner”). You already know what argument you want to make in your essay---that Truth uses appeals to religious and family values to soften men in her audience to the idea of women’s rights. But who do *you* want to be in making this argument? Perhaps you could use a filter I’ll call “The Activist.” To portray yourself as a strident advocate for women’s rights (regardless of whether you identify as a woman), you could discuss how Truth’s work set the stage for today’s advocacy for women by sharing an anecdote of your experiences with the struggle for women’s rights and including a photo of you or someone you know participating in a women’s rights rally. Or you could go in a completely different direction and use a filter I’ll call “The Wanderer.” To portray yourself as a person journeying through life in search of meaning, you could use an epigraph from environmental writer Rebecca Solnit and subheadings like “Setting a Path,” “A Fork in the Road,” and “The End of the Journey” to highlight the role of Truth’s travel in strengthening her message.
@@ -111,14 +117,14 @@ You can use either of these filters for your ethos, and the central argument in 
 
 On social media, we use emoji and stickers to add meaning to the words and images we share. If I post about traffic making me late to a family event and include a sad face emoji, you’d know I’m disappointed (see figure 7). But if I include a winking face and a celebration emoji, you’d understand that I’m happy to be late to the picnic---and you might even wonder if I’m making up the traffic as an excuse (see figure 7). Emoji and other symbols tell readers how the content of your writing on social media should be read.
 
-![The same drafted tweet twice, reading never going to get to the picnic on time because of this #traffic. The first ends with a winking face; the second adds a party popper after it, which turns the complaint into a joke.](assets/figure-p012-1.jpg)\
+![The same drafted tweet twice, reading never going to get to the picnic on time because of this #traffic. The first ends with a winking face; the second adds a party popper after it, which turns the complaint into a joke.](assets/figure-p012-1.jpg){width=315.0pt}\
 Figure 7. The same drafted tweet shown with different emoji that change the tweet’s message. Image credit: Ann N. Amicucci.
 
 Look at the tweet in Figure 8 from my campus, which shows an image of students in the 1960s waiting in line to register for classes. The surprised face emoji that appears in the tweet tells us to be shocked by what we see: by both the length of the line and the fact that people had to show up to a particular building to register for classes in person.
 
 Now, notice the other composing choices that went into this post. The picture is a black and white photo from the 1960s, and no words or stickers have been added to it. The middle third of the photo shows students in line, but the photo hasn’t been cropped to focus only on the line of students. Instead, the parts of the photo that show us features of campus at the time---trees, grass, a building---have been left in to show that my university’s alumni association is interested not only in saying something about how registration worked at the time but in giving us a view of campus in the 1960s as well. Take a moment to imagine how you could shift the message of this post if you used different emoji, chose punctuation other than a period at the end of the tweet, or cropped the photo.
 
-![A tweet from @UCCSAlumni reading: this is what early registration looked like in the late 60's, with a surprised face and #ThrowbackThursday. Below it a black and white photograph of students queuing along a path beside a modernist building. Posted 9 July 2020, with 3 retweets and 14 likes.](assets/figure-p013-1.jpg)\
+![A tweet from @UCCSAlumni reading: this is what early registration looked like in the late 60's, with a surprised face and #ThrowbackThursday. Below it a black and white photograph of students queuing along a path beside a modernist building. Posted 9 July 2020, with 3 retweets and 14 likes.](assets/figure-p013-1.jpg){width=288.1pt}\
 Figure 8. A tweet from a college alumni association. Tweet by \@UCCSAlumni (University of Colorado Colorado Springs Alumni Association). Image credit: University of Colorado Colorado Springs.
 
 So how can you apply similar choices to your college writing? Let’s say you need to write an essay about something you’ve observed at your college. It’s unlikely that you’ll use emoji in your essay, but you will use punctuation to signal to your readers how to interpret your message. Kevin Cassell explains that when you notice punctuation while you read, you’ll discover how punctuation marks work rhetorically. Referring to a paragraph in his *Writing Spaces* essay, Cassell writes:
@@ -143,13 +149,13 @@ The next time you’re scrolling through social media instead of working on an e
 
 \@ArtByRizzo (Jeresneyka Rose). “Growing & Glowing.” *Instagram,* 2 Apr. 2020, https://www.instagram.com/p/B-fY4zAgBZz/.
 
-Cassell, Kevin. “Punctuation’s Rhetorical Effects.” *Writing Spaces: Readings on* *Writing*, vol. 3, edited by Dana Driscoll, Mary Stewart, and Matthew Vetter, Parlor Press, 2020, pp. 3-17.
+Cassell, Kevin. “Punctuation’s Rhetorical Effects.” *Writing Spaces: Readings on Writing*, vol. 3, edited by Dana Driscoll, Mary Stewart, and Matthew Vetter, Parlor Press, 2020, pp. 3-17.
 
 \@demibagby (Demi Bagby). “Stand up challenge!!!” *TikTok,* 21 Jan. 2020, https:// www.tiktok.com/\@demibagby/video/6784536387992440070?lang=en.
 
 Krypto9095. “Krypto9095 Ft. D3Mstreet Woah (Official Song to Woah Dance).” *YouTube,* 3 Nov. 2018, https://www.youtube.com/watch?v=afRki2_aNKg.
 
-Melzer, Dan. “Understanding Discourse Communities.” *Writing Spaces: Readings* *on Writing*, vol. 3, edited by Dana Driscoll, Mary Stewart, and Matthew Vetter, Parlor Press, 2020, pp. 100-15.
+Melzer, Dan. “Understanding Discourse Communities.” *Writing Spaces: Readings on Writing*, vol. 3, edited by Dana Driscoll, Mary Stewart, and Matthew Vetter, Parlor Press, 2020, pp. 100-15.
 
 Meyer, Craig A. “The Evolution of Imitation: Building Your Style.” *Writing Spaces: Readings on Writing*, vol. 3, edited by Dana Driscoll, Mary Stewart, and Matthew Vetter, Parlor Press, 2020, pp. 116-27.
 
@@ -175,12 +181,12 @@ One area where teachers may encounter resistance is from students who avoid or o
 
 2. The essay suggests choosing a “challenge essay” to imitate in your own writing. What nonfiction text have you read that you’d like to imitate as a writer? Return to this text, skim it, and make a list of the rhetorical moves the author uses that you’d like to imitate. Which rhetorical moves will be the most difficult to accomplish, and why?
 
-3. Find a tweet that uses at least one emoji or at least one punctuation mark. Rewrite the tweet five times, using different symbols or punctuation each time. Explain how your choices change the meaning of the tweet in each version. For more discussion of how changing punctuation changes a sentence’s meaning, read Kevin Cassell’s *Writing Spaces* essay “Punctuation’s Rhetorical Effects.”
+3. Find a tweet that uses at least one emoji or at least one punctuation mark. Rewrite the tweet five times, using different symbols or punctuation each time. Explain how your choices change the meaning of the tweet in each version.
+
+   For more discussion of how changing punctuation changes a sentence’s meaning, read Kevin Cassell’s *Writing Spaces* essay “Punctuation’s Rhetorical Effects.”
 
 4. The essay discusses the difference between intertextual references and interdiscursive rhetorical practices in writing. Consider the outfit you’re wearing today. Which elements of your outfit are intertextual? That is, which parts of your clothing or accessories specifically reference other existing texts? Which elements of your outfit are interdiscursive? In other words, what rhetorical choices did you make in assembling your outfit that mimic or riff off others’ rhetorical choices?
 
 5. Each Snapchat lens that filters your image has a name, like Starry Sunlight, which casts an amber color on a photo and makes small gold sparkles appear on the screen. Think of how you presented yourself in the last academic essay you wrote. What name would you give to the “filter” you used for your own presentation in that piece of writing, and how would you describe that filter? What name would you give to the filter you’d like to use to present yourself in your current writing course, and how would you describe it?
 
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
-
-Figures 5. Snapchat rhetorical Figure 6. Snapchat rhetorical choicchoices made to portray a deter- es made to portray self-deprecation. mined self. Image credits: Ann N. Amicucci.
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

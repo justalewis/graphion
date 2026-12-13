@@ -2,22 +2,23 @@
 title: So You’ve Got a Writing Assignment. Now What?
 author:
 - name: Corrine E. Hinton
-abstract: It’s the first day of the semester and you’ve just stepped foot into your Intro to American Politics class.* You grab a seat toward the back as the instructor enters, distributes the syllabus, and starts to discuss the course schedule. Just before class ends, she grabs a thin stack of papers from her desk and, distributing them, announces, “This is your first writing assignment for the term. It’s due two weeks from Thursday, so I suggest you begin early.” Your stomach clenches. For some people, a writing assignment causes a little nervous energy, but for you, it’s a deep, vomit-inducing fireball that shoots down your body and out your toes. As soon as the assignment sheet hits your hands, your eyes dart wildly about, frantically trying to decipher what you’re supposed to do. How many pages is this thing supposed to be? What am I supposed to write about? What’s Chicago style? When is it due? You know your instructor is talking about the assignment right now, but her voice fades into a murmur as you busy yourself with the assignment sheet. The sound of shuffling feet interrupts your thoughts; you look up and realize she’s dismissed the class. You shove the assignment into your bag, convinced you’re doomed before you’ve even started.
-short-title: So You’ve Got a Writing Assignment. Now What?
-short-authors: Hinton
+short-title: So You’ve Got a Writing Assignment
+short-authors: Corrine E. Hinton
 volume: 1
 year: 2010
-start-page: 21
+start-page: 18
 source-file: hinton--so-youve-got-a-writing-assignment.pdf
 volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 3
+start-page-locked: true
 ---
+It’s the first day of the semester and you’ve just stepped foot into your Intro to American Politics class.[^licence] You grab a seat toward the back as the instructor enters, distributes the syllabus, and starts to discuss the course schedule. Just before class ends, she grabs a thin stack of papers from her desk and, distributing them, announces, “This is your first writing assignment for the term. It’s due two weeks from Thursday, so I suggest you begin early.” Your stomach clenches. For some people, a writing assignment causes a little nervous energy, but for you, it’s a deep, vomit-inducing fireball that shoots down your body and out your toes. As soon as the assignment sheet hits your hands, your eyes dart wildly about, frantically trying to decipher what you’re supposed to do. How many pages is this thing supposed to be? What am I supposed to write about? What’s Chicago style? When is it due? You know your instructor is talking about the assignment right now, but her voice fades into a murmur as you busy yourself with the assignment sheet. The sound of shuffling feet interrupts your thoughts; you look up and realize she’s dismissed the class. You shove the assignment into your bag, convinced you’re doomed before you’ve even started.
 
 So you’ve got a writing assignment. Now what? First, don’t panic. Writing assignments make many of us nervous, but this anxiety is especially prevalent in first year students. When that first writing assignment comes along, fear, anxiety, avoidance, and even anger are typical responses. However, negative emotional reactions like these can cloud your ability to be rational, and interpreting a writing assignment is a rational activity and a skill. You can learn and cultivate this skill with practice. Why is learning how to do it so important?
 
-First, you can learn how to manage negative emotional responses to writing. Research indicates emotional responses can affect academic performance “over and above the influence of cognitive ability or motivation” (Pekrun 129). So, even when you have the knowledge or desire to accomplish a particular goal, your fear, anxiety, or boredom can have greater control over how you perform. Anything you can do to minimize these reactions (and potentially boost performance) benefits your personal and intellectual wellness.
+First, you can learn how to manage negative emotional responses to writing. Research indicates emotional responses can affect academic performance “over and above the influence of cognitive ability or motivation” (Pekrun 129). So, even when you have the knowledge or desire to accomplish a particular goal, your fear, anxiety, or boredom can have greater control over how you perform. Anything you can do to minimize these reactions (and potentially boost performance) benefits your personal and intellectual wellness[**.**]{color="#0000ff"}
 
 Learning to interpret writing assignment expectations also helps encourage productive dialogue between you and your fellow classmates and between you and your instructor. You’ll be able to discuss the assignment critically with your peers, ask them specific questions about information you don’t know, or compare approaches to essays. You’ll also be able to answer your classmates’ questions confidently. Many students are too afraid or intimidated to ask their instructors for help, but when you understand an instructor’s expectations for an assignment, you also understand the skills being assessed. With this method, when you do not understand a requirement or expectation, you’ll have more confidence to approach your instructor directly, using him as valuable resource that can encourage you, clarify confusion, or strengthen your understanding of course concepts.
 
@@ -72,7 +73,7 @@ Table 1. Frequently used directive verbs.
 
 You might notice that many of the directive verbs have similar general meanings. For example, although explore and investigate are not necessarily synonyms for one another, when used in writing assignments, they may be asking for a similar structural response. Understanding what those verbs mean to you and to your instructor may be the most difficult part of understanding a writing assignment. Take a look at this sample writing assignment from a philosophy course:
 
-# Philosophy Writing Assignment *
+## Philosophy Writing Assignment *
 
 > “History is what the historian says it is.” Discuss.
 
@@ -94,19 +95,25 @@ You may interpret the word discuss in one way, while your instructor may have a 
 
 5. Consult a trusted peer or writing center tutor for assistance.
 
-6. Figure out what you know. When deciphering an assignment’s purpose is particularly chal-
+6. Figure out what you know.
 
-lenging, make a list. Think about what you know, what you think you know, and what you do not know about what the assignment is asking you to do. Putting this list into a table makes the information easier to handle. For example, if you were given an assignment that asked you to analyze presentations in your business ethics class, like the assignment in Figure 2, your table might look like Table 2 below:
+When deciphering an assignment’s purpose is particularly challenging, make a list. Think about what you know, what you think you know, and what you do not know about what the assignment is asking you to do. Putting this list into a table makes the information easier to handle. For example, if you were given an assignment that asked you to analyze presentations in your business ethics class, like the assignment in Figure 2, your table might look like Table 2 below:
 
-# Business Writing Assignment Presentation Analysis
+## Business Writing Assignment Presentation Analysis
 
 During three weeks of class, you’ll observe several small group presentations on business ethics given by your fellow classmates. Choose two of the presentations and write a short paper analyzing them. For each presentation, be sure to do the following:
 
 1. In one paragraph, concisely summarize the group’s main conclusions
+2. Analyze the presentation by answering any two of the following three:
+    a. With which of the group’s conclusions do you agree? Why?
 
-2. Analyze the presentation by answering any two of the following three: a. With which of the group’s conclusions do you agree? Why? With which of the conclusions do you disagree? Why? (include specific examples of both) b. What particular issue of ethics did the group not address or only address slightly? Analyze this aspect from your perspective. c. In what way could you apply one or more of the group’s conclusions to a particular situation? (The situation could be hypothetical, one from your personal or professional experience, or a real-world example). The paper should be no more than 3 pages in length with 12-pt
+With which of the conclusions do you disagree? Why? (include specific examples of both)
 
-font, 1 ½ line spacing. It is due one week after the conclusion of presentations.
+b. What particular issue of ethics did the group not address or only address slightly? Analyze this aspect from your perspective.
+
+c. In what way could you apply one or more of the group’s conclusions to a particular situation? (The situation could be hypothetical, one from your personal or professional experience, or a real-world example).
+
+The paper should be no more than 3 pages in length with 12-pt font, 1 ½ line spacing. It is due one week after the conclusion of presentations.
 
 Your grade will depend upon
 
@@ -136,21 +143,16 @@ Perhaps one of the most important things to know is whether or not your instruct
 
 If your assignment mentions a minimum number of required sources, references a particular citation style, or suggests scholarly journals to review during your research, then these are telltale signs that you’ll need to find and use evidence. What qualifies as evidence? Let’s review some of the major types:
 
-• Personal experience
-
-• Narrative examples (historical or hypothetical)
-
-• Statistics (or numerical forms of data) and facts
-
-• Graphs, charts, or other visual representatives of data
-
-• Expert opinion
-
-• Research results (experimental or descriptive)
+- Personal experience
+- Narrative examples (historical or hypothetical)
+- Statistics (or numerical forms of data) and facts
+- Graphs, charts, or other visual representatives of data
+- Expert opinion
+- Research results (experimental or descriptive)
 
 Each of these offers benefits and drawbacks when used to support an argument. Consider this writing assignment from a 200-level biology class on genetics:
 
-# Biology Writing Assignment
+## Biology Writing Assignment
 
 Genes & Gene Research
 
@@ -166,25 +168,19 @@ In a research report of at least 1500 words, you should address the following:
 
 3. Recreate the history of the gene you’ve chosen including the gene’s discovery (and discoverer), the motivation behind the research into this gene, outcomes of the research, and any medical, social, historical, or biological implications to its discovery.
 
-4. Explore the current research available on your gene. Who is conducting the research, what are the goals (big/small; longterm/short-term) of the research, and how is the research being funded? Research should be properly documented using CSE (Council of
+4. Explore the current research available on your gene. Who is conducting the research, what are the goals (big/small; longterm/short-term) of the research, and how is the research being funded?
 
-Science Editors) style.
+Research should be properly documented using CSE (Council of Science Editors) style.
 
 The report should be typewritten, double spaced, in a font of reasonable size.
 
 This instructor asks students to demonstrate several skills, including definition, summary, research, and application. Nearly all of these components should include some evidence, specifically scientific research studies on the particular gene the student has chosen. After reading it, here’s what Bailey said about how she would start the assignment: “This assignment basically has to do with who you are, so it should be something simple to answer, not too difficult since you should know yourself.” Ernest, another student, explains how he would approach the same assignment: “So, first of all, to do this assignment, I would go on the computer, like on the Internet, and I would . . . do research about genes first. And . . . everything about them, and then I would . . . start with the first question, second question, third and fourth, and that’s it.” For Bailey, using her own life as an example to illustrate genetic inheritance would be the best way to start responding to the assignment. Ernest, on the other hand, thinks a bit differently; he knows he needs “research about genes” to get started, and, like many students, figures the internet will tell him everything he needs to know. So, how do you know what evidence works best? Know the field you’re writing in: what type(s) of evidence it values, why it’s valuable, and what sources provide that evidence. Some other important questions you should ask yourself include
 
-• Where, in the paper, is the most effective place for this evi-
-
-> dence?
-
-• What type of evidence would support my argument effectively?
-
-• What kind of evidence would most convince my audience?
-
-• What’s the best way to integrate this evidence into my ideas?
-
-• What reference/citation style does this discipline use?
+- Where, in the paper, is the most effective place for this evidence?
+- What type of evidence would support my argument effectively?
+- What kind of evidence would most convince my audience?
+- What’s the best way to integrate this evidence into my ideas?
+- What reference/citation style does this discipline use?
 
 If your writing assignment calls for evidence, it is important that you answer these questions. Failure to do so could cost you major points---in your assignment and with your instructor.
 
@@ -228,10 +224,10 @@ Bailey. Biology Writing Assignment. Rec. 20 July 2009. Digital Voice Recorder. U
 
 Pekrun, Reinhard, Andrew J. Elliot, and Markus A. Maier. “Achievement Goals and Achievement Emotions: Testing a Model of Their Joint Relations with Academic Performance.” *Journal of Educational Psychology* 101.1 (February 2009): 115--135.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.
-
 \* Sample undergraduate philosophy writing assignment, courtesy of Dr. Kenneth Locke, Religious Studies Department, University of the West.
 
 [^1]: My thanks to Dr. Kenneth Locke from University of the West for contributing a sample assignment to this project and to the students who participated in this exercise; their interest, time, and enthusiasm helps bring a sense of realism to this essay, and I am indebted to them for their assistance.
 
 [^2]: The names of student participants in this document have been changed to retain confidentiality.
+
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.

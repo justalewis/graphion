@@ -2,28 +2,27 @@
 title: 'Composing the Anthology: An Exercise in Patchwriting'
 author:
 - name: Christopher Leary
-abstract: Rebecca Moore Howard defines “patchwriting” as a method of composing in which writers take the words of other authors and patch them together with few or no changes (233).* Although associated with plagiarism, it is an extremely useful writing strategy with a very long and noble tradition, and I hope that, by the end of this essay, you will be convinced that the opportunities (great writing) far outweigh the risks (accusations of dishonesty). With that as my goal, I’ll start by telling you the story of how I worked through my own fears and uncertainties about plagiarism and patchwriting.
 short-title: Composing the Anthology
-short-authors: Leary
+short-authors: Christopher Leary
 volume: 1
 year: 2010
-start-page: 222
+start-page: 225
 source-file: leary--composing-the-anthology.pdf
 volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 15
+start-page-locked: true
 ---
+Rebecca Moore Howard defines “patchwriting” as a method of composing in which writers take the words of other authors and patch them together with few or no changes (233).* Although associated with plagiarism, it is an extremely useful writing strategy with a very long and noble tradition, and I hope that, by the end of this essay, you will be convinced that the opportunities (great writing) far outweigh the risks (accusations of dishonesty). With that as my goal, I’ll start by telling you the story of how I worked through my own fears and uncertainties about plagiarism and patchwriting.
 
 Nowadays, I consider myself to be a frequent practitioner of patchwriting, especially early in my writing process. I also happen to really *enjoy* it---for one thing, it gets me past the stage of staring at a blank white page. Likewise, my students report that (in addition to being frustrating and time-consuming) patchwriting is “fun,” “confidencebuilding,” and “extremely interesting.” I consider us to be the latest in a long-running line of writers [^1] spanning centuries who view this type of work as crucial to their identities as writers.
 
-Patchwriting was a mode I gravitated toward while studying for a degree in English at Long Island University in Brooklyn. Underem-
-
-ployed, single, without the kind of budget that would allow me to really partake in New York’s “nightlife,” without any cable TV or Internet access, I had, during much of this time, nothing to entertain myself in my bare apartment except for a bookshelf full of books.
+Patchwriting was a mode I gravitated toward while studying for a degree in English at Long Island University in Brooklyn. Underemployed, single, without the kind of budget that would allow me to really partake in New York’s “nightlife,” without any cable TV or Internet access, I had, during much of this time, nothing to entertain myself in my bare apartment except for a bookshelf full of books.
 
 During one notable phase of this period, I went one-by-one through each of my books, copying out short sentences until I had three or four pages worth of lines. Since the books were from different countries, times, genres, and personalities, I anticipated a sharp contrast in styles. “If I put tens of sentences from different times and eras and places all on the same page,” my thinking went, “I’ll be able to witness these eras bumping up against each other and rubbing elbows.” In much the same way I find it interesting to view, say, automobiles from different times and places all in the same room.
 
-After copying them into one Microsoft Word document, I started moving the sentences around, hoping to find sentences that *play* *weirdly* against each other. I was looking for that jarring effect, not expecting the exercise to go any further than that.
+After copying them into one Microsoft Word document, I started moving the sentences around, hoping to find sentences that *play weirdly* against each other. I was looking for that jarring effect, not expecting the exercise to go any further than that.
 
 But once these lines were in the same document, I found that some were attracted to each other and others repelled. I dragged some over here, and some over there, deleting a lot, pruning a lot. The lines grouped themselves into stanzas, puzzlingly falling into place. For the most part, intuition told me where to move them, how to group them together, and which ones to delete. Much to my surprise, the lines that I had copied from the books in my bookshelf started to take a shape resembling the shape of a poem. And out of the original mess of lines, a scenario or situation---if not a story---started to emerge. (If you are getting visions of Ouija boards, I don’t blame you.) I ended up spending a whole month on this project that was really meant to kill time one night.
 
@@ -31,7 +30,7 @@ Here is a small excerpt from the poem. I compiled it from work by Chinua Achebe,
 
 > Then something had given way inside him. What about the hero who keeps his mouth shut? The intoxication of power began to break apart under the waves of discomfort. “I can’t help dreaming what I dream,” he thought. Yet even as he afresh made this out, he felt how strange it all was.
 
-This odd project got stickier when I decided I wanted to submit a few of the “poems” to my school’s literary magazine, *Downtown Brooklyn*. I was held back by a concern and a strong feeling of guilt about authorship. I had to really wrestle with the question, “Am I the author of these texts?” When I got to the stage where I wanted to submit them as my own and put my name as the author, something felt very wrong and even dastardly. It didn’t strike me as at all appropriate to put my own name as the author because I could not have written them “from scratch,” by any means. The phrasings and language outstrip my capabilities.
+This odd project got stickier when I decided I wanted to submit a few of the “poems” to my school’s literary magazine, *Downtown Brooklyn.* I was held back by a concern and a strong feeling of guilt about authorship. I had to really wrestle with the question, “Am I the author of these texts?” When I got to the stage where I wanted to submit them as my own and put my name as the author, something felt very wrong and even dastardly. It didn’t strike me as at all appropriate to put my own name as the author because I could not have written them “from scratch,” by any means. The phrasings and language outstrip my capabilities.
 
 I felt like a cheater. I worried I’d be accused of plagiarism or academic dishonesty. Ungenerous readers could fairly accuse me of trying to pass myself off as a better writer than I really am by stealing the language of established greats. Worse, my classmates and teachers could dismiss me as a parasite who, being completely unable to write his own poems, leeches off the work of others instead. The Dane Cook of poetry, so to speak.
 
@@ -51,9 +50,9 @@ Still, I wanted a second opinion, so I visited a faculty member and resident poe
 
 > In the Kingdom of the Past, the Brown-Eyed Man is King Brute. Spy. I trusted you. Now you reel & brawl. After great pain, a formal feeling comes---A vulturous boredom pinned me in this tree Day after day, I become of less use to myself, The hours after you are gone are so leaden.
 
-For a prose version, Professor Moss referred me to the essayist Walter Benjamin. Benjamin created a huge book, entitled *The Arcades* *Project*, consisting mostly of other people’s writing about malls in Paris. Paradoxically, the book is “by” Benjamin, but there is not that much of his own writing in it. It’s more like he just selects and arranges the writing of others. Below is a selection from *The Arcades Project*, with Benjamin’s writing in bold, and other people’s writing in italics:
+For a prose version, Professor Moss referred me to the essayist Walter Benjamin. Benjamin created a huge book, entitled *The Arcades Project*, consisting mostly of other people’s writing about malls in Paris. Paradoxically, the book is “by” Benjamin, but there is not that much of his own writing in it. It’s more like he just selects and arranges the writing of others. Below is a selection from *The Arcades Project*, with Benjamin’s writing in bold, and other people’s writing in italics:
 
-> In reference to Hausmann’s success with the water supply and the drainage of Paris: *“The poets would* *say that Hausmann was more inspired by the divinities* *below than by the gods above.”* Metro. *“A great many* *of the stations have been given absurd names. The worst* *seems to belong to the one at the corner of the Rue Breguet and the Rue Saint-Sabin, which ultimately joined* *together, in the abbreviation ‘Breguet-Sabin,’ the name* *of a watchmaker and the name of a saint.”* June Insurrection. *“Most of the prisoners were transferred via the* *quarries and subterranean passages which are located* *under the forts of Paris and, which are so extensive that* *most of half the population of the city could be contained* *there. The cold in these underground corridors is so intense that many had to run continually or move their* *arms about to keep from freezing, and no one dared lie* *down on the cold stones . . . The prisoners gave all the* *passages names of Paris streets, and whenever they met* *one another, they exchanged addresses.”* (89)
+> **In reference to Hausmann’s success with the water supply and the drainage of Paris:** *“The poets would say that Hausmann was more inspired by the divinities below than by the gods above.”* **Metro**. *“A great many of the stations have been given absurd names. The worst seems to belong to the one at the corner of the Rue Breguet and the Rue Saint-Sabin, which ultimately joined together, in the abbreviation ‘Breguet-Sabin,’ the name of a watchmaker and the name of a saint.”* **June Insurrection.** *“Most of the prisoners were transferred via the quarries and subterranean passages which are located under the forts of Paris and, which are so extensive that most of half the population of the city could be contained there. The cold in these underground corridors is so intense that many had to run continually or move their arms about to keep from freezing, and no one dared lie down on the cold stones . . . The prisoners gave all the passages names of Paris streets, and whenever they met one another, they exchanged addresses.”* (89)
 
 Benjamin goes on like this---arranging the quotes of other writers---for around a thousand extraordinary pages.
 
@@ -65,25 +64,11 @@ I point to my experience drafting and publishing those so-called poems in *Downt
 
 One of the most obvious contemporary examples of patchwriting is the anthology. This essay, for example, is part of an anthology called *Writing Spaces*. The editors, Charles Lowe and Pavel Zemlianksy, didn’t write the book, but they played a huge role in its construction. In fact, if you have ever made a portfolio of your work, then you already pretty much understand anthologizing. The only difference is that anthologies are collections mostly of *other* people’s writing, instead of your own. And it turns out that many of the goals of portfolio work equally apply to anthologizing in the classroom:
 
-• Anthologizing and portfolio creation require you to move large
-
-> chunks of texts around in relation to each other, almost as if you were rearranging a bookshelf.
-
-• These practices help you to realize that texts, no matter the
-
-> size, derive their meaning from the relationships of the parts that make it up.
-
-• Each is an exercise in coherence. As Alan Schrift mentions,
-
-> “For an anthology to work, the pieces must hang together, they must build on each other and if not articulate a thesis, at least give voice to several related theses” (192).
-
-• In both portfolios and anthologies, you can inflect the pieces
-
-> by placing them in different contexts, and you will begin to understand “how ideas fluctuate in specific types of spaces and contexts” (Rice 131).
-
-• The anthologist and the portfolio manager have to manage
-
-> what Ann Moss calls a “peculiar property”: their “inherent capacity to balance unity and multiplicity” (430).
+- Anthologizing and portfolio creation require you to move large chunks of texts around in relation to each other, almost as if you were rearranging a bookshelf.
+- These practices help you to realize that texts, no matter the size, derive their meaning from the relationships of the parts that make it up.
+- Each is an exercise in coherence. As Alan Schrift mentions, “For an anthology to work, the pieces must hang together, they must build on each other and if not articulate a thesis, at least give voice to several related theses” (192).
+- In both portfolios and anthologies, you can inflect the pieces by placing them in different contexts, and you will begin to understand “how ideas fluctuate in specific types of spaces and contexts” (Rice 131).
+- The anthologist and the portfolio manager have to manage what Ann Moss calls a “peculiar property”: their “inherent capacity to balance unity and multiplicity” (430).
 
 As convincing as this list might be to me, students don’t always immediately warm to patchwriting as a brand of composition. For example, on the first day of class last year, during a break, Lorraina caught up with me in the hallway. “I am probably going to switch to a different section,” she said. Drops are normal, I thought to myself, but not necessarily after the first hour of the first class.
 
@@ -131,7 +116,7 @@ García Márquez, Gabriel. *One Hundred Years of Solitude*. Trans. Gregory Rabas
 
 Golding, Alan. “Anthologizing the Innovative.” n.d. Web. 13 May 2010. <http://epc.buffalo.edu/authors/bernstein/syllabi/readings/golding1. html>
 
-Howard, Rebecca Moore. “A Plagiarism Pentimento.” *Journal of Teaching* *Writing* 11.3 (Summer 1993): 233--46. Print.
+Howard, Rebecca Moore. “A Plagiarism Pentimento.” *Journal of Teaching Writing* 11.3 (Summer 1993): 233--46. Print.
 
 James, Henry. *The Wings of the Dove*. Oxford: Oxford UP, 2008. Print. Kagan, Zipora. “Homo Anthologicus: Micha Berdyczewski and the Anthological Genre.” *The Anthology in Jewish Literature*. Ed. David Stern. Oxford: Oxford UP, 2004. 211-223. Print.
 
@@ -155,6 +140,6 @@ Von Seggern, John. *Postdigital Remix Culture and Online Performance*. n.d. Web.
 
 Wright, Charles. “In the Kingdom of the Past, the Brown-Eyed Man is King.” *Appalachia*. New York: Farrar, Straus, and Giroux, 1999. Print.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.
-
 [^1] For example, the German-Hebrew writer Micha Berdyczewski wrote that compiling religious texts is a “poetic” (Kagan 223) practice that shines “new light” (Kagan 219) on them. This was puzzling to his friends, who viewed compiling the work of others to be a mundane, non-intellectual task. Also, the twenty-first century writer Jerome Rothenburg talks fondly of his textual assembly as “a pulling together of poems & people & ideas about poetry & much else in the words of others and in our own” (Golding). And the sixteenth century essayist and patchwriter Michel Montaigne says of his own work, “I have here only made a nosegay of culled flowers, and have brought nothing of my own but the thread that ties them together.”
+
+[^1]: This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.

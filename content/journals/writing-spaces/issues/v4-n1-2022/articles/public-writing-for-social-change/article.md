@@ -2,20 +2,21 @@
 title: Public Writing for Social Change
 author:
 - name: Ashley J. Holmes
-abstract: This essay challenges students to use public writing to embrace their role as an “academic citizen” (i.e., someone who takes the writing and research we do in college and puts it to practical and civic use in our communities in the hopes of contributing toward positive social change).* Beginning with invention and how to find an exigent public issue, the chapter moves students through important steps of planning to write for a public rhetorical situation, such as defining and researching a public audience, genre of writing, and context for eventual publication or circulation. The essay provides a brief introduction to public sphere theories to help students move beyond thinking of their audience in public writing as “the general public” and instead embrace a more specific audience within the multiplicity of publics for their writing. With examples from a broad range of genres and styles that fall under the umbrella of public writing, the essay offers support for more traditional public writing assignments (e.g., the op-ed or letter to a representative), as well as digital or multimodal assignments (e.g., blogs, social media campaigns, or digital stories).
+abstract: This essay challenges students to use public writing to embrace their role as an “academic citizen” (i.e., someone who takes the writing and research we do in college and puts it to practical and civic use in our communities in the hopes of contributing toward positive social change).[^licence] Beginning with invention and how to find an exigent public issue, the chapter moves students through important steps of planning to write for a public rhetorical situation, such as defining and researching a public audience, genre of writing, and context for eventual publication or circulation. The essay provides a brief introduction to public sphere theories to help students move beyond thinking of their audience in public writing as “the general public” and instead embrace a more specific audience within the multiplicity of publics for their writing. With examples from a broad range of genres and styles that fall under the umbrella of public writing, the essay offers support for more traditional public writing assignments (e.g., the op-ed or letter to a representative), as well as digital or multimodal assignments (e.g., blogs, social media campaigns, or digital stories).
 short-title: Public Writing for Social Change
-short-authors: Holmes
+short-authors: Ashley J. Holmes
 volume: 4
 year: 2022
-start-page: 165
+start-page: 199
 chapter-number: 12
 source-file: holmes.pdf
 volume-title: Writing Spaces 4
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 214
 ---
-
 Can a tweet---a genre of public writing---cause social change? There’s an article I like to teach by Malcom Gladwell that explores this question. In “Small Change: Why the Revolution Won’t Be Tweeted,” Gladwell recounts the story of four freshmen from North Carolina A&T who sat down at a Woolworth’s lunch counter in 1960, sparking a series of sit-ins and protests. Being skeptical of the impact of social media,
 
 Gladwell reminds us that all the events of the Civil Rights Movement in the 1960s “happened without e-mail, texting, Facebook, or Twitter.” On one hand, Gladwell’s critiques may be warranted when we think about isolated instances of what some people call “clicktivism” or “slacktivism”---things like clicking a “like” button, changing a profile picture’s frame to support a cause, or signing an online petition. On the other hand, Gladwell wrote this article in 2010, and we have since witnessed the power of groups to use social media and online tools to organize broader movements, such as Black Lives Matter, #MeToo, and many others.
@@ -50,15 +51,15 @@ Being an effective public writer starts with having a good issue. When you think
 
 2. personally relevant---it should ideally be something that you care about or that interests you, and
 
-3. timely---it’s relevant to this specific moment. Choosing a public issue does not mean you need to ignore personal
+3. timely---it’s relevant to this specific moment.
 
-concerns. In fact, it can present an opportunity to make the personal public by using your interests, experiences, and beliefs to help fuel your public writing and arguments. To aid in your public writing journey, let me tell you about two rhetorical concepts: invention and exigency.
+Choosing a public issue does not mean you need to ignore personal concerns. In fact, it can present an opportunity to make the personal public by using your interests, experiences, and beliefs to help fuel your public writing and arguments. To aid in your public writing journey, let me tell you about two rhetorical concepts: invention and exigency.
 
 Invention---one of the five rhetorical canons (the others are arrangement, style, memory, and delivery)---is a valuable rhetorical tool; it involves a process of discovery that can help you figure out what to say or write. Invention is meant to be generative. In other words, it’s meant to help you generate lots of ideas that could be useful in your writing and research. Eventually you will need to narrow those ideas down for your argument, selecting and arranging the ones that help you most persuasively make your case. However, during invention, “you are trying to come up with as many ideas as the situation and topic will allow. So turn your judgment down to zero while inventing. Keep an open mind” (Pullman 112).
 
 As you are trying to find a public issue and decide what you will say about it, you might try various invention strategies, like the “Writing on Location” activity explained below, to help you generate more ideas.
 
-# An Invention Activity: Writing on Location
+## An Invention Activity: Writing on Location
 
 Choose a local, public location---an actual, physical spot or site---where you can observe and write for a short amount of time---whether that’s with pen and paper or typing on your phone, tablet, or laptop. Consider a spot with some interesting visuals or bustling activity that will prompt you to brainstorm or freewrite ideas related to your assignment. While visiting your location, find a spot to sit, stand, or lie down where you can write for a few minutes. Compose a freewrite or reflection that informally captures whatever comes to your mind while you are actually, physically in the location. What do you see? What do you hear? What is intriguing? What seems surprising? You are encouraged to take pictures and/or videos that will help capture your experiences in this location at this moment and may serve as evidence in digital, multimodal assignments. (When taking pictures or videos in public, you should be particularly respectful of the privacy of people around you and protect their anonymity.)
 
@@ -86,17 +87,17 @@ Take a minute and think about the different public and counterpublic spheres in 
 
 I invite you to take a few minutes to brainstorm the parts of your public rhetorical situation. We’ve already been exploring exigent issues and publics/counterpublics, but now it’s time to narrow to a more specific audience, define your purpose, select your public writing genre, and select the context for publication/circulation. Because these parts of your writing are connected, you may find it helpful to complete the following “Planning for Your Public Rhetorical Situation” activity, which asks you a series of questions about each. (Some of these questions have been adapted from Louise Dunlap’s “Audience Analysis Grid” (127).)
 
-# Activity: Planning for Your Public Rhetorical Situation
+## Activity: Planning for Your Public Rhetorical Situation
 
 As you prepare for a public writing situation, I invite you to use the following prompts to help you explore potential audiences and to analyze the relationships among issue, purpose, audience, genre, and context.
 
-Issue and Purpose: Write a few sentences about how you understand your issue at this point. What do you already know? What do you need to know? What are your goals for public writing? What do you hope to accomplish? Possible Publics: Make a list of at least 5 possible audiences you *could* address through public writing. Why do they (or should they) care about your issue? Can they effect the kind of change you are asking for?
+**Issue and Purpose:** Write a few sentences about how you understand your issue at this point. What do you already know? What do you need to know? What are your goals for public writing? What do you hope to accomplish? **Possible Publics:** Make a list of at least 5 possible audiences you *could* address through public writing. Why do they (or should they) care about your issue? Can they effect the kind of change you are asking for?
 
-Narrowed Audience: Circle one audience from your list above that you’d like to explore in more detail. Conduct some preliminary research and begin analyzing this possible audience. What does the audience already know about the issue? How have they been engaged with it (if at all) already? What do you think they need to know? What are their attitudes, beliefs, or values? How might you be able to find common ground with this audience?
+**Narrowed Audience**: Circle one audience from your list above that you’d like to explore in more detail. Conduct some preliminary research and begin analyzing this possible audience. What does the audience already know about the issue? How have they been engaged with it (if at all) already? What do you think they need to know? What are their attitudes, beliefs, or values? How might you be able to find common ground with this audience?
 
-Genre: What genre would be most fitting and persuasive for your selected audience? How will the genre impact the way you communicate your message? What are the typical conventions (style, structure, tone, use of visuals, etc.) of the genre?
+**Genre:** What genre would be most fitting and persuasive for your selected audience? How will the genre impact the way you communicate your message? What are the typical conventions (style, structure, tone, use of visuals, etc.) of the genre?
 
-Context for Publication: How will you “go public” with your writing to reach your intended audience? What publication venues---print or digital, formal or informal---would be appealing to your audience and fit with your message? What genre options are available to you within the possible site of publication? How will you circulate your writing?
+**Context for Publication:** How will you “go public” with your writing to reach your intended audience? What publication venues—print or digital, formal or informal—would be appealing to your audience and fit with your message? What genre options are available to you within the possible site of publication? How will you circulate your writing?
 
 As you work through this set of questions, I hope you will begin to narrow and define not only your public issue but also the essential components of your public writing situation.
 
@@ -110,7 +111,20 @@ Keep in mind that successfully meeting the needs of your audience may result in 
 
 I often encourage students to create lists of public genres just to get an expansive set of ideas for the range of options they have; here are a few public writing genres that have been popular with students over the years---many of which were combined as a series of posts or as a digital, multimodal project.
 
-> • meme • infographic • podcast • editorial • digital story • newsletter • map • email • photo essay • blog • website • social media post • business letter • flyer/poster
+- meme
+- infographic
+- podcast
+- editorial
+- digital story
+- newsletter
+- map
+- email
+- photo essay
+- blog
+- website
+- social media post
+- business letter
+- flyer/poster
 
 This list is certainly not exhaustive. What other examples of public writing genres can you think of?
 
@@ -158,11 +172,11 @@ Giroux, Henry A. “The Public Intellectuals Project.” https://www.henryagirou
 
 Habermas, Jürgen. *The Structural Transformation of the Public Sphere: An Inquiry into a Category of Bourgeois Society*, Trans. Thomas Burger with Frederick Lawrence. MIT Press, 1989.
 
-Hoare, Quentin, and Geoffrey Nowell Smith, editors. *Selections from the Prison* *Notebooks of Antonio Gramsci*. Lawrence & Wishart, 1971.
+Hoare, Quentin, and Geoffrey Nowell Smith, editors. *Selections from the Prison Notebooks of Antonio Gramsci*. Lawrence & Wishart, 1971.
 
 Langford, Catherine L., and Montené Speight. “#BlackLivesMatter: Epistemic Positioning, Challenges, and Possibilities.” *Journal of Contemporary Rhetoric*, vol. 5, no. 3/4, 2015, pp. 78-89.
 
-Mortensen, Peter. “Going Public.” *CCC*, vol. 50, no. 2, 1998, pp. 182-205. Nish, Jennifer. “Spreadable Genres, Multiple Publics: The Pixel Project’s Digital Campaigns to Stop Violence against Women.” *Genre and the Performance of* *Publics*, edited by Mary Jo Reiff and Anis Bawarshi, Utah State UP, 2016, pp. 239-56.
+Mortensen, Peter. “Going Public.” *CCC*, vol. 50, no. 2, 1998, pp. 182-205. Nish, Jennifer. “Spreadable Genres, Multiple Publics: The Pixel Project’s Digital Campaigns to Stop Violence against Women.” *Genre and the Performance of Publics*, edited by Mary Jo Reiff and Anis Bawarshi, Utah State UP, 2016, pp. 239-56.
 
 Pullman, George. *Persuasion: History, Theory, Practice*. Hackett Publishing, 2013. Reid, Alex. “Why Blog? Searching for Writing on the Web.” *Writing Spaces: Readings on Writing, Volume 2*, edited by Charles Lowe and Pavel Zemliansky, Parlor Press, 2011, pp. 302-19.
 
@@ -194,4 +208,4 @@ I continue to teach public writing because of the powerful ways it bridges acade
 
 6. This essay invites you to “go public” by publishing and/or circulating your writing to reach an audience who can effect change. Brainstorm a list of possibilities for going public with your writing; include a mix of digital and print publishing contexts and consider how to circulate (i.e., distribute or share) your writing with others. For example, you could “publish” your writing by printing it to a flyer, but you would need to consider where to post or hand out your flyer to “circulate” it to your targeted audience.
 
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

@@ -3,10 +3,10 @@ title: 'Collaborating Online: Digital Strategies for Group Work'
 author:
 - name: Anthony T. Atkins
 short-title: Collaborating Online
-short-authors: Atkins
+short-authors: Anthony T. Atkins
 volume: 1
 year: 2010
-start-page: 232
+start-page: 235
 source-file: atkins--collaborating-online.pdf
 volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
@@ -14,33 +14,24 @@ license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 16
 images-of-text:
 - figure-p013-1.png
+start-page-locked: true
 ---
-
 # Introduction
 
-Much of what you do in school, on the job, and in your everyday life involves the ability to work well with others.* Here, in college, your teachers will ask you to collaborate or work together in a number of ways. For example, you may be paired with one person to complete an in-class assignment, or you may be required to work with a group of three or four of your classmates to complete a semester-long project. Collaborative activities and assignments may occur in a number of your classes (English, Business, History, and Political Science to name a few). You may work with non-profit organizations, for instance, where you and your classmates develop a newsletter or brochure, or you may compose a grant to help a local organization build a park near your neighborhood. Group assignments like these require you and your group members to work efficiently, and require everyone to contribute to the project equally. Your teachers are looking for how well you can manage tasks, orchestrate togetherness, and demonstrate that everyone can work together productively to complete a project as a team or a group. Even though working in groups can be challenging,
+Much of what you do in school, on the job, and in your everyday life involves the ability to work well with others.[^licence] Here, in college, your teachers will ask you to collaborate or work together in a number of ways. For example, you may be paired with one person to complete an in-class assignment, or you may be required to work with a group of three or four of your classmates to complete a semester-long project. Collaborative activities and assignments may occur in a number of your classes (English, Business, History, and Political Science to name a few). You may work with non-profit organizations, for instance, where you and your classmates develop a newsletter or brochure, or you may compose a grant to help a local organization build a park near your neighborhood. Group assignments like these require you and your group members to work efficiently, and require everyone to contribute to the project equally. Your teachers are looking for how well you can manage tasks, orchestrate togetherness, and demonstrate that everyone can work together productively to complete a project as a team or a group. Even though working in groups can be challenging, the truth is that much of what you will do both here in college and on the job occurs as a group effort. Indeed, collaboration with others can be difficult. What follows are some productive technological alternatives to face-to-face collaboration. In this chapter of *Writing Spaces* you will learn more about:
 
-the truth is that much of what you will do both here in college and on the job occurs as a group effort. Indeed, collaboration with others can be difficult. What follows are some productive technological alternatives to face-to-face collaboration. In this chapter of *Writing Spaces* you will learn more about:
-
-• Assessing the project or task;
-
-• Using technology to organize the project;
-
-• Using technology to present the project.
+- Assessing the project or task;
+- Using technology to organize the project;
+- Using technology to present the project.
 
 # Assessing the Project or Task
 
 In this section we will consider the following questions:
 
-• What does the project entail? What is its purpose?
-
-• How long should the project take?
-
-• How many group members are needed or required, and what
-
-> should each one do?
-
-• What will be each group member’s role?
+- What does the project entail? What is its purpose?
+- How long should the project take?
+- How many group members are needed or required, and what should each one do?
+- What will be each group member’s role?
 
 Teachers or employers request a number of tasks or projects that require collaborating with others. Sometimes group tasks can last for one hour, and sometimes group tasks can last for several months (and sometimes even years, depending on the nature of the project and its purpose). For example, in a classroom, you might be asked to complete a quick group project within the fifty minute class period, or you may be asked to complete a month-long group project. Projects in a classroom are usually completed for a grade, whereby projects completed for an employer or businesses are evaluated as part of your job performance. Once you and your group members have been assigned a specific project, it is important to have a meeting to assess the project and all of its facets or components, and so you can get to know your group members.
 
@@ -58,13 +49,9 @@ Both Project A and B provide examples of ways that group work may be assigned in
 
 In this section, we will consider the following questions:
 
-• Which technology will work best for a specific project?
-
-• Should you use or do you need multimedia files and docu-
-
-> ments?
-
-• What kind of editing and revising is required or needed?
+- Which technology will work best for a specific project?
+- Should you use or do you need multimedia files and documents?
+- What kind of editing and revising is required or needed?
 
 Many free technologies are available to help organize collaborative projects. Because Web 2.0 technologies like wikis and Google Docs are so common, they lend themselves to easy use when collaborating with others. Using technologies to organize group work and projects can make group work more productive, alleviate problems with group members who are absent (or who do not participate), and cost nothing to use. They are also easily accessible. A collaborative technology like a wiki can help group members organize their contributions, respond to others’ ideas, communicate with members of the group (easily forwarding links or electronic documents, for example), and facilitate a way to present the final group project to an audience. While there are a number of these technologies out there, wikis (like Wetpaint, PBWorks, or Wikispaces) and project management tools (like Google Docs) will serve as examples here of how to orchestrate a productive group work experience for you and your group members.
 
@@ -80,12 +67,12 @@ In Projects A and B, the wiki serves as a “house,” meaning this is where all
 
 3. Significantly, each member should contribute to the wiki in their specified area, or in their own room, but should also be visiting the other members’ areas---or rooms---to provide helpful feedback and ideas as needed.
 
-![A Wikispaces page called newsletterproject99, open on a tab reading Project A Example Wiki. Tabs across the top offer page, discussion, history and notify me; a sidebar lists Newsletter Content, Newsletter Design and Newsletter Development; a column of advertisements runs down the right.](assets/figure-p007-1.jpg)\
+![A Wikispaces page called newsletterproject99, open on a tab reading Project A Example Wiki. Tabs across the top offer page, discussion, history and notify me; a sidebar lists Newsletter Content, Newsletter Design and Newsletter Development; a column of advertisements runs down the right.](assets/figure-p007-1.jpg){width=328.5pt}\
 Figure 1. The wiki for Project A.
 
 Similarly, Project B integrates wikis and Google Docs by following similar principles. For example, in Project B, each of the three students created their own page (room) within the wiki (house) that the teacher created for them. Each of their projects was located within the wiki, making it easy for the members of Project B to read and respond to each other’s work (visit each other’s rooms).
 
-![A Google Docs presentation open in the editor, Web 2.0, Research, and Video, on slide 2 of 7. The slide, styled as a blackboard, is headed Web 2.0 and Research and lists expanding and organising research, integrating visuals, collaborating with others, sharing ideas and findings, and organising websites and bookmarks. Thumbnails of the other slides run down the left.](assets/figure-p008-1.jpg)\
+![A Google Docs presentation open in the editor, Web 2.0, Research, and Video, on slide 2 of 7. The slide, styled as a blackboard, is headed Web 2.0 and Research and lists expanding and organising research, integrating visuals, collaborating with others, sharing ideas and findings, and organising websites and bookmarks. Thumbnails of the other slides run down the left.](assets/figure-p008-1.jpg){width=330.9pt}\
 Figure 2. The wiki for Project B.
 
 In Project B, all three students were expected to create their own projects, but were encouraged to collaborate with the other students working on individual projects for help with revising, brainstorming research questions, and finding articles or other multimedia files that could help another student. Working together was the best course of action because each group member had a detailed project that required a high quality product. The wiki allowed group members to post and share information with each other. Together, Project B group members felt that using a wiki would be the best technology to use for collaborating and sharing each others’ work and progress.
@@ -96,17 +83,9 @@ There are a number of ways to share documents on a wiki, but an easy option is t
 
 With each group project, you will want to determine the best technological tool to complete the task. In Projects A and B, a wiki and Google Docs seem to be the best tools for the purpose, but it should be noted that there are a number of many Internet communication and productivity tools available (blogs, Facebook, drop.io file sharing, and instant messaging are some other tools that could assist you), and each group should determine what works best for that particular group and that particular project. Questions you might think about when determining which tool to use are:
 
-• Will documents need to be edited, revised, or otherwise
-
-> changed?
-
-• Will group members need to be able to upload multimedia files
-
-> and documents, and if so, what kinds and how large are they?
-
-• Will documents need to be shared with more than assigned
-
-> group members?
+- Will documents need to be edited, revised, or otherwise changed?
+- Will group members need to be able to upload multimedia files and documents, and if so, what kinds and how large are they?
+- Will documents need to be shared with more than assigned group members?
 
 Answering these questions can help you determine the best technological tool for the task.
 
@@ -120,13 +99,9 @@ Once the project is complete, often you are asked to present the project to the 
 
 In this section we will consider the following questions:
 
-• What type of presentation (or end product) is required?
-
-• What tools will best help the group deliver a coherent presenta-
-
-> tion of the project?
-
-• What technologies can help create the presentation?
+- What type of presentation (or end product) is required?
+- What tools will best help the group deliver a coherent presentation of the project?
+- What technologies can help create the presentation?
 
 Often, group work requires the presentation of the project to the class, teacher and/or people invested in the project. Presentations can take various forms. What kind of presentation you create is determined largely by the nature of the project itself. For example, if the group project you completed involved many numbers or statistics, you might consider creating graphs and charts to display the statistics in an honest and visually appealing format. Web 2.0 technologies can aid in this part of the project, too. Let’s look at the two projects described earlier.
 
@@ -138,34 +113,26 @@ The posters were created by another software program that was also shared electr
 
 As you will discover in your own projects, creating presentations in Google Docs functions like a review system that allows you and your classmates to access the presentations from home, encourages group
 
-![A Google Docs presentation open in the editor, titled Newsletter Presentation, on its only slide. The slide is styled as a blackboard and reads Newsletter Presentation above a selected text box containing Group 4.](assets/figure-p012-1.jpg)\
+![A Google Docs presentation open in the editor, titled Newsletter Presentation, on its only slide. The slide is styled as a blackboard and reads Newsletter Presentation above a selected text box containing Group 4.](assets/figure-p012-1.jpg){width=341.5pt}\
 Figure 3. An example Google Doc presentation in edit mode.
 
-![A Wikispaces site called atkins2008-2009, open on a home page reading "Wiki site for students and their individual projects". The sidebar lists student pages and the stages of a project; a column of advertisements runs down the right.](assets/figure-p012-2.jpg)\
+![A Wikispaces site called atkins2008-2009, open on a home page reading "Wiki site for students and their individual projects". The sidebar lists student pages and the stages of a project; a column of advertisements runs down the right.](assets/figure-p012-2.jpg){width=327.6pt}\
 Figure 4. Project B’s Google Doc presentation in edit mode.
 
 members to participate, and increases the quality of work produced by the group. When presentations are meant to be interactive, having the project and presentation in an electronic format will allow others to participate in your project and further illustrate the time, work, and effort put into a specific project.
 
-![A conference poster by Amanda Cosgrove for the UNCW Department of English, headed Revisiting Grammar and Punctuation in the Writing Classroom: The Perspective Student. Two panels, Grammar and E-Grammar, each hold survey statements above bar charts: whether students and teachers are addressing grammar in English 101 and 201, whether English professors do and should spend class time teaching formal grammar, and whether texting and instant messaging influence or should change formal grammar rules. A screenshot of an instant-message window sits between them.](assets/figure-p013-1.png)\
+![A conference poster by Amanda Cosgrove for the UNCW Department of English, headed Revisiting Grammar and Punctuation in the Writing Classroom: The Perspective Student. Two panels, Grammar and E-Grammar, each hold survey statements above bar charts: whether students and teachers are addressing grammar in English 101 and 201, whether English professors do and should spend class time teaching formal grammar, and whether texting and instant messaging influence or should change formal grammar rules. A screenshot of an instant-message window sits between them.](assets/figure-p013-1.png){width=339.3pt}\
 Figure 5. Final version of the poster. (© 2008 Amanda Cosgrove.)
 
 # Review
 
 Working in a collaborative environment can be tricky and certainly if group members decide not to contribute, it can become more challenging than it should be. There are a number of ways to improve the quality of group work. Assessing your project or what you have been asked to do is the first step in determining how best to proceed. Once groups have been formulated, having an initial group meeting is imperative. If your teacher does not provide time during class, you could meet face-to-face in the library, a coffee shop, or if you are taking the course as a distance or online course, hold a phone conference using a free service such as FreeConferenceCall.com, Skype, or talk online in a chat room. During this meeting, it is important to determine group member roles. What should each group member do to help facilitate the completion of a project? Remember to consider the following when getting ready for group work:
 
-• What does the project entail? What is its purpose?
-
-• How long should the project take?
-
-• How many group members are needed or required and what
-
-> should each one do?
-
-• What technologies can help the group complete the project
-
-> collaboratively?
-
-• What is the best way to present the project?
+- What does the project entail? What is its purpose?
+- How long should the project take?
+- How many group members are needed or required and what should each one do?
+- What technologies can help the group complete the project collaboratively?
+- What is the best way to present the project?
 
 The newsletter project (Project A), ended successfully. Using a wiki called Wikispaces, the group was able to post all content concerning the newsletter to the wiki for everyone to view and evaluate. Because all group members could follow the progress of the newsletter on the wiki, all group members were able to communicate and share information, manage their deadlines, and complete their tasks in a timely manner. The group could also share the wiki and other project information with the non-profit organization’s stakeholders. Keeping the client organization up-to-date with the progress of the project is an important positive attribute to using Web 2.0 tools to develop collaborative projects. The presentation of the project included a Google Doc with links to pertinent material associated with how group member contributed directly to the project, which included research gathered about the organization and the adaptation of a logo/image. The group maintained a large house filled with rooms of information that was easy to mange, access, and use. Indeed, the work and contributions of group members, the full development of the project, and the endproduct delivered are a direct result of employing Web 2.0 tools like wikis and Google Docs. When assigned a group task or group project, you should consider what free digital tools are available that can most help you and your group members organize the project.
 
@@ -179,10 +146,10 @@ The newsletter project (Project A), ended successfully. Using a wiki called Wiki
 
 # Notes
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.
-
 [^1]: The students were required to create a poster for a presentation to faculty, and in this situation the students simply stood next to their poster and explained the project to those who chose to stop by and review them. The students were also required to provide a more formal presentation of their work in a classroom setting (where a computer and LCD projector could also be used).
 
 [^2]: Wikipedia controls the edits of some entries more than others; they also allow anonymous edits for some entries. Users should read the restrictions and limitations surrounding some Wikipedia entries.
 
 [^3]: For those who simply want access to Google Docs, they can create an account using a school email address. In other words, a full Google account is not necessary for access to Google Docs.
+
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.

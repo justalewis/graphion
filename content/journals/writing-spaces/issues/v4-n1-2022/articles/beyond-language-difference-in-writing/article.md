@@ -2,25 +2,24 @@
 title: 'Beyond Language Difference in Writing: Investigating Complex and Equitable Language Practices'
 author:
 - name: Cristina Sánchez-Martín
-abstract: The goal of this essay is to inquire about the role of language difference in the learning of writing, especially in academic settings where normative and exclusionary views of language and writing dominate.* The essay begins with the description of a recipe, a genre that includes explicit examples of language difference to explain how a translingual approach to writing can be inclusive of practices seen as “linguistically different” and create opportunities for equity in the ways we think about writing. Next, it questions why talking about language diversity in the composition classroom continues to be a topic that is still marginal, since it is largely discussed in relation to pop-culture or traditional “non-academic” genres, like the recipe. The essay ends with some questions for writers to look at all the complexities of their practices in relation to ideologies and the conditions of their environments so that they can maximize opportunities for equity.
+abstract: The goal of this essay is to inquire about the role of language difference in the learning of writing, especially in academic settings where normative and exclusionary views of language and writing dominate.[^licence] The essay begins with the description of a recipe, a genre that includes explicit examples of language difference to explain how a translingual approach to writing can be inclusive of practices seen as “linguistically different” and create opportunities for equity in the ways we think about writing. Next, it questions why talking about language diversity in the composition classroom continues to be a topic that is still marginal, since it is largely discussed in relation to pop-culture or traditional “non-academic” genres, like the recipe. The essay ends with some questions for writers to look at all the complexities of their practices in relation to ideologies and the conditions of their environments so that they can maximize opportunities for equity.
 short-title: Beyond Language Difference in Writing
-short-authors: Sánchez-Martín
+short-authors: Cristina Sánchez-Martín
 volume: 4
 year: 2022
-start-page: 224
+start-page: 269
 chapter-number: 16
 source-file: sanchez-martin.pdf
 volume-title: Writing Spaces 4
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 280
 ---
-
 # Introduction: A Recipe for Thinking about Language Difference in Writing
 
-What was the last meal you cooked, or if you don’t cook, what was the last meal you ordered at a restaurant? And what does this have to do with
-
-language and writing? In this essay, I begin describing a recipe, a genre that includes explicit examples of language difference to explain how our approach to writing can be inclusive of practices seen as “linguistically diverse” and create opportunities for equity in the ways we think about writing in a US composition context.
+What was the last meal you cooked, or if you don’t cook, what was the last meal you ordered at a restaurant? And what does this have to do with language and writing? In this essay, I begin describing a recipe, a genre that includes explicit examples of language difference to explain how our approach to writing can be inclusive of practices seen as “linguistically diverse” and create opportunities for equity in the ways we think about writing in a US composition context.
 
 Let me turn back to the question I started with. For me, preparing a meal tends to involve using recipes like “Spicy shrimp ceviche” or “Aguachile.” This meal is one of my favorites of all time and it consists of “raw” fish that has been marinated in citrus juice and it is put together with veggies like cucumber, onion, tomato, etc. Ceviche is a common dish in Latin America, especially in Perú and México , but you can find recipes to make it in the *Food Network* website and many other blogs and cookbooks for a US audience. The specific recipe I will describe next is published in a book called *Claudia’s Cocina*, and it includes textual choices that do not fit in with notions of “Standard Written English” (SWE).
 
@@ -44,9 +43,9 @@ Rosina Lippi-Green, a sociolinguist, explains that the idea of “standard Ameri
 
 2. Sociolects, which refer to all the social traits---often a combination of them, that inform language practices like “age,” “profession,” “ethnicity,” “gender,” etc. (For example, you might have noticed that your grandparents are not familiar with some of the expressions and words you use to communicate and that is, in part, due to the age gap);
 
-3. Idiolects, unique language patterns that are distinctive from everyone else’s. Richard Nordquist uses a fictional example from the TV show *Parks and Recreation* to illustrate what idiolects are. He refers to what the character played by Aziz Ansari (Tom, in the show) says about his own language: “*Zerts* are what I call desserts. *Traytrays* are entrees. I call sandwiches *sammies, sandoozles*, or *Adam* *Sandlers*. Air conditioners are *cool blasterz*, with a *z*. I don’t know where that came from.” As Tom humorously explains in the show, he has a unique way of using language based on his personality and other factors that he is even not aware of. As a teacher of writing, I have talked about these two myths (mono-
+3. Idiolects, unique language patterns that are distinctive from everyone else’s. Richard Nordquist uses a fictional example from the TV show *Parks and Recreation* to illustrate what idiolects are. He refers to what the character played by Aziz Ansari (Tom, in the show) says about his own language: “*Zerts* are what I call desserts. *Traytrays* are entrees. I call sandwiches *sammies, sandoozles*, or *Adam Sandlers*. Air conditioners are *cool blasterz*, with a *z*. I don’t know where that came from.” As Tom humorously explains in the show, he has a unique way of using language based on his personality and other factors that he is even not aware of.
 
-lingualism and standard language) with my students on many occasions, realizing that a view of language and writing beyond those myths does not just describe the practices of people like me, who are multilingual, but also of those who see themselves as monolingual. When language practices are understood beyond these myths, they are translingual (the language that you use can’t be 100% measured as belonging to one single language and one single modality). Most of the time, these conversations happen when we discuss types of writing like recipes, menus, posters, street or protest signs, songwriting, poems, infographics, comics, maps, social media, etc., which tend to offer opportunities for creativity, and thus, “non-normative” language practices.
+As a teacher of writing, I have talked about these two myths (monolingualism and standard language) with my students on many occasions, realizing that a view of language and writing beyond those myths does not just describe the practices of people like me, who are multilingual, but also of those who see themselves as monolingual. When language practices are understood beyond these myths, they are translingual (the language that you use can’t be 100% measured as belonging to one single language and one single modality). Most of the time, these conversations happen when we discuss types of writing like recipes, menus, posters, street or protest signs, songwriting, poems, infographics, comics, maps, social media, etc., which tend to offer opportunities for creativity, and thus, “non-normative” language practices.
 
 As part of our discussions, the notions of “appropriateness” or “using proper language” always come up, too. There are situations, especially in academic contexts, where our interest in “appropriateness” may lead us to ignore the reality of language difference. But the truth is that language difference exists even in academic situations---as Pennycook explains, English is “always in translation.” What I have learned by talking to students and other colleagues about this, is that visually identifying “language difference” in actual writing seems to be very difficult because monolingualism and standard language ideologies are so stuck in our minds and in the material environments surrounding us (institutions, textbooks, journals, policies, etc.).
 
@@ -78,9 +77,9 @@ To answer these questions, it is useful to consider “bigger” issues, rather 
 
 2. The lived and sensorial experiences of language practices, like “are you blaming yourself for your writing and language abilities or is there is something beyond your control at stake? How does a particular writing situation and the expectations attached to it make you feel as you try to use your knowledge?” For example, Gloria Anzaldúa expresses that the lack of recognition of her language is as if her tongue, the actual organ, was cut from her body.
 
-3. The environments where you write and the material conditions in it, like “how do the textbooks, assignments, and readings for this class speak about language? Are they reflective of and welcoming of language difference in ethical ways or do they reinforce social hierarchies and racism”? Now, let me clarify that, unfortunately, these questions will not au-
+3. The environments where you write and the material conditions in it, like “how do the textbooks, assignments, and readings for this class speak about language? Are they reflective of and welcoming of language difference in ethical ways or do they reinforce social hierarchies and racism”?
 
-tomatically produce the “right” environment where all of a sudden and magically, we will all be able to make sense using everything we know, in whatever languages we choose to do so. That won’t happen. Undoing the biases and discriminatory ideologies that have shaped all human activity for centuries takes time and intentional collective efforts. But, at least, you will be better equipped to understand why it is that sometimes using jargon, code-meshing, and being creative with language beyond standard and monolingual norms is okay and other times it is not. And perhaps, by identifying how a specific writing requirement or situation makes you feel, you can find your way around it, or by realizing that the conditions under which you write are already putting some writers at a disadvantage, you might start a conversation and negotiate a solution to it.
+Now, let me clarify that, unfortunately, these questions will not automatically produce the “right” environment where all of a sudden and magically, we will all be able to make sense using everything we know, in whatever languages we choose to do so. That won’t happen. Undoing the biases and discriminatory ideologies that have shaped all human activity for centuries takes time and intentional collective efforts. But, at least, you will be better equipped to understand why it is that sometimes using jargon, code-meshing, and being creative with language beyond standard and monolingual norms is okay and other times it is not. And perhaps, by identifying how a specific writing requirement or situation makes you feel, you can find your way around it, or by realizing that the conditions under which you write are already putting some writers at a disadvantage, you might start a conversation and negotiate a solution to it.
 
 # Recommendations for Thinking about Language in Complex and Equitable Ways
 
@@ -90,9 +89,9 @@ How about your own writing practices, especially those that you do for a class? 
 
 2. Choose types of writing that create space for some language experimentation or creativity. If you think they do not allow for language difference, then ask your professor about it, clarifying your intentions and why using language difference is important to you. Identify strategies to negotiate its use, for example, by adding notes in parenthesis, translating, using images, etc. Find other texts where some of these strategies are used, analyze them, and build your own based on the examples you found.
 
-3. When you are reading other writers’ work and you have to peer-review or peer-assess it, consider your own biases as you present your feedback. Think about questions like “why is it that I am asking the writer about that one expression? What does that say about my own language ideologies and understanding of ‘appropriateness’? Why would that expression stand out to me and other readers? In what ways is the type of writing itself discouraging the writer from using language difference? What am I learning that I don’t know about language from this writer?” Responding to these questions about the genre I presented at the begin-
+3. When you are reading other writers’ work and you have to peer-review or peer-assess it, consider your own biases as you present your feedback. Think about questions like “why is it that I am asking the writer about that one expression? What does that say about my own language ideologies and understanding of ‘appropriateness’? Why would that expression stand out to me and other readers? In what ways is the type of writing itself discouraging the writer from using language difference? What am I learning that I don’t know about language from this writer?”
 
-ning of this essay seems fairly easy because the situation itself requires more explicit uses of language difference outside of traditional ways of thinking about language and writing. What about other situations where these conversations are more marginal? Well, responding to the questions above can be part of your toolkit to understand why certain language practices and identities are (or are not) integral to any other kind of writing. They can also help to think about why all those writers who do not match the unreal expectations of standard and monolingual myths are othered when they think about their writing in traditional ways. If you are one of those writers, I hope this essay has contributed to affirming your practices and encourage you to strategically integrate them. Ultimately, our collective efforts will foster equitable approaches to the learning of writing.
+Responding to these questions about the genre I presented at the beginning of this essay seems fairly easy because the situation itself requires more explicit uses of language difference outside of traditional ways of thinking about language and writing. What about other situations where these conversations are more marginal? Well, responding to the questions above can be part of your toolkit to understand why certain language practices and identities are (or are not) integral to any other kind of writing. They can also help to think about why all those writers who do not match the unreal expectations of standard and monolingual myths are othered when they think about their writing in traditional ways. If you are one of those writers, I hope this essay has contributed to affirming your practices and encourage you to strategically integrate them. Ultimately, our collective efforts will foster equitable approaches to the learning of writing.
 
 # Works Cited
 
@@ -106,7 +105,7 @@ Lippi-Green, Rosina. *English with an Accent: Language, Ideology, and Discrimina
 
 Nordquist, Richard. “Idiolect (Language).” *ThoughtCo,* 3 Jul. 2019, https://www. thoughtco.com/idiolect-language-term-1691143.
 
-*Online Etymology Dictionary*. https://www.etymonline.com/. Accessed 18 Mar. 2021. Pennycook, Alastair. “English as a Language Always in Translation.” *European* *Journal of English Studies*, vol. 12, no. 1, Apr. 2008, pp. 33--47, doi:10.1080/ 13825570801900521.
+*Online Etymology Dictionary*. https://www.etymonline.com/. Accessed 18 Mar. 2021. Pennycook, Alastair. “English as a Language Always in Translation.” *European Journal of English Studies*, vol. 12, no. 1, Apr. 2008, pp. 33--47, doi:10.1080/ 13825570801900521.
 
 Sandoval, Claudia. *Claudia’s Cocina: A Taste of Mexico.* Stewart, Tabori, & Chang, 2016.
 
@@ -116,54 +115,14 @@ Young, Vershawn Ashanti. “Should Writers Use They Own English?” *Iowa Journa
 
 Conversations about language difference and its relationship to writing are not just shaped by our own interests and practices, but are also determined by the space that is made or not for it in our teaching, programs, resources, etc. As a teacher, these are some activities that have contributed to making “space” in my own contexts for language difference in complex ways, despite surrounding dominant ideologies and requirements. To enable students’ self-inquiry processes about their own language practices, students can be asked to respond to the following activities:
 
-1. Think about: what are some of the language myths you know? Have
+1. Think about: what are some of the language myths you know? Have you ever been “corrected” based on your language practices? Have you ever corrected anyone? What do those “corrections” and “language myths” tell you about people’s language preferences and the ways society works?
 
-you ever been “corrected” based on your language practices? Have you
+2. Take a “language difference walk” on campus and document (observe and write down) how language practices change depending on the environment you are in (cafeteria, class, students’ building, gym, hallway, library, etc.), the modalities used in the genres (visuals, color, size, gestures, spatial arrangement, sound, etc.), the material used (paper, new technologies, chalk, spoken conversations), the people involved and their perceived identities, and any other factor you find relevant to those language practices. What does “language appropriateness” mean in each situation? Who defines it? Why? What counts as a successful language?
 
-ever corrected anyone? What do those “corrections” and “language
+3. Document your language practices for a day across various genres (social media genres, email, text, posters, signs, writing for different classes, etc.), in different spaces and when different audiences are involved.
 
-myths” tell you about people’s language preferences and the ways so-
+What does “language appropriateness” mean in each situation? Who defines it? Why? What counts as successful language in those cases?
 
-ciety works?
+4. Share your notes with your peers and listen to theirs. In what ways do the language practices you documented differ from everyone else’s or not? What have you learned about language that you didn’t know before? How does the creative/ non-normative use of language make you all feel?
 
-2. Take a “language difference walk” on campus and document (observe
-
-and write down) how language practices change depending on the
-
-environment you are in (cafeteria, class, students’ building, gym, hall-
-
-way, library, etc.), the modalities used in the genres (visuals, color, size,
-
-gestures, spatial arrangement, sound, etc.), the material used (paper,
-
-new technologies, chalk, spoken conversations), the people involved
-
-and their perceived identities, and any other factor you find relevant to
-
-those language practices. What does “language appropriateness” mean
-
-in each situation? Who defines it? Why? What counts as a successful
-
-language?
-
-3. Document your language practices for a day across various genres (so-
-
-cial media genres, email, text, posters, signs, writing for different class-
-
-es, etc.), in different spaces and when different audiences are involved.
-
-What does “language appropriateness” mean in each situation? Who
-
-defines it? Why? What counts as successful language in those cases?
-
-4. Share your notes with your peers and listen to theirs. In what ways
-
-do the language practices you documented differ from everyone else’s
-
-or not? What have you learned about language that you didn’t know
-
-before? How does the creative/ non-normative use of language make
-
-you all feel?
-
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

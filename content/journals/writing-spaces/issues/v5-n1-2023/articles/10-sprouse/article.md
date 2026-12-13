@@ -4,10 +4,10 @@ author:
 - name: Michelle Sprouse
 abstract: Students are often encouraged to annotate while reading.[^1] However, annotation is often framed as an individual undertaking, a conversation between a reader and text. This chapter repositions annotation in the writing classroom as a social activity that can support students’ literacy development. Beginning with opportunities for students to reflect on their experiences with annotation, the chapter argues that social annotation can help students practice reading for different purposes as members of learning communities. Using examples from writing students and public annotators, students will learn about social annotation in classroom and public contexts. Students will then consider several affordances of social annotation technologies---expanded marginal space, hashtagging, and multimedia enrichment---that they can use for more productive marginal conversations. Because navigating a core text and its annotations can be challenging, the chapter concludes with a discussion of reading workflows that integrate skimming, close reading, and extending to help students get the most from social annotation.
 short-title: Reading in Conversation
-short-authors: Sprouse
+short-authors: Michelle Sprouse
 volume: 5
 year: 2023
-start-page: 142
+start-page: 152
 chapter-number: 10
 source-file: 10Sprouse.pdf
 volume-title: Writing Spaces 5
@@ -20,11 +20,10 @@ images-of-text:
 - figure-p006-1.png
 - figure-p007-1.png
 - figure-p009-1.png
+start-page-locked: true
+teacher-start-page: 165
 ---
-
-Easing open the cover of J.D. Salinger’s *Nine Stories* that I annotated two decades ago, I can see in the rounded letters of my adolescent handwriting are notes about Salinger’s life and the underlined heading “3 Themes” followed by the bulleted points “communication, innocence of children, perversion of adults.” Squeezed on the bottom of a page
-
-much later in the book was my annotation, “Ramona’s glasses---child’s view, scratched.” Even though the term paper they helped me to write has been lost, the first steps on my journey toward becoming an English scholar remain mapped in the pages.
+Easing open the cover of J.D. Salinger’s *Nine Stories* that I annotated two decades ago, I can see in the rounded letters of my adolescent handwriting are notes about Salinger’s life and the underlined heading “3 Themes” followed by the bulleted points “communication, innocence of children, perversion of adults.” Squeezed on the bottom of a page much later in the book was my annotation, “Ramona’s glasses---child’s view, scratched.” Even though the term paper they helped me to write has been lost, the first steps on my journey toward becoming an English scholar remain mapped in the pages.
 
 An annotation is a note added to text. Like many of my students, you may have had experience annotating in high school. Perhaps your teachers asked you to add notes to printed documents or in the margins of paperback books. You may have used digital annotation tools. But, if you’re like many of my students, annotation might have been a reading strategy you practiced alone.
 
@@ -32,7 +31,7 @@ In this essay, I will introduce you to social annotation, a practice where group
 
 Whether you are an annotation expert or novice, I invite you to make and share your own annotations on this chapter. You might use Hypothesis (web.hypothes.is/start) or another tool suggested by your instructor. There are questions embedded throughout to help you reflect on your own reading practices and to engage in conversation with others as you read. I also hope you will feel inspired to respond to other parts of this chapter.
 
-Let’s start by reflecting on your own experiences. *What experiences have* *you had with annotation? How might those experiences prepare you to read in* *community with others?*
+Let’s start by reflecting on your own experiences. *What experiences have you had with annotation? How might those experiences prepare you to read in community with others?*
 
 # Learning is Social
 
@@ -40,7 +39,7 @@ Annotation has been practiced for thousands of years as a way to improve reading
 
 But new tools for digital social annotation afford readers new possibilities not only for making annotations that are shared with others, but also for annotating at the same time and across distances. Digital annotation thus creates a more expansive space for the social practice of annotation.
 
-Let’s pause again. *Whether written into the margins of texts, integrated* *into the print, or digitally superimposed, in what contexts have you encountered annotations written by another person? In what ways have you shared* *your annotations with other readers?*
+Let’s pause again. *Whether written into the margins of texts, integrated into the print, or digitally superimposed, in what contexts have you encountered annotations written by another person? In what ways have you shared your annotations with other readers?*
 
 When I annotated in high school, I thought all annotations focused on the literary elements of texts. But I’ve learned since, by annotating and reading with others, that different communities of readers annotate for different purposes. In a composition course, successful reading may differ depending on a writer’s purpose. Seeing what and how you are reading is an important first step toward more effective reading. Social annotation can help you practice reading for different purposes.
 
@@ -52,7 +51,7 @@ Learning is a social act; we learn from others and from helping others learn. Wh
 
 In the sections below, I will share examples of how writing students use social annotation to engage in conversations through course-based and public social annotation.
 
-# Course-Based Social Annotation
+## Course-Based Social Annotation
 
 You are an important part of your classroom community. Through social annotation, you can contribute to conversations about reading and writing to enrich learning in the course, much like when you participate in class discussions.
 
@@ -64,19 +63,19 @@ Reading others’ annotations can help you see more in the text than you might f
 
 You might help your classmates, for example, notice the significance of a term that they might otherwise overlook. Reading their annotations can also give you insight into what matters to other readers. This knowledge can help you learn about others’ perspectives. As a writer, this insight might help you see how people respond differently to the same writerly choice, or how a readers’ experiences shape their interpretation of an argument.
 
-My students were reviewing research papers for our class and encountered a number of citation strategies. In their readings, Elizabeth and Tom[^1] used their annotations to raise important questions about the citation strategies they were encountering (Fig. 1):
+My students were reviewing research papers for our class and encountered a number of citation strategies. In their readings, Elizabeth and Tom[^2] used their annotations to raise important questions about the citation strategies they were encountering (Fig. 1):
 
-![Two pairs of student annotations in a reading tool. In the first, one student asks whether citations go whenever a name is mentioned or at the end of the sentence, and another asks whether this is the format for this kind of paper. In the second, one notes that another strategy is to use numbers to refer to works cited, and another says they are a little bit confused about how the process works.](assets/figure-p004-1.png)\
+![Two pairs of student annotations in a reading tool. In the first, one student asks whether citations go whenever a name is mentioned or at the end of the sentence, and another asks whether this is the format for this kind of paper. In the second, one notes that another strategy is to use numbers to refer to works cited, and another says they are a little bit confused about how the process works.](assets/figure-p004-1.png){width=315.0pt}\
 Figure 1. Screenshot of student annotations exploring citation strategies. (Permission to use this image was obtained from students.)
 
 Your classmates might also ask questions to which you can respond. In the annotations below (Fig. 2), Elizabeth is able to answer Cole’s question about an author’s cultural background.
 
-![A thread of three annotations. One student says they thought the discussion was about Chinese families and asks why not use the same introduction; a second answers that many people in Singapore are Chinese and the author is drawing on those experiences; the first replies that it is good to know and makes more sense.](assets/figure-p005-1.png)\
+![A thread of three annotations. One student says they thought the discussion was about Chinese families and asks why not use the same introduction; a second answers that many people in Singapore are Chinese and the author is drawing on those experiences; the first replies that it is good to know and makes more sense.](assets/figure-p005-1.png){width=316.2pt}\
 Figure 2. Screenshot of annotations with replies to student questions. (Permission to use this image was obtained from students.)
 
 Community is an important aspect of social annotation. So that you and your peers can learn well together, it is important to establish and follow norms for respectful communication. Treat the margins of your shared text like you would a physical classroom space, as a place where different opinions and experiences can be valued and discussed safely.
 
-# Public Annotation
+## Public Annotation
 
 In addition to building community within a class, social annotation also offers opportunities for you to contribute to conversations about texts with public audiences.
 
@@ -84,14 +83,14 @@ Have you ever wondered about the inspiration for the lyrics to your favorite son
 
 As I’m drafting this chapter, Harry Style’s song “As It Was” is number one on the Genius list. The first annotation (Fig. 3) combines the work of four contributors who have crafted an explanation of the introduction using quotes from interviews, links to his music video, and an analysis of how the line might fit with broader themes in Styles’ music (“Harry Styles As It Was Lyrics”). Ratings for the annotation as a whole and individual contributors help other readers evaluate the annotation.
 
-![A Genius lyrics page for a Harry Styles song, with one line of the opening highlighted and several more marked as annotated. The annotation panel at the right, credited to four contributors, explains that the child's voice on the lead single is his goddaughter Ruby, quotes an interview in which he describes her calling him every night before bed, and offers an alternative reading in which the child is speaking from the other side of a door.](assets/figure-p006-1.png)\
+![A Genius lyrics page for a Harry Styles song, with one line of the opening highlighted and several more marked as annotated. The annotation panel at the right, credited to four contributors, explains that the child's voice on the lead single is his goddaughter Ruby, quotes an interview in which he describes her calling him every night before bed, and offers an alternative reading in which the child is speaking from the other side of a door.](assets/figure-p006-1.png){width=315.0pt}\
 Figure 3. Screenshot of public annotation of Harry Styles’ “As It Was” lyrics by four contributors. This image does not fall within the CC license for this work.
 
 Public social annotation can help us to understand and share our interpretations of texts. Shared annotations can also help us to understand the responses readers might have to an authors’ writing choices.
 
 Figure 4 is an example of an annotation contributed to the UM Press Annotates project where readers were invited to add annotations to open access ebooks around several themes, including disability studies.
 
-![A public annotation by wmcleod, dated 8 March, on a passage from Susan Antebi's Embodied Archive about geopolitically rendered frameworks and eugenic itineraries. The annotator says that as someone with ADHD they have trouble processing dense language like this even after looking up the words, that a word like eugenics cannot be replaced because it is central, but that plain language matters when writing disability history so more disabled people can engage with their own stories. Tagged #UMPAnnotates and #DisabilityStudies.](assets/figure-p007-1.png)\
+![A public annotation by wmcleod, dated 8 March, on a passage from Susan Antebi's Embodied Archive about geopolitically rendered frameworks and eugenic itineraries. The annotator says that as someone with ADHD they have trouble processing dense language like this even after looking up the words, that a word like eugenics cannot be replaced because it is central, but that plain language matters when writing disability history so more disabled people can engage with their own stories. Tagged #UMPAnnotates and #DisabilityStudies.](assets/figure-p007-1.png){width=305.2pt}\
 Figure 4. Screenshot of wmcleod’s annotation of Susan Antebi’s Embodied Archive with the hashtags #UMPAnnotates and #DisabilityStudies. This image does not fall within the CC license for this work.
 
 Social annotator wmcleod responds to a passage in Susan Antebi’s *Embodied Archive: Disability in Post-Revolutionary Mexican Cultural Production* with a critique of the author’s language choices for her intended audience. As a writer, you can use this annotation to reflect on when and how you might choose to use technical vocabulary to make your own writing more accessible for a wider audience.
@@ -106,7 +105,7 @@ One way to think about affordances is to imagine the possible uses of the tools.
 
 There are three important affordances of digital, social annotation that you can leverage for more productive conversations: expansive marginal space, hashtag organization, and multimedia enrichment.
 
-# Expansive Marginal Space
+## Expansive Marginal Space
 
 If you’ve ever annotated a paperback book, you’ve probably found yourself short on space to write notes. One of the major affordances of digital and social annotation is the expansive marginal space.
 
@@ -114,14 +113,14 @@ Whereas I could hardly squeeze three words into the margins of the inexpensive p
 
 Use this extra space to share enough of your thinking so that others, including your future self, can converse with your ideas. Compare Evan’s two annotations below (Figs. 5-6). First, he makes a brief response that would fit into the margins of a trade paperback.
 
-![A single short annotation in a reading tool reading Very interesting point, with an anonymous grey avatar beside it.](assets/figure-p008-1.png)\
+![A single short annotation in a reading tool reading Very interesting point, with an anonymous grey avatar beside it.](assets/figure-p008-1.png){width=316.1pt}\
 Figure 5. Screenshot of brief student annotation, “Very interesting point.” (Permission to use this image was obtained from student.)
 
 While we can read how a bit about what he’s thinking, there’s not much to respond to. Visually, we can see too that there’s space for him to elaborate.
 
 Now read Evan’s longer annotation (Fig. 6).
 
-![A longer annotation reading that the student was really able to connect to the author in this story, as they too have left their house behind for college, and that they wonder what will change in their house while they are gone. A timestamp and a score field run along the foot.](assets/figure-p009-1.png)\
+![A longer annotation reading that the student was really able to connect to the author in this story, as they too have left their house behind for college, and that they wonder what will change in their house while they are gone. A timestamp and a score field run along the foot.](assets/figure-p009-1.png){width=315.0pt}\
 Figure 6. Screenshot of longer student annotation, “I was really able to connect to the author in this story as me too, leaving for college, have left my house behind. I wonder what will change in my house while I am gone.” (Permission to use this image was obtained from student.)
 
 Notice how this longer annotation more fully explains Evan’s thinking. In the expansive digital margins, more complete thoughts actually open space for a dialogue to develop. You might add to the conversation about how your home might change if you too are away for college.
@@ -130,7 +129,7 @@ Of course, just like in class, you don’t need an extended monologue that leave
 
 If you are composing a longer annotation, you might use line breaks as in the Genius example to separate points and make your annotations easier to skim on screens.
 
-# Hashtag Organization
+## Hashtag Organization
 
 As you share your thinking and begin to participate in marginal conversations, you may find yourself wanting a way to sort and organize the notes. Enter hashtags.
 
@@ -142,7 +141,7 @@ For your instructors and classmates, you might also create hashtags that signal 
 
 Hashtagging public annotations can also make conversations searchable within an annotation tool like Hypothesis or even across social media platforms.
 
-# Multimedia Enrichment
+## Multimedia Enrichment
 
 Not only can you add hashtags to existing resources on the web, but you can also embed multimedia resources within your annotations using most modern social annotation technologies.
 
@@ -162,13 +161,13 @@ One of the constraints social annotators may face is finding a path through an a
 
 There is no single path through a socially annotated text, or any text for that matter. But there are three flows readers can use to get the most from their readings: skimming, digging in, and extending.
 
-# Skimming
+## Skimming
 
 Skimming can give you an overview of the text and the conversation. Skim through the introduction and the conclusion and the headings of the text---what does it seem to be about?
 
 Skim through the social annotations. Are there any spots that seem, as my student Phil says, important because lots of folks have annotated them already? And, importantly, are there places where folks haven’t annotated that you might be able to add something new to the conversation?
 
-# Digging In
+## Digging In
 
 Social annotators often spend most of their time digging in. Many writers like to dig deep into the primary text first, reading carefully and sometimes annotating as they go. In their first full read, they might mostly ignore others’ annotations. Chloe, for example, prefers using tools that allow her to temporarily hide others’ annotations and highlights for a more focused first reading. When they finish the assigned text, they go back and dig into the annotations, reading carefully and crafting responses to their peers.
 
@@ -176,7 +175,7 @@ Other annotators choose a lateral dig that moves back and forth between the text
 
 I have worked with a few writers who prefer to dig into the social annotations first. You won’t have much to add to a conversation about a text you haven’t read. So, even if you start with a careful reading of the annotations, plan to dig into the text before you write your responses. Otherwise, you’ll miss out on the opportunity to develop your own thoughts and compare them to other writers. The direction you dig is up to you.
 
-# Extending
+## Extending
 
 Social annotators also extend their reading by sharing connections to other texts. Have you or other readers asked any questions that remain unanswered? If some research will help you answer them, do the research, add your answer, and cite or link to your source in the annotation. If you still can’t answer a peer’s question, consider marking it if your social annotation tool allows or add a reply that says you also have this question. This signals to other readers your interest in learning more and may help you to crowd source answers.
 
@@ -190,7 +189,7 @@ This practice of reviewing the reading prompts and summarizing his thoughts, he 
 
 Public annotation can help you to connect with other readers and writers---sharing knowledge well beyond the classroom.
 
-*What is your typical reading workflow? How do you anticipate it changing* *when you socially annotate?*
+*What is your typical reading workflow? How do you anticipate it changing when you socially annotate?*
 
 Taking the time to review your annotations will also teach you about yourself as a reader. Reviewing the social annotations, Tye learns about how his thinking compares to his peers, “I see things in a different way than I think most of my classmates do.” You can learn about your identity and strengths as a reader---what kinds of questions and ideas do you readily notice? You can also use your peers’ annotations to identify places to grow as a reader.
 
@@ -218,11 +217,16 @@ Jackson, H. J. *Marginalia: Readers Writing in Books*. Yale UP, 2001. “Harry S
 
 Kalir, Remi H., & Antero Garcia. *Annotation*. MIT Press, 2021. wmcleod. “This is not really related the content, but I do want to mention that as someone with ADHD (among other.” *Hypothesis,* 8 March 2022, https://www. fulcrum.org/epubs/f1881p00r?locale=en#/6/22[Antebi-0011]!/4/2[ch02]/2[header0201]/2/2[p68]/1:0.
 
-# Teacher Resources for “Reading in Conversation: A Writing Student’s Guide to Social Annotation” Overview and Teaching Strategies
+# Teacher Resources for “Reading in Conversation: A Writing Student’s Guide to Social Annotation”
 
-This essay is intended to help you make reading a visible practice in your classroom, whether that is face-to-face, virtual, or hybrid. I encourage instructors to assign “Reading in Conversation” early in the semester to set the stage for an ongoing investigation into the ways writers and communities of writers use reading to improve their practice. Other essays in *Writing* *Spaces* might be used as companion pieces that introduce how to read for different purposes:
+# Overview and Teaching Strategies
 
-> • Mike Bunn’s “How to Read Like a Writer,” • Ellen Carillo and Alice Horning’s “Effectively and Efficiently Reading the Credibility of Online Sources,” • Laura Bolin Carroll’s “Backpacks vs. Briefcases,” and • Karen Rosenburg’s “Reading Games: Strategies for Reading Scholarly Sources.”
+This essay is intended to help you make reading a visible practice in your classroom, whether that is face-to-face, virtual, or hybrid. I encourage instructors to assign “Reading in Conversation” early in the semester to set the stage for an ongoing investigation into the ways writers and communities of writers use reading to improve their practice. Other essays in *Writing Spaces* might be used as companion pieces that introduce how to read for different purposes:
+
+- Mike Bunn’s “How to Read Like a Writer,”
+- Ellen Carillo and Alice Horning’s “Effectively and Efficiently Reading the Credibility of Online Sources,”
+- Laura Bolin Carroll’s “Backpacks vs. Briefcases,” and
+- Karen Rosenburg’s “Reading Games: Strategies for Reading Scholarly Sources.”
 
 Students can practice the strategies outlined in these and other how-toread pieces using social annotation technologies.
 
@@ -236,30 +240,33 @@ Most importantly, use students’ annotations in your instruction. I suggest int
 
 Below, I offer four suggestions to extend social annotation in the classroom and in the public sphere.
 
-# Annotate the Syllabus
+## Annotate the Syllabus
 
 Remi Kalir (http://remikalir.com/courses/annotate-your-syllabus-2-0/) encourages instructors to have students annotate the syllabus. Do this and avoid the blank stares when you ask if there are any questions. They’ll be right there in the margins and so will your answers for students to refer back.
 
 I ask my students:
 
-> • What questions do you have about the syllabus? • What #RelatedExperience have you had? What will be #New for you? • What #Excites you? What #Concerns you? • Where do you see your #PersonalGoals reflected in the syllabus? What changes might you suggest better reflect your #PersonalGoals?
+- What questions do you have about the syllabus?
+- What #RelatedExperience have you had? What will be #New for you?
+- What #Excites you? What #Concerns you?
+- Where do you see your #PersonalGoals reflected in the syllabus? What changes might you suggest better reflect your #PersonalGoals?
 
 Then, repeat for the assignment sheets for each major unit.
 
-# Integrate Social Annotation into Peer Review
+## Integrate Social Annotation into Peer Review
 
 Social annotation practices can also be integrated into peer review. First, ask students to share their documents in your social annotation tool or a collaborative word processor like Google Docs. Then, ask students to annotate their own texts---pointing to the places and issues where they want to solicit feedback. Their peer reviewers can then continue the conversation in the margins, adding their own noticing as they write.
 
 Give students opportunities to synthesize their reviews in peer review letters or synchronous workshop sessions. You might even ask students to annotate their own texts with their revision goals and plans in response.
 
-# Use Social Annotation to Support Student Reflection
+## Use Social Annotation to Support Student Reflection
 
 For each unit, I ask students to write cover letters introducing their work. As part of letters, students review their annotations and reflect on how individual and social annotation supported their work as readers and writers. Not only does this support students in developing the metacognitive skills to connect their reading and writing, but their letters help me to reflect on the usefulness of the reading and annotation assignments to improve my instructional practice over time.
 
-# Converse with the Author
+## Converse with the Author
 
 Social annotation also affords opportunities to engage with authors. Projects like UM Press Annotates invite authors to share their work for social annotation. Students’ annotations can help to spark conversations with authors in the margins. Or, you might invite an author as a guest speaker for a course or event where they incorporate responses from readers.
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
 
-[^1]: All student names are pseudonyms.
+[^2]: All student names are pseudonyms.

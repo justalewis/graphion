@@ -2,32 +2,31 @@
 title: 'Looking for Trouble: Finding Your Way into a Writing Assignment'
 author:
 - name: Catherine Savini
-abstract: The main character in the movie *Misery* is a writer named Paul Sheldon, who after a serious car accident is “res cued” by his self- pro claimed “number one fan,” Annie Wilkes.* Annie holds him captive, withholding pain medications and torturing him mentally and physically while demanding that he write a novel that brings her favorite character, Misery Chastaine, back to life. The movie trailer for *Misery* reads, “Now Paul Sheldon must write as if his life depended on it . . . because it does.” This is no one’s ideal writing scenario, nor is it a common one, but the direct association of writing and suffering will not seem farfetched to anyone who writes. Based on a Stephen King novella of the same name, *Misery* suggests that even a prolific writer like King, who has written screenplays, novels, short stories, and essays for the past thirty-five years, finds writing difficult, even painful.
-short-title: Looking for Trouble
-short-authors: Savini
+short-title: Finding Your Way into a Writing Assignment
+short-authors: Catherine Savini
 volume: 2
 year: 2011
-start-page: 50
+start-page: 52
 source-file: savini--looking-for-trouble.pdf
 volume-title: Writing Spaces 2
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 4
+start-page-locked: true
 ---
+The main character in the movie *Misery* is a writer named Paul Sheldon, who after a serious car accident is “res cued” by his self- pro claimed “number one fan,” Annie Wilkes.[^licence] Annie holds him captive, withholding pain medications and torturing him mentally and physically while demanding that he write a novel that brings her favorite character, Misery Chastaine, back to life. The movie trailer for *Misery* reads, “Now Paul Sheldon must write as if his life depended on it . . . because it does.” This is no one’s ideal writing scenario, nor is it a common one, but the direct association of writing and suffering will not seem farfetched to anyone who writes. Based on a Stephen King novella of the same name, *Misery* suggests that even a prolific writer like King, who has written screenplays, novels, short stories, and essays for the past thirty-five years, finds writing difficult, even painful.
 
-Chances are, if you have ever written a paper, you’ve experienced the uneasiness caused by the combination of a blank page and a looming deadline. Though it may seem counterintuitive at the outset, one way to diminish the considerable difficulty of getting started on a new assignment is to look for something that troubles you, seek out difficulty, find problems. All academic disciplines seek to impart in their students the ability to identify, mull over, and sometimes solve chal-
-
-lenging problems. Not surprisingly, the benefits of a willingness and mental acuity to greet complex problems extend well beyond the classroom.
+Chances are, if you have ever written a paper, you’ve experienced the uneasiness caused by the combination of a blank page and a looming deadline. Though it may seem counterintuitive at the outset, one way to diminish the considerable difficulty of getting started on a new assignment is to look for something that troubles you, seek out difficulty, find problems. All academic disciplines seek to impart in their students the ability to identify, mull over, and sometimes solve challenging problems. Not surprisingly, the benefits of a willingness and mental acuity to greet complex problems extend well beyond the classroom.
 
 We all deal with problems of varying complexity on a daily basis. If we are successful in dealing with life’s challenges, it’s likely that we follow a particular process for meeting these challenges, whether we are conscious of it or not. Here is an example of this process:
 
-> Problem: My car broke down.
+> **Problem:** My car broke down.
 
-> Questions that emerge from this problem: Can I fix it myself? If not, where should I take it to get it fixed? Whom can I trust? Could I get a recommendation from someone? In light of the estimate is it worth getting it fixed or should I turn it in to cash for clunkers and buy a new car? How will I get around while my car is in the shop?
+> **Questions that emerge from this problem:** Can I fix it myself? If not, where should I take it to get it fixed? Whom can I trust? Could I get a recommendation from someone? In light of the estimate is it worth getting it fixed or should I turn it in to cash for clunkers and buy a new car? How will I get around while my car is in the shop?
 
-> What is at stake?: If you don’t pursue these questions and you take your car to the first dealer you see, you might choose a mechanic who is notorious for overcharging or for sloppy work. Or you might be without wheels for awhile and unable to get to work. Precious time and your hard-earned cash are at stake here. In order to make an informed decision, we must sit with a problem and weigh our options.
+> **What is at stake?:** If you don’t pursue these questions and you take your car to the first dealer you see, you might choose a mechanic who is notorious for overcharging or for sloppy work. Or you might be without wheels for awhile and unable to get to work. Precious time and your hard-earned cash are at stake here. In order to make an informed decision, we must sit with a problem and weigh our options.
 
-Problems are an expected part of life, and our ability to deal with them can help determine our personal and professional success. In fact, recent studies suggest that the ability to wrestle with problems is what makes a successful leader. Successful leaders, according to Roger Martin, Dean of the Rotman School of Management at the University of Toronto, have one thing in common: the power of “integrative thinking.” Martin borrows the words of F. Scott Fitzgerald, author of *The Great Gatsby,* to define integrative thinking as “the ability to hold two opposing ideas in mind at the same time and still retain the ability to function.” According to Fitzgerald, integrative thinking is a sign of “first-rate intelligence”; according to Martin, who examined 50 successful managers for his book *The Opposable Mind: How Successful* *Leaders Win Through Integrative Thinking,* it is the sign of a successful leader. Integrative thinkers embrace complexity. They sit with problems eschewing the easy answers. They tap into the tension between two opposing ideas to produce a third idea. And, ultimately, they produce new insights and develop new alternatives. This habit of mind can and should be cultivated (Martin 62).
+Problems are an expected part of life, and our ability to deal with them can help determine our personal and professional success. In fact, recent studies suggest that the ability to wrestle with problems is what makes a successful leader. Successful leaders, according to Roger Martin, Dean of the Rotman School of Management at the University of Toronto, have one thing in common: the power of “integrative thinking.” Martin borrows the words of F. Scott Fitzgerald, author of *The Great Gatsby,* to define integrative thinking as “the ability to hold two opposing ideas in mind at the same time and still retain the ability to function.” According to Fitzgerald, integrative thinking is a sign of “first-rate intelligence”; according to Martin, who examined 50 successful managers for his book *The Opposable Mind: How Successful Leaders Win Through Integrative Thinking,* it is the sign of a successful leader. Integrative thinkers embrace complexity. They sit with problems eschewing the easy answers. They tap into the tension between two opposing ideas to produce a third idea. And, ultimately, they produce new insights and develop new alternatives. This habit of mind can and should be cultivated (Martin 62).
 
 # Problems as Process
 
@@ -61,17 +60,13 @@ There are four steps toward finding problems and developing meaningful projects 
 
 4. Identifying what is at stake.
 
-### Noticing
+## Noticing
 
 We all know that it is important to warm up before you exercise. Warming up decreases your chance of sustaining an injury and generally makes working out easier on your body. Noticing is the equivalent of warming up your mind. In your first encounter with a text, begin by noticing different aspects. In other words, look for anything that stands out to you as unique or odd, identify patterns, and consider how a text does or does not meet your expectations. For example,
 
-• Identify a particular word, concept, idea, or image that strikes
-
-> you as surprising or that is repeated several times;
-
-• Notice something about the title;
-
-• Focus in on something that perplexes you.
+- Identify a particular word, concept, idea, or image that strikes you as surprising or that is repeated several times;
+- Notice something about the title;
+- Focus in on something that perplexes you.
 
 Keep in mind that there’s no “right” or “wrong” when noticing. As you notice, take notes in the margins of the texts or on a separate sheet of paper. If you are like me, you might be in a hurry, and you might occasionally exercise without warming up. Similarly, you might feel compelled to skip “noticing.” Here’s a tip to keep in mind: the more complicated or unfamiliar the texts you are working with the more likely you’ll want to spend some time noticing. You wouldn’t dream of running a marathon without stretching, but you might bang out three miles without ever bending over to touch your toes (though I’m not recommending it!).
 
@@ -87,7 +82,7 @@ After you’ve spent some time noticing, review what you’ve noticed and look s
 
 4. Note a gap or something relevant the text overlooks.
 
-### Posing Fruitful Questions
+## Posing Fruitful Questions
 
 Problems naturally lead to questions. Once you’ve identified a problem or two that strikes you as worth considering, make a list of questions each problem raises for you. Good questions will lead you toward developing an argument of your own, but all questions are not good questions. You will need to assess your questions in a variety of contexts to determine whether or not they are worth pursuing.
 
@@ -99,7 +94,7 @@ In addition to assessing whether or not you are asking the type of questions rel
 
 Finally, know that some questions will lead you down dead ends and others will bear fruit. What makes a question fruitful? A question is fruitful if it leads you to discover new information or a new idea. Fruitful questions tend to begin with “why,” “how,” or “what” and can’t be answered with a quick “yes” or “no.” If you have come up with a yes/no question that strikes you as fruitful, try adding a “why” or “how” to it. For example, one might ask: “Are water levels rising in Alaska?” The answer to this question is a quick yes. But asking how rising water levels are affecting Alaska transforms a dead-end question into a fruitful one.
 
-### What Is at Stake?
+## What Is at Stake?
 
 The next qualification of a fruitful question is that the question must be worth asking. It’s likely you’ve heard a teacher ask “so what?” or “what is at stake?” or even, “why is this important?” It can be difficult to explain what is at stake, especially if your teacher has written the assignment. Not surprisingly, your initial response might be that what is at stake is a decent grade. This is true, but in order to motivate yourself and interest your reader, it is essential to identify why the question you or your teacher has posed is worth pursuing. Composition and rhetoric scholar Joseph Williams articulates this best when he asks: “What will you gain from answering your question or what will be lost if you do not answer your question?”
 
@@ -117,7 +112,7 @@ What struck me the most, and even surprised me, was hooks’ idea that what we h
 
 This naturally led me to consider what hangs on my walls. At the time, an image I took while on vacation in Nicaragua was hanging on my office wall. Here’s the image:
 
-![A woman sits on a low stool against a painted wall on a side street, one hand raised toward the camera. Beside her a small folding table holds trays of sweets for sale.](assets/figure-p010-1.jpg)\
+![A woman sits on a low stool against a painted wall on a side street, one hand raised toward the camera. Beside her a small folding table holds trays of sweets for sale.](assets/figure-p010-1.jpg){width=192.5pt}\
 *Fig. 1. Nicaraguan woman on a side street in Granada.*
 
 Once hooks’ ideas entered my office, trouble was not hard to find. I hung this picture on my wall because it appealed to me aesthetically: the vibrant pastel colors, the distinct patterns, the candid look on the woman’s face. After reading hooks’ essay, this 16” x 20” framed image hanging on my office wall became fraught with tension. I genuinely became troubled by it and worried I that I should take it down. Here are some problems, or germs of problems, that I brainstormed:
@@ -162,7 +157,7 @@ A common pitfall when attempting to answer the so-what question is to assume tha
 
 So far we’ve been thinking about problems as central to the process of developing a complex argument. The good news is problems can do double duty for us: articulating complex problems and posing fruitful questions is not only part of the process, but it is also part of the product. That is to say that most nonfiction opens with a problem that leads to a question. Below are a few examples of introductions that present problems, raise fruitful questions, and identify what is at stake. Notice that in some cases, it takes more than one paragraph to accomplish these three steps.
 
-What follows is an excerpt from the dust jacket for Michael Pollan’s *The Omnivore’s Dilemma,* which was named by *The New York* *Times* as one of the ten best books in 2006:
+What follows is an excerpt from the dust jacket for Michael Pollan’s *The Omnivore’s Dilemma,* which was named by *The New York Times* as one of the ten best books in 2006:
 
 > What should we have for dinner? For omnivores like ourselves, this simple question has always posed a dilemma: When you can eat just about anything nature (or the supermarket) has to offer deciding what you *should* eat will inevitably stir anxiety, especially when some of the foods on offer might shorten your life. Today, buffeted by one food fad after another, America is suffering from what can only be described as a national eating disorder. The omnivore’s dilemma has returned with a vengeance, as the cornucopias of the modern American supermarket and fast-food outlet confronts us with a bewildering and treacherous food landscape. What’s at stake in our eating choices is not only your own and our children’s health, but the health of the environment that sustains life on earth.
 
@@ -174,7 +169,7 @@ The next excerpt comes from an article published in the *New England Journal of 
 
 In “Should Physicians Prescribe Religious Activities?,” Richard P. Sloan and Emilia Bagiella, et al. identify a significant problem in how medicine is practiced in America: the medical community has embraced the notion that religion plays a beneficial role in practicing medicine despite a lack of concrete evidence. The first three paragraphs pile up evidence of the medical community’s uncritical acceptance of religion’s curative powers. The question that emerges directly out of this problem is: “why should or shouldn’t physicians prescribe religious activities?” You may have noticed that the title of the article simplifies this question into a snappy title by posing it as a yes/no question, but the essay pursues a fruitful “why” question. The article goes on to articulate several reasons why physicians should not prescribe religious activities. It urges physicians to stop recommending religious activity until more and better empirical studies are conducted. The stakes of their question are articulated in the final sentence of the introduction: confusion among the medical establishment and patients will spread if the question is not answered.
 
-Here’s one final example written by Johan, a student in my composition class at Columbia University. Johan happened upon this problem after reading an article by Steven Pinker published in the *New* *York Times Magazine* entitled “The Moral Instinct”:
+Here’s one final example written by Johan, a student in my composition class at Columbia University. Johan happened upon this problem after reading an article by Steven Pinker published in the *New York Times Magazine* entitled “The Moral Instinct”:
 
 > You have two options: 1) wait in an endless queue for a kidney donation or 2) ask a friend or relative to donate a kidney. This was the dilemma Sally Satel, a 49 year old psychiatrist in Washington, was facing. She had been given a death sentence and the only possible appeal was to get a kidney transplant. This does not seem to be an insurmountable problem since “theoretically, kidneys should be in booming supply. Virtually everyone has two, and healthy individuals can give one away and still lead perfectly normal lives” (Satel 1). The National Organ Transplant Act of 1984, however, prohibits the sale of organs, leaving those in need of an organ to rely on altruistic donation. Sally found this very upsetting: “it was about the very fact that an organ had to be a gift” (Satel 4). Sally’s emotional reaction may be understood in light of the fact that her friends decided against donating a kidney to her and that “since 1999 more than 30,000 U.S. patients with kidney failure have died waiting for an organ that never arrived” (Hippen 2)---in short, altruism alone, as it now stands, is not enough to satisfy the demand of the many patients, like Sally, who urgently need an organ. The majority of academic articles that discuss organ trading argue for legalizing a market in organs. Steven Pinker, a prominent experimental psychologist, asserts, however, that the general public considers organ trading taboo (38). This discrepancy in opinion between medical researchers and the public could be explained from the perspective that these researchers, unlike the public, have centered their arguments upon cost-effectiveness and number of lives saved rather than on morality per se. For example, Arthur J. Matas University of Minnesota, Minnesota, MN and Mark Schnitzler at the Washington and Minnesota Schools of Medicine respectively, found that organ trading could save “$94,579 (US dollars, 2002) [per kidney vended], and 3.5 quality-adjusted life years” (1). Benjamin E. Hippen, a transplant nephrologist in North Carolina, also argues for the cost and medical benefits of organ trading (1). However, scientific data by itself is not normative and cannot tell us what we should do---which is what Hippen is trying to do: “The National Organ Transplantation Act of 1984 which prohibits the sale of organs should be repealed” (1). If these proponents wish to repeal the organ act, they will have to discuss the moral element of organ trading. They will have to discuss how this moral obstacle against organ trading can be overcome or appeased. After all “millions of people are suffering, not because the organs are not available, but because morality does not allow them to have access to the organs” (Kishore 362). What argument should the proponents construct to make organ trading compatible with morality? What argument will encourage the public, who consider organ trading taboo---that it is even too sinful to think about---accept it as morally defensible? An answer to this question will either bring an end to a “terrible policy failure” and of “human lives unnecessarily lost” (Hippen 1) or give us a more nuanced and rational rejection of the concept of organ trading---something that the many people dying from a lack of donor deserve.
 
@@ -202,9 +197,9 @@ On any given day, I can be heard asking students in the classroom or in my offic
 
 # Works Cited
 
-Beaufort, Anne. *College Writing and Beyond: A New Framework for University* *Writing Instruction.* Logan, UT: Utah State UP, 2007. Print.
+Beaufort, Anne. *College Writing and Beyond: A New Framework for University Writing Instruction.* Logan, UT: Utah State UP, 2007. Print.
 
-hooks, bell. “In Our Glory: Photography and Black Life.” *Art on My Mind:* *Visual Politics.* New York: The New Press, 1995: 54--64. Print.
+hooks, bell. “In Our Glory: Photography and Black Life.” *Art on My Mind: Visual Politics.* New York: The New Press, 1995: 54--64. Print.
 
 Martin, Roger. “How Successful Leaders Think.” *Harvard Business Review* June 2007: 60--67. Print.
 
@@ -216,8 +211,8 @@ Savini, Catherine. *Nicaraguan Woman.* 2007. Photograph. Private collection. Slo
 
 Williams, Joseph. “Avoiding ‘So what?’: Assignments that Help Students Find and Frame Problems Worth Solving.” Columbia University, New York City. 25 Jan. 2008. Lecture.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.
-
 [^1]: Prominent European philosophers, Jean-Jacques Rousseau (1712-- 1778) and Georg Wilhelm Friedrich Hegel (1770--1831) are credited with laying the groundwork for Marxism.
 
 [^2]: bell hooks is the pen name of feminist, author, and social critic, Gloria Jean Watkins. She intentionally does not use capital letters in her name.
+
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.

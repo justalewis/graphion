@@ -4,18 +4,19 @@ author:
 - name: Erin E. Kelly
 abstract: 'Academic writing classes regularly require students to engage in peer review: that is, to read and comment on classmates’ work in progress in an attempt to make that work better.[^1] This chapter shows how such class activities connect to the practices of academic peer review associated with academic publishing. Understanding student peer review as an apprentice version of an academic journal’s peer review process (and using the problematic feedback offered by “Reviewer Two” as a negative example) can help students learn to generate constructive criticism; plan and undertake beneficial revisions guided by readers’ comments; and, most importantly, see peer review and revision as key elements of writing processes at all levels.'
 short-title: The Good, the Bad, and the Ugly of Peer Review
-short-authors: Kelly
+short-authors: Erin E. Kelly
 volume: 5
 year: 2023
-start-page: 278
+start-page: 299
 chapter-number: 18
 source-file: 18Kelly.pdf
 volume-title: Writing Spaces 5
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 315
 ---
-
 # Introduction
 
 “Peer review” is a term students hear in a couple of different contexts in my writing classes. I say we’re doing peer review when I require my students to offer feedback on their classmates’ (in other words, their peers’) work in progress. That feedback can be provided in the classroom after students swap paper copies of drafts, or electronically through a shared repository of documents that allows for commenting, like an online course site or Google Docs. Your instructor might call this same activity -- whether it takes place in class or as homework, in person or online -- a shared peer response or a draft workshop.
@@ -56,9 +57,7 @@ But, at its best, the peer-review system helps to ensure the research that gets 
 
 # Bad Review by Reviewer Two
 
-Even if peer review is generally good for the quality of research published, it can get ugly for individual writers. One way that editors strive to ensure honest, fair feedback is to keep the identities of authors and reviewers anonymous.[^5] If you’ve ever read the comments in an online forum like Reddit or Twitter, you know how rude people can be when they don’t have
-
-to face the person they’re attacking -- and some reviewers, shielded by anonymity, put vicious comments in their peer review reports.
+Even if peer review is generally good for the quality of research published, it can get ugly for individual writers. One way that editors strive to ensure honest, fair feedback is to keep the identities of authors and reviewers anonymous.[^5] If you’ve ever read the comments in an online forum like Reddit or Twitter, you know how rude people can be when they don’t have to face the person they’re attacking -- and some reviewers, shielded by anonymity, put vicious comments in their peer review reports.
 
 Note that this sort of viciousness can take different forms. A mean reviewer might reject a submission while failing to give sustained attention to the basic point of the article. An unreasonable reviewer might suggest a piece could be published only after a series of changes that would require lots of impossible, new research. A cruel reviewer might launch personal comments against the author, saying the person who wrote the piece is badly educated, silly, or sloppy.
 
@@ -84,17 +83,17 @@ Second, remember that when you point out weaknesses that might be addressed or p
 
 To help you offer feedback that meets these ideals, I suggest that after reading your classmate’s work once, you start by writing answers to the following questions; that is, don’t write anything on the draft itself for now:
 
-1. Originality: What is the key point that this author is trying to make? What is the central thesis? What is the purpose of this piece? Does this seem like a promising project to you? Why or why not? [Note: If you can’t figure out the key point, thesis or purpose, let the author know what you think it is and why you are unsure.]
+1. **Originality:** What is the key point that this author is trying to make? What is the central thesis? What is the purpose of this piece? Does this seem like a promising project to you? Why or why not? [Note: If you can’t figure out the key point, thesis or purpose, let the author know what you think it is and why you are unsure.]
 
-2. Argumentation (development): How does the author develop this argument? Does it seem like there’s enough evidence to support the claims being made? Are there points that seem to you to need more support or explanation? [Note: If you are unconvinced by some points that are being presented -- or think others will be unconvinced -- explain why.]
+2. **Argumentation (development):** How does the author develop this argument? Does it seem like there’s enough evidence to support the claims being made? Are there points that seem to you to need more support or explanation? [Note: If you are unconvinced by some points that are being presented -- or think others will be unconvinced -- explain why.]
 
-3. Argumentation (arrangement): As you read through this piece from beginning to end, did the order in which points and information appeared seem sensible? Are there places where you felt lost or confused? Can you suggest a way to arrange material that might be more effective? [Note: Imagine an outline for the current version of the essay -- does that outline seem logical or effective to you? What changes might you make?]
+3. **Argumentation (arrangement):** As you read through this piece from beginning to end, did the order in which points and information appeared seem sensible? Are there places where you felt lost or confused? Can you suggest a way to arrange material that might be more effective? [Note: Imagine an outline for the current version of the essay -- does that outline seem logical or effective to you? What changes might you make?]
 
-4. Readability: Does the style seem to suit the intended audience of this piece given its key goals? At the sentence level, is it easy to understand? At the word choice level, is the vocabulary appropriate for the subject matter and purpose of the essay? Are there small errors (formatting, etc.) that take attention away from the author’s ideas? [Note: This item is not an invitation to proofread or copy-edit. Try to focus only on places where you think a “mistake” has a negative impact on the larger purpose of the essay.]
+4. **Readability:** Does the style seem to suit the intended audience of this piece given its key goals? At the sentence level, is it easy to understand? At the word choice level, is the vocabulary appropriate for the subject matter and purpose of the essay? Are there small errors (formatting, etc.) that take attention away from the author’s ideas? [Note: This item is not an invitation to proofread or copy-edit. Try to focus only on places where you think a “mistake” has a negative impact on the larger purpose of the essay.]
 
-5. Overall: Are there specific examples of strengths or problems you want to call to the attention of the author? Can you offer suggestions for what exactly the author might try to make this piece more effective? [Note: This is a place where you can comment on anything that didn’t get covered in the other four items on this list as well as make points that seem related to more than one element.] These questions are designed to elicit peer review that encounters an-
+5. **Overall:** Are there specific examples of strengths or problems you want to call to the attention of the author? Can you offer suggestions for what exactly the author might try to make this piece more effective? [Note: This is a place where you can comment on anything that didn’t get covered in the other four items on this list as well as make points that seem related to more than one element.]
 
-other writer’s work on its own terms and offers constructive feedback; they’re not a checklist but rather a guide to engaging with someone else’s writing in a holistic way. As you write your answers in a separate document, you should find you tend to stay at a high level of praise and of criticism without getting bogged down in minor details.
+These questions are designed to elicit peer review that encounters another writer’s work on its own terms and offers constructive feedback; they’re not a checklist but rather a guide to engaging with someone else’s writing in a holistic way. As you write your answers in a separate document, you should find you tend to stay at a high level of praise and of criticism without getting bogged down in minor details.
 
 And I’m not just saying what you are doing when you comment on a classmate’s work is -- or should be -- a version of professional academic peer review; the list of questions above is a condensed version of the instructions *Early Theatre* sends out to our journal peer reviewers. This set of concerns can apply to almost any piece of academic writing you need to evaluate -- including your own. And yet, peer review is especially valuable because even the most skilled writers are challenged by revising their own work. Being a peer reviewer and sharing what you have written as responses to the questions above -- by synthesizing your answers in the form of a letter to the author, or even by summarizing orally -- helps the author make a plan for how best to revise.
 
@@ -110,11 +109,11 @@ There’s lots of good advice about how to use the feedback you get. (I particul
 
 I recommend you practice responding to Reviewer Two-style comments by first freewriting an unfiltered initial response and then, in a separate step, thinking about how to revise. Just as peer review with your classmates lets you work through an apprentice version of the process used by professional academic writers, it also allows you to experiment with managing feedback that might be incomplete or unclear. Thinking about what you as a writer can take away from comments that are mostly unhelpful or even upsetting can help you revise effectively. I offer you one example here, and you will find more at the end of this essay (see Appendix 1).
 
-# Example: I don’t understand why anyone would want to write about this boring play.
+## Example: I don’t understand why anyone would want to write about this boring play.
 
-> My initial response: I hate this reviewer. This is so unfair. Aren’t literary scholars supposed to be interested in a wide range of texts? How do I get someone to care about something they think is boring? Maybe I should give up on this topic?
+> [My initial response:]{.underline} I hate this reviewer. This is so unfair. Aren’t literary scholars supposed to be interested in a wide range of texts? How do I get someone to care about something they think is boring? Maybe I should give up on this topic?
 
-> Planned response: Whether or not this play is “boring” is beside the point -- I can make more explicit in my argument that this play hasn’t received enough attention from scholars, especially since it connects to a subject that has been discussed a lot lately. Adding a few sentences to my introduction will more clearly establish the larger implications of this topic and why it’s worth reading my argument.
+> [Planned response:]{.underline} Whether or not this play is “boring” is beside the point -- I can make more explicit in my argument that this play hasn’t received enough attention from scholars, especially since it connects to a subject that has been discussed a lot lately. Adding a few sentences to my introduction will more clearly establish the larger implications of this topic and why it’s worth reading my argument.
 
 Note that this is an actual example taken from a peer-review report I received -- and the “planned response” offers you a sense of how I used this comment to guide revision (and ultimately to get an article published in a highly respected academic journal).
 
@@ -145,13 +144,29 @@ You get to do the same with comments you receive -- even (maybe especially?) if 
 
 # Appendix 1: Sample Reviewer Two Comments for Analysis and Response
 
-1. The first three sentences of this paper are in passive voice, and passive voice isn’t good writing. I stopped reading once I realized these sorts of grammar and style problems are all over the essay. Initial response: Planned response:
+1. The first three sentences of this paper are in passive voice, and passive voice isn’t good writing. I stopped reading once I realized these sorts of grammar and style problems are all over the essay.
 
-2. All the evidence you include in your draft is based on official government data and statistics from medical journal articles about cancer survival rates after surgery. There isn’t any sense of what actual people think and feel about having cancer. Why not go out and do interviews with cancer patients? Initial response: Planned response:
+   [Initial response:]{.underline}
 
-3. I hate math, so no matter how much evidence you offer, I’m never going to think an essay proposing a summer math camp for high school students is a good idea. Why do you want to torture people by making them learn math? Initial response: Planned response:
+   [Planned response:]{.underline}
 
-4. I find the whole middle section of this draft confusing. You need to cut that section and change your topic. Initial response: Planned response:
+2. All the evidence you include in your draft is based on official government data and statistics from medical journal articles about cancer survival rates after surgery. There isn’t any sense of what actual people think and feel about having cancer. Why not go out and do interviews with cancer patients?
+
+   [Initial response:]{.underline}
+
+   [Planned response:]{.underline}
+
+3. I hate math, so no matter how much evidence you offer, I’m never going to think an essay proposing a summer math camp for high school students is a good idea. Why do you want to torture people by making them learn math?
+
+   [Initial response:]{.underline}
+
+   [Planned response:]{.underline}
+
+4. I find the whole middle section of this draft confusing. You need to cut that section and change your topic.
+
+   [Initial response:]{.underline}
+
+   [Planned response:]{.underline}
 
 5. [Create your own Reviewer Two style comment here.]
 
@@ -161,7 +176,7 @@ The blank chart below offers you a system for reflecting on advice you’ve rece
 
 As you make your own chart, pay special attention to the “Reflection” column, keeping in mind that you can reasonably decide that a comment is not a valid piece of criticism. It is possible for a peer reviewer to be wrong. But even a bad comment can help you make your writing more effective if it gets you to think about what the reviewer focused on and then consider possible revision options.
 
-# Revision Plan Chart Works Cited
+# Revision Plan Chart
 
 | Features evaluated | Peer-reviewer comment | Reflection (Valid or not?) | Planned response |
 | --- | --- | --- | --- |
@@ -171,31 +186,35 @@ As you make your own chart, pay special attention to the “Reflection” column
 | Readability |  |  |  |
 | Other |  |  |  |
 
-Belcher, Wendy. *Writing Your Journal Article in Twelve Weeks,* 2nd ed., Chicago, University of Chicago Press, 2019, https://doi.org/10.7208/ chicago/9780226500089.001.0001.
+# Works Cited
+
+Belcher, Wendy. *Writing Your Journal Article in Twelve Weeks,* 2^nd^ ed., Chicago, University of Chicago Press, 2019, https://doi.org/10.7208/chicago/9780226500089.001.0001.
 
 Booth, Wayne. “The Rhetorical Stance.” *College Composition and Communication,* vol. 14, no. 3, 1963, pp. 139-145, https://doi.org/10.2307/355048.
 
 Burnham, John C. “The Evolution of Editorial Peer Review.” *JAMA,* vol. 263, no. 10, 1990, pp. 1323-1329, https://doi.org/10.1001/jama.1990.03440100023003.
 
-DePeter, Ron. “How to Write Meaningful Peer Review Praise.” *Writing Spaces:* *Readings on Writing,* vol. 3, Parlor Press, 2020, pp. 40-51, https://writingspaces.org/past-volumes/how-to-write-meaningful-peer-response-praise/.
+DePeter, Ron. “How to Write Meaningful Peer Review Praise.” *Writing Spaces: Readings on Writing,* vol. 3, Parlor Press, 2020, pp. 40-51, https://writingspaces.org/past-volumes/how-to-write-meaningful-peer-response-praise/.
 
-*Early Theatre.* https://earlytheatre.org/. Fiske, Donald W. and Louis Fogg. “But the Reviewers Are Making Different Criticisms of My Paper! Diversity and Uniqueness in Reviewer Comments.” *American Psychologist,* vol. 45, no. 5, 1990, pp. 591-598., https://doi. org/10.1037/0003-066x.45.5.591.
+*Early Theatre.* https://earlytheatre.org/.
 
-Gaiman, Neil. “For all the people who ask me for writing advice…” *Neil Gaiman.* 7 May 2012, 12:33 am, https://neil-gaiman.tumblr.com/post/22573969110/ for-all-the-people-who-ask-me-for-writing.
+Fiske, Donald W. and Louis Fogg. “But the Reviewers Are Making Different Criticisms of My Paper! Diversity and Uniqueness in Reviewer Comments.” *American Psychologist,* vol. 45, no. 5, 1990, pp. 591-598., https://doi.org/10.1037/0003-066x.45.5.591.
 
-Giles, Sandra L. “Reflective Writing and the Revision Process: What Were You Thinking?” *Writing Spaces: Readings on Writing,* vol. 1, Parlor Press, 2010, pp. 191-204, https://writingspaces.org/past-volumes/reflective-writing-and-therevision-process-what-were-you-thinking/.
+Gaiman, Neil. “For all the people who ask me for writing advice…” *Neil Gaiman.* 7 May 2012, 12:33 am, https://neil-gaiman.tumblr.com/post/22573969110/for-all-the-people-who-ask-me-for-writing.
 
-Grauman, Jillian. “What’s That Supposed to Mean? Using Feedback on Your Writing.” *Writing Spaces: Readings on Writing,* vol. 4, Parlor Press, 2022, pp. 145-65, https://writingspaces.org/whats-that-supposed-to-mean-usingfeedback-on-your-writing/.
+Giles, Sandra L. “Reflective Writing and the Revision Process: What Were You Thinking?” *Writing Spaces: Readings on Writing,* vol. 1, Parlor Press, 2010, pp. 191-204, https://writingspaces.org/past-volumes/reflective-writing-and-the-revision-process-what-were-you-thinking/.
 
-MacDonald, Fiona. “8 Scientific Papers That Were Rejected Before Going on to Win a Nobel Prize.” *Science Alert,* 16 Aug. 2016, https://www.sciencealert. com/these-8-papers-were-rejected-before-going-on-to-win-the-nobel-prize.
+Grauman, Jillian. “What’s That Supposed to Mean? Using Feedback on Your Writing.” *Writing Spaces: Readings on Writing,* vol. 4, Parlor Press, 2022, pp. 145-65, https://writingspaces.org/whats-that-supposed-to-mean-using-feedback-on-your-writing/.
+
+MacDonald, Fiona. “8 Scientific Papers That Were Rejected Before Going on to Win a Nobel Prize.” *Science Alert,* 16 Aug. 2016, https://www.sciencealert.com/these-8-papers-were-rejected-before-going-on-to-win-the-nobel-prize.
 
 Reviewer 2. \@GrumpyReviewer2. *Twitter.* https://twitter.com/GrumpyReviewer2. Accessed 13 September 2021.
 
 Shatz, David. *Peer Review: A Critical Inquiry.* Lanham, MD, Rowman & Littlefield, 2004.
 
-ShitMyReviewersSay. \@YourPaperSucks. *Twitter.* https://twitter.com/YourPaper-Sucks. Accessed 13 September 2021.
+ShitMyReviewersSay. \@YourPaperSucks. *Twitter.* https://twitter.com/YourPaperSucks. Accessed 13 September 2021.
 
-Wells, Jennifer. “Dispositions Towards Learning.” *Writing Spaces: Readings on* *Writing,* vol. 5, Parlor Press, 2023, pp. 17--27.
+Wells, Jennifer. “Dispositions Towards Learning.” *Writing Spaces: Readings on Writing,* vol. 5, Parlor Press, 2023, pp. 17--27.
 
 Worse Reviewer. \@Worse_Reviewer. *Twitter.* https://twitter.com/Worse_Reviewer. Accessed 13 September 2021.
 
@@ -217,9 +236,11 @@ Instructors could assign this essay in a first-year or upper-level writing cours
 
 Students in higher education classrooms often lack the understanding that the instructors teaching their courses are accomplished researchers -- possibly graduate students working on MA or PhD thesis projects; possibly authors of published articles, chapters, or books; and always teachers whose work engages with the scholarship of teaching and learning. While we aren’t trying to make all students into academics, much less clones of ourselves, we do them no favors by failing to share our own stories of academic research and writing. By focusing on peer review -- and particularly on the label we give to peer-review-gone-wrong, Reviewer Two -- this chapter ensures that students see academic writing as produced through collaboration (by writers, reviewers, and editors) and involving revision. Instructors can make clear the importance of drafting, revision, and workshopping by linking such classroom “assignments” or “scaffolding activities” to real experiences of professional academic writing -- ideally their own.
 
-> • In a class session, walk students through an example of your writing at various stages of development; doing so makes clear not only that you are an academic writer but also that you are not a divine creature who produces brilliant one-and-done drafts. I find it helpful to show my students how an idea developed from a conference paper proposal into a conference paper, then a first draft of a book chapter or article, then a revision of that piece, then another revision, etc. I explain what feedback -- from audience members at a conference presentation, colleagues I asked to read work in progress, peer reviewers, editors, etc. -- I took into account at each stage of revision. You might share a seminar paper, thesis chapter, or any other piece of writing that has gone through multiple revisions guided by feedback from several readers. • If you have peer review/reader reports for a piece of writing you published, share these documents, and talk students through how you responded to the feedback you received. Make explicit that by the time a piece of scholarship shows up as a published article or book chapter a student can read and cite, it has been checked, reworked, and revised many times. • Give students a piece of writing that you consider to be a very rough first draft (maybe two or three typed pages that you pounded out in half an hour without revising, editing, or even proofreading), and ask them to give you feedback on it. If you like, start by asking them to offer mean, nitpicky Reviewer Two types of criticism, and model how you would handle those sorts of comments as well as what ideas for revision you might glean from this feedback.
+- In a class session, walk students through an example of your writing at various stages of development; doing so makes clear not only that you are an academic writer but also that you are not a divine creature who produces brilliant one-and-done drafts. I find it helpful to show my students how an idea developed from a conference paper proposal into a conference paper, then a first draft of a book chapter or article, then a revision of that piece, then another revision, etc. I explain what feedback -- from audience members at a conference presentation, colleagues I asked to read work in progress, peer reviewers, editors, etc. -- I took into account at each stage of revision. You might share a seminar paper, thesis chapter, or any other piece of writing that has gone through multiple revisions guided by feedback from several readers.
+- If you have peer review/reader reports for a piece of writing you published, share these documents, and talk students through how you responded to the feedback you received. Make explicit that by the time a piece of scholarship shows up as a published article or book chapter a student can read and cite, it has been checked, reworked, and revised many times.
+- Give students a piece of writing that you consider to be a very rough first draft (maybe two or three typed pages that you pounded out in half an hour without revising, editing, or even proofreading), and ask them to give you feedback on it. If you like, start by asking them to offer mean, nitpicky Reviewer Two types of criticism, and model how you would handle those sorts of comments as well as what ideas for revision you might glean from this feedback.
 
-[^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
 
 [^2]: This journal publishes research focused on medieval and renaissance English drama. You can read all the contents for free one year after they are published, if you’re interested.
 

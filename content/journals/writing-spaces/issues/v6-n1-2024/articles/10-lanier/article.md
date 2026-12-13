@@ -2,24 +2,23 @@
 title: Social Media as a Space for Today’s Technical Communication Work
 author:
 - name: Clinton R. Lanier
-abstract: The way we communicate has dramatically changed over the past two decades.[^1] Not long ago a college student might have taken a break between classes by reading a magazine or talking to friends. Today, when 99% of college students own smartphones (Seilhamer et al.), they might instead view the latest posts on Instagram or TikTok, and they would not be alone in their browsing. In fact, according to a study by Pew Research, 72% of adults in the U.S. are active social media users. With so many people using Facebook, Snapchat, and other social media networks, it is no wonder that they are also being used for less “social” communication as well (see, for example, Bowden and Charles-Smith et al.). Even the field of technical communication has found a way to use social media, and that is what this chapter is going to focus on.
-short-title: Social Media as a Space for Today’s Technical Communication
-short-authors: Lanier
+short-title: Social Media as a Space for Today’s Technical Communication Work
+short-authors: Clinton R. Lanier
 volume: 6
 year: 2024
-start-page: 196
+start-page: 193
 chapter-number: 10
 source-file: 10Lanier.pdf
 volume-title: Technical Writing Spaces 6
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+start-page-locked: true
 ---
+The way we communicate has dramatically changed over the past two decades.[^1] Not long ago a college student might have taken a break between classes by reading a magazine or talking to friends. Today, when 99% of college students own smartphones (Seilhamer et al.), they might instead view the latest posts on Instagram or TikTok, and they would not be alone in their browsing. In fact, according to a study by Pew Research, 72% of adults in the U.S. are active social media users. With so many people using Facebook, Snapchat, and other social media networks, it is no wonder that they are also being used for less “social” communication as well (see, for example, Bowden and Charles-Smith et al.). Even the field of technical communication has found a way to use social media, and that is what this chapter is going to focus on.
 
 Understanding how technical communication and social media relate is an important topic according to past research. In one study, technical writers were asked what the most important trends or technologies were for the field of technical communication. One of the common answers was “social media,” and specifically Facebook, Twitter (the platform now knows as X), Instagram, and YouTube (Lanier). In another study, researchers looked at job postings for technical communicators to understand the types of jobs they were getting and what skills they needed for them. One of the biggest job sectors was in “social media writing,” and one of the skills required for many of the technical writing jobs included an understanding of social media (Brumberger and Lauer).
 
-This chapter highlights the relationship between social media and technical communication. First, we will define social media so that we have a
-
-better understanding of what we mean when talk about it. Then we will cover some of the main ways in which social media is used by technical communicators, looking at examples of each used in the real world to help technical writers perform their jobs. By the end of the chapter, you will understand what tasks you may use social media for in the workplace, and how those tasks are performed.
+This chapter highlights the relationship between social media and technical communication. First, we will define social media so that we have a better understanding of what we mean when talk about it. Then we will cover some of the main ways in which social media is used by technical communicators, looking at examples of each used in the real world to help technical writers perform their jobs. By the end of the chapter, you will understand what tasks you may use social media for in the workplace, and how those tasks are performed.
 
 # What is Social Media?
 
@@ -45,7 +44,7 @@ Now that we have defined social media, we will turn to understanding how it is b
 
 When people think of technical communication, one of the first things that might come to mind is technical documentation. In this case, documentation means information that teaches or explains to readers how to use or do something. Examples of the kinds of documentation you, as a technical writer, might create include instruction manuals, how-to guides, and reference books. Technical writers have been creating such technical documents for decades and, in fact, the technical communication profession itself was formed to better study and create such products. These documents were the stock-in-trade of the technical writer, who worked diligently for years to help people better understand how to use their technology product, be it a small software application or a military jet fighter.
 
-For half a century this work was carried out first on typewriters and then on computers. The technical documentation---the instruction manuals and guides---were always intended to be printed. Sometimes the instructions were little more than a single sheet of paper, folded up and included with the packaging of a product (which you can still find today with many small or simple products), and other times they were thick books, bound together on pages with color illustrations. The point is, these *information* *products* (as items that technical communicators make are often called) were always printed out, always delivered with a specific product, and always meant to be held in the hands of the user.
+For half a century this work was carried out first on typewriters and then on computers. The technical documentation---the instruction manuals and guides---were always intended to be printed. Sometimes the instructions were little more than a single sheet of paper, folded up and included with the packaging of a product (which you can still find today with many small or simple products), and other times they were thick books, bound together on pages with color illustrations. The point is, these *information products* (as items that technical communicators make are often called) were always printed out, always delivered with a specific product, and always meant to be held in the hands of the user.
 
 But over the past two decades, technology has dramatically changed how these staples of technical communication are made and delivered. Not only have specialized software programs helped technical writers create information products more quickly and easily, but they have also transformed the way people read and use them, and little has transformed them more than social media. While *printed* documentation will always have a place in technical communication, more and more instructions and “documentation” are being produced via video, which is then distributed through different platforms, most especially through YouTube.
 
@@ -63,7 +62,7 @@ The use of videos, through social media platforms like YouTube, will surely incr
 
 ## Audience Analysis
 
-Social media is also really useful for understanding an audience. Though technical communication is best known for the products it creates, like instruction manuals or how-to videos, much of a technical communicator’s time is spent in the planning process. And within that process, one of the most important stages is understanding the people who will actually be reading the instructions or watching the videos. Without this knowledge, technical communicators may have no idea what or how much information their readers actually need. If a product’s documentation does not match a reader’s expectations, there could be some very negative results, like bad product reviews or a loss in sales. To make sure that the information they are providing is actually the information the readers need, and to also make sure they are giving the information in the right way, technical communicators will study their audience through a method often referred to as an “audience analysis.”
+Social media is also really useful for understanding an audience. Though technical communication is best known for the products it creates, like instruction manuals or how-to videos*,* much of a technical communicator’s time is spent in the planning process. And within that process, one of the most important stages is understanding the people who will actually be reading the instructions or watching the videos. Without this knowledge, technical communicators may have no idea what or how much information their readers actually need. If a product’s documentation does not match a reader’s expectations, there could be some very negative results, like bad product reviews or a loss in sales. To make sure that the information they are providing is actually the information the readers need, and to also make sure they are giving the information in the right way, technical communicators will study their audience through a method often referred to as an “audience analysis.”
 
 Audience analyses may be carried out in a number of different ways, but they all have the same goal: to understand the document’s readers (Ross). Among the many aspects about the audience that technical communicators want to know include how much the readers already know about the product or technology and what they use that product or technology for and how, where the readers are from and what their primary language is, and what their ages are and how they learn new information. These characteristics and many more are all combined so that technical communicators can build a comprehensive picture of what the reader looks like, which is often called an “audience persona.” This audience persona is an imagined person (or people, as technical communicators may build 5-7 or more of them) that represents the reader of the documents being created (Lam and Hannah). This helps the technical communicator understand exactly what information should be included in the manuals and how it should be presented.
 
@@ -137,13 +136,13 @@ Carr, Caleb T. and Rebecca A. Hayes. “Social Media: Defining, Developing, and 
 
 Carr, David F. “How Social Media Changes Technical Communication.” *InformationWeek,* 2012, http://www.informationweek.com/ how-social-media-changes-technical-communication/d/d-id/1102043?
 
-Charles-Smith, Lauren E., et al. “Using Social Media for Actionable Disease Surveillance and Outbreak Management: A Systematic Literature Review.” *PloS* *ONE,* vol. 10, no. 10, 2015, https://doi.org/10.1371/journal.pone.0139701.
+Charles-Smith, Lauren E., et al. “Using Social Media for Actionable Disease Surveillance and Outbreak Management: A Systematic Literature Review.” *PloS ONE,* vol. 10, no. 10, 2015, https://doi.org/10.1371/journal.pone.0139701.
 
 Chen, Jenn. “Social media demographics to inform your brand’s strategy in 2020.” *Sprout Social*, 2020, https://tinyurl.com/449hzves.
 
 Gearhart, Bill. “Incorporating Social Media into a Technical Content Strategy White Paper.” *The Center for Information-Development Management,* 2014, https://tinyurl.com/mptxv4p6.
 
-Hovde, Marjorie R.“Tactics for Building Images of Audience in Organizational Contexts: An Ethnographic Study of Technical Communicators.” *Journal of* *Business and Technical Communication, vol.* 14, no. 4, 2000, pp. 395-444.
+Hovde, Marjorie R.“Tactics for Building Images of Audience in Organizational Contexts: An Ethnographic Study of Technical Communicators.” *Journal of Business and Technical Communication, vol.* 14, no. 4, 2000, pp. 395-444.
 
 Humphrey, Aaron. “User Personas and Social Media Profiles.” *Persona Studies,* vol. 3, no. 2, 2017, pp. 13-20.
 
@@ -151,7 +150,7 @@ Kahn, Sarah. “Harnessing Social Media for Rapid Usability Testing.” *Envato 
 
 Keeter, Scott, et al. “What Low Response Rate Mean for Telephone Surveys.” *Pew Research Center,* 2017, https://www.pewresearch.org/ methods/2017/05/15/what-low-response-rates-mean-for-telephone-surveys/.
 
-Lam, Chris, and Mark A. Hannah. “Flipping the Audience Script: An Activity that Integrates Research and Audience Analysis.” *Business and Professional* *Communication Quarterly, vol.* 79, no. 1, 2016, pp. 28-53.
+Lam, Chris, and Mark A. Hannah. “Flipping the Audience Script: An Activity that Integrates Research and Audience Analysis.” *Business and Professional Communication Quarterly, vol.* 79, no. 1, 2016, pp. 28-53.
 
 “Response rate statistics for online surveys -- what numbers should you be aiming for?” *Fluid Surveys University,* 2014, https://fluidsurveys.com/university/ response-rate-statistics-online-surveys-aiming/.
 
@@ -163,7 +162,7 @@ Seilhamer, Ryan, et al. “Changing Mobile Learning Practices: A Multiyear Study
 
 “The Role of Technical Documentation.” *Astoria Software,* https://2ww.astoriasoftware.com/the-role-of-social-media-in-technical-documentation.
 
-“Video Viewer Habits, Statistics, and Trends You Need to Know.” *TechSmith* *Corporation*, 2019, https://assets.techsmith.com/Docs/TechSmith-Video-Viewer-Habits-Trends-Stats.pdf. YouTube for Press, YouTube, https://about.youtube.
+“Video Viewer Habits, Statistics, and Trends You Need to Know.” *TechSmith Corporation*, 2019, https://assets.techsmith.com/Docs/TechSmith-Video-Viewer-Habits-Trends-Stats.pdf. YouTube for Press, YouTube, https://about.youtube.
 
 # Teaching Resources Overview and Teaching Strategies
 
@@ -173,7 +172,9 @@ This chapter would be especially useful to teach when students are discussing au
 
 Above all, the important items to highlight while presenting this chapter are:
 
-> • The platform size, • Its audience characteristics, and • The type of media it allows users to share.
+- The platform size,
+- Its audience characteristics, and
+- The type of media it allows users to share.
 
 All this should really challenge students to think about audience and purpose. The three items listed earlier will depend on what the communication is and who it is for. Once students understand that, they will be able to view social media platforms as simply another way to communicate to their readers.
 
@@ -189,8 +190,8 @@ To help students explore the ideas discussed in these entries, consider having t
 
 4. Think about what an audience is. Now, discuss how you think social media use in the technical communication industry might change how we define audience. Does it change the relationship between writer and reader? If so, how?
 
-5. Can you identify any new skills or knowledge you might need as a technical writer working with social media platforms that technical writers of twenty years ago might not have needed? Examining these items can help students better reflect upon and con-
+5. Can you identify any new skills or knowledge you might need as a technical writer working with social media platforms that technical writers of twenty years ago might not have needed?
 
-sider how to apply the ideas presented in the essay within the context of their own writing processes.
+Examining these items can help students better reflect upon and consider how to apply the ideas presented in the essay within the context of their own writing processes.
 
-1 This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

@@ -4,19 +4,20 @@ author:
 - name: Ron DePeter
 abstract: Praise is an important element of peer and teacher feedback---it can, to quote Donald Daiker, “lift the hearts, as well as the pens” of student authors---but substantive praise is one of the most challenging modes of feedback to compose (112). How can writing instructors move student responders beyond standard comments such as “Great paper!” or “I liked it” or “Good details”? This chapter is a guide for students in composition classes, and aims to help them understand the importance of giving and receiving detailed, conversational praise; it presents scenarios for conceptualizing how to write praise, provides sample student writing excerpts that invite students to practice writing praise, offers and analyzes examples of different types of student-authored praise comments, and provides an array of approaches to writing praise comments.
 short-title: How to Write Meaningful Peer Response Praise
-short-authors: DePeter
+short-authors: Ron DePeter
 volume: 3
 year: 2020
-start-page: 33
+start-page: 40
 chapter-number: 3
 source-file: depeter.pdf
 volume-title: Writing Spaces 3
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 50
 ---
-
-In some first year writing classes, peer feedback days parallel the characters’ journey into the Appalachian caves in Neil Marshall’s horror film *The Descent. A group of female friends goes on an annual thrill-seeking adventure, climbing their way through a complex, uncharted cave, only to encounter some ferocious monsters, as well as their own inner demons. Vivian Sobchack characterizes the chaos depicted in the film this way: “Eventually trapped within the cave system by a rock slide, the six women become separated, each person or little group fitfully lit through different means to allow us to see their struggles in stroboscopic glimpses---and then often to wish we hadn’t” (41).
+In some first year writing classes, peer feedback days parallel the characters’ journey into the Appalachian caves in Neil Marshall’s horror film *\*The Descent.* A group of female friends goes on an annual thrill-seeking adventure, climbing their way through a complex, uncharted cave, only to encounter some ferocious monsters, as well as their own inner demons. Vivian Sobchack characterizes the chaos depicted in the film this way: “Eventually trapped within the cave system by a rock slide, the six women become separated, each person or little group fitfully lit through different means to allow us to see their struggles in stroboscopic glimpses—and then often to wish we hadn’t” (41).
 
 Comparing the film to a first year writing class, the “descent” into peer feedback can sometimes leave all parties lost and helpless: we teachers bemoan the ragged and inconsistent quality of some peer comments, and you, who often complain *only* to us when your peers do a slack job writing comments on your work. Too often, all of us “wish we hadn’t” wasted time at all doing peer response.
 
@@ -30,7 +31,11 @@ Not too long ago, Fred, a student taking his second composition course with me, 
 
 The psychology going on in peer groups reminds me of some of the conclusions I drew working on my dissertation on peer response while a graduate student at Florida State University. I collected and studied my students’ peer feedback and their thoughts about the feedback they gave/ received. I noticed that:
 
-> • Students placed greater value in professors’ feedback vs. peers’, usually ignoring peer responses unless they were forced to use them in revisions; • Students often felt poorly qualified to write meaningful responses, since they saw themselves as merely adequate, “not good enough to tell someone else how to write;” • Students were often reluctant to write questions, which they viewed as critical, because they did not want to be perceived as “judging” their peers’ experiences, thoughts, or feelings; • Students would often judge their peers’ writing based on what they thought a teacher would want, rather than their own criteria for what makes writing good; and • Students initially tended to comment on things that were easier to “fix” like grammar or spelling mistakes, and paragraph size.
+- Students placed greater value in professors’ feedback vs. peers’, usually ignoring peer responses unless they were forced to use them in revisions;
+- Students often felt poorly qualified to write meaningful responses, since they saw themselves as merely adequate, “not good enough to tell someone else how to write;”
+- Students were often reluctant to write questions, which they viewed as critical, because they did not want to be perceived as “judging” their peers’ experiences, thoughts, or feelings;
+- Students would often judge their peers’ writing based on what they thought a teacher would want, rather than their own criteria for what makes writing good; and
+- Students initially tended to comment on things that were easier to “fix” like grammar or spelling mistakes, and paragraph size.
 
 You may see yourself in one or more of these attitudes, and you may have received or given feedback similarly to Ray or Fred. Such attitudes and approaches are natural: given how sensitive the act of sharing an essay can be, these attitudes and others create a complex dynamic in small groups, leading some of us to prefer to avoid peer feedback, especially if we have not established trust with our group. As a result of these ways of thinking, some writers become frustrated working in small groups, because they don’t put much faith in the process or in the weak comments they anticipate receiving.
 
@@ -64,7 +69,7 @@ Let’s practice writing praise in response to an actual sample of student writi
 
 It would be easy enough to write next to Lili’s first paragraph “good opening.” It would be simple enough to say that the opening is “descriptive” or “captivating.” But, if you like the opening of this essay, what really causes your positive reaction? Even just as a draft, why does this opening *work* for you, as a reader? Take a moment to write two or three sentences describing what it is you like about Lili’s writing so far, and imagine you are writing these words directly to her in a conversation.
 
-Is it the word choice? The arrangement of sentences? Her use of detail (the pillow, *Hamlet*)? Does it have something to do with the voice or tone? The way she uses questions? It could be any or all of these things, or something else altogether. I liked the commas and repetition in the first sentence, which create a sense of tension in the writing. (I am the kind of reader who likes some tension in what I read.) I also liked the feeling of momentum. Even just a little bit into the second paragraph, I am curious to hear more about what happened in her small group and the discussion about Donna’s paper. As Keith Hjortshoj describes in *The Transition to* *College Writing*:
+Is it the word choice? The arrangement of sentences? Her use of detail (the pillow, *Hamlet*)? Does it have something to do with the voice or tone? The way she uses questions? It could be any or all of these things, or something else altogether. I liked the commas and repetition in the first sentence, which create a sense of tension in the writing. (I am the kind of reader who likes some tension in what I read.) I also liked the feeling of momentum. Even just a little bit into the second paragraph, I am curious to hear more about what happened in her small group and the discussion about Donna’s paper. As Keith Hjortshoj describes in *The Transition to College Writing*:
 
 > Beginnings are points of departure, when readers expect to learn what this writing is about and the general direction it will take. Even if these beginnings do not explicitly map the routes the writing will travel, they tell us where this journey will start, point us in a certain direction, and provide some bearings for the next move. (115)
 
@@ -90,27 +95,33 @@ Donald Daiker believes that writers become less apprehensive when they “experi
 
 Let’s look at several other praise comments Nick writes on his classmates’ essays. For context, most of the papers students wrote in this class revolved around animals, or writing, and sometimes both:
 
-> • Repeating the questions was an effective follow-up to your intro sentence • Nice allusion. Very creative way of describing your writings.
+- Repeating the questions was an effective follow-up to your intro sentence
+- Nice allusion. Very creative way of describing your writings.
 
 Notice how Nick refers to specific choices the writer had made. Here are some comments Nick writes on Carolyn’s essay about six cats she has owned throughout her life. Sometimes, Nick praises Carolyn for the choices she makes as a writer, and sometimes he praises her personally, but all of them are conversational:
 
-> • Good details that add to each cat’s character • Interesting how everyone ended up getting their “own” cat • The font change is a good touch [Carolyn had switched fonts for a passage that recreated a letter she would have written as a child to her cat who had passed away] • Recognizing how you’ve changed over time and looking back on your younger self is such a human thing to do and extremely relatable. I think we’ve all been there. • Great imagery and comical, picturing this level of organization from a child • LOL! Nice touch and some comic relief after the passing of Chester
+- Good details that add to each cat’s character
+- Interesting how everyone ended up getting their “own” cat
+- The font change is a good touch [Carolyn had switched fonts for a passage that recreated a letter she would have written as a child to her cat who had passed away]
+- Recognizing how you’ve changed over time and looking back on your younger self is such a human thing to do and extremely relatable. I think we’ve all been there.
+- Great imagery and comical, picturing this level of organization from a child
+- LOL! Nice touch and some comic relief after the passing of Chester
 
 Occasionally, Nick writes what Rick Straub and Ronald Lunsford refer to as combination comments, wherein a praise comment is joined with a question or tentative advice. For example, in response to Jordan’s essay about his dog Quinn, Nick writes:
 
-> • Good descriptions [of Quinn]. Maybe could add more? Hair type, face, size?
+- Good descriptions [of Quinn]. Maybe could add more? Hair type, face, size?
 
 On Rose’s essay, which analyzes the effects of a social media influencer who hoards animals (particularly rats and reptiles), Nick combines praise, analysis, and a rhetorical question:
 
-> • Good point. It does certainly appear we care about some animals more than others. Would people care more if it was a room full of puppies, for example?
+- Good point. It does certainly appear we care about some animals more than others. Would people care more if it was a room full of puppies, for example?
 
 Notice how in responding to Rose’s argument, Nick has joined the conversation as a reader. The best peer feedback does not just inflate the writer’s ego but keeps the conversation about the writing, and about the topic, moving forward. The praise you receive can help you understand what goes on in your readers’ minds, and better shape your writing for an audience.
 
 In his article “Responding---Really Responding---To Other Students’ Writing,” Straub encourages you to “Challenge yourself to write as many praise comments as criticisms. When you praise, praise well. Sincerity and specificity are everything when it comes to a compliment” (192). Nick includes a good deal of praise in his sets of feedback, and his comments are specific and sincere.
 
-# Final Advice and Thoughts
+## Final Advice and Thoughts
 
-You may try to write your peer response using different color pens---for example, green for praise, orange for combination comments, or green to praise stylistic techniques and blue to praise ideas. Also, give yourself enough space and time to write conversational praise. As an example, Andrea writes in the space next to Jordan’s title “The Unwritten”: *I really like* *your title---it fits well with the theme running through about things we must* *accept in life that are too complicated to be written in a rulebook. Since you* *only mention writing a couple times in the piece, it’s nice and subtle.* In the left margin of Carolyn’s essay “Alone,” Andrea writes, *I like the repetition of the* *two phrases “but I am alone” and “my cat who is on my chest.” Even though* *there are multiple metaphors in this piece, keeping the repetition going grounds* *the reader to where the narrator is and really creates the feeling of what it’s* *like when your body isn’t moving but your brain is going a million miles an* *hour.* Andrea writes small and can fit this comment in the top margin, but you may want to write lengthier praise on the back of the page or in an endnote/letter to the author.
+You may try to write your peer response using different color pens---for example, green for praise, orange for combination comments, or green to praise stylistic techniques and blue to praise ideas. Also, give yourself enough space and time to write conversational praise. As an example, Andrea writes in the space next to Jordan’s title “The Unwritten”: *I really like your title---it fits well with the theme running through about things we must accept in life that are too complicated to be written in a rulebook. Since you only mention writing a couple times in the piece, it’s nice and subtle.* In the left margin of Carolyn’s essay “Alone,” Andrea writes, *I like the repetition of the two phrases “but I am alone” and “my cat who is on my chest.” Even though there are multiple metaphors in this piece, keeping the repetition going grounds the reader to where the narrator is and really creates the feeling of what it’s like when your body isn’t moving but your brain is going a million miles an hour.* Andrea writes small and can fit this comment in the top margin, but you may want to write lengthier praise on the back of the page or in an endnote/letter to the author.
 
 Although it takes a bit more time to write such conversational praise, compared to “Good title,” or “I like the repetition,” Andrea’s comments say so much more to Jordan and Carolyn. They are examples of what Donald Daiker would describe as “genuine praise” (112).
 
@@ -122,7 +133,7 @@ Brewster, Nick. “Where the Wild Things Roamed.” 18 March 2019. EN3090: Writi
 
 Daiker, Donald. “Learning to Praise.” *Writing and Response: Theory, Practice, Research*, edited by Chris Anson, NCTE, 1989, pp. 103-113.
 
-Hjortshoj, Keith. *The Transition to College Writing*, 2nd ed., Bedford, 2009. Velez, Lili. “Examinations Outside the Classroom.” *What Makes Writing Good:* *A Multiperspective*, edited by William Coles and James Vopat, D.C. Heath, 1985, pp. 337-339.
+Hjortshoj, Keith. *The Transition to College Writing*, 2nd ed., Bedford, 2009. Velez, Lili. “Examinations Outside the Classroom.” *What Makes Writing Good: A Multiperspective*, edited by William Coles and James Vopat, D.C. Heath, 1985, pp. 337-339.
 
 Mamon, Elaine. “Commentary.” *What Makes Writing Good: A Multiperspective*, edited by William Coles and James Vopat, D.C. Heath, 1985, pp. 339-342.
 

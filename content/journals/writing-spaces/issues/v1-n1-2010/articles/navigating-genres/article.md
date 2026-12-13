@@ -2,18 +2,19 @@
 title: Navigating Genres
 author:
 - name: Kerry Dirk
-abstract: 'There’s a joke that’s been floating around some time now that you’ve likely already heard.* It goes something like the following:'
 short-title: Navigating Genres
-short-authors: Dirk
+short-authors: Kerry Dirk
 volume: 1
 year: 2010
-start-page: 245
+start-page: 249
 source-file: dirk--navigating-genres.pdf
 volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 17
+start-page-locked: true
 ---
+There’s a joke that’s been floating around some time now that you’ve likely already heard.[^licence] It goes something like the following:
 
 Q: What do you get when you rewind a country song?
 
@@ -23,25 +24,11 @@ Maybe this joke makes you laugh. Or groan. Or tilt your head to the side in conf
 
 Let’s look into country music lyrics a bit more. Bear with me on this is if you’re not a fan. Assuming I want to write lyrics to a country song, how would I figure out what lyrics are acceptable in terms of country songs? Listening to any country station for a short period of time might leave one with the following conclusions about country songs:
 
-• Country songs tend to tell stories. They often have characters
-
-> who are developed throughout the song.
-
-• Country songs often have choruses that are broad enough to
-
-> apply to a variety of verses.
-
-• Country songs are often depressing; people lose jobs, lovers,
-
-> and friends.
-
-• Country songs express pride for the country style and way of
-
-> life.
-
-• Country songs are often political, responding to wars and eco-
-
-> nomic crises, for example.
+- Country songs tend to tell stories. They often have characters who are developed throughout the song.
+- Country songs often have choruses that are broad enough to apply to a variety of verses.
+- Country songs are often depressing; people lose jobs, lovers, and friends.
+- Country songs express pride for the country style and way of life.
+- Country songs are often political, responding to wars and economic crises, for example.
 
 Given these characteristics, I would feel prepared to write some new country lyrics. But what would happen if I wanted to write a country song that didn’t do any of the above things? Would it still be a country song?
 
@@ -59,7 +46,7 @@ In other words, Bitzer is saying that when something new happens that requires a
 
 The definition of genre has changed even more since Bitzer’s article was written; genres are now viewed as even more than repeating rhetorical situations. Carolyn Miller, a leading professor in the field of technical communication, argues that “a rhetorically sound definition of genre must be centered . . . on the action it is used to accomplish” (151). How might this look? These actions don’t have to be complex; many genres are a part of our daily lives. Think about genres as tools to help people to get things done. Devitt writes that:
 
-> genres have the power to help or hurt human interaction, to ease communication or to deceive, to enable someone to speak or to discourage someone from saying something different. People learn how to do *small* *talk* to ease the social discomfort of large group gatherings and meeting new people, but advertisers learn how to disguise *sales letters* as *winning sweepstakes entries. (Writing* 1)
+> genres have the power to help or hurt human interaction, to ease communication or to deceive, to enable someone to speak or to discourage someone from saying something different. People learn how to do *small talk* to ease the social discomfort of large group gatherings and meeting new people, but advertisers learn how to disguise *sales letters* as *winning sweepstakes entries.* (*Writing* 1)
 
 In other words, knowing what a genre is used for can help people to accomplish goals, whether that goal be getting a job by knowing how to write a stellar resume, winning a person’s heart by writing a romantic love letter, or getting into college by writing an effective personal statement.
 
@@ -71,39 +58,19 @@ Fortunately, even if you have been taught to write in a formulaic way, you proba
 
 In other words, Miller is saying that all genres matter because they shape our everyday lives. And by studying the genres that we find familiar, we can start to see how specific choices that writers make result in specific actions on the part of readers; it only follows that our own writing must too be purposefully written.
 
-I like examples, so here is one more. Many of you may be familiar with *The Onion*, a fictitious newspaper that uses real world examples to create humorous situations. Perhaps the most notable genre of *The* *Onion* is its headlines. The purpose of these headlines is simple: to make the reader respond by laughing. While many of the articles are also entertaining, the majority of the humor is produced through the headlines. In fact, the headlines are so important to the success of the newspaper that they are tested on volunteers to see the readers’ immediate responses. There are no formal features of these headlines besides the fact that they are all quite brief; they share no specific style. But they are a rhetorical action meant to bring about a specific response, which is why I see them as being their own genre. A few examples for those of you unfamiliar with this newspaper would help to explain what I’m saying. Here are a few of my personal favorites (politically charged or other possibly offensive headlines purposefully avoided):
+I like examples, so here is one more. Many of you may be familiar with *The Onion*, a fictitious newspaper that uses real world examples to create humorous situations. Perhaps the most notable genre of *The Onion* is its headlines. The purpose of these headlines is simple: to make the reader respond by laughing. While many of the articles are also entertaining, the majority of the humor is produced through the headlines. In fact, the headlines are so important to the success of the newspaper that they are tested on volunteers to see the readers’ immediate responses. There are no formal features of these headlines besides the fact that they are all quite brief; they share no specific style. But they are a rhetorical action meant to bring about a specific response, which is why I see them as being their own genre. A few examples for those of you unfamiliar with this newspaper would help to explain what I’m saying. Here are a few of my personal favorites (politically charged or other possibly offensive headlines purposefully avoided):
 
-• “Archaeological Dig Uncovers Ancient Race of Skeleton
-
-> People”
-
-• “Don’t Run Away, I’m Not the Flesh-Eating Kind of Zombie”
-
-• “Time Traveler: Everyone In The Future Eats Dippin’ Dots”
-
-• “‘I Am Under 18’ Button Clicked For First Time In History
-
-> Of Internet”
-
-• “Commas, Turning Up, Everywhere”
-
-• “Myspace Outage Leaves Millions Friendless.”
-
-• “Amazon.com Recommendations Understand Area Woman
-
-> Better Than Husband”
-
-• “Study: Dolphins Not So Intelligent On Land”
-
-• “Beaver Overthinking Dam”
-
-• “Study: Alligators Dangerous No Matter How Drunk You
-
-> Are”
-
-• “Child In Corner To Exact Revenge As Soon As He Gets Out”
-
-> (*The Onion*)
+- “Archaeological Dig Uncovers Ancient Race of Skeleton People”
+- “Don’t Run Away, I’m Not the Flesh-Eating Kind of Zombie”
+- “Time Traveler: Everyone In The Future Eats Dippin’ Dots”
+- “‘I Am Under 18’ Button Clicked For First Time In History Of Internet”
+- “Commas, Turning Up, Everywhere”
+- “Myspace Outage Leaves Millions Friendless.”
+- “Amazon.com Recommendations Understand Area Woman Better Than Husband”
+- “Study: Dolphins Not So Intelligent On Land”
+- “Beaver Overthinking Dam”
+- “Study: Alligators Dangerous No Matter How Drunk You Are”
+- “Child In Corner To Exact Revenge As Soon As He Gets Out” (*The Onion*)
 
 I would surmise with near certainty that at least one of these headlines made you laugh. Why? I think the success lies in the fact that the writers of these headlines are rhetorically aware of whom these headlines are directed toward---college students like you, and more specifically, educated college students who know enough about politics, culture, and U.S. and world events to “get” these headlines.
 
@@ -141,23 +108,15 @@ Immediately, you can probably determine that ransom letter one is the best choic
 
 It may be worthwhile to note some particular challenges you might have to approaching your writing genres as rhetorical situations. Perhaps you have come from a writing background where you learned that certain rules apply to all writing. Just nod if these sound familiar:
 
-• You must have a thesis statement at the end of the introduc-
-
-> tion.
-
-• Every thesis statement should introduce three points of discus-
-
-> sion.
-
-• You cannot use “I” in writing.
-
-• You cannot begin a sentence with a coordinating conjunction.
-
-• Every paragraph should start with a topic sentence.
+- You must have a thesis statement at the end of the introduction.
+- Every thesis statement should introduce three points of discussion.
+- You cannot use “I” in writing.
+- You cannot begin a sentence with a coordinating conjunction.
+- Every paragraph should start with a topic sentence.
 
 You get the point. These rules are appealing; they tell us exactly what to do and not to do with regard to writing. I remember happily creating introductions that moved from broad to specific (often starting with “In our world”), constructing three point thesis statements, and beginning paragraphs with “first,” “second,” and “third.” I didn’t have to think about audience, or purpose, or even much about content for that matter. All that really mattered was that essay followed a certain formula that was called good writing. But looking back, what resulted from such formulas was not very good; actually, it was quite bad.
 
-That is, of course, not to say that there aren’t rules that come with genres; the difference is that the rules change as the genre changes, that no rules apply to all genres, and that genres require more effort than simply following the rules. Because genres usually come with established conventions, it is risky to choose not to follow such concessfully; imagine the chaos that would ensue if news broadcasts were done in raps, if all legal briefs were written in couplets, or if your teacher handed you a syllabus and told you that it must first be decoded. In sum, “too much choice is as debilitating of meaning as is too little choice. In language, too much variation results eventually in lack of meaning: mutual unintelligibility” (Devitt, “Genre” 53).
+That is, of course, not to say that there aren’t rules that come with genres; the difference is that the rules change as the genre changes, that no rules apply to all genres, and that genres require more effort than simply following the rules. Because genres usually come with established conventions, it is risky to choose not to follow such conventions. These similarities within genres help us to communicate successfully; imagine the chaos that would ensue if news broadcasts were done in raps, if all legal briefs were written in couplets, or if your teacher handed you a syllabus and told you that it must first be decoded. In sum, “too much choice is as debilitating of meaning as is too little choice. In language, too much variation results eventually in lack of meaning: mutual unintelligibility” (Devitt, “Genre” 53).
 
 But on a brighter note, genres also help us to make more efficient decisions when writing, as we can see how people have approached similar situations. Creating a new genre each time that writing was required would make the writing process much longer, as we would not have past responses to help us with present ones (Devitt, “Generalizing” 576). As a result, the more you are able to master particular genres, the better equipped you may be to master genres that you later encounter:
 
@@ -173,19 +132,10 @@ You can see that this letter does several things. First, I build credibility for
 
 Chances are that I have left you more confused than you were before you began this essay. Actually, I hope that I have left you frustrated; this means that the next time you write, you will have to consider not only form but also audience, purpose, and genre; you will, in other words, have to consider the rhetorical effectiveness of your writing. Luckily, I can leave you with a few suggestions:
 
-• First, determine what action you are trying to accomplish. Are
-
-> you trying to receive an A on a paper? Convince a credit card company to remove a late fee? Get into graduate school? If you don’t know what your goal is for a particular writing situation, you’ll have a difficult time figuring out what genre to use.
-
-• Second, learn as much as you can about the situation for which
-
-> you are writing. What is the purpose? Who is the audience? How much freedom do you have? How does the location affect the genre?
-
-• Third, research how others have responded to similar situa-
-
-> tions. Talk to people who have written what you are trying to write. If you are asked to write a biology research paper, ask your instructor for examples. If you need to write a cover letter for a summer internship, take the time to find out about the location of that internship.
-
-• And finally, ask questions.
+- First, determine what action you are trying to accomplish. Are you trying to receive an A on a paper? Convince a credit card company to remove a late fee? Get into graduate school? If you don’t know what your goal is for a particular writing situation, you’ll have a difficult time figuring out what genre to use.
+- Second, learn as much as you can about the situation for which you are writing. What is the purpose? Who is the audience? How much freedom do you have? How does the location affect the genre?
+- Third, research how others have responded to similar situations. Talk to people who have written what you are trying to write. If you are asked to write a biology research paper, ask your instructor for examples. If you need to write a cover letter for a summer internship, take the time to find out about the location of that internship.
+- And finally, ask questions.
 
 # Discussion
 
@@ -201,7 +151,7 @@ Bitzer, Lloyd F. “The Rhetorical Situation.” *Philosophy and Rhetoric* 1.1 (
 
 Devitt, Amy J. “Generalizing About Genre: New Conceptions of an Old Concept.” *College Composition and Communication* 44.4 (1993): 573--86. Print.
 
----. “Genre as Language Standard.” *Genre and Writing: Issues, Arguments,* *Alternatives*. Ed. Wendy Bishop and Hans Ostrom. Portsmouth, NH: Boynton/Cook, 1997. 45--55. Print.
+---. “Genre as Language Standard.” *Genre and Writing: Issues, Arguments, Alternatives*. Ed. Wendy Bishop and Hans Ostrom. Portsmouth, NH: Boynton/Cook, 1997. 45--55. Print.
 
 ---. “Transferability and Genres.” *The Locations of Composition*. Ed. Christopher J. Keller and Christian R. Weisser. Albany, NY: SUNY P, 2007. 215--27. Print.
 
@@ -211,6 +161,6 @@ Miller, Carolyn R. “Genre as Social Action.” *Quarterly Journal of Speech* 7
 
 *The Onion: America’s Finest News Source*. 20 July 2009. Web. 20 July 2009. <http://www.theonion.com>.
 
-Reiff, Mary Jo. “Moving Writers, Shaping Motives, Motivating Critique and Change: A Genre Approach to Teaching Writing.” *Relations, Locations,* *Positions: Composition Theory for Writing Teachers*. Ed. Peter Vandenberg, Sue Hum, and Jennifer Clary-Lemon. Urbana, IL: National Council of Teachers of English, 2006. 157--64. Print.
+Reiff, Mary Jo. “Moving Writers, Shaping Motives, Motivating Critique and Change: A Genre Approach to Teaching Writing.” *Relations, Locations, Positions: Composition Theory for Writing Teachers*. Ed. Peter Vandenberg, Sue Hum, and Jennifer Clary-Lemon. Urbana, IL: National Council of Teachers of English, 2006. 157--64. Print.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.

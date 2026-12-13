@@ -2,9 +2,8 @@
 title: '“I need you to say ‘I’”: Why First Person Is Important in College Writing'
 author:
 - name: Kate McKinney Maddalena
-abstract: At this point in your development as a writer, you may have learned to write “I-less” prose, without first person.* I-less-ness is fine; writing habits, like all habits, are best simplified when first learned or re-learned. Jazz pianists learn strict scales before they are allowed to improvise. Someone might go on a strict diet and then return to a modified menu after the desired weight is lost, and the bad eating habits are broken. Constructing arguments without using “I” is good practice for formal “improvisation” at higher levels of thinking and writing. Avoiding personal pronouns forces you to be objective. It also “sounds” more formal; you’re more likely to maintain an appropriate tone if you stay away from the personal.
-short-title: “I need you to say ‘I’”
-short-authors: Maddalena
+short-title: Why First Person Is Important in College Writing
+short-authors: Kate McKinney Maddalena
 volume: 1
 year: 2010
 start-page: 180
@@ -13,11 +12,11 @@ volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 12
+start-page-locked: true
 ---
+At this point in your development as a writer, you may have learned to write “I-less” prose, without first person.[^licence] I-less-ness is fine; writing habits, like all habits, are best simplified when first learned or re-learned. Jazz pianists learn strict scales before they are allowed to improvise. Someone might go on a strict diet and then return to a modified menu after the desired weight is lost, and the bad eating habits are broken. Constructing arguments without using “I” is good practice for formal “improvisation” at higher levels of thinking and writing. Avoiding personal pronouns forces you to be objective. It also “sounds” more formal; you’re more likely to maintain an appropriate tone if you stay away from the personal.
 
-But writing in various academic and professional contexts needs to be more flexible, sophisticated, and subtle than writing for high school English classes. In college, you should start using first-person pronouns in your formal academic writing, where appropriate. First person has an important place---an irreplaceable place---in texts that report research and engage scholarship. Your choices about where you place yourself as subject are largely determined by context and the
-
-conventions of the field in which you’re writing. The key is making sure that your choices are appropriate for the context of your paper---whom you’re writing it for, and the kind of information it’s meant to communicate. Here I’ll list some ways in which first person improves written argument and show you some examples of the ways scholars use first person, and then I’ll propose places where it might be used appropriately in your own writing.
+But writing in various academic and professional contexts needs to be more flexible, sophisticated, and subtle than writing for high school English classes. In college, you should start using first-person pronouns in your formal academic writing, where appropriate. First person has an important place---an irreplaceable place---in texts that report research and engage scholarship. Your choices about where you place yourself as subject are largely determined by context and the conventions of the field in which you’re writing. The key is making sure that your choices are appropriate for the context of your paper---whom you’re writing it for, and the kind of information it’s meant to communicate. Here I’ll list some ways in which first person improves written argument and show you some examples of the ways scholars use first person, and then I’ll propose places where it might be used appropriately in your own writing.
 
 # Why “I”?
 
@@ -69,7 +68,7 @@ Kraemer and Marquez continue in first person as they describe their methodology.
 
 On the other hand, some academic communities and genres stay away from first person. Susan Clark, a professor at Yale who writes about the communication and implementation of sustainable forestry practices, describes her study without putting herself in the picture. Where Kraemer and Marquez describe themselves “doing” the methods of their study, Clark has her article as the agent in her description of analysis:
 
-> This article (a) describes the intelligence function in conceptual terms, including its sequential phases (as described by McDougal, Lasswell, & Reisman, 1981); (b) uses examples to illustrate the intelligence activity from Reading and Miller (2000), *Endangered Animals: A Reference Guide to Conflicting Issues,* which gives 70 cases by 34 authors in 55 countries challenges; and employs a “problem-oriented” look at intelligence activities across all these cases (Lasswell, 1971). It does so by asking and answering five questions . . . (637)
+> This article (a) describes the intelligence function in conceptual terms, including its sequential phases (as described by McDougal, Lasswell, & Reisman, 1981); (b) uses examples to illustrate the intelligence activity from Reading and Miller (2000), *Endangered Animals: A Reference Guide to Conflicting Issues,* which gives 70 cases by 34 authors in 55 countries that focus on species, ecosystem, and sustainability challenges; and employs a “problem-oriented” look at intelligence activities across all these cases (Lasswell, 1971). It does so by asking and answering five questions . . . (637)
 
 Clark’s methods are to analyze others’ processes---hers, then, is metaanalysis. It’s appropriate for her to remove herself rhetorically as she deals with many actions and many, diverse actors. She is more a describer than a “do-er.”
 
@@ -97,10 +96,10 @@ Below, I’ve listed a few common writing situations/assignments that first pers
 
 # Works Cited
 
-Clark, Susan G. “An Informational Approach to Sustainability: “Intelligence” in Conservation and Natural Resource Management Policy.” *Journal of Sustainable Forestry* 28.6/7 (2009): 636--62. *Academic Search* *Premier.* Web. 22 Mar. 2010.
+Clark, Susan G. “An Informational Approach to Sustainability: “Intelligence” in Conservation and Natural Resource Management Policy.” *Journal of Sustainable Forestry* 28.6/7 (2009): 636--62. *Academic Search Premier.* Web. 22 Mar. 2010.
 
 Kraemer, Jennifer M., and David X. Marquez. “Psychosocial Correlates and Outcomes of Yoga or Walking Among Older Adults.” *Journal of Psychology* 143.4 (2009): 390--404. *Academic Search Premier.* Web. 22 Mar. 2010.
 
-Terrill, Robert E. “Put on a Happy Face: *Batman* as Schizophrenic Savior.” *The Quarterly Journal of Speech* 79.3 (1993): 319--35. *MLA International* *Bibliography.* Web. 22 Mar. 2010.
+Terrill, Robert E. “Put on a Happy Face: *Batman* as Schizophrenic Savior.” *The Quarterly Journal of Speech* 79.3 (1993): 319--35. *MLA International Bibliography.* Web. 22 Mar. 2010.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.

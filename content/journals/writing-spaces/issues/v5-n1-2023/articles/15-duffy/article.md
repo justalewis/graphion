@@ -3,34 +3,33 @@ title: What Is Rhetoric? A “Choose Your Own Adventure” Primer
 author:
 - name: William Duffy
 abstract: Providing an introduction to rhetoric is a foundational component of most first-year writing courses.[^1] Discussion of rhetorical appeals, for example, is standard fair in these contexts, as are activities that ask students to develop an appreciation for rhetorical situations, audiences, purposes, and even more nuanced concepts such as *kairos* and genre. Unfortunately, it’s easy for these concepts---along with the idea of rhetoric itself---to get taken up in these contexts as yet another set of keywords that have static and/or underdeveloped definitions, which in turn limits the ability for students to productively wrestle with the complexities of rhetoric as a resource for their own development as writers. This essay serves as an introduction to rhetoric, but it does so through the medium of a “choose your own adventure” narrative. Divided into ten sections, each of which contains a handful of rhetoric definitions that highlight one of its many qualities, this essay invites students to let their own interests guide how they come to understand rhetoric.
-short-title: What Is Rhetoric? A “Choose Your Own Adventure” Primer
-short-authors: Duffy
+short-title: What Is Rhetoric?
+short-authors: William Duffy
 volume: 5
 year: 2023
-start-page: 229
+start-page: 247
 chapter-number: 15
 source-file: 15Duffy.pdf
 volume-title: Writing Spaces 5
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 263
 ---
-
 # Start Here
 
-“R hetoric” is a word everyone seems to know but few can define. When I ask my students to define it, almost always one or two will immediately shout out that rhetoric is “logos, ethos, and pathos.” I’ll point out those are rhetorical *appeals*, shorthand categories for
-
-classifying the different ways rhetoric can be persuasive to an audience. I’ll then ask them to open their phones or laptops and find at least three different definitions to share with the class, which always leads to a discussion about how *what* rhetoric is (how it gets defined) and what rhetoric *means* (what elements of those definitions we find most important) depend on factors like purpose, audience, and occasion, factors that show up as keywords in many of the definitions they locate.
+“Rhetoric” is a word everyone seems to know but few can define. When I ask my students to define it, almost always one or two will immediately shout out that rhetoric is “logos, ethos, and pathos.” I’ll point out those are rhetorical *appeals*, shorthand categories for classifying the different ways rhetoric can be persuasive to an audience. I’ll then ask them to open their phones or laptops and find at least three different definitions to share with the class, which always leads to a discussion about how *what* rhetoric is (how it gets defined) and what rhetoric *means* (what elements of those definitions we find most important) depend on factors like purpose, audience, and occasion, factors that show up as keywords in many of the definitions they locate.
 
 It’s easy to identify similarities across definitions of rhetoric, but as a concept it’s difficult to pin down. What rhetoric is, not surprisingly, depends on the person doing the looking. And this brings me to you. Yes, *you*. Maybe one of your instructors assigned this essay for homework, or maybe you came across it while doing a web search. Regardless of how you got here, let me offer you an unconventional introduction to rhetoric. While it would be easy for me to describe its history as both a concept and an academic field of study, I just said that what rhetoric is depends on the person doing the looking. For this reason, I’d prefer if you---yes again, I mean *you*---could experience this idea by developing your own understanding of rhetoric. To facilitate this, I’ve organized this essay as a “choose your own adventure” narrative, which means that as you read, you’ll be prompted to make decisions about what to read next. While I haven’t calculated how many different readings of this essay are possible, if you are reading this essay for a class, there’s a good chance none of your peers will read it exactly like you do, which in turn means your understanding of rhetoric will be different from theirs, even if only slightly.
 
-If you’re unfamiliar with the “choose your own adventure” idea, all you need to know is that I’ve organized this essay into ten numbered sections. I’ve also included bits of stage direction that ask you questions in bolded text. Depending on what you are interested in exploring, the stage directions at the end of each section will point you to which section to read next.
+If you’re unfamiliar with the “choose your own adventure” idea, all you need to know is that I’ve organized this essay into ten numbered sections. I’ve also included bits of stage direction that ask you questions **in bolded text**. Depending on what you are interested in exploring, the stage directions at the end of each section will point you to which section to read next.
 
 Each section is structured around a handful of definitions of rhetoric that share a similar focus or theme. As you’ll see, people have been defining and redefining rhetoric for as long as the word has existed. Once you finish this essay, however much of it you read and in whatever order, you too should be able to develop your own definition. While I don’t think you need to read this entire essay, try to cover at least five sections. That should be plenty to help you develop a fuller, more complex understanding of rhetoric.
 
 To begin, let’s start with a source that for many of us is the first place we go to when we want to learn about something, Wikipedia. As of the time of this writing, the entry for rhetoric begins this way: “Rhetoric is the art of persuasion, which along with grammar and logic is one of the ancient arts of discourse. Rhetoric aims to study the techniques writers or speakers utilize to inform, persuade, or motivate particular audiences in particular situations” (“Rhetoric”). This is a pretty good definition, but it contains ideas that need unpacking. Rhetoric is not only the “art of persuasion,” it’s one of the “ancient arts of discourse” we use to study how people “inform, persuade, and motivate” one another.
 
-If you want to learn more about how rhetoric is an art, *continue to* *Section 1*. If you want to learn more about how rhetoric is a science, *skip to Section 2*. If you want to learn more about the history of rhetoric, *skip to Section 3*.
+**If you want to learn more about how rhetoric is an art, *continue to Section 1*. If you want to learn more about how rhetoric is a science, *skip to Section 2*. If you want to learn more about the history of rhetoric, *skip to Section 3*.**
 
 # 1. Rhetoric Is an Art
 
@@ -42,7 +41,7 @@ Identifying rhetoric as “the art of efficient communication” or the “artis
 
 Not surprisingly, academic definitions of rhetoric tend to be more complex. As Charles Bazerman suggests, for example, “Rhetoric is the reflective practical art of strategic utterance in context from the point of view of the participants, both speaker and hearer, writer and reader” (14). Here we see that word “utterance” again, which Bazerman qualifies with the word “strategic,” but he also says rhetoric is a “practical art.” Sharon Crowley, an historian of rhetoric, argues that “at minimum [we must] conceive of rhetoric as an art of invention, that is, it must give a central place to the systematic discovery and investigation of the available arguments in a given situation” (“Composition is Not Rhetoric”). What do you think of these more academic definitions of rhetoric? Do you see any overlap between these definitions and the ones in the previous paragraph? Have these definitions adequately told us how rhetoric is an art?
 
-You might have some initial thoughts about these questions, but let’s push forward. If you want to consider how rhetoric is a science, *continue to Section 2*. If you want to consider how rhetoric can be understood as effective communication, *skip to Section 4*.
+You might have some initial thoughts about these questions, but let’s push forward. **If you want to consider how rhetoric is a science, *continue to Section 2*. If you want to consider how rhetoric can be understood as effective communication, *skip to Section 4*.**
 
 # 2. Rhetoric Is a Science
 
@@ -50,7 +49,7 @@ In the opening paragraph of his 1875 textbook, Andrew Dousa Hepburn declared rhe
 
 When rhetoric gets discussed as a science, what we are talking about is our ability to observe and draw conclusions about what makes it work. But as demonstrated in Hepburn’s definition, understanding rhetoric as a science can sometimes presuppose a kind of physics determines when our rhetoric will be successful. We can see this mindset at work when Walter Fisher says that “rhetoric refers to the examination of the true nature of speech practices and literary forms of discourse” (170), which of course begs the question, the “true nature of speech practices” *for whom*? The value of these scientific definitions is that they position rhetoric as something that can be investigated and tested, a belief that has sustained rhetoric as an academic enterprise for over two thousand years.
 
-Insofar as you come to understand rhetoric as a science, you come to understand how to dissect it into its various parts and categories, its different effects in different situations, as well as its ability to be understood systematically. “Rhetoric is communication characterized by a high degree of intentionality and high degree of structure,” explains Robert L. Scott (440). But we can also think about rhetoric as a science by considering the function of trial and error in our communication with others. According to James McNally, for example, rhetoric can be defined as “sign-behavior exhibiting a pragmatic concentration of meaning (77). The word “sign-behavior” means communication, or the use of things like words, gestures, noises, images, etc. But the key phrase in McNally’s definition is this idea of a “pragmatic concentration of meaning,” which refers to the success of this sign-behavior---the extent to which it’s effective. Like all indeterminate behavior, our communication doesn’t always go according to plan; it requires practice and adjustment, just as it requires us to occasionally learn new techniques. *Go back to Section 1* if you want to read about rhetoric as an art. To read about rhetoric’s history, *proceed to Section 3*. If you want to consider why the idea of effectiveness is important for the study of rhetoric, *read Section 4*.
+Insofar as you come to understand rhetoric as a science, you come to understand how to dissect it into its various parts and categories, its different effects in different situations, as well as its ability to be understood systematically. “Rhetoric is communication characterized by a high degree of intentionality and high degree of structure,” explains Robert L. Scott (440). But we can also think about rhetoric as a science by considering the function of trial and error in our communication with others. According to James McNally, for example, rhetoric can be defined as “sign-behavior exhibiting a pragmatic concentration of meaning (77). The word “sign-behavior” means communication, or the use of things like words, gestures, noises, images, etc. But the key phrase in McNally’s definition is this idea of a “pragmatic concentration of meaning,” which refers to the success of this sign-behavior---the extent to which it’s effective. Like all indeterminate behavior, our communication doesn’t always go according to plan; it requires practice and adjustment, just as it requires us to occasionally learn new techniques. ***Go back to Section 1* if you want to read about rhetoric as an art. To read about rhetoric’s history, *proceed to Section 3*. If you want to consider why the idea of effectiveness is important for the study of rhetoric, *read Section 4*.**
 
 # 3. Rhetoric Is Old
 
@@ -62,19 +61,19 @@ While Plato is credited with coining the word “rhetoric,” ancient non-Wester
 
 Another ancient culture that produced fascinating works of rhetoric is that of the Aztecs. When Spain colonized what is now known as Central America, Franciscan monks “recognized as rhetoric what the Aztecs themselves called *huehuetlahtolli*. This Nahuatl word is formed by compounding *huehue*, ‘old man,’ or ‘men of old,’ and *tlahtolli*, ‘word,’ ‘oration,’ or ‘language.’ Thus *huehuetlahtolli* is variously translated as ‘the ancient word’ ‘the speeches of the ancients,’ or ‘the speeches of the elders,” (Abbott 252), a tradition of Aztec orations that no doubt goes back centuries before the Franciscans translated them for European audiences in the sixteenth century.
 
-The important point is that for as long as humans have existed, there have been teachers passing along orations and other ancient texts to cultivate and enrich the cultures in which they were circulated. If you want to learn more about how culture influences rhetoric, *skip to Section 8*. If you want to see how rhetoric gets conflated with persuasion, *read* *Section 5*.
+The important point is that for as long as humans have existed, there have been teachers passing along orations and other ancient texts to cultivate and enrich the cultures in which they were circulated. **If you want to learn more about how culture influences rhetoric, *skip to Section 8*. If you want to see how rhetoric gets conflated with persuasion, *read Section 5*.**
 
 # 4. Rhetoric Is Effective Communication
 
 Despite Henry Jones Ripley’s assertion that rhetoric “is the science of good writing” (13), rhetoricians typically avoid describing rhetoric as “good” or “bad.” Instead, we prefer to think about it in terms of effectiveness. If you’ve prepared a presentation for your boss about why you deserve a raise, it doesn’t matter how many good reasons you offer or how clearly you argue your case. What matters is whether you get a raise, right? If your boss is blown away by the quality of your presentation but then explains why she can’t give you a raise, your “good” presentation can also be chalked up as ineffective. My point is simple: rhetoric isn’t perfectible.
 
-But successful rhetoric can be approximated by evaluating what makes it *more* or *less* effective in particular situations. In fact, the first definition for rhetoric in the Merriam-Webster dictionary is “the art of speaking or writing effectively” (“Rhetoric”). Defining rhetoric as effective communication is by no means a contemporary practice. After all, consider John of Salisbury’s twelfth-century definition that asks, “What is eloquence [rhetoric] but the faculty of appropriate and effective verbal expression?” (Mc-Garry 26).
+But successful rhetoric can be approximated by evaluating what makes it *more* or *less* effective in particular situations. In fact, the first definition for rhetoric in the Merriam-Webster dictionary is “the art of speaking or writing effectively” (“Rhetoric”). Defining rhetoric as effective communication is by no means a contemporary practice. After all, consider John of Salisbury’s twelfth-century definition that asks, “What is eloquence [rhetoric] but the faculty of appropriate and effective verbal expression?” (McGarry 26).
 
 One way to understand what makes rhetoric effective is whether it is persuasive, but effective rhetoric can mean other things. Edward Channing, who won a Pulitzer Prize in 1926, explains that rhetoric is “a body of rules derived from experience and observation, extending to all communication by language and designed to make it efficient,” adding that rhetoric helps us translate thoughts into effective language, “and effective, not in any fashionable or arbitrary way, but in the way that nature universally intends” (31-32). One problem with Channing’s definition, and arguably all definitions that suggest prescriptions, is that it draws a line between nature and culture that can’t be crossed. But remember, for rhetoric context is everything. As Adetokundo Knowles-Borishade notes, for instance, indigenous African rhetorical traditions didn’t rely on theories that just focus on the relations between a speaker, text, and audience; they instead understood rhetoric according to five elements: “(a) Caller-Plus-Chorus, (b) Spiritual Entities, (c) *Nommo* (the Word), (d) Responders, and (e) Spiritual Harmony” (490), elements that, taken together, underscore how indigenous Africans had a more holistic understanding of their place in the natural world than did their Western, colonizing counterparts.
 
 But in its most general sense, effective rhetoric can simply mean rhetoric that works, that achieves its purpose. If I write an assignment prompt for one of my classes, but the students ignore it because I sang the instructions and uploaded them as a song on iTunes, could you blame them for assuming I’d gone crazy? For this reason, I appreciate Paulo Valesio’s definition of rhetoric as “the functional organization of discourse”; rhetoric, he adds, “speaks about the ways in which human discourse works and has worked” (7).
 
-Not only can the study of rhetoric help us understand why my students probably wouldn’t be persuaded by my assignment prompt song, it also can help us understand how genres like assignment prompts work *as genres*. To read about why rhetoric goes hand-in-hand with the idea of adaptability, *skip to Section 7*. If you want to read about how rhetoric helps us know things, *read Section 8*.
+Not only can the study of rhetoric help us understand why my students probably wouldn’t be persuaded by my assignment prompt song, it also can help us understand how genres like assignment prompts work *as genres*. **To read about why rhetoric goes hand-in-hand with the idea of adaptability, *skip to Section 7*. If you want to read about how rhetoric helps us know things, *read Section 8*.**
 
 # 5. Rhetoric Is Persuasion
 
@@ -82,7 +81,7 @@ One of the most popular ways to define rhetoric is to invoke the idea of persuas
 
 There is nothing simple when it comes to understanding how human beings attempt to persuade one another, after all. Donald Bryant writes that rhetoric is “the rationale of informative and suasory discourse” and involves “the function of adjusting ideas to people and people to ideas” (404, 413). Bonnie Sunstein and Elizabeth Chiseri-Strater say the same thing, but more clearly. “Rhetoric is commonly defined as the art of persuasion,” they say “but it involves far more than the verbal devices that are often connected with propaganda. It is the shaping of discourses (or simply the uses of language) for different purposes and audiences” (Sunstein and Chiseri-Strater 75). And Stephanie Weaver extends rhetoric to “any use of a symbol system (language, written text, images, colors, etc.) to persuade another” (“What is Rhetoric?”). Weaver’s definition is helpful because it emphasizes that persuasion can involve more than words. As Wayne Booth, a famous literary critic, once declared, rhetoric is “the art of changing men’s [or people’s] minds” (“Scope” 95).
 
-As you can imagine, while persuasion has always been one of the goals associated with rhetoric, exploring what persuasion means in various contexts is an ongoing project for rhetoricians. If you want to learn about what makes rhetoric effective, *read Section 4*. If you want to learn about why effective rhetoric must be adaptable, *read Section 7*.
+As you can imagine, while persuasion has always been one of the goals associated with rhetoric, exploring what persuasion means in various contexts is an ongoing project for rhetoricians. **If you want to learn about what makes rhetoric effective, *read Section 4*. If you want to learn about why effective rhetoric must be adaptable, *read Section 7*.**
 
 # 6. Rhetoric Is Public Action
 
@@ -90,7 +89,7 @@ Some of the most interesting definitions of rhetoric highlight its publicness. S
 
 Both definitions emphasize how rhetoric is linked to our social life, but they also suggest communication itself is dependent on our ability to use language in ways that are mutually meaningful. Another interesting idea these definitions suggest, one that is abstract but important, is that we need rhetoric to imagine what a public is in the first place. As explained by Thomas Farrell, rhetoric is “the primary practical instrumentality for generating and sustaining critical publicity which keeps the promise of the public sphere alive” (199). Rhetoric is the thing that allows us to create “publics” that in turn allow us to build connections with people outside of our immediate social spheres. Social movements, for example, are dependent on the rhetoric of activists and organizers who must be able to motivate others to join their causes, work that almost always requires supplying the language around which supporters can unify.
 
-While communities are shaped by the languages they share, the study of rhetoric allows us to see how these languages evolve and change over time, and in turn this allows us to see how communities compensate for this change by inventing new ideas, new words, and new forms of interaction to maintain social ties. If you want to see an example of this, open your texting app and look for any of the abbreviations, emojis, or other forms of “text-speak” you use. Gerald Hauser sums up this nicely: “Rhetoric is communication that attempts to coordinate social action” (3). If you want to further explore the idea of how rhetoric involves more than just words, *skip to Section 8*. If you want to continue reading about rhetoric as a kind of social action, *skip to Section 9*.
+While communities are shaped by the languages they share, the study of rhetoric allows us to see how these languages evolve and change over time, and in turn this allows us to see how communities compensate for this change by inventing new ideas, new words, and new forms of interaction to maintain social ties. If you want to see an example of this, open your texting app and look for any of the abbreviations, emojis, or other forms of “text-speak” you use. Gerald Hauser sums up this nicely: “Rhetoric is communication that attempts to coordinate social action” (3). **If you want to further explore the idea of how rhetoric involves more than just words, *skip to Section 8*. If you want to continue reading about rhetoric as a kind of social action, *skip to Section 9*.**
 
 # 7. Rhetoric Is Adaptation
 
@@ -98,7 +97,7 @@ Many definitions focus on rhetoric’s purpose, like to persuade or “enlighten
 
 Today we use concepts like *genre* and *decorum* to talk about rhetorical situations. For example, some of you might know that career coaches often recommend tailoring your resume for specific job applications. Let’s say you are applying for a job at a specialty shoe store for runners, it makes sense that you would include a section on your resume that lists the most recent marathons you’ve run, but this is something you wouldn’t include in the next resume you submit, which happens to be for a job at a local bank. This kind of choice speaks to the importance of adaptation as one of rhetoric’s primary mechanisms. “Rhetoric is the art which seeks to capture in opportune moments that which is appropriate and attempts to suggest that which is possible,” writes John Poulakos, a definition that captures the idea of adaptability by pointing to the related concept of possibility (36). What Poulakos’s definition captures is the importance of reading the room, so to speak, and paying attention to tone of voice, facial expressions, and all the other non-verbal conventions that help us navigate our daily interactions with one another. But the definition also suggests that through this paying attention we can discover opportunities that were previously unavailable.
 
-Like Poulakos, William Covino and David Joliffe’s definition suggests the importance of adaptation when they say rhetoric “is primarily a verbal, situationally contingent, epistemic art that is both philosophical and practical and gives rise to potentially active texts” (5). Rhetoric is “situationally contingent,” which means its success isn’t guaranteed, but it’s also an “epistemic art” that produces “potentially active texts.” What do you think this means? To explore the meaning of “epistemic” as it relates to rhetoric, *continue to Section 8*. If you want to consider rhetoric as action, *go* *back to Section 6*.
+Like Poulakos, William Covino and David Joliffe’s definition suggests the importance of adaptation when they say rhetoric “is primarily a verbal, situationally contingent, epistemic art that is both philosophical and practical and gives rise to potentially active texts” (5). Rhetoric is “situationally contingent,” which means its success isn’t guaranteed, but it’s also an “epistemic art” that produces “potentially active texts.” What do you think this means? **To explore the meaning of “epistemic” as it relates to rhetoric, *continue to Section 8*. If you want to consider rhetoric as action, *go back to Section 6*.**
 
 # 8. Rhetoric Is Epistemic
 
@@ -112,13 +111,13 @@ One of the more thorough definitions in this category comes from Richard Cherwit
 
 > Rhetoric is the art of describing reality through language. To act rhetorically is to use language in asserting or seeming to assert claims about reality. At the heart of this definition is the assumption that what renders discourse potentially persuasive is that a rhetor (e.g. a speaker or writer) implicitly or explicitly sets forth claims that either differ from or cohere with views of reality held by audiences. (62)
 
-This definition speaks to how things like identity (religion, sexuality, ethnicity, gender, political affiliation, etc.) can constrain not just what arguments will be effective for specific audiences, but whether a specific audience will even listen to you in the first place. *So what?* you might ask. Understanding rhetoric as epistemic helps us see how rhetoric facilitates change, which you can *continue to Section 9* to read about. If you are curious about how such change relies on persuasion, *go back* *to Section 5*.
+This definition speaks to how things like identity (religion, sexuality, ethnicity, gender, political affiliation, etc.) can constrain not just what arguments will be effective for specific audiences, but whether a specific audience will even listen to you in the first place. ***So what?* you might ask. Understanding rhetoric as epistemic helps us see how rhetoric facilitates change, which you can *continue to Section 9* to read about. If you are curious about how such change relies on persuasion, *go back to Section 5*.**
 
 # 9. Rhetoric Changes the World
 
 “Rhetoric is the science which refreshes the hungry, renders the mute articulate, makes the blind see, and teaches one to avoid every lingual ineptitude,” writes an unknown definer of rhetoric (Caplan 106), but definitions like this one that list activities for which rhetoric is useful are quite common. For Tania Smith, “Rhetoric is the study and practice of communication that persuades, informs, inspires, or entertains target audiences in order to change or reinforce beliefs, values, habits or actions” (“What is Rhetoric?”) Similarly, Abdul-Raof Hussein insists rhetoric “is a linguistic tool which the language user manipulates in order to praise, dispraise, inspire, influence, or entertain the audience” (3).
 
-Rhetoric, quite literally, changes the world. Even if the change is small or marginal or otherwise invisible, change is change. M. Elizabeth Weiser gets it right when she says “rhetoric is the way the world is manipulated around us for the purpose of persuading ourselves and others that something matters and that we should respond to it” (8). Are you feeling done? If so, *continue to Section 10*. If you still have some focus left, *read one* *more section and then skip to Section 10*.
+Rhetoric, quite literally, changes the world. Even if the change is small or marginal or otherwise invisible, change is change. M. Elizabeth Weiser gets it right when she says “rhetoric is the way the world is manipulated around us for the purpose of persuading ourselves and others that something matters and that we should respond to it” (8). **Are you feeling done? If so, *continue to Section 10*. If you still have some focus left, *read one more section and then skip to Section 10*.**
 
 # 10. Everything is Rhetoric
 
@@ -138,55 +137,69 @@ What do you think? Has my examination of rhetoric through these different catego
 
 Abbott, Don P. “The Ancient Word: Rhetoric in Aztec Culture.” *Rhetorica*, vol. 5, 1987, pp. 251-64.
 
-Abdul-Raof, Hussein. *Arabic Rhetoric: A Pragmatic Analysis*, Routledge, 2006. Al-Farabi. *Kitab fi al-Mantiq: Al-Khataba* (A Book on Logic: Rhetoric), edited by Mohamed M. Salim. Cairo: Dar al Kutub, 1976.
+Abdul-Raof, Hussein. *Arabic Rhetoric: A Pragmatic Analysis*, Routledge, 2006.
+
+Al-Farabi. *Kitab fi al-Mantiq: Al-Khataba* (A Book on Logic: Rhetoric), edited by Mohamed M. Salim. Cairo: Dar al Kutub, 1976.
 
 Baddar, Maha. “The Arabs Did Not ‘Just’ Translate Aristotle: Al-Farabi’s Logico-Rhetorical Theory.” *The Responsibilities of Rhetoric*, edited by Michelle Smith and Barbara Warnick, Waveland Press, 230-242.
 
-Bazerman, Charles. *A Rhetoric of Literate Action, Volume 1*. The WAC Clearinghouse and Parlor Press, 2013.
+Bazerman, Charles. *A Rhetoric of Literate Action*, *Volume 1*. The WAC Clearinghouse and Parlor Press, 2013.
 
 Blair, Hugh. *Lectures on Rhetoric and Belles Lettres,* edited by Linda Ferreira-Buckley and S. Michael Halloran, Southern Illinois UP, 2005.
 
 Booth, Wayne. “The Scope of Rhetoric Today: A Polemical Excursion.” *The Prospect of Rhetoric*, edited by Lloyd Bitzer and Edwin Black, Prentice-Hall, 1971.
 
-Burke, Kenneth. *A Rhetoric of Motives*, U of California P, 1969. Bryant, Donald. “Rhetoric: Its Function and its Scope.” *Quarterly Journal of* *Speech*, vol. 39, 1953, pp. 401-424.
+Burke, Kenneth. *A Rhetoric of Motives*, U of California P, 1969.
+
+Bryant, Donald. “Rhetoric: Its Function and its Scope.” *Quarterly Journal of Speech*, vol. 39, 1953, pp. 401-424.
 
 Caplan, Harry. *Of Eloquence: Studies in Ancient and Medieval Rhetoric*, edited by Anne King and Helen North, Cornell UP, 1970.
 
 Channing, Edward. *Lectures Read to the Seniors at Harvard College*, Boston, Ticknor and Fields, 1856.
 
-Cherwitz, Richard A. and James W. Hikins. *Communication and Knowledge: An* *Investigation in Rhetorical Epistemology*, U of South Carolina P, 1986.
+Cherwitz, Richard A. and James W. Hikins. *Communication and Knowledge: An Investigation in Rhetorical Epistemology*, U of South Carolina P, 1986.
 
 Crowley, Sharon. “Composition is Not Rhetoric.” *Enculturation*, vol. 5, no. 1, 2003. <www.enculturation.net/5_1/crowley.html>. Accessed 1 Aug. 2021.
 
 Covino, William and David Joliffe. *Rhetoric: Concepts, Definitions, Boundaries*, Longman, 1995.
 
-Farrell, Thomas. *Norms of Rhetorical Culture*, Yale University Press, 1993. Fisher, Walter. “Rhetoric: A Pedagogic Definition.” *Western Speech*, vol. 25, 1961, pp. 163-172.
+Farrell, Thomas. *Norms of Rhetorical Culture*, Yale University Press, 1993.
+
+Fisher, Walter. “Rhetoric: A Pedagogic Definition.” *Western Speech*, vol. 25, 1961, pp. 163-172.
 
 Genung, John Franklin. *The Practical Elements of Rhetoric with Illustrative Examples*, Boston, The Athenaeum Press, 1886.
 
-Golden, James. and Edward P.J. Corbett, editors. *The Rhetoric of Blair, Campbell,* *and Whatley*, Southern Illinois UP, 1990.
+Golden, James. and Edward P.J. Corbett, editors. *The Rhetoric of Blair, Campbell, and Whatley*, Southern Illinois UP, 1990.
 
-Hauser, Gerald. *Introduction to Rhetorical Theory*, Waveland Press, 2002. Hepburn, Andrew Dousa. *Manual of English Rhetoric*. Cincinnati, Wilson, Hinkle, & Co., 1875.
+Hauser, Gerald. *Introduction to Rhetorical Theory*, Waveland Press, 2002.
 
-Hill, A.S. “From *The Principles of Rhetoric.” The Rhetorical Tradition: Readings* *From Classical Times to the Present*, edited by Patricia Bizzell and Bruce Herzberg, Bedford/St. Martin’s, 2001, pp. 1149-1151 Kennedy, George, translator. *On Rhetoric: A Theory of Civic Discourse*. By Aristotle, Oxford UP, 1991.
+Hepburn, Andrew Dousa. *Manual of English Rhetoric*. Cincinnati, Wilson, Hinkle, & Co., 1875.
 
----. “A Hoot in the Dark.” *Philosophy & Rhetoric*, vol. 25, no. 1, 1992, pp. 1-21. Leith, Sam. *Words Like Loaded Pistols: Rhetoric from Aristotle to Obama*, Basic Books, 2012.
+Hill, A.S. “From *The Principles of Rhetoric*.” *The Rhetorical Tradition: Readings From Classical Times to the Present*, edited by Patricia Bizzell and Bruce Herzberg, Bedford/St. Martin’s, 2001, pp. 1149-1151
 
-Locke, John. “From *Essay Concerning Human Understanding.” The Rhetorical Tradition: Readings From Classical Times to the Present*, edited by Patricia Bizzell and Bruce Herzberg, Bedford/St. Martin’s, 2001, 817-827.
+Kennedy, George, translator. *On Rhetoric: A Theory of Civic Discourse*. By Aristotle, Oxford UP, 1991.
 
-Mannion, John. “Cicero, Where Are You, Cicero?” *Journal (American Water* *Works Association)*, vol. 83, no. 4, 1991, p. 12.
+---. “A Hoot in the Dark.” *Philosophy & Rhetoric*, vol. 25, no. 1, 1992, pp. 1-21.
+
+Leith, Sam. *Words Like Loaded Pistols: Rhetoric from Aristotle to Obama*, Basic Books, 2012.
+
+Locke, John. “From *Essay Concerning Human Understanding*.” *The Rhetorical Tradition: Readings From Classical Times to the Present*, edited by Patricia Bizzell and Bruce Herzberg, Bedford/St. Martin’s, 2001, 817-827.
+
+Mannion, John. “Cicero, Where Are You, Cicero?” *Journal (American Water Works Association)*, vol. 83, no. 4, 1991, p. 12.
 
 Mao, LuMing. “Studying the Chinese Rhetorical Tradition in the Present: Re-presenting the Native’s Point of View.” *College English*, vol. 69, 2007, pp. 216-37.
 
 McGarry, Daniel, translator. *The Metalogicon of John of Salisbury: A Twelfth-Century Defense of the Verbal and Logical Arts of the Trivium*, U of California P, 1955.
 
-McNally, James Richard. “Toward a Definition of Rhetoric.” *Philosophy and* *Rhetoric* vol. 3, no. 2, 1970, pp. 71-81.
+McNally, James Richard. “Toward a Definition of Rhetoric.” *Philosophy and Rhetoric* vol. 3, no. 2, 1970, pp. 71-81.
 
 Newbold, Curtis. “Rhetorical Criticism.” *The Visual Communication Guy*, thevisualcommunicationguy.com/rhetoric-overview/rhetorical-criticism-overview/, Accessed 4 Aug 2021.
 
 Poulakos, John. “Toward a Sophistic Definition of Rhetoric.” *Philosophy & Rhetoric*, vol. 16, no. 1, 1983, pp. 35-48.
 
-Pound, Ezra. *Early Writings and Prose Poems*, edited by Ira Nadel, Penguin, 2005. Ratcliffe, Krista. “The Current State of Composition Scholar/Teachers: Is Rhetoric Gone or Just Hiding Out?” *Enculturation*, vol. 5, no. 1, 2003 http://www. enculturation.net/5_1/ratcliffe.html. Accessed 30 Jul 2021.
+Pound, Ezra. *Early Writings and Prose Poems*, edited by Ira Nadel, Penguin, 2005.
+
+Ratcliffe, Krista. “The Current State of Composition Scholar/Teachers: Is Rhetoric Gone or Just Hiding Out?” *Enculturation*, vol. 5, no. 1, 2003 http://www.enculturation.net/5_1/ratcliffe.html. Accessed 30 Jul 2021.
 
 “Rhetoric.” *Dictionary.com*. www.dictionary.com/browse/rhetoric. Accessed 2 Aug. 2021.
 
@@ -194,19 +207,23 @@ Pound, Ezra. *Early Writings and Prose Poems*, edited by Ira Nadel, Penguin, 200
 
 “Rhetoric.” *Wikipedia, The Free Encyclopedia*. en.wikipedia.org/wiki/Rhetoric. Accessed 1 Aug. 2021.
 
-Richards, I.A. *The Philosophy of Rhetoric*, Oxford UP, 1965. Rickert, Thomas. *Ambient Rhetoric: The Attunements of Rhetorical Being*, U of Pittsburgh P, 2013.
+Richards, I.A. *The Philosophy of Rhetoric*, Oxford UP, 1965.
+
+Rickert, Thomas. *Ambient Rhetoric: The Attunements of Rhetorical Being*, U of Pittsburgh P, 2013.
 
 Ripley, Henry Jones. *Sacred Rhetoric; or, Composition and Delivery of Sermons*, Boston, Gould, Kendall, and Lincoln, 1849.
 
-Scott, Robert L. “A Synoptic View of Systems of Western Rhetoric.” *Quarterly* *Journal of Speech*, vol. 61, 1975, pp. 439-47.
+Scott, Robert L. “A Synoptic View of Systems of Western Rhetoric.” *Quarterly Journal of Speech*, vol. 61, 1975, pp. 439-47.
 
-Smith, Tania. “What is Rhetoric?” *Edu*Rhetor*, 2010, https://edurhetor.wordpress.com/about/rhetoric/. Accessed 4 Aug 2021.
+Smith, Tania. “What is Rhetoric?” *Edu\*Rhetor*, 2010, https://edurhetor.wordpress.com/about/rhetoric/. Accessed 4 Aug 2021.
 
-Sunstein, Bonnie Stone and Elizabeth Chiseri-Strater. *Fieldworking: Reading and* *Writing Research*, Third Edition, Bedford/St. Martin’s, 2007.
+Sunstein, Bonnie Stone and Elizabeth Chiseri-Strater. *Fieldworking: Reading and Writing Research*, Third Edition, Bedford/St. Martin’s, 2007.
 
-Valesio, Paolo. *Novantiqua: Rhetorics as Contemporary Theory*. Indiana UP, 1980. Wallace, Karl. “The Fundamentals of Rhetoric.” *The Prospect of Rhetoric*, edited by Lloyd Bitzer and Edwin Black, Prentice-Hall, 1971, pp. 3-20.
+Valesio, Paolo. *Novantiqua: Rhetorics as Contemporary Theory*. Indiana UP, 1980.
 
-Wang, Bo. “*Ren*, Reciprocity, and the Art of Communication: Conversing with Confucius in the Present.” *After Plato: Rhetoric, Ethics and the Teaching of* *Writing*, edited by John Duffy and Lois Agnew, Utah State UP, 2020, pp. 68-85.
+Wallace, Karl. “The Fundamentals of Rhetoric.” *The Prospect of Rhetoric*, edited by Lloyd Bitzer and Edwin Black, Prentice-Hall, 1971, pp. 3-20.
+
+Wang, Bo. “*Ren*, Reciprocity, and the Art of Communication: Conversing with Confucius in the Present.” *After Plato: Rhetoric, Ethics and the Teaching of Writing*, edited by John Duffy and Lois Agnew, Utah State UP, 2020, pp. 68-85.
 
 Weiser, M. Elizabeth. *Museum Rhetoric: Building Civic Identity in National Spaces*, Pennsylvania State UP, 2017.
 
@@ -216,7 +233,7 @@ Whately, Richard. *Elements of Rhetoric*. London, B. Fellowes, 1841.
 
 # Overview and Teaching Strategies
 
-In graduate school, I started to collect definitions of rhetoric. I wasn’t systematic about it, nor did I have a particular reason for doing so outside of the fact that I had observed *a lot* of definitions for this term. I found around twenty at first, then I had fifty, then a hundred. My list kept growing until one day I realized these definitions had pedagogical value. First-year writing students and others new to the study of rhetoric are often given watered-down definitions that sometimes manage to not only make rhetoric sound vague and uninteresting but also tedious---something for pedants. Indeed, my skin crawls every time I see rhetoric “quizzes” that ask students to identify equally watered-down ideas like *logos, ethos*, and *pathos*. So, I decided to introduce students to rhetoric not by simplifying it but by presenting it in all its complexity from the jump.
+In graduate school, I started to collect definitions of rhetoric. I wasn’t systematic about it, nor did I have a particular reason for doing so outside of the fact that I had observed *a lot* of definitions for this term. I found around twenty at first, then I had fifty, then a hundred. My list kept growing until one day I realized these definitions had pedagogical value. First-year writing students and others new to the study of rhetoric are often given watered-down definitions that sometimes manage to not only make rhetoric sound vague and uninteresting but also tedious—something for pedants. Indeed, my skin crawls every time I see rhetoric “quizzes” that ask students to identify equally watered-down ideas like *logos*, *ethos*, and *pathos*. So, I decided to introduce students to rhetoric not by simplifying it but by presenting it in all its complexity from the jump.
 
 I didn’t want to give students *a* definition of rhetoric, I wanted to give them *all* the definitions. I wanted them to mix up these definitions, get confused, try them out, make their own. Simply dumping pages of definitions into the laps of students isn’t helpful, however, which is how the idea for this “choose your own adventure” essay developed. What better way to introduce students to rhetoric than by giving them the opportunity to be persuaded by multiple definitions while also being guided by their own interests? After all, as I say in the chapter, what rhetoric is depends on the person doing the looking.
 
@@ -236,12 +253,12 @@ What makes this essay different from more conventional introductory essays is th
 
 # Activities
 
-# Persuade the Class
+## Persuade the Class
 
 Have students assemble into small groups and instruct each group to select one definition of rhetoric that they believe is the most useful. Then have each group plan an informal presentation in which they must convince the other groups that the definition is the best. After each group presents, the other groups must note what elements of their presentation were persuasive and why. From there, you could conduct a public or private poll, perhaps ranking each presentation, to determine which group came out on top. The discussion could then turn to why students focused on the particular elements of each presentation. Such an activity could easily be stretched over 2-3 class meetings.
 
-# Collaborative Writing
+## Collaborative Writing
 
 Ask each student to develop their own definition of rhetoric (see Discussion Question 5 above) and then instruct students to paste their definition into a shared document, such as a Google Doc, that can be accessed remotely. You could then have small groups of students (perhaps in twos or threes) to start a new shared document where they take each of their classmates’ definitions and arrange them into a brief essay like this one. Or you could ask each group to decide on a medium and delivery style of their choosing. Not only would such an activity engage students in critical thinking about rhetoric, but it also encourages them to experiment with collaborative composition. Such an activity could be broken into smaller tasks and extended across multiple class meetings.
 
-[^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

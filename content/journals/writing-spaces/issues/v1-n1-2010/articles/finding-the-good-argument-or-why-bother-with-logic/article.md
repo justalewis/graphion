@@ -2,9 +2,8 @@
 title: Finding the Good Argument OR Why Bother With Logic?
 author:
 - name: Rebecca Jones
-abstract: The word argument often means something negative.* In Nina Paley’s cartoon (see Figure 1), the argument is literally a cat fight. Rather than envisioning argument as something productive and useful, we imagine intractable sides and use descriptors such as “bad,” “heated,” and “violent.” We rarely say, “Great, argument. Thanks!” Even when we write an academic “argument paper,” we imagine our own ideas battling others.
-short-title: Finding the Good Argument OR Why Bother With Logic?
-short-authors: Jones
+short-title: Finding the Good Argument
+short-authors: Rebecca Jones
 volume: 1
 year: 2010
 start-page: 156
@@ -13,9 +12,12 @@ volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 11
+start-page-locked: true
 ---
 
-![A four-panel comic strip. A cat and a dog face each other: the cat says light is a particle, the dog says it is a wave. In the second panel they are nose to nose, shouting particle and wave. In the third the cat proposes they stop the petty bickering and resolve the debate like professional scientists, and the dog agrees. In the fourth they are a tumbling cloud of fur, still shouting particle and wave.](assets/figure-p002-1.png)\
+The word argument often means something negative.* In Nina Paley’s cartoon (see Figure 1), the argument is literally a cat fight. Rather than envisioning argument as something productive and useful, we imagine intractable sides and use descriptors such as “bad,” “heated,” and “violent.” We rarely say, “Great, argument. Thanks!” Even when we write an academic “argument paper,” we imagine our own ideas battling others.
+
+![A four-panel comic strip. A cat and a dog face each other: the cat says light is a particle, the dog says it is a wave. In the second panel they are nose to nose, shouting particle and wave. In the third the cat proposes they stop the petty bickering and resolve the debate like professional scientists, and the dog agrees. In the fourth they are a tumbling cloud of fur, still shouting particle and wave.](assets/figure-p002-1.png){width=295.1pt}\
 Figure 1. This cartoon demonstrates the absurdity of either/or arguments. (© 1997-1998 Nina Paley. Image available under a Creative Commons Attribution-Share Alike license.[^1] * This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.
 
 Linguists George Lakoff and Mark Johnson explain that the controlling metaphor we use for argument in western culture is war:
@@ -32,7 +34,7 @@ On news shows, we encounter a version of argument that seems more like a circus 
 
 While all of the major networks use this visual format, multiple speakers in multiple windows like *The Brady Bunch* for the news, it is rarely used to promote ethical deliberation. These talking heads offer a simulation of an argument. The different windows and figures pictured in them are meant to represent different views on a topic, often “liberal” and “conservative.” This is a good start because it sets up the possibility for thinking through serious issues in need of solutions. Unfortunately, the people in the windows never actually engage in an argument (see Thinking Outside the Text). As we will discuss below, one of the rules of good argument is that participants in an argument agree on the primary standpoint and that individuals are willing to concede if a point of view is proven wrong. If you watch one of these “arguments,” you will see a spectacle where prepared speeches are hurled across the long distances that separate the participants. Rarely do the talking heads respond to the actual ideas/arguments given by the person pictured in the box next to them on the screen unless it is to contradict one statement with another of their own. Even more
 
-![A mock television news screen marked LIVE. Four boxes each hold a blank silhouette, labelled Host, Liberal Expert, Conservative Expert and Wildcard. Along the foot, a Box News logo, the headline Breaking Story, and a scrolling ticker.](assets/figure-p005-1.jpg)\
+![A mock television news screen marked LIVE. Four boxes each hold a blank silhouette, labelled Host, Liberal Expert, Conservative Expert and Wildcard. Along the foot, a Box News logo, the headline Breaking Story, and a scrolling ticker.](assets/figure-p005-1.jpg){width=332.1pt}\
 Figure 2. This mock up of a typical news show created by Colin Charlton offers a visual of the attempt to offer many “sides” of an argument.
 
 troubling is the fact that participants do not even seem to agree about the point of disagreement. For example, one person might be arguing about the congressional vote on health care while another is discussing the problems with Medicaid. While these are related, they are different issues with different premises. This is not a good model for argumentation despite being the predominant model we encounter.
@@ -41,13 +43,9 @@ troubling is the fact that participants do not even seem to agree about the poin
 
 Watch the famous video of Jon Stewart on the show Crossfire: (http:// www.youtube.com/watch?v=vmj6JADOZ-8).
 
-• What is Stewart’s argument?
-
-• How do the hosts of Crossfire respond to the very particular
-
-> argument that Stewart makes?
-
-• Why exactly are they missing the point?
+- What is Stewart’s argument?
+- How do the hosts of Crossfire respond to the very particular argument that Stewart makes?
+- Why exactly are they missing the point?
 
 These shallow public models can influence argumentation in the classroom. One of the ways we learn about argument is to think in terms of pro and con arguments. This replicates the liberal/conservative dynamic we often see in the papers or on television (as if there are only two sides to health care, the economy, war, the deficit). This either/or fallacy of public argument is debilitating. You are either for or against gun control, for or against abortion, for or against the environment, for or against everything. Put this way, the absurdity is more obvious. For example, we assume that someone who claims to be an “environmentalist” is pro every part of the green movement. However, it is quite possible to develop an environmentally sensitive argument that argues against a particular recycling program. While many pro and con arguments are valid, they can erase nuance, negate the local and particular, and shut down the very purpose of having an argument: the possibility that you might change your mind, learn something new, or solve a problem. This limited view of argument makes argumentation a shallow process. When all angles are not explored or fallacious or incorrect reasoning is used, we are left with ethically suspect public discussions that cannot possibly get at the roots of an issue or work toward solutions.
 
@@ -56,9 +54,7 @@ These shallow public models can influence argumentation in the classroom. One of
 Outline the pro and con arguments for the following issues:
 
 1. Gun Control
-
 2. Cap and Trade
-
 3. Free Universal Healthcare
 
 In a group, develop an argument that finds a compromise or middle ground between two positions.
@@ -79,7 +75,7 @@ The ancient model of rhetoric (or public argumentation) is complex. As a matter 
 
 Aristotle gives us a slightly more systematic approach. He is very concerned with logic. For this reason, much of what I discuss below comes from his work. Aristotle explains that most men participate in public argument in some fashion. It is important to note that by “men,” Aristotle means citizens of Athens: adult males with the right to vote, not including women, foreigners, or slaves. Essentially this is a homogenous group by race, gender, and religious affiliation. We have to keep this in mind when adapting these strategies to our current heterogeneous culture. Aristotle explains,
 
-> . . . for to a certain extent all men attempt to discuss statements and to maintain them, to defend themselves and to attack others. Ordinary people do this either at random or through practice and from acquired habit. Both ways being possible, the subject can plainly be handled systematically, for it is possible to inquire the reason why some speakers succeed through practice and others spontaneously; and every one will at once agree that such an inquiry is the function of an art. (Honeycutt, “Aristotle’s *Rhetoric*” 1354a I i)
+> . . . for to a certain extent all men attempt to discuss statements and to maintain them, to defend themselves and to attack others. Ordinary people do this either at random or through practice and from acquired habit. Both ways being possible, the subject can plainly be handled systematically, for it is possible to inquire the reason why some speakers succeed through practice and others spontaneously; and every one will at once agree that such an inquiry is the function of an art. (Honeycutt, “Aristotle’s *Rhetoric”* 1354a I i)
 
 For Aristotle, inquiry into this field was artistic in nature. It required both skill and practice (some needed more of one than the other). Important here is the notion that public argument can be systematically learned.
 
@@ -87,16 +83,16 @@ Aristotle did not dwell on the ethics of an argument in *Rhetoric* (he leaves th
 
 For many, logic simply means reasoning. To understand a person’s logic, we try to find the structure of their reasoning. Logic is not synonymous with fact or truth, though facts are part of evidence in logical argumentation. You can be logical without being truthful. This is why more logic is not the only answer to better public argument.
 
-Our human brains are compelled to categorize the world as a survival mechanism. This survival mechanism allows for quicker thought. Two of the most basic logical strategies include inductive and deductive reasoning. Deductive reasoning (see Figure 3) starts from a premise that is a generalization about a large class of ideas, people, etc. and moves to a specific conclusion about a smaller category of ideas or things (All cats hate water; therefore, my neighbor’s cat will not jump in our pool). While the first premise is the most general, the second premise is a more particular observation. So the argument is created through common beliefs/observations that are compared to create an argument. For example:
+Our human brains are compelled to categorize the world as a survival mechanism. This survival mechanism allows for quicker thought. Two of the most basic logical strategies include inductive and deductive reasoning. **Deductive reasoning** (see Figure 3) starts from a premise that is a generalization about a large class of ideas, people, etc. and moves to a specific conclusion about a smaller category of ideas or things (All cats hate water; therefore, my neighbor’s cat will not jump in our pool). While the first premise is the most general, the second premise is a more particular observation. So the argument is created through common beliefs/observations that are compared to create an argument. For example:
 
-![A triangle standing on its point, General written above it and Specific below, with an arrow beside it pointing down.](assets/figure-p009-1.png)\
+![A triangle standing on its point, General written above it and Specific below, with an arrow beside it pointing down.](assets/figure-p009-1.png){width=189.0pt}\
 Figure 3. Deductive Reasoning
 
-People who burn flags are unpatriotic. Major Premise
+People who burn flags are unpatriotic. **Major Premise**
 
-Sara burned a flag. Minor Premise
+Sara burned a flag. **Minor Premise**
 
-Sara is unpatriotic. Conclusion
+Sara is unpatriotic. **Conclusion**
 
 The above is called a syllogism. As we can see in the example, the major premise offers a general belief held by some groups and the minor premise is a particular observation. The conclusion is drawn by comparing the premises and developing a conclusion. If you work hard enough, you can often take a complex argument and boil it down to a syllogism. This can reveal a great deal about the argument that is not apparent in the longer more complex version.
 
@@ -104,11 +100,11 @@ Stanley Fish, professor and *New York Times* columnist, offers the following syl
 
 Fish offered the syllogism as a way to summarize the responses to his argument that students do not, in fact, have the right to free speech in a university classroom. The responses to Fish’s standpoint were vehemently opposed to his understanding of free speech rights and democracy. The responses are varied and complex. However, boiling them down to a single syllogism helps to summarize the primary rebuttal so that Fish could then offer his extended version of his standpoint (see link to argument in Question #1 at the end of the text).
 
-Inductive reasoning moves in a different direction than deductive reasoning (see Figure 4). Inductive reasoning starts with a particular or local statement and moves to a more general conclusion. I think of inductive reasoning as a stacking of evidence. The more particular examples you give, the more it seems that your conclusion is correct.
+**Inductive reasoning** moves in a different direction than deductive reasoning (see Figure 4). Inductive reasoning starts with a particular or local statement and moves to a more general conclusion. I think of inductive reasoning as a stacking of evidence. The more particular examples you give, the more it seems that your conclusion is correct.
 
 Inductive reasoning is a common method for arguing, especially when the conclusion is an obvious probability. Inductive reasoning is the most common way that we move around in the world. If we experience something habitually, we reason that it will happen again. For example, if we walk down a city street and every person smiles, we might reason that this is a “nice town.” This seems logical. We have taken many similar, particular experiences (smiles) and used them to make a general conclusion (the people in the town are nice). Most of the time,
 
-![A triangle standing on its base, Specific written above it and General below, with an arrow beside it pointing down.](assets/figure-p011-1.png)\
+![A triangle standing on its base, Specific written above it and General below, with an arrow beside it pointing down.](assets/figure-p011-1.png){width=178.5pt}\
 Figure 4. Inductive Reasoning
 
 this reasoning works. However, we know that it can also lead us in the wrong direction. Perhaps the people were smiling because we were wearing inappropriate clothing (country togs in a metropolitan city), or perhaps only the people living on that particular street are “nice” and the rest of the town is unfriendly. Research papers sometimes rely too heavily on this logical method. Writers assume that finding ten versions of the same argument somehow prove that the point is true.
@@ -119,13 +115,12 @@ Here is another example. In Ann Coulter’s most recent book, *Guilty: Liberal �
 
 For each standpoint, create a deductive argument AND an inductive argument. When you are finished, share with your group members and decide which logical strategy offers a more successful, believable, and/or ethical argument for the particular standpoint. Feel free to modify the standpoint to find many possible arguments.
 
-1. a. Affirmative Action should continue to be legal in the United States. b. Affirmative Action is no longer useful in the United States.
-
+1. a. Affirmative Action should continue to be legal in the United States.
+   b. Affirmative Action is no longer useful in the United States.
 2. The arts should remain an essential part of public education.
+3. Chose a very specific argument on your campus (parking, tuition, curriculum) and create deductive and inductive arguments to support the standpoint.
 
-3. Chose a very specific argument on your campus (parking, tuition, curriculum) and create deductive and inductive arguments to support the standpoint. Most academic arguments in the humanities are inductive to some
-
-degree. When you study humanity, nothing is certain. When observing or making inductive arguments, it is important to get your evidence from many different areas, to judge it carefully, and acknowledge the flaws. Inductive arguments must be judged by the quality of the evidence since the conclusions are drawn directly from a body of compiled work.
+Most academic arguments in the humanities are inductive to some degree. When you study humanity, nothing is certain. When observing or making inductive arguments, it is important to get your evidence from many different areas, to judge it carefully, and acknowledge the flaws. Inductive arguments must be judged by the quality of the evidence since the conclusions are drawn directly from a body of compiled work.
 
 # The Appeals
 
@@ -135,7 +130,7 @@ While Aristotle and others did not explicitly dismiss emotional and character ap
 
 The easiest way to differentiate the appeals is to imagine selling a product based on them. Until recently, car commercials offered a prolific source of logical, ethical, and emotional appeals.
 
-Logos: Using logic as proof for an argument. For many students this takes the form of numerical evidence. But as we have discussed above, logical reasoning is a kind of argumentation.
+**Logos**: Using logic as proof for an argument. For many students this takes the form of numerical evidence. But as we have discussed above, logical reasoning is a kind of argumentation.
 
 > *Car Commercial:* (Syllogism) Americans love adventure---Ford Escape allows for off road adventure---Americans should buy a Ford Escape.
 
@@ -143,7 +138,7 @@ Logos: Using logic as proof for an argument. For many students this takes the fo
 
 > The Ford Escape offers the best financial deal.
 
-Ethos: Calling on particular shared values (patriotism), respected figures of authority (MLK), or one’s own character as a method for appealing to an audience.
+**Ethos:** Calling on particular shared values (patriotism), respected figures of authority (MLK), or one’s own character as a method for appealing to an audience.
 
 > *Car Commercial:* Eco-conscious Americans drive a Ford Escape.
 
@@ -151,7 +146,7 @@ Ethos: Calling on particular shared values (patriotism), respected figures of au
 
 > [Insert favorite movie star] drives a Ford Escape.
 
-Pathos: Using emotionally driven images or language to sway your audience.
+**Pathos:** Using emotionally driven images or language to sway your audience.
 
 > *Car Commercial:* Images of a pregnant women being safely rushed to a hospital. Flash to two car seats in the back seat. Flash to family hopping out of their Ford Escape and witnessing the majesty of the Grand Canyon.
 
@@ -164,9 +159,7 @@ The appeals are part of everyday conversation, even if we do not use the Greek t
 Imagine you have been commissioned by your school food service provider to create a presentation encouraging the consumption of healthier foods on campus.
 
 1. How would you present this to your friends: consider the media you would use, how you present yourself, and how you would begin.
-
 2. How would you present this same material to parents of incoming students?
-
 3. Which appeal is most useful for each audience? Why?
 
 # Toulmin: Dissecting the Everyday Argument
@@ -181,17 +174,17 @@ Instead, Toulmin views argument as it appears in a conversation, in a letter, or
 
 For Toulmin, argumentation is an attempt to justify a statement or a set of statements. The better the demand is met, the higher the audience’s appreciation. Toulmin’s vocabulary for the study of argument offers labels for the parts of the argument to help us create our map.
 
-> Claim: The basic standpoint presented by a writer/ speaker.
+> **Claim:** The basic standpoint presented by a writer/ speaker.
 
-> Data: The evidence which supports the claim.
+> **Data:** The evidence which supports the claim.
 
-> Warrant: The justification for connecting particular data to a particular claim. The warrant also makes clear the assumptions underlying the argument.
+> **Warrant:** The justification for connecting particular data to a particular claim. The warrant also makes clear the assumptions underlying the argument.
 
-> Backing: Additional information required if the warrant is not clearly supported.
+> **Backing:** Additional information required if the warrant is not clearly supported.
 
-> Rebuttal: Conditions or standpoints that point out flaws in the claim or alternative positions.
+> **Rebuttal:** Conditions or standpoints that point out flaws in the claim or alternative positions.
 
-> Qualifiers: Terminology that limits a standpoint. Examples include applying the following terms to any part of an argument: sometimes, seems, occasionally, none, always, never, etc.
+> **Qualifiers:** Terminology that limits a standpoint. Examples include applying the following terms to any part of an argument: sometimes, seems, occasionally, none, always, never, etc.
 
 The following paragraphs come from an article reprinted in UTNE magazine by Pamela Paxton and Jeremy Adam Smith titled: “Not Everyone Is Out to Get You.” Charting this excerpt helps us to understand some of the underlying assumptions found in the article.
 
@@ -207,14 +200,14 @@ The following paragraphs come from an article reprinted in UTNE magazine by Pame
 
 Figure 5 demonstrates one way to chart the argument that Paxton and Smith make in “Trust No One.” The remainder of the article offers additional claims and data, including the final claim that there is hope for overcoming our collective trust issues. The chart helps us to see that some of the warrants, in a longer research project, might require additional support. For example, the warrant that TV mirrors real life is an argument and not a fact that would require evidence.
 
-![A chart of one argument's parts. At the top the claim, that Americans no longer trust each other. To one side a rebuttal, that research shows humans are hardwired to trust, and under it a qualifier, that the research only hints at the possibility. Three columns of data hang below the claim: the General Social Survey's record of declining trust from 1976 to 2008; one of the decade's most popular television shows being premised on distrust; and a 2008 Gallup poll finding trust in government as low as during Watergate. Each carries a warrant beneath it, and the first also a backing, that decades of scandal have cost America's trust in its institutions.](assets/figure-p017-1.png)\
+![A chart of one argument's parts. At the top the claim, that Americans no longer trust each other. To one side a rebuttal, that research shows humans are hardwired to trust, and under it a qualifier, that the research only hints at the possibility. Three columns of data hang below the claim: the General Social Survey's record of declining trust from 1976 to 2008; one of the decade's most popular television shows being premised on distrust; and a 2008 Gallup poll finding trust in government as low as during Watergate. Each carries a warrant beneath it, and the first also a backing, that decades of scandal have cost America's trust in its institutions.](assets/figure-p017-1.png){width=325.7pt}\
 Figure 5. This chart demonstrates the utility of visualizing an argument.
 
 Charting your own arguments and others helps you to visualize the meat of your discussion. All the flourishes are gone and the bones revealed. Even if you cannot fit an argument neatly into the boxes, the attempt forces you to ask important questions about your claim, your warrant, and possible rebuttals. By charting your argument you are forced to write your claim in a succinct manner and admit, for example, what you are using for evidence. Charted, you can see if your evidence is scanty, if it relies too much on one kind of evidence over another, and if it needs additional support. This charting might also reveal a disconnect between your claim and your warrant or cause you to reevaluate your claim altogether.
 
 # Pragma-Dialectics: A Fancy Word for a Close Look at Argumentation
 
-The field of rhetoric has always been interdisciplinary and so it has no problem including argumentation theory. Developed in the Speech Communication Department at the University of Amsterdam, pragma-dialectics is a study of argumentation that focuses on the ethics of one’s logical choices in creating an argument. In *Fundamentals* *of Argumentation Theory: A Handbook of Historical Backgrounds* *and Contemporary Developments*, Frans H. van Eemeren and Rob Grootendorst describe argumentation, simply, as “characterized by the use of language for resolving a difference of opinion” (275). While much of this work quite literally looks at actual speech situations, the work can easily be applied to the classroom and to broader political situations.
+The field of rhetoric has always been interdisciplinary and so it has no problem including argumentation theory. Developed in the Speech Communication Department at the University of Amsterdam, pragma-dialectics is a study of argumentation that focuses on the ethics of one’s logical choices in creating an argument. In *Fundamentals of Argumentation Theory: A Handbook of Historical Backgrounds and Contemporary Developments*, Frans H. van Eemeren and Rob Grootendorst describe argumentation, simply, as “characterized by the use of language for resolving a difference of opinion” (275). While much of this work quite literally looks at actual speech situations, the work can easily be applied to the classroom and to broader political situations.
 
 While this version of argumentation deals with everything from ethics to arrangement, what this field adds to rhetorical studies is a new approach to argument fallacies. Fallacies are often the cause of the mystery feeling we get when we come across faulty logic or missteps in an argument.
 
@@ -228,9 +221,7 @@ What follows is an adaptation of the approach to argumentation found in Chapters
 
 “Parties must not prevent each other from putting forward standpoints or casting doubt on standpoints” (110).
 
-There are many ways to stop an individual from giving her own argument. This can come in the form of a physical threat but most often takes the form of a misplaced critique. Instead of focusing on the argument, the focus is shifted to the character of the writer or speaker (ad hominem) or to making the argument (or author) seem absurd (straw man) rather than addressing its actual components. In the past decade, “Bush is stupid” became a common ad hominem attack that allowed policy to go unaddressed. To steer clear of the real issues of global warming, someone might claim “Only a fool would believe global warming is real” or “Trying to suck all of the CO out of the at-
-
-mosphere with giant greenhouse gas machines is mere science fiction, so we should look at abandoning all this green house gas nonsense.”
+There are many ways to stop an individual from giving her own argument. This can come in the form of a physical threat but most often takes the form of a misplaced critique. Instead of focusing on the argument, the focus is shifted to the character of the writer or speaker (ad hominem) or to making the argument (or author) seem absurd (straw man) rather than addressing its actual components. In the past decade, “Bush is stupid” became a common ad hominem attack that allowed policy to go unaddressed. To steer clear of the real issues of global warming, someone might claim “Only a fool would believe global warming is real” or “Trying to suck all of the CO out of the atmosphere with giant greenhouse gas machines is mere science fiction, so we should look at abandoning all this green house gas nonsense.”
 
 2. The Burden-of-Proof Rule
 
@@ -280,23 +271,20 @@ This rule is about traditional logics. Violating this rule means that the parts 
 
 “A failed defense of a standpoint must result in the protagonist retracting the standpoint, and a successful defense of a standpoint must result in the antagonist retracting his or her doubts” (134).
 
-This seems the most obvious rule, yet it is one that most public arguments ignore. If your argument does not cut it, admit the faults and move on. If another writer/speaker offers a rebuttal and you clearly counter it, admit that the original argument is sound. Seems simple, but it’s not in our public culture. This would mean that George W. Bush would have to have a press conference and say, “My apologies, I was wrong about WMD,” or for someone who argued fervently that Americans want a single payer option for healthcare to instead argue something like, “The polls show that American’s want to change healthcare, but not through the single payer option. My argument was based on my opinion that single payer is the best way and not on public opinion.” Academics are more accustomed to retraction because our arguments are explicitly part of particular conversations. Rebuttals and renegotiations are the norm. That does not make them any easier to stomach in an “argument is war” culture. “Parties must not use any formulations that are insufficiently clear or confusingly ambiguous, and they must interpret the formulations of the other party as carefully and accurately as possible” (136).
+This seems the most obvious rule, yet it is one that most public arguments ignore. If your argument does not cut it, admit the faults and move on. If another writer/speaker offers a rebuttal and you clearly counter it, admit that the original argument is sound. Seems simple, but it’s not in our public culture. This would mean that George W. Bush would have to have a press conference and say, “My apologies, I was wrong about WMD,” or for someone who argued fervently that Americans want a single payer option for healthcare to instead argue something like, “The polls show that American’s want to change healthcare, but not through the single payer option. My argument was based on my opinion that single payer is the best way and not on public opinion.” Academics are more accustomed to retraction because our arguments are explicitly part of particular conversations. Rebuttals and renegotiations are the norm. That does not make them any easier to stomach in an “argument is war” culture.
+
+10. The Usage Rule
+
+“Parties must not use any formulations that are insufficiently clear or confusingly ambiguous, and they must interpret the formulations of the other party as carefully and accurately as possible” (136).
 
 While academics are perhaps the worst violators of this rule, it is an important one to discuss. Be clear. I notice in both student and professional academic writing that a confusing concept often means confusing prose, longer sentences, and more letters in a word. If you cannot say it/write it clearly, the concept might not yet be clear to you. Keep working. Ethical violations of this rule happen when someone is purposefully ambiguous so as to confuse the issue. We can see this on all the “law” shows on television or though deliberate propaganda.
 
 # Activity: Following the Rules
 
-1. Choose a topic to discuss in class or as a group (ex. organic farm-
+1. Choose a topic to discuss in class or as a group (ex. organic farming, campus parking, gun control).
 
-ing, campus parking, gun control).
-
-a. Choose one of the rules above and write a short argument (a
-
-> sentence) that clearly violates the rule. Be prepared to explain WHY it violates the rule.
-
-b. Take the fallacious argument you just created in exercise a) and
-
-> correct it. Write a solid argument that conforms to the rule.
+a. Choose one of the rules above and write a short argument (a sentence) that clearly violates the rule. Be prepared to explain WHY it violates the rule.
+b. Take the fallacious argument you just created in exercise a) and correct it. Write a solid argument that conforms to the rule.
 
 Food for thought: The above rules offer one way to think about shaping an argument paper. Imagine that the argument for your next paper is a dialogue between those who disagree about your topic. After doing research, write out the primary standpoint for your paper. For example: organic farming is a sustainable practice that should be used more broadly. Next, write out a standpoint that might offer a refutation of the argument. For example: organic farming cannot supply all of the food needed by the world’s population. Once you have a sense of your own argument and possible refutations, go through the rules and imagine how you might ethically and clearly provide arguments that support your point without ignoring the opposition.
 
@@ -305,9 +293,7 @@ Even though our current media and political climate do not call for good argumen
 # Additional Activities
 
 1. Read Stanley Fish’s blog entry titled “Democracy and Education” (http://fish.blogs.nytimes.com/2007/07/22/democracy-andeducation/#more-57). Choose at least two of the responses to Fish’s argument that students are not entitled to free speech rights in the classroom and compare them using the different argumentation models listed above.
-
 2. Following the pragma-dialectic rules, create a fair and balanced rebuttal to Fish’s argument in his “Democracy and Education” blog entry.
-
 3. Use Toulmin’s vocabulary to build an argument. Start with a claim and then fill in the chart with your own research, warrants, qualifiers, and rebuttals.
 
 # Note
@@ -316,7 +302,7 @@ Even though our current media and political climate do not call for good argumen
 
 Coulter, Ann. *Guilty: Liberal “Victims” and Their Assault on America*. New York: Crown Forum, 2009. Print.
 
-Crowley, Sharon, and Debra Hawhee. *Ancient Rhetorics for Contemporary* *Students.* 4th ed. New York: Pearson/Longman, 2009. Print.
+Crowley, Sharon, and Debra Hawhee. *Ancient Rhetorics for Contemporary Students.* 4th ed. New York: Pearson/Longman, 2009. Print.
 
 Eemeren, Frans H. van, and Rob Grootendorst. *Fundamentals of Argumentation Theory: A Handbook of Historical Backgrounds and Contemporary Developments.* Mahwah, NJ: Erlbaum, 1996. Print.
 

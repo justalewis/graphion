@@ -3,24 +3,22 @@ title: 'From Topic to Presentation: Making Choices to Develop Your Writing'
 author:
 - name: Beth L. Hewett
 short-title: From Topic to Presentation
-short-authors: Hewett
+short-authors: Beth L. Hewett
 volume: 1
 year: 2010
-start-page: 60
+start-page: 59
 source-file: hewett--from-topic-to-presentation.pdf
 volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivs 3.0 United States License (CC BY-NC-ND 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-nd/3.0/us/
 chapter-number: 6
+start-page-locked: true
 ---
-
 # Introduction
 
-Every semester, I ask my students for topic ideas, and then I write an essay for them.* When we’re in a traditional classroom, they watch me write the initial draft using a computer and projector; they comment on the writing, and I present revisions to them later. When we work online, they receive copies of all my drafts with changes tracked for their review and comments. My students like this exercise---partially because they don’t have to do the writing, but mostly because they like to see what I can make of an assignment they give me. They tell me that they struggle with beginning the writing and that the model I offer teaches new ways of understanding writing and revision. I like this exercise for the same reasons.
+Every semester, I ask my students for topic ideas, and then I write an essay for them.[^licence] When we’re in a traditional classroom, they watch me write the initial draft using a computer and projector; they comment on the writing, and I present revisions to them later. When we work online, they receive copies of all my drafts with changes tracked for their review and comments. My students like this exercise---partially because they don’t have to do the writing, but mostly because they like to see what I can make of an assignment they give me. They tell me that they struggle with beginning the writing and that the model I offer teaches new ways of understanding writing and revision. I like this exercise for the same reasons.
 
-This chapter addresses how to make decisions about essay development and revision. It pays particular attention to using feedback from peers, instructors, or other readers. While you’ve probably had a lot of instructor feedback and many opportunities to review other students’ writing and to have them review yours, you may not have learned much about how to make revision choices related to such feedback. To
-
-help you learn about making choices, I present my own argumentative essay that I developed from my students’ feedback, and I analyze my decision-making processes as a model for you.
+This chapter addresses how to make decisions about essay development and revision. It pays particular attention to using feedback from peers, instructors, or other readers. While you’ve probably had a lot of instructor feedback and many opportunities to review other students’ writing and to have them review yours, you may not have learned much about how to make revision choices related to such feedback. To help you learn about making choices, I present my own argumentative essay that I developed from my students’ feedback, and I analyze my decision-making processes as a model for you.
 
 In this chapter, you’ll see various stages of an in-progress essay:
 
@@ -36,9 +34,9 @@ In this chapter, you’ll see various stages of an in-progress essay:
 
 6. Completing a presentation draft
 
-7. Considering how to make these processes work for you The drafts, feedback, and commentary demonstrate how you can
+7. Considering how to make these processes work for you
 
-develop an essay from early thinking to preliminary writing to presentation-quality writing. Although there are many other ways to write an essay, this model may give you some ideas for your own writing. In addition, don’t be surprised if you need more drafts for your essays than you see presented here. This essay was a short one (for me), and so I was able to revise fairly thoroughly in one step. However, a longer project usually takes me many drafts and many feedback rounds to develop fully.
+The drafts, feedback, and commentary demonstrate how you can develop an essay from early thinking to preliminary writing to presentation-quality writing. Although there are many other ways to write an essay, this model may give you some ideas for your own writing. In addition, don’t be surprised if you need more drafts for your essays than you see presented here. This essay was a short one (for me), and so I was able to revise fairly thoroughly in one step. However, a longer project usually takes me many drafts and many feedback rounds to develop fully.
 
 My essay was developed much like your essays are even though I’m a more experienced writer. My assignment was to write an argument, so I was constrained by the genre’s requirements. The argument needed to state a position (my assertion or thesis) and had to support that position with good reasons and sufficient evidence to substantiate those reasons. I had a choice of topics, but I didn’t have complete freedom to write about just anything I wanted. The topic I ultimately chose was one that I was interested in but knew little about, so I needed to do a lot of research. Because my class was taught in a completely online setting and because I was working from home, I didn’t have a physical library to go to, so I used my university’s library search engines and the Internet for my research. Finally, I had only four work days to begin and complete a preliminary draft for student review; the process took twelve solid work hours.
 
@@ -46,31 +44,16 @@ My essay was developed much like your essays are even though I’m a more experi
 
 To figure out what I would write about, I asked my students to suggest an assignment for me. As the example topics show, some them were pretty mundane---easy to do, but insubstantial and, frankly, boring. Other topics were substantial, but difficult to research and write about thoughtfully in just four days for the class. Finally, one student suggested a topic that captured my interest and that of other students; peers added their questions, and I knew this was the topic I wanted to address even though I knew little about it.
 
-# Students’ Suggested Topics
+## Students’ Suggested Topics
 
-• Write about a cell phone charger. I had a teacher in high school
-
-> that would pick random things every class and make us write about it for 10 minutes to “warm up” our brains. I hated those assignments.
-
-• Why are liquid laundry detergents superior to powdered de-
-
-> tergents?
-
-• Does modern technology make life better and more conve-
-
-> nient?
-
-• How will the recent election of President Barack Obama affect
-
-> race relations in the U.S.?
-
-• What are your thoughts and opinions on adoptions by homo-
-
-> sexual couples?
-
-• Nadya Suleman gave birth to octuplets. Should the doctors
-
-> have advised her against in vitro fertilization since she’s not financially stable to take care of all of those children? If she does end up on welfare should taxpayers be outraged? At what point or if at any should the government step-in in situations such as this? • One angle to look at this sort of story is whether humans should impregnate themselves with “litters” of babies. • Personally, I would also like to know what doctor would inseminate this woman without [who didn’t have] the funds to do so. It makes me wonder if he/she just wanted part of the publicity.
+- Write about a cell phone charger. I had a teacher in high school that would pick random things every class and make us write about it for 10 minutes to “warm up” our brains. I hated those assignments.
+- Why are liquid laundry detergents superior to powdered detergents?
+- Does modern technology make life better and more convenient?
+- How will the recent election of President Barack Obama affect race relations in the U.S.?
+- What are your thoughts and opinions on adoptions by homosexual couples?
+- Nadya Suleman gave birth to octuplets. Should the doctors have advised her against in vitro fertilization since she’s not financially stable to take care of all of those children? If she does end up on welfare should taxpayers be outraged? At what point or if at any should the government step-in in situations such as this?
+    - One angle to look at this sort of story is whether humans should impregnate themselves with “litters” of babies.
+    - Personally, I would also like to know what doctor would inseminate this woman without [who didn’t have] the funds to do so. It makes me wonder if he/she just wanted part of the publicity.
 
 When you find a topic that is interesting and challenging, you’ve probably got a good subject that will sustain your attention during the harder parts of the writing. In this case, I was fascinated by the idea of a woman giving birth to eight children and the moral questions that the students asked about this case. I wondered what the woman’s motivation was for having more children when she already had six of them, was unmarried and without a supportive partner, and unemployed.
 
@@ -86,31 +69,17 @@ To brainstorm my essay topic, I developed a series of questions that interested 
 
 # Brainstorming
 
-• Octuplets = irresponsibility?
-
-• Selfishness?
-
-• Freak of non-nature?
-
-• Potential for abuse of children
-
-• How the children will/may grow up
-
-• Include stats
-
-> • The increase in multiple births in the past 29 years clearly is due to supplemental fertilization methods like invitro fertilization (IVF). Increase of rates XYZ.
-
-• Newborn octuplets have taken the world by surprise and got-
-
-> ten our attention: how were they conceived (IVF), who is the mother and why would she have asked to have so many embryos implanted (six other children, divorced and single, no job, on disability, lives with mother)---what about them? • Multiple birth children are exploited; humans not made to have litters; how do we care for all these children? Sensationalism: TV, movies, books, Quintland. Can we predict the ramifications for the children? Yes. Dionne quintuplets; Jon/Kate + 8
-
-• Assertion? As the rate of multiple births increases due to vari-
-
-> ous fertility treatments, we must be thoughtful about the possibility that children of such births will be exploited by their parents and a curious society. (curiosity, money, nurturing) (to insist on protecting these kids would be a persuasive paper)
-
-• Assertion? As fertility treatments increase the rate of multiple
-
-> births, the potential for both parents and society to exploit these children also increases.
+- Octuplets = irresponsibility?
+- Selfishness?
+- Freak of non-nature?
+- Potential for abuse of children
+- How the children will/may grow up
+- Include stats
+    - The increase in multiple births in the past 29 years clearly is due to supplemental fertilization methods like invitro fertilization (IVF). Increase of rates XYZ.
+- Newborn octuplets have taken the world by surprise and gotten our attention: how were they conceived (IVF), who is the mother and why would she have asked to have so many embryos implanted (six other children, divorced and single, no job, on disability, lives with mother)---what about them?
+    - Multiple birth children are exploited; humans not made to have litters; how do we care for all these children? Sensationalism: TV, movies, books, Quintland. Can we predict the ramifications for the children? Yes. Dionne quintuplets; Jon/Kate + 8
+- Assertion? As the rate of multiple births increases due to various fertility treatments, we must be thoughtful about the possibility that children of such births will be exploited by their parents and a curious society. (curiosity, money, nurturing) (to insist on protecting these kids would be a persuasive paper)
+- Assertion? As fertility treatments increase the rate of multiple births, the potential for both parents and society to exploit these children also increases.
 
 Notice that while I just listed some ideas, my notes show that I also began my research. First, I needed to learn about the topic, which is to earn an “informed opinion,” and then I could express that informed opinion through a thesis, or assertion. I wrote two possible assertions at this early stage. They helped me to narrow down what I believed I wanted to argue.
 
@@ -160,9 +129,9 @@ On the whole, this paragraph seems out of place in the sense that it doesn’t d
 | --- | --- |
 | Despite advances in reproductive medicine, however, women’s bodies have not evolved to give birth to spontaneous multiples, as evidenced by the rarity of natural multiple births. Thus, both the mothers’ health and that of the babies are at risk in these pregnancies (Carroll, 2009). Infant early births, which are common in multiple births, give rise to dangerously low birth weights along with insufficiently developed lungs and other organs. It is not uncommon for such infants to have developmental problems and chronic illnesses like cerebral palsy and others that reveal themselves later in life. Pregnant mothers of multiples also experience challenges as they may be required to spend months in bed to reduce their physical risks and to avoid preterm births. The mother may experience increased risks of gestational diabetes, preeclampsia, and the need for a Cesarean section, which carries its own dangers. Implanting only two or three fertilized eggs are one medically accepted way to avoid higher levels of multiple births particularly among women in their thirties and forties (“Octuplet’s Mom,” 2009). Where more than three fetuses are involved, many doctors advocate “selective reduction” of the fetuses so that the living ones have more uterine space and nutrition to be carried to full term and to have healthy birth weights. Such selection can be a difficult choice dependent on the parents’ moral values. Given the frequency of | Comment [BLH5]: Studen t 1: Provide more specific details. Comment [BLH6]: Studen t 4: Connect your ideas. Comment [BLH7]: Studen t 5: I do wish that you would have given a statistic to represent the odds of that many babies surviving in the womb. |
 
-| multiple births from IVF and other fertility treatments, beyond these obvious health issues involved, we have the responsibility to consider how multiple births potentially affect the children and their relationships to their parents and society as a whole. It certainly is not the norm for a woman to give birth to more than one child at a time. While many mammals give birth to litters, humans typically give birth to only one child. Spontaneous multiple human births do occasionally occur in nature, just as rarely a cow will birth twin calves or a horse twin foals. That is why people delight in seeing twins, whether fraternal or identical. The relative rarity of twins may cause typically respectful, yet curious people to become intrusive, asking questions about the twins’ sizes, hair and eye coloring, emotional dispositions, personality traits, and even bathroom habits. Not only is this intrusion off‐putting, but it also can make the children feel abnormal when children usually want nothing more than to be considered normal. Indeed, both the parents and the twins themselves experience their lives as more public than parents of singles and their children typically do. Naturally, our interest levels increase when triplets and quadruplets are born, and they go sky high when higher numbers of multiple birth children arrive. But our interests can be dangerous to the emotional well being of the children. | Comment [BLH8]: Studen t 5: The essay goes on to speculate as to why people pay close attention to multiple births, but does not provide evidence that the public actually does pay attention or why this is the |
+|  |  |
 | --- | --- |
-|  | case. |
+| multiple births from IVF and other fertility treatments, beyond these obvious health issues involved, we have the responsibility to consider how multiple births potentially affect the children and their relationships to their parents and society as a whole. It certainly is not the norm for a woman to give birth to more than one child at a time. While many mammals give birth to litters, humans typically give birth to only one child. Spontaneous multiple human births do occasionally occur in nature, just as rarely a cow will birth twin calves or a horse twin foals. That is why people delight in seeing twins, whether fraternal or identical. The relative rarity of twins may cause typically respectful, yet curious people to become intrusive, asking questions about the twins’ sizes, hair and eye coloring, emotional dispositions, personality traits, and even bathroom habits. Not only is this intrusion off‐putting, but it also can make the children feel abnormal when children usually want nothing more than to be considered normal. Indeed, both the parents and the twins themselves experience their lives as more public than parents of singles and their children typically do. Naturally, our interest levels increase when triplets and quadruplets are born, and they go sky high when higher numbers of multiple birth children arrive. But our interests can be dangerous to the emotional well being of the children. | Comment [BLH8]: Studen t 5: The essay goes on to speculate as to why people pay close attention to multiple births, but does not provide evidence that the public actually does pay attention or why this is the case. |
 
 These two paragraphs are fairly intimately connected in terms of content, so let’s look at them together. I added the information about the challenges of multiple births here and in paragraphs found below to satisfy readers like Students 1 and 4, who needed more information and wanted better transitions. Throughout the revised essay, I used their advice and added more detailed material wherever it seemed useful. Pointing me to the need for strong transitions was especially good advice. When I write early drafts, I don’t worry much about transitions because I know that my organization of certain material will change and that I’ll insert appropriate transitional later. I like it when students notice that the “glue” that holds an essay together is missing.
 
@@ -246,16 +215,34 @@ To teach you how to make similar decisions with the same kinds of resources, thi
 
 # References
 
-Bane, V. (2008, Oct 13). The Gosselins get real. *People, 70*(15), 70--75. Carroll, L. (2009, Feb 6). Octuplet backlash: Are we just jealous? *msnbc.* *com*. Retrieved on February 6, 2009, from http://www.msnbc.msn.com/ id/29039266/
+Bane, V. (2008, Oct 13). The Gosselins get real. *People, 70*(15), 70--75.
+
+Carroll, L. (2009, Feb 6). Octuplet backlash: Are we just jealous? *msnbc. com*. Retrieved on February 6, 2009, from http://www.msnbc.msn.com/ id/29039266/
 
 Celizic, M. (2009, Feb 6). Octuplet mom defends “unconventional” choices. *TODAY*. Retrieved on February 6, 2009, http://www.msnbc.msn.com/ id/29038814/
 
-Fennell, T. (1998, Mar 16). Justice at long last. *Maclean’s, 111*(11), 26. Fierro, P. P. (2008, Aug 18). What are the odds? *About.com, Twins and multiples.* Retrieved February 6, 2009, from http://multiples.about.com/cs/ funfacts/a/oddsoftwins.htm
+Fennell, T. (1998, Mar 16). Justice at long last. *Maclean’s, 111*(11), 26.
 
-Fierro, P. P. (n. d.). Twin and multiple birth rate. *About.com, Twins and* *multiples.* Retrieved February 6, 2009, http://multiples.about.com/od/ funfacts/a/twinbirthrate.htm Grandma: Octuplets’ mom obsessed with kids. (2009, Jan 31). *msnbc.com*. Retrieved on February 6, 2009, from http://www.msnbc.msn.com/ id/28943010/
+Fierro, P. P. (2008, Aug 18). What are the odds? *About.com, Twins and multiples.* Retrieved February 6, 2009, from http://multiples.about.com/cs/ funfacts/a/oddsoftwins.htm
+
+Fierro, P. P. (n. d.). Twin and multiple birth rate. *About.com, Twins and multiples.* Retrieved February 6, 2009, http://multiples.about.com/od/ funfacts/a/twinbirthrate.htm
+
+Grandma: Octuplets’ mom obsessed with kids. (2009, Jan 31). *msnbc.com*. Retrieved on February 6, 2009, from http://www.msnbc.msn.com/ id/28943010/
 
 Inbar, Michael. (2009). First U.S. octuplets offer advice to parents of 8. *TO-DAY.* Retrieved February 14, 2009, from http://www.msnbc.msn.com/ id/28891400/
 
-Kehoe, J. (1998, Jun). Growing up behind glass. *Biography, 2*(6), 96. Leroux, Y. (2000, Jan 1). Tragedy of the young Dionnes. *Maclean’s, 112*(52), 113. National Organization of Mothers of Twins Club, Inc. (NOMOTC). (n.d.). Multiple birth statistics. Retrieved February 7, 2009, from http://www.nomotc.org/index.php?Itemid=55&id=66&option=com_ content&task=view Octuplets’ mom on welfare, spokesman confirms. (2009, February 10). *FoxNews.com*. Retrieved on February 14, 2009, from http://www. foxnews.com/story/0,2933,490269,00.html Rochman, B. (2009, Feb 5). The ethics of octuplets. *Time.com*. Retrieved on February 6, 2009, from http://www.time.com/time/magazine/article/0,9171,1877396,00.html Webb, C. (2008, Aug/Sep). Canada’s miracle babies. *Beaver, 88*(4), 26. Welcome to the Nadya Suleman family website. (2009). Retrieved on February 14, 2009, from http://www.thenadyasulemanfamily.com/.
+Kehoe, J. (1998, Jun). Growing up behind glass. *Biography, 2*(6), 96.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+Leroux, Y. (2000, Jan 1). Tragedy of the young Dionnes. *Maclean’s, 112*(52), 113.
+
+National Organization of Mothers of Twins Club, Inc. (NOMOTC). (n.d.). Multiple birth statistics. Retrieved February 7, 2009, from http://www.nomotc.org/index.php?Itemid=55&id=66&option=com_ content&task=view
+
+Octuplets’ mom on welfare, spokesman confirms. (2009, February 10). *FoxNews.com*. Retrieved on February 14, 2009, from http://www. foxnews.com/story/0,2933,490269,00.html
+
+Rochman, B. (2009, Feb 5). The ethics of octuplets. *Time.com*. Retrieved on February 6, 2009, from http://www.time.com/time/magazine/article/0,9171,1877396,00.html
+
+Webb, C. (2008, Aug/Sep). Canada’s miracle babies. *Beaver, 88*(4), 26.
+
+Welcome to the Nadya Suleman family website. (2009). Retrieved on February 14, 2009, from http://www.thenadyasulemanfamily.com/.
+
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

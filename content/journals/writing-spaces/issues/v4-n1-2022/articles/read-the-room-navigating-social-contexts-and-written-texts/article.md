@@ -4,25 +4,25 @@ author:
 - name: Sarah Seeley
 - name: Kelly Xu
 - name: Matthew Chen
-abstract: 'This chapter is a collaboration between a professor (Sarah Seeley) and two former students (Kelly Xu and Matthew Chen).* We begin with a discussion of a key concept: the discourse community. In doing so, we illustrate why it is necessary to examine the social side of communication. This is an invitation for readers to think about the fact that academic communication practices are structured in ways that are actually quite similar to the more familiar communication practices they use on a daily basis. We offer readers a framework for understanding how the social assumptions associated with familiar communicative contexts may be useful in understanding new or unfamiliar contexts.'
-short-title: Read the Room! Navigating Social Contexts and Written Texts
-short-authors: Seeley, Xu, and Chen
+abstract: |
+  This chapter is a collaboration between a professor (Sarah Seeley) and two former students (Kelly Xu and Matthew Chen).[^licence] We begin with a discussion of a key concept: the discourse community. In doing so, we illustrate why it is necessary to examine the social side of communication. This is an invitation for readers to think about the fact that academic communication practices are structured in ways that are actually quite similar to the more familiar communication practices they use on a daily basis. We offer readers a framework for understanding how the social assumptions associated with familiar communicative contexts may be useful in understanding new or unfamiliar contexts.
+
+  We use the social media platform TikTok as an extended example as we explore the various criteria that define a discourse community. Xu and Chen then offer examples of how people become competent communicators within the context of new new-to-them scientific discourse communities. They cover topics including learning a “hidden” lexicon, building confidence and independence, and navigating tacit power hierarchies. These experiences reinforce the fact that effective communication requires contextual awareness and that understanding social norms is essential for developing that awareness.
+short-title: Read the Room!
+short-authors: Sarah Seeley, Kelly Xu, and Matthew Chen
 volume: 4
 year: 2022
-start-page: 235
+start-page: 281
 chapter-number: 17
 source-file: seeley.pdf
 volume-title: Writing Spaces 4
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 294
 ---
-
-We use the social media platform TikTok as an extended example as we explore the various criteria that define a discourse community. Xu and Chen then offer examples of how people become competent communicators within the context of new new-to-them scientific discourse communities. They cover topics including learning a “hidden” lexicon, building confidence and independence, and navigating tacit power hierarchies. These experiences reinforce the fact that effective communication requires contextual awareness and that understanding social norms is essential for developing that awareness.
-
-Navigating new communicative contexts can be tricky. This is true of enrolling at a new school, starting a new job, or joining a new friend group. In each case, we need to start by “reading the
-
-room.” This means identifying the values and circumstances that shape the new social context so we can communicate confidently and appropriately. But, as we know, what it means to speak or write “appropriately” is not the same in all social contexts. While it may seem like a stretch to compare the task of writing a lab report and that of writing a text message, each context equally requires us to examine what counts as “appropriate.” This chapter offers you tools and examples that should help you examine and respond to the social circumstances that characterize unfamiliar contexts in your own life.
+Navigating new communicative contexts can be tricky. This is true of enrolling at a new school, starting a new job, or joining a new friend group. In each case, we need to start by “reading the room.” This means identifying the values and circumstances that shape the new social context so we can communicate confidently and appropriately. But, as we know, what it means to speak or write “appropriately” is not the same in all social contexts. While it may seem like a stretch to compare the task of writing a lab report and that of writing a text message, each context equally requires us to examine what counts as “appropriate.” This chapter offers you tools and examples that should help you examine and respond to the social circumstances that characterize unfamiliar contexts in your own life.
 
 To help guide the process of “reading” whatever “room” you may find yourself in, we will begin with a discussion of an important concept: the discourse community. We will use the social media platform TikTok as an example as we explore the various criteria that define a discourse community. We will then move on to offer two narrative-based examples of how college students have navigated the social challenges involved with becoming productive members of new-to-them scientific discourse communities. Kelly Xu will detail her experiences as a biology student interning at a cancer research institution, and Matthew Chen will discuss his experiences of being a mechanical engineering student doing research in an ecology laboratory. We juxtapose these scientific examples with the TikTok example because we want you, the reader, to understand that academic communication practices are structured in ways that are actually quite similar to the more familiar communication practices you use on a daily basis.
 
@@ -48,7 +48,7 @@ Being new to “the room” is an inevitable experience. This happens whenever w
 
 In the next section, we will have a closer look at each of these criteria.
 
-# How Can These Criteria be Used to Understand TikTok?
+## How Can These Criteria be Used to Understand TikTok?
 
 At the time of this writing, TikTok is consistently in the news for its role in circulating conspiracy theories and cultivating extremism (Ovide; Clayton). The community is receiving increasing amounts of attention, and, with the mobile app having been downloaded more than 2 billion times, it offers a timely case study: can TikTok “tick” all the boxes in Swales’ list (Brown; Leskin)?
 
@@ -76,13 +76,13 @@ Upon receiving my internship offer, I felt like I was infiltrating the company, 
 
 Lab-specific lexis, or vocabulary, also proved to have a learning curve. I was fascinated by the secret language of abbreviations and terminology that researchers commanded so fluently. I took fastidious notes on the aliases we used for reagents, the tiny modifications made to procedures, etc. But I found that even self-proclaimed mastery of the genres and lexis of this community were insufficient for me to establish a place in the lab. Though I rehearsed the words I heard my colleagues use so expertly, they felt ill-fitting and improper when I used them in practice, akin to a child wearing an oversized suit. More precisely, I didn’t (yet) feel I had the right to use such mature terminology because I still had so little experience. I now realize that the attribute I lacked and yearned for so distinctly was authority. Since gaining authority is a multi-faceted task, I want to discuss two components of this process: autonomy and reputation.
 
-# Autonomy
+## Autonomy
 
 From where I sit now, I see my first summer interning as a “training period” wherein I lacked the agency to plan my own schedule or act without supervision. To put it in Swales’ terms, I could not yet participate independently or initiate my own action. While my days were rigidly structured and scheduled by my mentor, I looked upon the independence of my lab peers with admiration. They were so familiar with the intervals of time they needed to complete aspects of their projects that they could come into work at any time and leave at their leisure. Whereas I was paid hourly and expected to work 9-5, their jobs seem so much more integrated into their lifestyles and tailored to their personal work ethic. Perhaps more importantly, they were confident enough in their skills to complete tasks within a time window they allotted themselves. Circling back to Swales’ criteria, it is clear that my peers were self-sufficient enough that they were able to recognize and participate in the rhythms of work that support overarching lab goals. Meanwhile, I was given a generous margin of error in everything I did, from booking lab machines times to pipetting reagents from a mastermix. I had to gain my own footing and learn to function as an individual before I could participate as a member of the community and contribute towards its goals.
 
 For an undergraduate with little formal lab training, there is only so much autonomy you can attain since most procedures must be learned under supervision. However, I would like to argue that I did make some progress towards attaining autonomy. At first, I repeatedly executed the same protocol under strict observation. After verifying that I could successfully replicate one protocol, I was invited to apply the same skills (e.g. pipetting or making a gel) to other protocols without supervision. I repeated this process until I was gradually trusted to learn new protocols entirely on my own. Though I still felt restricted by the structure of the lab hierarchy, I came to appreciate these small landmarks of independence as they reminded me of the progress I was making. The better I understood the goals, actions, and lexis of the community, the more my autonomy increased. Hence, personal growth and increased familiarity are the keys to establishing an autonomous position within any discourse community. Whereas my earliest days in the lab felt like a stressful lab practical, I felt like a valuable partner by the end.
 
-# Reputation
+## Reputation
 
 I was often scared of asking questions during the first year of my internship. Not only did I lack the confidence to ask a question, but I lacked the basic understanding needed to even form a question. At meetings, I would often stay quiet. This was out of fear that I would ask about something that had already been clearly explained or that I had misinterpreted a figure. Even during my second year, after having completed two rigorous 4000-level biology courses, I still found it challenging to interpret the specifics of my colleagues’ experiments. This, of course, was because I was still developing an understanding of my colleagues’ goals, and I was still in the process of mastering their genres. During the typical lab day, I felt like a nuisance asking what I thought were overly simplistic questions. In fact, I would ask questions in a “bottom-up” manner. I started with asking my undergraduate peers and then worked my way up the ladder if needed because I didn’t want to damage my reputation by annoying the higher-ups. In doing so, I was actually internalizing and taking action within the social structure of the lab.
 
@@ -106,7 +106,7 @@ In addition, I realized that the journal discussions were always guided by a ser
 
 On another occasion, a postdoc started passionately exclaiming how the figures in a paper were way too confusing and complex. This showed me how undoubtedly passionate they are about their work, and how they meticulously critique the textual artifacts that make up their scientific community. It was also relieving to know how even the most experienced in the lab sometimes found figures difficult to interpret too, with the difference being that they are able to back up their critiques with an onslaught of evidence. With each passing journal discussion, I was increasingly able to relate to the ecologists’ work and get to know them better. This is how I started to break free of that “new person” feeling.
 
-While these journal discussions expanded my knowledge of ecology, I also gained insight into how the scientific research community communicates and circulates information. Put differently, these are the actions encompassed by Swales’ second and third criteria. As opposed to engineering, the scientific method for demonstrating results is quite textual. This differs from the more physical nature of engineering, as while I am resizing the fit of a 3D model, the ecologists are meticulously rewriting their manuscripts so as to appease reviewer two. In noting this realization about textual vs. material communication, we can circle back to Swales’ first and fourth criteria. Here we see members of engineering and ecology discourse communities using very different research genres, or formats, to achieve very different goals. And, to put it in more day-to-day terms, I learned that emailing busy ecologists is a nuanced task. These messages had to be short and to the point if I wanted to receive a response in the same week!
+While these journal discussions expanded my knowledge of ecology, I also gained insight into how the scientific research community communicates and circulates information. Put differently, these are the actions encompassed by Swales’ second and third criteria[.]{color="#c00000"} As opposed to engineering, the scientific method for demonstrating results is quite textual. This differs from the more physical nature of engineering, as while I am resizing the fit of a 3D model, the ecologists are meticulously rewriting their manuscripts so as to appease reviewer two. In noting this realization about textual vs. material communication, we can circle back to Swales’ first and fourth criteria. Here we see members of engineering and ecology discourse communities using very different research genres, or formats, to achieve very different goals. And, to put it in more day-to-day terms, I learned that emailing busy ecologists is a nuanced task. These messages had to be short and to the point if I wanted to receive a response in the same week!
 
 At the end of the fall semester working in the lab, I’d learned how these ecologists communicate, how they characterize their passions and goals, and how I fit into the community. These successes paved the way for my next opportunity: a summer internship position. Shifting into the new role, I would continue the work of picking dead invertebrates out of wet dirt. Then, after three weeks, a grad student asked me if I wanted to catch snails from a pond. I was so excited to finally work with an organism that was *alive*. A little slow, but alive, nonetheless. I picked each snail out from the pond so gently, like they were the last one on earth, and I brought them back to the lab for the graduate student. Upon examining the snails and realizing they were all alive, she told me “good job.” This very brief interaction demonstrated that she regarded snail collection as the most *basic* of tasks, while I perceived it to be more involved and sophisticated. Essentially, I was the ecologists’ coffee boy, but instead of delivering coffee, I delivered snails!
 
@@ -130,13 +130,15 @@ Clayton, James. “TikTok’s Boogaloo Extremism Problem.” *BBC News*, 2 July 
 
 Geertz, Clifford. *Local Knowledge: Further Essays in Interpretive Anthropology*. Basic Books, 1983.
 
-Gumperz, John J. “The Speech Community.” *International Encyclopedia of the* *Social Sciences*, edited by David L. Sills and Robert K. Merton, Macmillan, 1968, pp. 381-86.
+Gumperz, John J. “The Speech Community.” *International Encyclopedia of the Social Sciences*, edited by David L. Sills and Robert K. Merton, Macmillan, 1968, pp. 381-86.
 
----. *Language in Social Groups*. Stanford University Press, 1971. Harris, Margot. “TikTok Apologized for the Glitch Affecting the ‘Black Lives Matter’ Hashtag After Accusations of Censorship: ‘We Know This Came at a Painful Time.’” *Insider*, 1 June 2020, https://www.insider.com/tiktok-apologizes-for-blm-hashtag-glitch-after-censorship-allegations-2020-6. Accessed 6 Aug. 2020.
+---. *Language in Social Groups*. Stanford University Press, 1971.
+
+Harris, Margot. “TikTok Apologized for the Glitch Affecting the ‘Black Lives Matter’ Hashtag After Accusations of Censorship: ‘We Know This Came at a Painful Time.’” *Insider*, 1 June 2020, https://www.insider.com/tiktok-apologizes-for-blm-hashtag-glitch-after-censorship-allegations-2020-6. Accessed 6 Aug. 2020.
 
 Jennings, Rebecca. “This Week in TikTok: The Racism Scandal Among the App’s Top Creators.” *Vox*, 28 April 2020, https://www.vox.com/thegoods/2020/4/28/21239065/emmuhlu-n-word-mattia-polibio-chase-hudsontiktok. Accessed 6 Aug. 2020.
 
-Johns, Ann M. “Discourse Communities and Communities of Practice: Membership, Conflict, and Diversity.” *Text, Role, and Context: Developing Academic* *Literacies*, Cambridge University Press, 1997, pp. 51-70.
+Johns, Ann M. “Discourse Communities and Communities of Practice: Membership, Conflict, and Diversity.” *Text, Role, and Context: Developing Academic Literacies*, Cambridge University Press, 1997, pp. 51-70.
 
 Leskin, Paige. “TikTok Surpasses 2 Billion Downloads and Sets a Record for App Installs in a Single Quarter.” *Business Insider*, 30 April 2020, https://www. businessinsider.com/tiktok-app-2-billion-downloads-record-setting-q1-sensor-tower-2020-4. Accessed 9 Aug. 2020.
 
@@ -158,7 +160,7 @@ Swales, John M. *Genre Analysis: English in Academic and Research Settings*. Cam
 
 John Swales’s discourse community framework has been widely anthologized. It is, of course, something he has updated over time (*Genre*; “Concept”). It also builds on prior work in linguistic anthropology (Gumperz “Speech”; *Language*), and it is often understood as being adjacent or complementary to other frameworks relating to the social nature of communication (Geertz; Johns). We raise these points because they offer a good context for how one might teach this chapter in a way that makes the discourse community concept plausible for students who are new(ish) members of academic discourse communities. Learning to read the room is only truly helpful if one can also understand a broader lay of the land, so to speak.
 
-![Five circles nested one inside another, each labelled and each smaller than the one holding it: social science, then anthropology, then biological anthropology, then evolutionary anthropology, then paleoanthropology at the centre. Marked Diagram 1 at the lower right.](assets/figure-p014-1.png)\
+![Five circles nested one inside another, each labelled and each smaller than the one holding it: social science, then anthropology, then biological anthropology, then evolutionary anthropology, then paleoanthropology at the centre. Marked Diagram 1 at the lower right.](assets/figure-p014-1.png){width=253.5pt}\
 Figure 1. Disciplinary relationships as a series of nesting circles. Image is of five circles nested within one another. The biggest, outermost circle is labeled “Social Science,” the next one, “Anthropology,” then “Biological Anthropology,” then “Evolutionary Anthropology,” and finally, the smallest circle reads, “Paleoanthropology.” Image credit: Sarah Seeley.
 
 Scholars (in any discipline) develop ideas that retain varying amounts of power and authority over time. They do this within their discourse communities. Because this is an academic context, it means they do so within disciplines and sub-disciplines, which are “rooms” of differing sizes that students may need to learn how to “read.” For example, we could visualize disciplinary relationships as a series of nesting circles. The largest category in figure 1, social science, encompasses many distinct disciplines: anthropology, sociology, political science, etc. The diagram further maps out one *tiny* corner of the anthropological knowledge-making terrain. What’s more, we could have just as easily selected the biological sciences or the humanities and displayed a similarly small slice of disciplinary relationships within, for example, ecology or media studies.
@@ -171,7 +173,7 @@ This chapter may be assigned during a unit focused on discourse communities, but
 
 # Activities
 
-# Discourse Communities and Power Struggles: Examining Cancel Culture
+## Discourse Communities and Power Struggles: Examining Cancel Culture
 
 This first activity was created for use during class time, so the podcast (audio and transcript options linked below) should be assigned in advance. At that point, class time could be loosely structured in “think, pair, share” terms.
 
@@ -185,11 +187,11 @@ You listened to (or read) an episode of *The Daily* called “Cancel Culture, Pa
 
 Please begin by reading all the questions that follow. Decide whether you’d like to focus your discussion on Cluster 1 or Cluster 2. Once you make that choice, you should be thinking in discourse community terms. In other words, how might the discourse community concept help us to wade through this messiness and create situational answers to these questions? For example, what can genre and vocabulary tell us about any of these definitions or applications of cancel culture? Are terms like “liberal” or “young person” narrow enough for analyzing cancel culture? Are all “young people” members of the same discourse communities? Recall Swales’ concept of silential relations. How does a sense that certain things can be left unsaid support (or thwart) the politicization or weaponization of cancel culture?
 
-# Cluster 1
+## Cluster 1
 
 Barbaro presents speech snippets where both Barack Obama and Donald Trump discuss cancel culture. How can cancel culture be labeled as “bad” in two ways that are so very different? Is “canceling” to be avoided because it’s impolite or some kind of cop-out as Obama seems to suggest? Is it to be criticized because the “liberals” are weaponizing it, as Trump suggests? Is it even possible to analyze this phenomenon apolitically?
 
-# Cluster 2
+## Cluster 2
 
 All types of people exhibit socially unacceptable behavior, whether they are relatively powerful or relatively powerless. Given this, how can we make a distinction between canceling a celebrity and canceling an “average” citizen? How should personal security and loss of income factor into this distinction? Should we even draw a line here? Where does it seem to be drawn currently? In whose minds? Should it be re-drawn?
 
@@ -197,15 +199,15 @@ All types of people exhibit socially unacceptable behavior, whether they are rel
 
 The Synthesis Grid activity, as adapted from Rectenwald and Carl, may be enacted during class or used as a formal assignment. It can be productive to assign students to submit a synthesis grid as a supporting document that accompanies, for example, a discourse community analysis, a genre analysis, or a researched argument.
 
-# What Is Synthesis?
+## What Is Synthesis?
 
 Synthesis is an important writing practice. It is an especially important rhetorical strategy for learning to write in academic contexts. When writers offer a synthesis, they are combining, blending, or weaving related ideas from different sources.
 
-# What Is the Value of a Synthesis Grid?
+## What Is the Value of a Synthesis Grid?
 
 Producing a synthesis grid offers you an opportunity to take notes in a structured way so you deepen your understanding of a particular topic or question. In effect, a synthesis grid is a material artifact of your research process. It is a record of all the reading and thinking you’ve done as a part of your writing process. Since writing can’t proceed without reading and thinking, it can feel particularly satisfying to document all this “behind the scenes” work. Then, you want to apply that “behind the scenes” work in your writing. For example, offering a synthesis within an academic argument is a very common (and effective!) method for establishing credibility.
 
-# How Do You Create a Synthesis Grid?
+## How Do You Create a Synthesis Grid?
 
 1. You want to begin by settling on a particular topic or concept that will be the subject of your grid. For example, perhaps you want to write about cancel culture. This is a complex and controversial phenomenon with its own history, so starting a synthesis grid may help you to solidify your own ideas on the subject.
 
@@ -228,7 +230,7 @@ Table 1. Sample “Shell” for a Synthesis Grid Focused on Cancel Culture
 
 Recall, the value of the grid is two-fold. It allows you to document the “backstage” work of reading and thinking, and it assists you in pulling the ideas you developed into the “foreground.” What follows is a sample synthesis that could be derived from this grid (even in though it’s still a work in progress). We can see how the ideas presented by Barbaro and Luu might be woven together to set up a line of inquiry in Table 2.
 
-# A Sample Synthesis
+## A Sample Synthesis
 
 While cancel culture may appear to be a relatively new phenomenon, people have long been mobilizing against perceived injustice both on and offline. Both Michael Barbaro and Chi Luu have recently discussed this phenomenon and how it relates to internet language and culture at large. Barbaro and Luu each present the perceived positives and negatives surrounding cancel culture. Barbaro’s podcast episode was released more than six months after Luu’s article was published, and it draws on the words and experiences of politicians, celebrities, and everyday racists as a method for exploring the complexities of this phenomenon. One major question within all of this is how to differentiate between the “cancelation” of a relatively powerful person versus that of a relatively powerless person.
 
@@ -236,12 +238,12 @@ While cancel culture may appear to be a relatively new phenomenon, people have l
 
 As we suggest in our chapter, learning to mobilize the discourse community concept is an important method for “reading the room.” Learning how, for example, vocabulary or genre is shaped by social expectations sets student-writers up to understand writing as an audience-driven act. And, learning to map the epistemological landscape of a social debate similarly sets student-writers up to understand academic writing in terms of situated social exigencies.
 
-Table 2. The Cancel Culture Synthesis Grid in Progress
-
 | Writers | Sub-topics→→ |  |
 | --- | --- | --- |
 |  | Redistributing Power | Politicization |
 | Barbaro | Barbaro begins by laying out the opposing viewpoints that often characterize cancel culture. On one hand, it is viewed as: “a growing phenomenon of public call-outs that, for some, are a necessary way of demanding accountability from public figures and those in power.” On the other hand, some view the phenomenon as a series of “mob attacks in which a specific point of view is imposed on everyone, even those with little power, through rising intolerance and public shaming.” Barbaro explores a number of cases. On the celebrity end, Kanye West, Alison Roman, and J.K. Rowling are discussed. On the “average citizen” side of things, the Central Park incident involving Chris Cooper and Amy Cooper is discussed. It’s important to make a distinction between “mobbing” a powerful celebrity to make them accountable and doxing or firing an “average” (albeit racist, sexist, homophobic, etc.) citizen. But if there is a line to be drawn, where is it currently drawn? In whose minds? Should it be re-drawn? | Barbaro links audio of President Obama from 2019: “I do get a sense sometimes now, among certain young people --- and this is accelerated by social media --- there is this sense sometimes [that people think] the way of… making change is to be as judgmental as possible about other people. I can sit back and feel pretty good about myself, because man, you see how woke I was? I called you out.” Barbaro later links audio from Donald Trump’s speech at Mt. Rushmore on July 4, 2020: “One of their political weapons is cancel culture: Driving people from their jobs, shaming dissenters, and demanding total submission from anyone who disagrees. This is the very definition of totalitarianism. And it is completely alien to our culture and to our values. And it has absolutely no place in the United States of America.” How can cancel culture be labeled as “bad” in two ways that are so very different? Is “canceling” to be avoided because it’s impolite or some kind of copout as Obama seems to suggest? Is it to be criticized because the “liberals” are weaponizing it, as Trump suggests? Is it even possible to analyze this phenomenon apolitically? |
 | Luu | Chi Luu discusses how internet language draws attention to how people are less socially passive (if they ever really were). She writes, “these terms [#MeToo, woke] seek to open up to debate the things that were once blindly accepted and taken for granted.” She further notes that some people are very much afraid of how the internet has given voice to “random bunch[es] of people who have banded together in some common cause. When this common cause is being aggrieved against someone’s problematic behavior, and results in ‘calling out,’ silencing or boycotting the problematic behavior, we now call this ‘cancelling’ someone.” As she points out, there is power in these call outs, which “can spontaneously self-assemble a community based on #shared beliefs where there may not have been one before, tapping into a power that members of a group individually may never have had.” | Luu mentions how Barack Obama called upon young people to avoid being overly judgmental online. And, as Luu notes, Obama’s comments are a, perhaps unsurprising, instance of someone in power reacting negatively to “power being wielded by [those who] are relatively powerless.” Luu suggests that, “though we tend to focus on the negative of cancelling, we forget that there may be a good side---not just praise or approval, but the fact that injustices that were once allowed to thrive can now be revealed and acted upon by a group.” |
 
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+Table 2. The Cancel Culture Synthesis Grid in Progress
+
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

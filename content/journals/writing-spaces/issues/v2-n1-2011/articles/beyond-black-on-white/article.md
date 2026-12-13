@@ -3,12 +3,11 @@ title: 'Beyond Black on White: Document Design and Formatting in the Writing Cla
 author:
 - name: Michael J. Klein
 - name: Kristi L. Shackelford
-abstract: You’ve received your first assignment in a college writing course.* You’ve created an outline, done the necessary research, and written a first draft of your paper. Now it’s time for you to revise your work so you can submit the paper. However, writing a paper for a course involves more than simply generating content and turning it into your instructor. Equally important as the words you write is how the appearance of your document influences the way readers interpret your ideas.
-short-title: Beyond Black on White
-short-authors: Klein and Shackelford
+short-title: Document Design and Formatting in the Writing Classroom
+short-authors: Michael J. Klein and Kristi L. Shackelford
 volume: 2
 year: 2011
-start-page: 329
+start-page: 333
 images-of-text:
 - figure-p008-1.png
 source-file: klein-and-shackelford--beyond-black-on-white.pdf
@@ -16,7 +15,9 @@ volume-title: Writing Spaces 2
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 21
+start-page-locked: true
 ---
+You’ve received your first assignment in a college writing course.[^licence] You’ve created an outline, done the necessary research, and written a first draft of your paper. Now it’s time for you to revise your work so you can submit the paper. However, writing a paper for a course involves more than simply generating content and turning it into your instructor. Equally important as the words you write is how the appearance of your document influences the way readers interpret your ideas.
 
 Most people think of design as the arrangement of images on the page. This is only half true: Graphics can convey concepts that you can’t express in writing. If you were writing an article about an oil spill and the damage it caused, one powerful photograph could make your point more persuasively than pages of writing. Good document design integrates the words on the page with appropriate imagery to fully illustrate your meaning. An image of the Deep Horizon oil spill won’t have the same impact if the image isn’t coupled with a sentence about the scope of the spill.
 
@@ -74,7 +75,7 @@ Look at the image labeled as Fig. 1. As soon as you see the graphic, you can loo
 
 ## For More Information
 
-Design texts aren’t just for professional designers! You can find examples of the principles discussed here in a variety of design books. Look for a basic book that covers designing with images and text to learn more. A good one to start with is Robin Williams *Non-Designer’s* *Design Book;* many of the ideas in this chapter are based on ones presented in her book.
+Design texts aren’t just for professional designers! You can find examples of the principles discussed here in a variety of design books. Look for a basic book that covers designing with images and text to learn more. A good one to start with is Robin Williams *Non-Designer’s Design Book;* many of the ideas in this chapter are based on ones presented in her book*.*
 
 # How You Can Apply These Design Principles
 
@@ -82,12 +83,59 @@ Incorporating design principles into a publication has an immediate and compelli
 
 The example in Fig. 1 shows an unformatted resume. The lack of repetition, contrast, alignment, and proximity make the document unattractive as well as difficult to follow. There is no way to easily distinguish important information, like the applicant’s name and contact information. Sections run together, and no key ideas are clear.
 
-Fig. 2 shows the same content using the previously discussed design elements. The document is more visually appealing as well as being easier to review. Each individual design principle is involved, and their combination leads to a stronger design.
+Fig.\ 2 shows the same content using the previously discussed design elements. The document is more visually appealing as well as being easier to review. Each individual design principle is involved, and their combination leads to a stronger design.
 
-![A resume set in one typeface at one size with no emphasis anywhere: name, address, email and telephone, then education, employment with three positions and their duties, software skills, and clubs and organizations. Nothing distinguishes a heading from an entry, and the dates run into the text beside them.](assets/figure-p008-1.png)\
+![A resume set in one typeface at one size with no emphasis anywhere: name, address, email and telephone, then education, employment with three positions and their duties, software skills, and clubs and organizations. Nothing distinguishes a heading from an entry, and the dates run into the text beside them.](assets/figure-p008-1.png){width=301.5pt}\
 Fig. 1. An unformatted resume.
 
 Repetition is shown through the consistent emphasis and text used in the various sections of the resume. There is contrast between the size of the author’s name and the contact information, clearly highlighting the most significant information. School and business names shown in bold create strong contrast within lines of text. Text is firmly and consistently aligned. Text is easy to read from the left justification, and the author’s name is highlighted as the only centered text on the page. Proximity makes finding information simple, as section headings are placed directly above their supporting information.
+
+::: {.tip}
+Mathew J. Kraft
+
+225 Ingram Road\
+Harrisonburg, VA 22807
+
+kraft@hotmail.com\
+555-555-4321
+
+**Education**
+
+2008 -- Bachelor of Arts, **University of Arizona**, Tucson, AZ\
+Major: Creative Writing Minor: Political Science\
+Courses: Creative Writing Workshop, Genre Theories, Technology and Writing, Publication Management
+
+2004 -- Honors Diploma, **University High School**, Phoenix, AZ
+
+**Employment**
+
+2007 -- current Editorial Assistant, **Political Science Summary**, Tucson, AZ
+
+- Managed day-to-day activities of a monthly journal in political science.
+- Tracked manuscript submissions and kept in contact with authors and publisher.
+
+2006 -- 2007 Graphic Design Intern, **University of Arizona Marketing and Communications**, Tucson, AZ
+
+- Designed and produced marketing brochures, pamphlets, and catalogs.
+- Maintained web sites for participating clients.
+
+2002 -- 2004 Server, **Phoenix Café**, Phoenix, AZ
+
+- Took customer orders
+- Managed nightly restaurant closing
+- Prepared bank deposits
+
+**Software Skills**
+
+**Adobe**: InDesign, Illustrator, Dreamweaver\
+**Microsoft**: Word, Excel, PowerPoint\
+**Operating Systems**: Macintosh and Windows
+
+**Clubs and Organizations**
+
+- Alpha Beta Fraternity (President)
+- Student Ambassadors
+:::
 
 Fig. 2. A formatted resume.
 
@@ -109,7 +157,14 @@ Writers using a specific style guide will emphasize different pieces of informat
 
 Style guides are dynamic documents, and they change to reflect evolutions in technology for both research and production. When MLA style was first developed, it did not include a style for referencing
 
-Fig. 3. MLA and APA emphasize different citation elements.
+| MLA Style In-Text Citation | APA Style In-Text Citation |
+| --- | --- |
+| Johnson felt that “there was a lack of trust amongst people when it came to money” (234). | Johnson (2003) felt that “there was a lack of trust amongst people when it came to money” (p. 234). |
+| Some researchers argue that money creates “a lack of trust amongst people” (Johnson 234). | Some researchers argue that money creates “a lack of trust amongst people” (Johnson, 2003, p.234). |
+| **MLA Style Works Cited** | **APA Style Reference** |
+| Crowley, Sharon, and Debra Hawhee. *Ancient Rhetorics for Contemporary Students*. 3rd ed. New York: Pearson Education, 2004. | Crowley, S. & Hawhee, D. (2004). *Ancient rhetorics for contemporary students.* (3rd ed.) New York, NY: Pearson Education. |
+
+Fig. 3. **MLA** and **APA** emphasize different **citation** elements.
 
 Internet sources. As online media became an increasingly significant means of sharing resources, the style guide was adapted to incorporate references for Web sites, online journals, and print journals retrieved online. Changes in production options for writers and publishers also influenced changes to style guides. When authors typed papers using traditional typewriters, they were unable to use italics to indicate the name of a publication; instead, the underlining of text indicated these documents. Modern word processing programs allow the author to control type at a much more precise level, allowing italics as well as control of spacing and line breaks.
 
@@ -131,6 +186,28 @@ The MLA style guide requires specific margins of one inch (1”) on all four sid
 
 See section 4.1 of the *MLA Handbook* for information on margins.
 
+::: {.tip}
+Doe 1
+
+Pat Doe\
+Professor Chris Smith\
+Writing 101\
+October 24, 2009
+
+Exploring New Media Technologies
+
+In an essay written over 20 years ago, Jeanne W. Halpern describes her surprise in learning that the “new” communication technologies of the time would lead her to focus her attention on classical rhetoric when writing about the needs of students in learning to compose in the writing classroom:
+
+> My research showed the need for a rhetoric of electronic composing that emphasized planning (which I consider one aspect of rhetorical invention), arrangement, style, memory, and delivery. To put it differently, my research showed that students who had not mastered these five arts in college would find it increasingly difficult to succeed in an electronic work environment, an environment dominated by written and oral communication. (157)
+
+Halpern rightly believed that while new technologies transform the workplace in which writers compose and edit, these technologies do not markedly change the *way* professional writers compose and edit. The technologies she describes---“audio mail, dictation systems, electronic mail, teleconferencing, and word processing”---seem rather mundane to us two decades later; however, they proved to be as challenging to the previous generation of writers as the new “new communication technologies”---wikis, weblogging, the world wide web, and wired networks of computers---are proving to be challenging to us.
+
+- Author’s last name as running header (every page)
+- Author and course information (first page only)
+- Double indent for block quotations
+- Margin (same on all four sides of page)
+:::
+
 Fig. 4. The first page of a paper formatted according to MLA style.
 
 ## Typeface and Spacing
@@ -150,6 +227,27 @@ A title and internal headings help to separate the body of the paper into smalle
 Within MLA style, the title refers to the entire paper, while headings refer to individual sections within the paper. The contrast in MLA titles and headings comes mainly from alignment. Both students writing in the classroom and professionals writing for publication use MLA style. Limiting the amount of formatting---like adding italics or bold for emphasis---and focusing on alignment helps ensure that headings remain consistent when different fonts are used. The title is centered over the main text; headings are left justified over body text that is indented (see Fig. 5).
 
 See section 4.3 of the *MLA Handbook* for information on titles and headings.
+
+::: {.tip}
+Doe 4
+
+skill that the business world, replete in shifting discourses across national borders and cultures, needs and values.
+
+The second article, by N. Lamar Reinsch, Jr. and Jeanine Warisse Turner, both at the McDonough School of Business, Georgetown University, argues in a similar fashion for the need for rhetoric in education, but from a business, rather than professional writing, perspective. They recognize that “today’s environment calls for us [business scholars and teachers] to intensify our efforts to help students think rhetorically and understand business practitioners as rhetoricians” (341). Such an action will help students to think more critically and be more aware of just how business shapes communities:
+
+> Business communication pedagogy should focus, therefore, on helping students think more deeply and systematically about the opportunities and challenges offered in rhetorical situations that have been shaped by technology . . . and recognize that each rhetorical option helps shape a community. (345)
+
+Technology is the key for them, because new technologies lead to new ways of doing things, not just doing things more efficiently (342).
+
+Of course, by understanding the communities they shape and interact with, business practitioners will understand just how a new technology functions, or how it does not. Just because a new technology is available, this does not mean that people should use it. Teaching students about the norms and values of a discourse community can help them assess how, when, and even if a community should employ a new technology.
+
+The Nature of Audience in Rhetoric
+
+Audience has a long tradition of examination by rhetoricians. Much of Book 2 of Aristotle’s *Ars Rhetorica*
+
+- All text double-spaced (same on every page)
+- Section heading (same typeface and spacing)
+:::
 
 Fig. 5. A page formatted in MLA style showing double-spacing and a section heading.
 
@@ -171,35 +269,18 @@ With MLA style, illustrations should be labeled *Figure* (usually abbreviated as
 
 Writers frequently use illustrations created by others to supplement their writing. If you find an image on a website, you cannot use it without permission. And while some websites explicitly give permission to use their images, you must still cite the source in your own work.
 
-While you can use others’ properly attributed illustrations, sometimes you will create the illustrations yourself. For example, you may want to capture an image of your computer’s desktop to add to a document about computer systems. To copy a screen shot of your computer to the clipboard, press <Ctrl-Shift-Command> (Apple)-3 on Mac OS X or <Print Screen> on Windows. Once on the clipboard, the image will be available for you to manipulate with an image editing software or paste unaltered into almost any type of graphics program.
+While you can use others’ properly attributed illustrations, sometimes you will create the illustrations yourself. For example, you may want to capture an image of your computer’s desktop to add to a document about computer systems. To copy a screen shot of your computer to the clipboard, press \<Ctrl-Shift-Command\> (Apple)-3 on Mac OS X or \<Print Screen\> on Windows. Once on the clipboard, the image will be available for you to manipulate with an image editing software or paste unaltered into almost any type of graphics program.
 
 While some images may already be exactly the way you need them, most of the time you will need to make changes to images before you can use them. Two free image editing software packages are GIMP---the GNU Image Manipulation Program---for Mac OS X and Windows systems (available at <http://www.gimp.org/>) and Paint.NET for use only on Windows systems (available at <getpaint.net>).
 
 Other things to remember when using illustrations:
 
-• *Always use visuals of good quality.* A bad illustration can distract
-
-> your reader and lessen the credibility of your argument.
-
-• *Don’t distort the image.* Keep the image in proportion by hold-
-
-> ing the <Shift> key as you are adjusting the image in your word processor.
-
-• *Make sure the image is of the right quality and resolution.* An
-
-> image that looks great on a website may not look as good when printed. Check the resolution of the image before enlarging it so there is no loss of quality.
-
-• *Use the image at the appropriate size.* Don’t try to force a full-
-
-> page PowerPoint slide into a one-inch square space.
-
-• *Crop images to remove extraneous material.* Keep the focus on
-
-> the important part of the illustration, just like you do with text. For example, if including a web browser screenshot of a web page in a paper, readers do not need to see the browser window frame or your favorites/bookmarks menu in the visual used in the document.
-
-• See section 4.5 of the *MLA Handbook* for information on
-
-> working with illustrations.
+- *Always use visuals of good quality.* A bad illustration can distract your reader and lessen the credibility of your argument.
+- *Don’t distort the image.* Keep the image in proportion by holding the \<Shift\> key as you are adjusting the image in your word processor.
+- *Make sure the image is of the right quality and resolution.* An image that looks great on a website may not look as good when printed. Check the resolution of the image before enlarging it so there is no loss of quality.
+- *Use the image at the appropriate size.* Don’t try to force a fullpage PowerPoint slide into a one-inch square space.
+- *Crop images to remove extraneous material.* Keep the focus on the important part of the illustration, just like you do with text. For example, if including a web browser screenshot of a web page in a paper, readers do not need to see the browser window frame or your favorites/bookmarks menu in the visual used in the document.
+- See section 4.5 of the *MLA Handbook* for information on working with illustrations.
 
 # Conclusion
 
@@ -219,14 +300,6 @@ Style guides define typographical and design rules for you as a writer and a rea
 
 # Works Cited
 
-Modern Language Association of America. *The MLA Handbook for Writers of* *Research Papers.* 7th ed. New York: MLA, 2009. Print.
+Modern Language Association of America. *The MLA Handbook for Writers of Research Papers.* 7th ed. New York: MLA, 2009. Print.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.
-
-Mathew J. Kraft 225 Ingram Road kraft@hotmail.com Harrisonburg, VA 22807 555-­‐555-­‐4321 Education 2008 -- Bachelor of Arts, University of Arizona, Tucson, AZ Major: Creative Writing Minor: Political Science Courses: Creative Writing Workshop, Genre Theories, Technology and Writing, Publication Management 2004 -- Honors Diploma, University High School, Phoenix, AZ Employment 2007 -- current Editorial Assistant, Political Science Summary, Tucson, AZ • Managed day-­‐to-­‐day activities of a monthly journal in political science. • Tracked manuscript submissions and kept in contact with authors and publisher. 2006 -- 2007 Graphic Design Intern, University of Arizona Marketing and Communications, Tucson, AZ • Designed and produced marketing brochures, pamphlets, and catalogs. • Maintained web sites for participating clients. 2002 -- 2004 Server, Phoenix Café, Phoenix, AZ • Took customer orders • Managed nightly restaurant closing • Prepared bank deposits Software Skills Adobe: InDesign, Illustrator, Dreamweaver Microsoft: Word, Excel, PowerPoint Operating Systems: Macintosh and Windows Clubs and Organizations • Alpha Beta Fraternity (President) • Student Ambassadors
-
-MLA Style In-­‐Text Citation APA Style In-­‐Text Citation Johnson felt that “there was a lack of Johnson (2003) felt that “there was a trust amongst people when it came to lack of trust amongst people when it money” (234). came to money” (p. 234). Some researchers argue that money Some researchers argue that money creates “a lack of trust amongst creates “a lack of trust amongst people” (Johnson 234). people” (Johnson, 2003, p.234). MLA Style Works Cited APA Style Reference Crowley, Sharon, and Debra Hawhee. Crowley, S. & Hawhee, D. (2004). *Ancient Rhetorics for Contemp-­‐ Ancient rhetorics for contemp-­‐* *orary Students*. 3rd ed. New York: *orary students.* (3rd ed.) New Pearson Education, 2004. York, NY: Pearson Education.
-
-Author’s last name as running header Doe 1 (every page) Pat Doe Author and course Professor Chris Smith information (first page Writing 101 October 24, 2009 Exploring New Media Technologies In an essay written over 20 years ago, Jeanne W. Halpern describes her surprise in learning that the “new” communication technologies of the time would lead her to focus her attention on classical rhetoric when writing about the needs of students in learning to compose in the writing classroom: My research showed the need for a rhetoric of electronic composing that emphasized planning Double indent for (which I consider one aspect of rhetorical invention), block quotations arrangement, style, memory, and delivery. To put it differently, my research showed that students who had not mastered these five arts in college would find it increasingly difficult to succeed in an electronic work environment, an environment dominated by written and oral communication. (157) Halpern rightly believed that while new technologies transform the workplace in which writers compose and edit, these technologies do not markedly change the *way* professional writers compose and edit. The technologies she describes---Margin (same on all four sides of page) “audio mail, dictation systems, electronic mail, teleconferencing, and word processing”---seem rather mundane to us two decades later; however, they proved to be as challenging to the previous generation of writers as the new “new communication technologies”---wikis, weblogging, the world wide web, and wired networks of computers---are proving to be challenging to us.
-
-Doe 4 skill that the business world, replete in shifting discourses across All text double-­‐spaced national borders and cultures, needs and values. (same on every page) The second article, by N. Lamar Reinsch, Jr. and Jeanine Warisse Turner, both at the McDonough School of Business, Georgetown University, argues in a similar fashion for the need for rhetoric in education, but from a business, rather than professional writing, perspective. They recognize that “today’s environment calls for us [business scholars and teachers] to intensify our efforts to help students think rhetorically and understand business practitioners as rhetoricians” (341). Such an action will help students to think more critically and be more aware of just how business shapes communities: Business communication pedagogy should focus, therefore, on helping students think more deeply and systematically about the opportunities and challenges offered in rhetorical situations that have been shaped by technology . . . and recognize that each rhetorical option helps shape a community. (345) Technology is the key for them, because new technologies lead to new ways of doing things, not just doing things more efficiently (342). Of course, by understanding the communities they shape and interact with, business practitioners will understand just how a new technology functions, or how it does not. Just because a new technology is available, this does not mean that people should use it. Teaching students about the norms and values of a discourse community can help them assess how, when, and even if a community should employ a new technology. Section heading (same The Nature of Audience in Rhetoric typeface and spacing) Audience has a long tradition of examination by rhetoricians. Much of Book 2 of Aristotle’s *Ars Rhetorica*
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.

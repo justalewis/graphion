@@ -3,24 +3,22 @@ title: What Is “Academic” Writing?
 author:
 - name: L. Lennie Irvin
 short-title: What Is “Academic” Writing?
-short-authors: Irvin
+short-authors: L. Lennie Irvin
 volume: 1
 year: 2010
-start-page: 6
+start-page: 3
 source-file: irvin--what-is-academic-writing.pdf
 volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 2
+start-page-locked: true
 ---
-
 # Introduction: The Academic Writing Task
 
-As a new college student, you may have a lot of anxiety and questions about the writing you’ll do in college.* That word “academic,” especially, may turn your stomach or turn your nose. However, with this first year composition class, you begin one of the only classes in your entire college career where you will focus on learning to write. Given the importance of writing as a communication skill, I urge you to consider this class as a gift and make the most of it. But writing is hard, and writing in college may resemble playing a familiar game by completely new rules (that often are unstated). This chapter is designed to introduce you to what academic writing is like, and hopefully ease your transition as you face these daunting writing challenges.
+As a new college student, you may have a lot of anxiety and questions about the writing you’ll do in college.[^licence] That word “academic,” especially, may turn your stomach or turn your nose. However, with this first year composition class, you begin one of the only classes in your entire college career where you will focus on learning to write. Given the importance of writing as a communication skill, I urge you to consider this class as a gift and make the most of it. But writing is hard, and writing in college may resemble playing a familiar game by completely new rules (that often are unstated). This chapter is designed to introduce you to what academic writing is like, and hopefully ease your transition as you face these daunting writing challenges.
 
-So here’s the secret. Your success with academic writing depends upon how well you understand what you are doing as you write and then how you approach the writing task. Early research done on college writers discovered that whether students produced a successful piece of writing depended largely upon their representation of the writing task. The writers’ mental model for picturing their task made a huge differ-
-
-ence. Most people as they start college have wildly strange ideas about what they are doing when they write an essay, or worse---they have no clear idea at all. I freely admit my own past as a clueless freshman writer, and it’s out of this sympathy as well as twenty years of teaching college writing that I hope to provide you with something useful. So grab a cup of coffee or a diet coke, find a comfortable chair with good light, and let’s explore together this activity of academic writing you’ll be asked to do in college. We will start by clearing up some of those wild misconceptions people often arrive at college possessing. Then we will dig more deeply into the components of the academic writing situation and nature of the writing task.
+So here’s the secret. Your success with academic writing depends upon how well you understand what you are doing as you write and then how you approach the writing task. Early research done on college writers discovered that whether students produced a successful piece of writing depended largely upon their representation of the writing task. The writers’ mental model for picturing their task made a huge difference. Most people as they start college have wildly strange ideas about what they are doing when they write an essay, or worse---they have no clear idea at all. I freely admit my own past as a clueless freshman writer, and it’s out of this sympathy as well as twenty years of teaching college writing that I hope to provide you with something useful. So grab a cup of coffee or a diet coke, find a comfortable chair with good light, and let’s explore together this activity of academic writing you’ll be asked to do in college. We will start by clearing up some of those wild misconceptions people often arrive at college possessing. Then we will dig more deeply into the components of the academic writing situation and nature of the writing task.
 
 # Myths about Writing
 
@@ -64,7 +62,7 @@ What’s the moral here? Developing your “writer’s sense” about communicat
 
 Figure 1, depicting the writing situation, presents the best image I know of describing all the complexities involved in the writing situation.
 
-![Three nested ovals name the contexts writing sits inside: physical within social within cultural. At the centre, a page labelled Documents and Genres takes arrows from a panel of photographs of writers at the left and passes them on to a panel of readers at the right. Three arrows point inward from each side: Influences (interests, needs, beliefs, knowledge, values, requirements, limitations, opportunities), Purposes, and each side's interpretation of the other.](assets/figure-p005-1.jpg)\
+![Three nested ovals name the contexts writing sits inside: physical within social within cultural. At the centre, a page labelled Documents and Genres takes arrows from a panel of photographs of writers at the left and passes them on to a panel of readers at the right. Three arrows point inward from each side: Influences (interests, needs, beliefs, knowledge, values, requirements, limitations, opportunities), Purposes, and each side's interpretation of the other.](assets/figure-p005-1.jpg){width=296.3pt}\
 Figure 1. Source: “A Social Model of Writing.” Writing@CSU. 2010. Web. 10 March 2010. Used by permission from Mike Palmquist.
 
 *Looking More Closely at the “Academic Writing” Situation*
@@ -128,15 +126,10 @@ We have been decoding the expectations of the academic writing task so far, and 
 
 The Closed Writing Assignment
 
-• Is Creon a character to admire or condemn?
-
-• Does your advertisement employ techniques of propaganda,
-
-> and if so what kind?
-
-• Was the South justified in seceding from the Union?
-
-• In your opinion, do you believe Hamlet was truly mad?
+- Is Creon a character to admire or condemn?
+- Does your advertisement employ techniques of propaganda, and if so what kind?
+- Was the South justified in seceding from the Union?
+- In your opinion, do you believe Hamlet was truly mad?
 
 These kinds of writing assignments present you with two counter claims and ask you to determine from your own analysis the more valid claim. They resemble yes-no questions. These topics define the claim for you, so the major task of the writing assignment then is working out the support for the claim. They resemble a math problem in which the teacher has given you the answer and now wants you to “show your work” in arriving at that answer.
 
@@ -144,15 +137,10 @@ Be careful with these writing assignments, however, because often these topics d
 
 The Semi-Open Writing Assignment
 
-• Discuss the role of law in Antigone.
-
-• Explain the relationship between character and fate in Hamlet.
-
-• Compare and contrast the use of setting in two short stories.
-
-• Show how the Fugitive Slave Act influenced the Abolitionist
-
-> Movement.
+- Discuss the role of law in Antigone.
+- Explain the relationship between character and fate in Hamlet.
+- Compare and contrast the use of setting in two short stories.
+- Show how the Fugitive Slave Act influenced the Abolitionist Movement.
 
 Although these topics chart out a subject matter for you to write upon, they don’t offer up claims you can easily use in your paper. It would be a misstep to offer up claims such as, “Law plays a role in Antigone” or “In Hamlet we can see a relationship between character and fate.” Such statements express the obvious and what the topic takes for granted. The question, for example, is not whether law plays a role in Antigone, but rather what sort of role law plays. What is the nature of this role? What influences does it have on the characters or actions or theme? This kind of writing assignment resembles a kind of archeological dig. The teacher cordons off an area, hands you a shovel, and says dig here and see what you find.
 
@@ -160,15 +148,10 @@ Be sure to avoid summary and mere explanation in this kind of assignment. Despit
 
 The Open Writing Assignment
 
-• Analyze the role of a character in Dante’s The Inferno.
-
-• What does it mean to be an “American” in the 21st Century?
-
-• Analyze the influence of slavery upon one cause of the Civil
-
-> War.
-
-• Compare and contrast two themes within *Pride and Prejudice.*
+- Analyze the role of a character in Dante’s The Inferno.
+- What does it mean to be an “American” in the 21st Century?
+- Analyze the influence of slavery upon one cause of the Civil War.
+- Compare and contrast two themes within *Pride and Prejudice.*
 
 These kinds of writing assignments require you to decide both your writing topic and you claim (or thesis). Which character in the Inferno will I pick to analyze? What two themes in Pride and Prejudice will I choose to write about? Many students struggle with these types of assignments because they have to understand their subject matter well before they can intelligently choose a topic. For instance, you need a good familiarity with the characters in The Inferno before you can pick one. You have to have a solid understanding defining elements of American identity as well as 21st century culture before you can begin to connect them. This kind of writing assignment resembles riding a bike without the training wheels on. It says, “You decide what to write about.” The biggest decision, then, becomes selecting your topic and limiting it to a manageable size.
 
@@ -199,12 +182,10 @@ Characteristics of the Critical Essay
 “Critical” here is not used in the sense of “to criticize” as in find fault with. Instead, “critical” is used in the same way “critical thinking” is used. A synonym might be “interpretive” or “analytical.”
 
 1. It is an argument, persuasion essay that in its broadest sense MAKES A POINT and SUPPORTS IT. (We have already discussed this argumentative nature of academic writing at length.)
-
 2. The point (“claim” or “thesis”) of a critical essay is interpretive in nature. That means the point is debatable and open to interpretation, not a statement of the obvious. The thesis statement is a clear, declarative sentence that often works best when it comes at the end of the introduction.
-
 3. Organization: Like any essay, the critical essay should have a clear introduction, body, and conclusion. As you support your point in the body of the essay, you should “divide up the proof,” which means structuring the body around clear primary supports (developed in single paragraphs for short papers or multiple paragraphs for longer papers).
-
-4. Support: (a) The primary source for support in the critical essay is from the text (or sources). The text is the authority, so using quotations is required. ( b) The continuous movement of logic in a critical essay is “assert then support; assert then support.” No assertion (general statement that needs proving) should be left without specific support (often from the text(s)). (c) You need enough support to be convincing. In general, that means for each assertion you need at least three supports. This threshold can vary, but invariably one support is not enough.
+4. Support: (a) The primary source for support in the critical essay is from the text (or sources). The text is the authority, so using quotations is required. ( b) The continuous movement of logic in a critical essay is “assert then support; assert then support.” No assertion (general statement that needs proving) should be left without specific support (often from the text(s)). (c)
+    c. You need enough support to be convincing. In general, that means for each assertion you need at least three supports. This threshold can vary, but invariably one support is not enough.
 
 5. A critical essay will always “document” its sources, distinguishing the use of outside information used inside your text and clarifying where that information came from (following the rules of MLA documentation style or whatever documentation style is required).
 
@@ -228,8 +209,8 @@ As we leave this discussion, I want to return to what I said was the secret for 
 
 # Works Cited
 
-Carroll, Lee Ann. *Rehearsing New Roles: How College Students Develop as* *Writers*. Carbondale: Southern Illinois UP, 2002. Print.
+Carroll, Lee Ann. *Rehearsing New Roles: How College Students Develop as Writers*. Carbondale: Southern Illinois UP, 2002. Print.
 
-Thaiss, Chris and Terry Zawacki. *Engaged Writers & Dynamic Disciplines:* *Research on the Academic Writing Life*. Portsmouth: Boynton/Cook, 2006. Print.
+Thaiss, Chris and Terry Zawacki. *Engaged Writers & Dynamic Disciplines: Research on the Academic Writing Life*. Portsmouth: Boynton/Cook, 2006. Print.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.

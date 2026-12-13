@@ -3,24 +3,23 @@ title: 'Everything’s Biased: A Guide to Determining When Bias Matters'
 author:
 - name: Danielle DeRise
 abstract: The polarization of American society means almost every topic is ripe for controversy.[^1] Students in first year writing classes reflect this noisy information ecosystem, commonly, by focusing on the degree of bias an author displays. In some cases, these observations result in savvy choices about source credibility, but in other instances, a focus on bias can lead students astray, even steering them away from reputable information. This chapter provides four classroom strategies---context awareness, genre awareness, classifying opinions, and evaluating counterarguments---to encourage students toward a more nuanced understanding of bias, which also can be applied to real-world situations.
-short-title: Everything’s Biased
-short-authors: DeRise
+short-title: What’s That Supposed to Mean?
+short-authors: Danielle DeRise
 volume: 5
 year: 2023
-start-page: 130
+start-page: 140
 chapter-number: 9
 source-file: 9DeRise.pdf
 volume-title: Writing Spaces 5
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 150
 ---
-
 In *Biased,* a 2019 book about racial bias, author and psychology professor Jennifer Eberhardt likens bias to a categorization effort by the human brain. Eberhardt also acknowledges that this trait is universal: it’s our version of a short cut for processing vast amounts of information, “bringing coherence to a chaotic world” (24). However, these very same shortcuts have significant limitations, as they “impede our efforts to embrace and understand people who are deemed not like us” (24). This idea is at the heart of Eberhardt’s research about implicit racial bias and its life-or-death consequences.
 
-Tragically, in the years since Eberhardt’s book was published, acts of violence have continued against Black individuals by law enforcement. Also,
-
-the COVID-19 pandemic began claiming lives globally, but disproportionately affected those over 65, those with compromised immune systems, people of color, people living in poverty, and those with limited access to information or health care.
+Tragically, in the years since Eberhardt’s book was published, acts of violence have continued against Black individuals by law enforcement. Also, the COVID-19 pandemic began claiming lives globally, but disproportionately affected those over 65, those with compromised immune systems, people of color, people living in poverty, and those with limited access to information or health care.
 
 It matters to first acknowledge the dire consequences of bias---such as violence against people of color, or policies rooted in ableism that threaten those who are vulnerable---to establish how systemic injustice, fueled by implicit biases, manifests in extreme forms. Misinformation can exacerbate these problems, further polarizing individuals on consequential issues. Many college students are aware of and upset by these realities. However, there is a lot of societal confusion over bias, too. Without more clarity about what bias is, when it matters, and when it does not, these egregious examples can get lost alongside inconsequential ones, leading to further confusion and division. In this chapter, I provide four strategies to help you better understand bias in a more nuanced way as both a reader and a writer. I also explain how bias conversations that start in our classrooms are also relevant to us as citizens.
 
@@ -40,7 +39,7 @@ Chances are you’ve heard the word genre describing a TV show or movie, with la
 
 Below are three genres you’ll likely encounter as a student: academic, news, and opinion. We’ll determine how the presence of bias impacts credibility in each. From there, hopefully you’ll start to see that the word *bias* alone is too simplistic a way of expressing a complex set of reading and writing possibilities.
 
-# Academic
+## Academic
 
 For college-level reading, the academic genre often refers to a scholarly article obtained from a library database. For writing, *academic* might describe the genre in which many professors expect you to compose. You might be quick to say academic work should be completely unbiased, which is correct *to an extent*, but let’s go deeper.
 
@@ -50,11 +49,11 @@ However, writers seeking academic publication must undergo a peer review conduct
 
 Now that we’ve discussed the relationship between genre and bias for *readers*, let’s consider how we can apply this knowledge to *our* academic *writing*. Schick and Miller note, “genre knowledge can provide instructions for how to write effectively” (23). Another composition expert, Amy Devitt, asserts that genre is a “dynamic patterning of human experience, [one that] enable[s] us to construct our writing world” (573). Combined, these ideas emphasize how a careful choice of genre not only gives writers control over their purpose but may even help determine their purpose. The answer to the question about bias in your own work, then, depends on two factors:
 
-(1) The assignment’s genre and purpose expectations. Are you sure you’re being asked to write a report, or is the assignment asking for something else? After all, how could a personal narrative possibly remain unbiased? What would an unbiased analysis of a poem even look like? To motivate peers into recycling, would you want to only list facts? Or might you want to do some strategic persuading?
+(1) **The assignment’s genre and purpose expectations.** Are you sure you’re being asked to write a report, or is the assignment asking for something else? After all, how could a personal narrative possibly remain unbiased? What would an unbiased analysis of a poem even look like? To motivate peers into recycling, would you want to only list facts? Or might you want to do some strategic persuading?
 
-(2) What, precisely, you mean by bias. Do you mean compiling facts with no original content from you? Chances are that’s not what your professor wants, even in the most traditionally academic of assignments. On the other hand, if you mean researching multiple perspectives and citing a variety of sources, then, yes, that’s what academic writing involves.
+(2) **What, precisely, you mean by bias.** Do you mean compiling facts with no original content from you? Chances are that’s not what your professor wants, even in the most traditionally academic of assignments. On the other hand, if you mean researching multiple perspectives and citing a variety of sources, then, yes, that’s what academic writing involves.
 
-# News vs. Opinion
+## News vs. Opinion
 
 Students often describe news articles as unbiased, which reflects what they *should* be, not what they always are. In some cases, bias creeps in, either through word choices that suggest a preference (or distaste) for one side, or from the glossing over or omitting of details that might have presented a more comprehensive report. News bias is actually quite problematic and is likely to go undetected, because we have to be knowledgeable about a topic to even spot instances of bias. Check out the *Writing Spaces* chapter “Effectively and Efficiently Reading the Credibility of Online Sources” by composition scholars Ellen Carillo and Alice Horning for some excellent source evaluation strategies. Among other tips, they remind us that it’s a writer’s job to “negotiate bias” shown in sources, remembering that we “can’t somehow remove bias from these sources” (42), but that rather, it matters how we present these slants to our readers. For example, we can indicate to readers if an otherwise credible source is published in an outlet that leans to the political left, right, or center. We can also choose to disclose background information about authors we cite, especially if we think those details may be relevant to a particular viewpoint or position.
 
@@ -70,7 +69,11 @@ Let’s dig into Stokes’ categories, remembering from Tip #2 that it’s a was
 
 On the other hand, if an author claims beef production should be reduced for climate reasons, a statement for which there is concrete evidence, then you can apply the following checklist, where an answer of “no” might indicate a credibility-reducing bias:
 
-> • Does the author have the appropriate credentials, experience, knowledge, or expertise to cover this issue? Be careful with credentials: does an astrophysicist necessarily know more about vegetarianism than a lifelong vegetarian? • Does the author cite credible sources? • Does the author mention any valid counterarguments and treat these fairly? • Does the author use professional/respectful language? • Does the author have any conflicts of interest? If so, are they candidly revealed?
+- Does the author have the appropriate credentials, experience, knowledge, or expertise to cover this issue? Be careful with credentials: does an astrophysicist necessarily know more about vegetarianism than a lifelong vegetarian?
+- Does the author cite credible sources?
+- Does the author mention any valid counterarguments and treat these fairly?
+- Does the author use professional/respectful language?
+- Does the author have any conflicts of interest? If so, are they candidly revealed?
 
 In his essay, Stokes also discusses why this categorization matters beyond the classroom: a lack of precision about the word opinion can lead us down the dangerous road, societally, of affording the same merit to *all* opinions. Shielding bad faith ideas under the defense of supposedly “harmless opinions” can even contribute to implicit biases that erupt in racist violence, or to unsubstantiated ideas about a public health crisis that lead individuals toward risky behaviors.
 
@@ -90,9 +93,12 @@ Have you ever heard anyone say they wish the media and experts would just “sti
 
 Let’s revisit an idea from Tip #2, that opinions can offer valuable insights, and now apply it to the real world. You’d probably listen, for example, if your two closest friends warned you against a popular nutritional supplement after experiencing severe stomach pain. Sure, they’re doing something other than just sticking to the facts, but because you trust your friends, their opinions might be more credible than any fact available to you on the supplement’s website, which exists to sell the product.
 
-In other words, *intent* matters too. If you’re thinking, “But how can I possibly know someone’s intent?” you’re right. We can’t know the motivations of every person or organization. But just because we can’t know *every* *single* time doesn’t mean we shouldn’t make educated guesses some of the time. Here again, a checklist helps:
+In other words, *intent* matters too. If you’re thinking, “But how can I possibly know someone’s intent?” you’re right. We can’t know the motivations of every person or organization. But just because we can’t know *every single* time doesn’t mean we shouldn’t make educated guesses some of the time. Here again, a checklist helps:
 
-> • Is the author being published by an organization (such as a national newspaper) that has a reputation to uphold? • Is the publishing organization known for quality journalism or reports? • If the claim is being made on social media, can the individual’s identity be verified and deemed credible? • Does the person stand to gain monetarily or in some other way [fame, attention, prestige] by putting out less-than-honest information?
+- Is the author being published by an organization (such as a national newspaper) that has a reputation to uphold?
+- Is the publishing organization known for quality journalism or reports?
+- If the claim is being made on social media, can the individual’s identity be verified and deemed credible?
+- Does the person stand to gain monetarily or in some other way [fame, attention, prestige] by putting out less-than-honest information?
 
 In a blog post for Nieman Lab, Mike Caulfield, head of the Digital Polarization Initiative, writes that most COVID misinformation follows predictable patterns, meaning one way to combat it can involve our getting better at “pre-bunking” the claims instead of treating each one as worthy of serious explanation. Training ourselves to pay more attention to a source’s intent may be one way to do this. If you notice that a particular Twitter user constantly posts about hoaxes just to provoke heated debates, then meticulously refuting each claim may have the unintended effect of elevating a bad-faith user’s credibility.
 
@@ -112,7 +118,7 @@ Caulfield, Mike. “2021’s Misinformation Will Look a Lot Like 2020’s (and 2
 
 Devitt, Amy J. “Generalizing about Genre: New Conceptions of an Old Concept.” *College Composition and Communication,* vol. 44, no. 4, Dec. 1993, pp. 573-586. *JSTOR*, doi.org/10.2307/358391.
 
-Eberhardt, Jennifer. *Biased: Uncovering the Hidden Prejudice That Shapes What We* *See, Think, and Do.* New York: Viking, 2019.
+Eberhardt, Jennifer. *Biased: Uncovering the Hidden Prejudice That Shapes What We See, Think, and Do.* New York: Viking, 2019.
 
 Looser, Devoney. “Why I Teach Online.” *The Chronicle of Higher Education.* 20 March 2017. https://www.chronicle.com/article/why-i-teach-online/
 
@@ -134,18 +140,18 @@ For claims of author bias that may more accurately describe students’ own stro
 
 # Discussion Questions
 
-1. How many different genres do you encounter in a typical day? For which does the author’s or publisher’s bias affect your understanding the most? The least? Why?
+1.  How many different **genres** do you encounter in a typical day? For which does the author’s or publisher’s bias affect your understanding the most? The least? Why?
 
-2. Free-write about a past experience of significant importance to you. How does the context surrounding this experience contribute to your memory and retelling? How does your present context compare or contrast with your past context?
+2.  Free-write about a past experience of significant importance to you. How does the **context** surrounding this experience contribute to your memory and retelling? How does your present context compare or contrast with your past context?
 
-3. Which topics of controversy often simplified into two sides actually have more than two valid positions? How should writers handle topics for which a pervasive viewpoint has little or no credible supporting evidence?
+3.  Which topics of controversy often simplified into two sides actually have more than two valid positions? How should writers handle topics for which a pervasive **viewpoint** has little or no credible supporting evidence?
 
-4. Write down an opinion about which you feel strongly. Is it a preference, a moral belief, or an informed viewpoint? What would it take (if anything) for you to change your mind?
+4.  Write down an **opinion** about which you feel strongly. Is it a preference, a moral belief, or an informed viewpoint? What would it take (if anything) for you to change your mind?
 
 # Activities
 
-Inhabiting a biased reader’s perspective. This activity can be done in small groups, or it can be the subject of a low-stakes exercise. First, ask students to imagine a strongly negative response to an assigned text. Next, ask students to write a summary of the text using this biased tone/ style. Finally, discuss how these loaded summaries can be revised for more neutrality. (Note: I suggest asking students to embody a *hypothetical* reader rather than prompting them to use their own biases as examples. Of course, the latter is the eventual goal as they begin to transition from thinking of these concepts as readers to applying them in their own writing.
+**Inhabiting a biased reader’s perspective.** This activity can be done in small groups, or it can be the subject of a low-stakes exercise. First, ask students to imagine a strongly negative response to an assigned text. Next, ask students to write a summary of the text using this biased tone/ style. Finally, discuss how these loaded summaries can be revised for more neutrality. (Note: I suggest asking students to embody a *hypothetical* reader rather than prompting them to use their own biases as examples. Of course, the latter is the eventual goal as they begin to transition from thinking of these concepts as readers to applying them in their own writing.
 
-Viewpoint Summary Project. Assign students to small groups (3-4 is ideal). As a group, students will choose a debatable issue for which there are several reputable viewpoints. Next, they will summarize various articles that express opinions on the topic. Finally, they will present their neutral summaries to a peer audience. This can be a stand-alone project to reinforce skills of source evaluation and summary, or it can serve as an early annotated bibliography if you plan to scaffold this activity to a research assignment.
+**Viewpoint Summary Project.** Assign students to small groups (3-4 is ideal). As a group, students will choose a debatable issue for which there are several reputable viewpoints. Next, they will summarize various articles that express opinions on the topic. Finally, they will present their neutral summaries to a peer audience. This can be a stand-alone project to reinforce skills of source evaluation and summary, or it can serve as an early annotated bibliography if you plan to scaffold this activity to a research assignment.
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

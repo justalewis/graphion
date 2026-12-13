@@ -3,10 +3,10 @@ title: Annoying Ways People Use Sources
 author:
 - name: Kyle D. Stedman
 short-title: Annoying Ways People Use Sources
-short-authors: Stedman
+short-authors: Kyle D. Stedman
 volume: 2
 year: 2011
-start-page: 237
+start-page: 242
 reading-order:
   descents: 25
   worst: 637
@@ -17,19 +17,17 @@ volume-title: Writing Spaces 2
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 15
+start-page-locked: true
 ---
-
 # How Slow Driving Is Like Sloppy Writing
 
-I hate slow drivers.* When I’m driving in the fast lane, maintaining the speed limit exactly, and I find myself behind someone who thinks the fast lane is for people who drive ten miles per hour *below* the speed limit, I get an annoyed feeling in my chest like hot water filling a heavy bucket. I wave my arms around and yell, “What . . . ? But, hey . . . oh come *on!*” There are at least two explanations for why some slow drivers fail to move out of the way:
+I hate slow drivers.[^licence] When I’m driving in the fast lane, maintaining the speed limit exactly, and I find myself behind someone who thinks the fast lane is for people who drive ten miles per hour *below* the speed limit, I get an annoyed feeling in my chest like hot water filling a heavy bucket. I wave my arms around and yell, “What . . . ? But, hey . . . oh come *on!*” There are at least two explanations for why some slow drivers fail to move out of the way:
 
 1. They don’t know that the generally accepted practice of highway driving in the U.S. is to move to the right if an upcoming car wants to pass. Or,
 
 2. They know the guidelines but don’t care.
 
-But here’s the thing: writers can forget that their readers are sometimes just as annoyed at writing that fails to follow conventions as drivers are when stuck behind a car that fails to move over. In other words, there’s something similar between these two people: the knowledgeable driver who thinks, “I thought all drivers *knew* that the left lane is
-
-for the fastest cars,” and the reader who thinks, “I thought all writers *knew* that outside sources should be introduced, punctuated, and cited according to a set of standards.”
+But here’s the thing: writers can forget that their readers are sometimes just as annoyed at writing that fails to follow conventions as drivers are when stuck behind a car that fails to move over. In other words, there’s something similar between these two people: the knowledgeable driver who thinks, “I thought all drivers *knew* that the left lane is for the fastest cars,” and the reader who thinks, “I thought all writers *knew* that outside sources should be introduced, punctuated, and cited according to a set of standards.”
 
 One day, you may discover that something you’ve written has just been read by a reader who, unfortunately, was annoyed at some of the ways you integrated sources. She was reading along and then suddenly exclaimed, “What . . . ? But, hey . . . oh come *on!*” If you’re lucky, this reader will try to imagine why you typed things the way you did, giving you the benefit of the doubt. But sometimes you’ll be slotted into positions that might not really be accurate. When this frustrated reader walks away from your work, trying to figure out, say, why you used so many quotations, or why you kept starting and ending paragraphs with them, she may come to the same conclusions I do about slow drivers:
 
@@ -49,21 +47,11 @@ Because I’m not here to tell you *rules, decrees,* or *laws,* it makes sense t
 
 ### Armadillo Roadkill
 
-> *Armadillo Roadkill:*
+::: {.callout}
+*Armadillo Roadkill: dropping in a quotation without introducing it first*
+:::
 
-Everyone in the car hears it: buh-BUMP.
-
-> *dropping in a quotation*
-
-The driver insists to the passengers, “But
-
-> *without introducing it*
-
-that armadillo---I didn’t see it! It just came
-
-> *first*
-
-out of nowhere!”
+Everyone in the car hears it: buh-BUMP. The driver insists to the passengers, “But that armadillo---I didn’t see it! It just came out of nowhere!”
 
 Sadly, a poorly introduced quotation can lead readers to a similar exclamation: “It just came out of nowhere!” And though readers probably won’t experience the same level of grief and regret when surprised by a quotation as opposed to an armadillo, I submit that there’s a kinship between the experiences: both involve a normal, pleasant activity (driving; reading) stopped suddenly short by an unexpected barrier (a sudden armadillo; a sudden quotation).
 
@@ -73,9 +61,9 @@ Here’s an example of what I’m talking about:
 
 Did you notice how the quotation is dropped in without any kind of warning? (Buh-BUMP.)
 
-The Fix: The easiest way to effectively massage in quotations is by purposefully returning to each one in your draft to see if you set the stage for your readers---often, by signaling that a quote is about to come, stating who the quote came from, and showing how your readers should interpret it. In the above example, that could be done by introducing the quotation with something like this (new text bolded):
+**The Fix:** The easiest way to effectively massage in quotations is by purposefully returning to each one in your draft to see if you set the stage for your readers---often, by signaling that a quote is about to come, stating who the quote came from, and showing how your readers should interpret it. In the above example, that could be done by introducing the quotation with something like this (new text bolded):
 
-> We should all be prepared with a backup plan if a zombie invasion occurs. Max Brooks suggests a number of ways to prepare for zombies’ particular traits, though he underestimates the ability of humans to survive in harsh environments. For example, he writes, “Unlike its human counterparts, an army of zombies is completely independent of support” (155). His shortsightedness could have a number of consequences. . . .
+> We should all be prepared with a backup plan if a zombie invasion occurs. **Max Brooks suggests a number of ways to prepare for zombies’ particular traits, though he underestimates the ability of humans to survive in harsh environments. For example, he writes,** “Unlike its human counterparts, an army of zombies is completely independent of support” (155). **His shortsightedness could have a number of consequences. . . .**
 
 In this version, I know a quotation is coming (“For example”), I know it’s going to be written by Max Brooks, and I know I’m being asked to read the quote rather skeptically (“he underestimates”). The sentence with the quotation itself also now begins with a “tag” that eases us into it (“he writes”).
 
@@ -87,27 +75,21 @@ Alexsandra prepares us for the quotation, quotes, and then analyzes it. I love i
 
 ### Dating Spider-Man
 
-An annoyance that’s closely connected to
+::: {.callout}
+*Dating Spider-Man: starting or ending a paragraph with a quotation*
+:::
 
-> *Dating Spider-Man:*
-
-Armadillo Roadkill is the tendency writ-
-
-> *starting or ending a para-*
-
-ers sometimes have of starting or ending
-
-> *graph with a quotation*
-
-paragraphs with quotations. This isn’t technically *wrong,* and there are situations when the effect of surprise is what you’re going for. But often, a paragraph-beginning or paragraph-closing quotation feels rushed, unexplained, disjointed.
+An annoyance that’s closely connected to Armadillo Roadkill is the tendency writers sometimes have of starting or ending paragraphs with quotations. This isn’t technically *wrong,* and there are situations when the effect of surprise is what you’re going for. But often, a paragraph-beginning or paragraph-closing quotation feels rushed, unexplained, disjointed.
 
 It’s like dating Spider-Man. You’re walking along with him and he says something remarkably interesting---but then he tilts his head, hearing something far away, and suddenly shoots a web onto the nearest building and *zooms* away through the air. As if you had just read an interesting quotation dangling at the end of a paragraph, you wanted to hear more of his opinion, but it’s too late---he’s already moved on. Later, he suddenly jumps off a balcony and is by your side again, and he starts talking about something you don’t understand. You’re confused because he just dropped in and expected you to understand the context of what was on his mind at that moment, much like when readers step into a paragraph that begins with a quotation. Here’s an example:
 
-> *[End of a preceding paragraph:] . . .* Therefore, the evidence clearly suggests that we should be exceptionally careful about deciding when and where to rest. “When taking a nap, always rest your elbow on your desk and keep your arm perpendicular to your desktop” (Piven and Borgenicht 98). After all, consider the following scenario. . . .
+> *[End of a preceding paragraph:] . . .* Therefore, the evidence clearly suggests that we should be exceptionally careful about deciding when and where to rest.
+>
+> “When taking a nap, always rest your elbow on your desk and keep your arm perpendicular to your desktop” (Piven and Borgenicht 98). After all, consider the following scenario. . . .
 
 There’s a perfectly good reason why this feels odd---which should feel familiar after reading about the Armadillo Roadkill annoyance above. When you got to the quotation in the second paragraph, you didn’t know what you were supposed to think about it; there was no guidance.
 
-The Fix is the same: in the majority of situations, readers appreciate being guided to and led away from a quotation by the writer doing the quoting. Readers get a sense of pleasure from the safe flow of hearing how to read an upcoming quotation, reading it, and then being told one way to interpret it. Prepare, quote, analyze.
+**The Fix** is the same: in the majority of situations, readers appreciate being guided to and led away from a quotation by the writer doing the quoting. Readers get a sense of pleasure from the safe flow of hearing how to read an upcoming quotation, reading it, and then being told one way to interpret it. Prepare, quote, analyze.
 
 I mentioned above that there can be situations where starting a paragraph with a quotation can have a strong effect. Personally, I usually enjoy this most at the beginning of essays or the beginning of sections---like in this example from the very beginning of Jennifer’s essay:
 
@@ -115,21 +97,13 @@ I mentioned above that there can be situations where starting a paragraph with a
 
 Instantly, her quotation hooks me. It doesn’t feel thoughtless, like it would feel if I continued to be whisked to quotations without preparation throughout the essay. But please don’t overdo it; any quotation that opens an essay or section ought to be integrally related to your topic (as is Jennifer’s), not just a cheap gimmick.
 
-> *Uncle Barry and his*
+### Uncle Barry and His Encyclopedia of Useless Information
 
-### Uncle Barry and His Encyclopedia of Use-
+::: {.callout}
+*Uncle Barry and his Encyclopedia of Useless Information: using too many quotations in a row*
+:::
 
-> *Encyclopedia of Useless*
-
-### less Information
-
-> *Information: using too*
-
-You probably know someone like this: a
-
-> *many quotations in a row*
-
-person (for me, my Uncle Barry) who constantly tries to impress me with how much he knows about just about everything. I might casually bring up something in the news (“Wow, these health care debates are getting really heated, aren’t they?”) and then find myself barraged by all of Uncle Barry’s ideas on governmentsponsored health care---which *then* drifts into a story about how his cousin Maxine died in an underfunded hospice center, which had a parking lot that he could have designed better, which reminds him of how good he is at fixing things, just like the garage door at my parents’ house, which probably only needs a little. . . . You get the idea. I might even think to myself, “Wait, I want to know more about that topic, but you’re zooming on before you contextualize your information at all.”
+You probably know someone like this: a person (for me, my Uncle Barry) who constantly tries to impress me with how much he knows about just about everything. I might casually bring up something in the news (“Wow, these health care debates are getting really heated, aren’t they?”) and then find myself barraged by all of Uncle Barry’s ideas on governmentsponsored health care---which *then* drifts into a story about how his cousin Maxine died in an underfunded hospice center, which had a parking lot that he could have designed better, which reminds him of how good he is at fixing things, just like the garage door at my parents’ house, which probably only needs a little. . . . You get the idea. I might even think to myself, “Wait, I want to know more about that topic, but you’re zooming on before you contextualize your information at all.”
 
 This is something like reading an essay that relies too much on quotations. Readers get the feeling that they’re moving from one quotation to the next without ever quite getting to hear the *real* point of what the author wants to say, never getting any time to form an opinion about the claims. In fact, this often makes it sound as if the author has almost no authority at all. You may have been annoyed by paragraphs like this before:
 
@@ -137,7 +111,7 @@ This is something like reading an essay that relies too much on quotations. Read
 
 Wait---huh? This author feels like Uncle Barry to me: grabbing right and left for topics (or quotes) in an effort to sound authoritative.
 
-The Fix is to return to each quotation and decide why it’s there and then massage it in accordingly. If you just want to use a quote to cite a *fact,* then consider paraphrasing or summarizing the source material (which I find is usually harder than it sounds but is usually worth it for the smoothness my paragraph gains). But if you quoted because you want to draw attention to the source’s particular phrasing, or if you want to respond to something you agree with or disagree with in the source, then consider taking the time to surround *each* quotation with guidance to your readers about what you want them to think about that quote.
+**The Fix** is to return to each quotation and decide why it’s there and then massage it in accordingly. If you just want to use a quote to cite a *fact,* then consider paraphrasing or summarizing the source material (which I find is usually harder than it sounds but is usually worth it for the smoothness my paragraph gains). But if you quoted because you want to draw attention to the source’s particular phrasing, or if you want to respond to something you agree with or disagree with in the source, then consider taking the time to surround *each* quotation with guidance to your readers about what you want them to think about that quote.
 
 In the following passage, I think Jessica demonstrates a balance between source and analysis well. Notice that she only uses a single quotation, even though she surely could have chosen more. But instead, Jessica relies on her instincts and remains the primary voice of authority in the passage:
 
@@ -145,99 +119,67 @@ In the following passage, I think Jessica demonstrates a balance between source 
 
 Toner’s response to the Obama video is like a diving board that Jessica bounces off of before she gets to the really interesting stuff: the pool (her own observations). A bunch of diving boards lined up without a pool (tons of quotes with no analysis) wouldn’t please anyone---except maybe Uncle Barry.
 
-> *Am I in the Right Movie?*
-
 ### Am I in the Right Movie?
 
-> *failing to integrate a quota-*
+::: {.callout}
+*Am I in the Right Movie? failing to integrate a quotation into the grammar of the preceding sentence*
+:::
 
-When reading drafts of my writing,
-
-> *tion into the grammar of the*
-
-this is a common experience: I start to
-
-> *preceding sentence*
-
-read a sentence that seems interesting and normal, with everything going just the way I expect it to. But then the unexpected happens: a quotation blurts itself into the sentence in a way that doesn’t fit with the grammar that built up to quotation. It feels like sitting in a movie theater, everything going as expected, when suddenly the opening credits start for a movie I didn’t plan to see. Here are two examples of what I’m talking about. Read them out loud, and you’ll see how suddenly wrong they feel.
+When reading drafts of my writing, this is a common experience: I start to read a sentence that seems interesting and normal, with everything going just the way I expect it to. But then the unexpected happens: a quotation blurts itself into the sentence in a way that doesn’t fit with the grammar that built up to quotation. It feels like sitting in a movie theater, everything going as expected, when suddenly the opening credits start for a movie I didn’t plan to see. Here are two examples of what I’m talking about. Read them out loud, and you’ll see how suddenly wrong they feel.
 
 1. Therefore, the author warns that a zombie’s vision “are no different than those of a normal human” (Brooks 6).
 
 2. Sheila Anne Barry advises that “Have you ever wondered what it’s like to walk on a tightrope---many feet up in the air?” (50)
 
-In the first example, the quoter’s build-up to the quotation uses a singular subject---*a zombie’s vision*---which, when paired with the quotation, is annoyingly matched with the plural verb *are.* It would be much less jolting to write, “a zombie’s vision *is,*” which makes the subject and verb agree. In the second example, the quoter builds up to the quotation with a third-person, declarative independent clause: *Sheila* *Anne Barry advises.* But then the quotation switches into second person---*you*---and unexpectedly asks a question---completely different from the expectation that was built up by the first part of the sentence.
+In the first example, the quoter’s build-up to the quotation uses a singular subject---*a zombie’s vision*---which, when paired with the quotation, is annoyingly matched with the plural verb *are.* It would be much less jolting to write, “a zombie’s vision *is,*” which makes the subject and verb agree. In the second example, the quoter builds up to the quotation with a third-person, declarative independent clause: *Sheila Anne Barry advises.* But then the quotation switches into second person---*you*---and unexpectedly asks a question---completely different from the expectation that was built up by the first part of the sentence.
 
-The Fix is usually easy: you read your essay out loud to someone else, and if you stumble as you enter a quotation, there’s probably something you can adjust in your lead-in sentence to make the two fit together well. Maybe you’ll need to choose a different subject to make it fit with the quote’s verb (*reader* instead of *readers; each* instead of *all*), or maybe you’ll have to scrap what you first wrote and start over. On occasion you’ll even feel the need to transparently modify the quotation by adding an [s] to one of its verbs, always being certain to use square brackets to show that you adjusted something in the quotation. Maybe you’ll even find a way to quote a shorter part of the quotation and squeeze it into the context of a sentence that is mostly your own, a trick that can have a positive effect on readers, who like smooth water slides more than they like bumpy slip-and-slides. Jennifer does this well in the following sentence, for example:
+**The Fix** is usually easy: you read your essay out loud to someone else, and if you stumble as you enter a quotation, there’s probably something you can adjust in your lead-in sentence to make the two fit together well. Maybe you’ll need to choose a different subject to make it fit with the quote’s verb (*reader* instead of *readers; each* instead of *all*), or maybe you’ll have to scrap what you first wrote and start over. On occasion you’ll even feel the need to transparently modify the quotation by adding an [s] to one of its verbs, always being certain to use square brackets to show that you adjusted something in the quotation. Maybe you’ll even find a way to quote a shorter part of the quotation and squeeze it into the context of a sentence that is mostly your own, a trick that can have a positive effect on readers, who like smooth water slides more than they like bumpy slip-and-slides. Jennifer does this well in the following sentence, for example:
 
 > In *Crash,* no character was allowed to “escape his own hypocrisy” (Muller), and the film itself emphasized that the reason there is so much racial tension among strangers is because of the personal issues one cannot deal with alone.
 
 She saw a phrase that she liked in Muller’s article, so she found a way to work it in smoothly, without the need for a major break in her thought. Let’s put ourselves in Jennifer’s shoes for a moment: it’s possible that she started drafting this sentence using the plural subject *characters,* writing “In *Crash,* no characters were allowed. . . .” But then, imagine she looked back at the quote from Muller and saw that it said “escape *his* own hypocrisy,” which was a clue that she had to change the first part of her sentence to match the singular construction of the quote.
 
-> *I Can’t Find the Stupid Link:*
-
 ### I Can’t Find the Stupid Link
 
-> *no connection between the*
+::: {.callout}
+*I Can’t Find the Stupid Link: no connection between the first letter of a parenthetical citation and the first letter of a works cited entry*
+:::
 
-You’ve been in this situation: you’re on
+You’ve been in this situation: you’re on a website that seems like it might be interesting and you want to learn more about it. But the home page doesn’t tell you much, so you look for an “About Us” or “More Information” or “FAQ” link. But no matter where you search---Top of page? Bottom? Left menu?---you can’t find the stupid link. This is usually the fault of web designers, who don’t always take the time to test their sites as much as they should with actual users. The communication failure here is simple: you’re used to finding certain kinds of basic information in the places people usually put it. If it’s not there, you’re annoyed.
 
-> *first letter of a parenthetical*
-
-a website that seems like it might be
-
-> *citation and the first letter of*
-
-interesting and you want to learn more
-
-> *a works cited entry*
-
-about it. But the home page doesn’t tell you much, so you look for an “About Us” or “More Information” or “FAQ” link. But no matter where you search---Top of page? Bottom? Left menu?---you can’t find the stupid link. This is usually the fault of web designers, who don’t always take the time to test their sites as much as they should with actual users. The communication failure here is simple: you’re used to finding certain kinds of basic information in the places people usually put it. If it’s not there, you’re annoyed.
-
-Similarly, a reader might see a citation and have a quick internal question about it: *What journal was this published in? When was it published? Is this an article I could find online to skim myself? This author* *has a sexy last name---I wonder what his first name is?* Just like when you look for a link to more information, this reader has a simple, quick question that he or she expects to answer easily. And the most basic way for readers to answer those questions (when they’re reading a work written in APA or MLA style) is (1) to look at the information in the citation, and (2) skim the references or works cited section alphabetically, looking for the first letter in the citation. There’s an assumption that the first letter of a citation will be the letter to look for in the list of works cited.
+Similarly, a reader might see a citation and have a quick internal question about it: *What journal was this published in? When was it published? Is this an article I could find online to skim myself? This author has a sexy last name---I wonder what his first name is?* Just like when you look for a link to more information, this reader has a simple, quick question that he or she expects to answer easily. And the most basic way for readers to answer those questions (when they’re reading a work written in APA or MLA style) is (1) to look at the information in the citation, and (2) skim the references or works cited section alphabetically, looking for the first letter in the citation. There’s an assumption that the first letter of a citation will be the letter to look for in the list of works cited.
 
 In short, the following may annoy readers who want to quickly learn more about the citation:
 
 > *[Essay Text:]* A respected guide on the subject suggests, “If possible, always take the high ground and hold it” (*The Zombie Survival Guide* 135).
 
-> [Works Cited Page:] Brooks, Max. *The Zombie Survival* *Guide: Complete Protection from the Living Dead.* New York: Three Rivers, 2003. Print.
+> [Works Cited Page:] Brooks, Max. *The Zombie Survival Guide: Complete Protection from the Living Dead.* New York: Three Rivers, 2003. Print.
 
 The reader may wonder when *The Zombie Survival Guide* was published and flip back to the works cited page, but the parenthetical citation sends her straight to the *Z*’s in the works cited list (because initial *A*’s and *The*’s are ignored when alphabetizing). However, the complete works cited entry is actually with the *B*’s (where it belongs).
 
-The Fix is to make sure that the first word of the works cited entry is the word you use in your in-text citation, every time. If the works cited entry starts with Brooks, use (Brooks) in the essay text.
+**The Fix** is to make sure that the first word of the works cited entry is the word you use in your in-text citation, every time. If the works cited entry starts with Brooks, use (Brooks) in the essay text.
 
 Citations not including last names may seem to complicate this advice, but they all follow the same basic concept. For instance, you might have:
 
-• A citation that only lists a title. For instance, your citation
+- **A citation that only lists a title.** For instance, your citation might read (“Gray Wolf General Information”). In this case, the assumption is that the citation can be found under the *G* section of the works cited page. Leah cites her paraphrase of a source with no author in the following way, indicating that I should head to the *G*’s if I want to learn more about her source:
 
-> might read (“Gray Wolf General Information”). In this case, the assumption is that the citation can be found under the *G* section of the works cited page. Leah cites her paraphrase of a source with no author in the following way, indicating that I should head to the *G*’s if I want to learn more about her source:
+  > Alaska is the only refuge that is left for the wolves in the United States, and once that is gone, they will more than likely become extinct in this country (“Gray Wolf General Information”).
 
-> Alaska is the only refuge that is left for the wolves in the United States, and once that is gone, they will more than likely become extinct in this country (“Gray Wolf General Information”).
+- **A citation that only lists a page number.** Maybe the citation simply says (25). That implies that somewhere in the surrounding text, the essay writer must have made it stupendously clear what name or title to look up in the works cited list. This happens a lot, since it’s common to introduce a quotation by naming the person it came from, in which case it would be repetitive to name that author again in the citation.
 
-• A citation that only lists a page number. Maybe the cita-
+- **A quotation without a citation at all.** This happens when you cite a work that is both A) from a web page that doesn’t number the pages or paragraphs and B) is named in the text surrounding the quotation. Readers will assume that the author is named nearby. Stephanie wisely leaves off any citation in the example below, where it’s already clear that I should head to the *O*’s on the works cited page to find information about this source, a web page written by Opotow:
 
-> tion simply says (25). That implies that somewhere in the surrounding text, the essay writer must have made it stupendously clear what name or title to look up in the works cited list. This happens a lot, since it’s common to introduce a quotation by naming the person it came from, in which case it would be repetitive to name that author again in the citation.
-
-• A quotation without a citation at all. This happens when
-
-> you cite a work that is both A) from a web page that doesn’t number the pages or paragraphs and B) is named in the text surrounding the quotation. Readers will assume that the author is named nearby. Stephanie wisely leaves off any citation in the example below, where it’s already clear that I should head to the *O*’s on the works cited page to find information about this source, a web page written by Opotow:
-
-> To further this point, Opotow notes, “Don’t imagine you’ll be unscathed by the methods you use. The end may justify the means. . . . But there’s a price to pay, and the price does tend to be oneself.”
+  > To further this point, Opotow notes, “Don’t imagine you’ll be unscathed by the methods you use. The end may justify the means. . . . But there’s a price to pay, and the price does tend to be oneself.”
 
 ### I Swear I Did Some Research!
 
-> *I Swear I Did Some*
+::: {.callout}
+*I Swear I Did Some Research: dropping in a citation without making it clear what information came from that source*
+:::
 
-Let’s look in depth at this potentially an-
+Let’s look in depth at this potentially annoying passage from a hypothetical student paper:
 
-> *Research: dropping in a*
-
-noying passage from a hypothetical student
-
-> *citation without mak-*
-
-paper:
-
-> *ing it clear what information came from that* It’s possible that a multidisciplinary *source* approach to understanding the universe will open new doors of understanding. If theories from sociology, communication, and philosophy joined with physics, the possibilities would be boundless. This would inspire new research, much like in the 1970s when scientists changed their focus from grand-scale theories of the universe to the small concerns of quantum physics (Hawking 51).
+> It’s possible that a multidisciplinary approach to understanding the universe will open new doors of understanding. If theories from sociology, communication, and philosophy joined with physics, the possibilities would be boundless. This would inspire new research, much like in the 1970s when scientists changed their focus from grand-scale theories of the universe to the small concerns of quantum physics (Hawking 51).
 
 In at least two ways, this is stellar material. First, the author is actually voicing a point of view; she sounds knowledgeable, strong. Second, and more to the point of this chapter, the author includes a citation, showing that she knows that ethical citation standards ask authors to cite paraphrases and summaries---not just quotations.
 
@@ -245,9 +187,9 @@ But on the other hand, which of these three sentences, exactly, came from Hawkin
 
 I recognize that there often aren’t clean answers to a question like that. What we read and what we know sometimes meld together so unnoticeably that we don’t know which ideas and pieces of information are “ours” and which aren’t. Discussing “patchwriting,” a term used to describe writing that blends words and phrases from sources with words and phrases we came up with ourselves, scholar Rebecca Moore Howard writes, “When I believe I am not patchwriting, I am simply doing it so expertly that the seams are no longer visible---or I am doing it so unwittingly that I cannot cite my sources” (91). In other words, *all* the moves we make when writing came from somewhere else at some point, whether we realize it or not. Yikes. But remember our main purpose here: to not look annoying when using sources. And most of your instructors aren’t going to say, “I understand that I couldn’t tell the difference between your ideas and your source’s because we quite naturally patchwrite all the time. That’s fine with me. Party on!” They’re much more likely to imagine that you plopped in a few extra citations as a way of defensively saying, “I swear I did some research! See? Here’s a citation right here! Doesn’t that prove I worked really hard?”
 
-The Fix: Write the sentences preceding the citation with *specific words and phrases that will tell readers what information came from* *where.* Like this (bolded words are new):
+**The Fix**: Write the sentences preceding the citation with *specific words and phrases that will tell readers what information came from where.* Like this (bolded words are new):
 
-> It’s possible that a multidisciplinary approach to understanding the universe will open new doors of understanding. I believe that if theories from sociology, communication, and philosophy joined with physics, the possibilities would be boundless. This would inspire new research, much like the changes Stephen Hawking describes happening in the 1970s when scientists changed their focus from grand-scale theories of the universe to the small concerns of quantum physics (51).
+> It’s possible that a multidisciplinary approach to understanding the universe will open new doors of understanding. **I believe that** if theories from sociology, communication, and philosophy joined with physics, the possibilities would be boundless. This would inspire new research, much like **the changes Stephen Hawking describes happening** in the 1970s when scientists changed their focus from grand-scale theories of the universe to the small concerns of quantum physics (51).
 
 Perhaps these additions could still use some stylistic editing for wordiness and flow, but the source-related job is done: readers know exactly which claims the essay writer is making and which ones Hawking made in his book. The last sentence and only the last sentence summarizes the ideas Hawking describes on page 51 of his book.
 
@@ -281,22 +223,20 @@ Hawking, Stephen. *A Brief History of Time: From the Big Bang to Black Holes.* N
 
 Howard, Rebecca Moore. “The New Abolitionism Comes to Plagiarism.” *Perspectives on Plagiarism and Intellectual Property in a Postmodern World.* Ed. Lisa Buranen and Alice M. Roy. Albany: SUNY P, 1999. 87--95. Print.
 
-Hunter, Stephen. “‘Crash’: The Collision Of Human Contradictions.” *The* *Washington Post.* The Washington Post Company, 6 May 2005. Web. 21 Feb. 2008.
+Hunter, Stephen. “‘Crash’: The Collision Of Human Contradictions.” *The Washington Post.* The Washington Post Company, 6 May 2005. Web. 21 Feb. 2008.
 
-Muller, Bill. “Crash: LA Tale Confronts, Then Shatters, Stereotypes.” *The* *Arizona Republic.* AZCentral.com, 6 May 2005. Web. 21 Feb. 2008.
+Muller, Bill. “Crash: LA Tale Confronts, Then Shatters, Stereotypes.” *The Arizona Republic.* AZCentral.com, 6 May 2005. Web. 21 Feb. 2008.
 
 Opotow, Susan. “Moral Exclusion and Torture: The Ticking Bomb Scenario and the Slippery Ethical Slope.” *Peace and Conflict Studies* 13.4 (2007): 457--61. *PsycINFO.* Web. 27 Sept. 2008.
 
-Piven, Joshua, and David Borgenicht. *The Worst-Case Scenario Survival* *Handbook: Work.* San Francisco: Chronicle, 2003. Print.
+Piven, Joshua, and David Borgenicht. *The Worst-Case Scenario Survival Handbook: Work.* San Francisco: Chronicle, 2003. Print.
 
 Potter, David M. *The Impending Crisis: 1848--1861.* Ed. Don E. Fehrenbacher. New York: Harper & Row, 1976. Print.
 
 Smith, Glenn Gordon, Ana T. Torres-Ayala, and Allen J. Heindel. “Disciplinary Differences in E-learning Instructional Design: The Case of Mathematics.” *Journal of Distance Education* 22.3 (2008): 63--88. Web. 10 Sept. 2009.
 
-Toner, Robin. “Feminist Pitch by a Democrat Named Obama.” *The New* *York Times.* The New York Times Company, 2 Dec. 2007. Web. 22 Oct. 2008.
+Toner, Robin. “Feminist Pitch by a Democrat Named Obama.” *The New York Times.* The New York Times Company, 2 Dec. 2007. Web. 22 Oct. 2008.
 
 Wolpert, Lewis. “Is Cell Science Dangerous?” *Journal of Medical Ethics* 33.6 (2007): 345--48. *Academic Search Premier.* Web. 28 Jan. 2009.
 
-![Undescribed figure from page 1 of the source](assets/figure-p001-1.png)
-
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.

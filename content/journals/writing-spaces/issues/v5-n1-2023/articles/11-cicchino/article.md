@@ -3,11 +3,11 @@ title: '“I Passed First-Year Writing---What Now?”: Adapting Strategies from 
 author:
 - name: Amy Cicchino
 abstract: This chapter foreshadows challenges you can experience as you adapt your writing beyond your first-year writing course to become a writer in your discipline.[^1] The essay contains a student scenario, defines key rhetorical concepts within discipline-specific writing situations, and gives you strategies for adapting these rhetorical concepts to new writing situations. After reading this chapter, you will better understand how the concepts introduced in first-year writing connect to the writing you will encounter in your upper-level, disciplinary courses and identify strategies that will help you intentionally adapt writing knowledge to new discipline-specific contexts.
-short-title: “I Passed First-Year Writing---What Now?”
-short-authors: Cicchino
+short-title: “I Passed First-Year Writing—What Now?”
+short-authors: Amy Cicchino
 volume: 5
 year: 2023
-start-page: 157
+start-page: 168
 chapter-number: 11
 source-file: 11Cicchino.pdf
 volume-title: Writing Spaces 5
@@ -17,8 +17,9 @@ teacher-resources: separate
 images-of-text:
 - figure-p003-1.png
 - figure-p004-1.png
+start-page-locked: true
+teacher-start-page: 183
 ---
-
 # Introduction
 
 “C minus?!” Angel was stunned. Angel was not a C- student; they had always done well in writing courses in the past and had just earned an “A” in Composition II last semester. Yet, while looking at their grade for their first writing assignment in BIO 2030, they began to doubt their ability.
@@ -45,23 +46,24 @@ Akeelah paused, “I’ll show you my poster, but only after you talk with Prof.
 
 A few days later, Angel sat with Prof. Smith in office hours. Prof. Smith explained why Angel had earned the C-. She said Angel wasn’t writing in a way that was effective for scientists or for the purpose of the assignment. The sentences were too wordy, the writing style was not appropriate for scientific readers, some expected poster sections were missing, and the conclusion only summarized without making specific recommendations for the scientific community. Prof. Smith did not see the conventions she expected to see in scientific posters: a presentation of findings and data using relevant graphs or images, an evaluation of methods and processes, and specific recommendations based on data. Instead, she argued, Angel had written the poster as if it were an essay. Angel was confused, “Was the writing they had done in their composition class less good than the writing they were doing now?”
 
-“Not less good,” Prof. Smith said, “but *different* in its purpose, audience, style, and form.”
+“Not less good,” Prof. Smith said, “but *different* in its purpose, audience, style, and form*.*”
 
-Prof. Smith then asked Angel what they had done to prepare for the assignment: Had they looked at example scientific posters? Had they researched scientific writing styles? Had they arranged to meet with another classmate to look over drafts? Had they taken their writing to the writing center for feedback? Prof. Smith had talked about these steps when the poster assignment was introduced. Angel struggled to remember that class day---it was a long day, and they had felt overloaded with all the information they had received. Together Prof. Smith and Angel logged into Canvas, their course learning management system, and located the course syllabus. They downloaded and opened the file---Angel was guilty that they hadn’t thought to do that while completing the poster. Sure enough, there was a section of the syllabus devoted to resources on scientific writing (Kinsley’s 2009 *A Student Handbook for Writing in Biology, 3rd edition* and Weaver et al.’s *Scientific Posters: A Learner’s Guide*) and even links to example scientific posters by former students.
+Prof. Smith then asked Angel what they had done to prepare for the assignment: Had they looked at example scientific posters? Had they researched scientific writing styles? Had they arranged to meet with another classmate to look over drafts? Had they taken their writing to the writing center for feedback? Prof. Smith had talked about these steps when the poster assignment was introduced. Angel struggled to remember that class day---it was a long day, and they had felt overloaded with all the information they had received. Together Prof. Smith and Angel logged into Canvas, their course learning management system, and located the course syllabus. They downloaded and opened the file---Angel was guilty that they hadn’t thought to do that while completing the poster. Sure enough, there was a section of the syllabus devoted to resources on scientific writing (Kinsley’s 2009 *A Student Handbook for Writing in Biology, 3^rd^ edition* and Weaver et al.’s *Scientific Posters: A Learner’s Guide*) and even links to example scientific posters by former students.
 
 Angel had used writing strategies that had worked well for them in the past: they had participated in class activities and done every bit of the homework. When they were ready to start the poster, they had outlined their ideas into sections, written in complete and engaging sentences, and cited their sources in MLA. They had moved their written sections onto a poster and added a visual. However, they hadn’t done enough to consider this new writing context, its new expectations, and the more independent responsibility they would have to take on as a writer. Being asked to write in new forms for new audiences demanded Angel adapt their writing strategies.
 
 Before we move on, let’s look at the posters created by Angel and Akleelah. What differences do you notice? Table 1 summarizes several differences as well.
 
-![A mock scientific poster headed Microbiomes in Soil by Angel Martinez. Four panels: a long Introduction on antibiotic resistance and the Tiny Earth project; Research and Lab Work describing soil samples from the Auburn River, aseptic technique, plating and staining; a Conclusion that two isolates capable of producing antibiotics were found but insufficient data prevented further work; and Works Cited. A cartoon bacterium sits at the right.](assets/figure-p003-1.png)\
+![A mock scientific poster headed Microbiomes in Soil by Angel Martinez. Four panels: a long Introduction on antibiotic resistance and the Tiny Earth project; Research and Lab Work describing soil samples from the Auburn River, aseptic technique, plating and staining; a Conclusion that two isolates capable of producing antibiotics were found but insufficient data prevented further work; and Works Cited. A cartoon bacterium sits at the right.](assets/figure-p003-1.png){width=315.0pt}\
 Figure 1: Angel’s scientific poster, mock examples created by the author. This poster has a lengthy introduction with an attention grabber to start. The research and lab work section discusses the student’s experience in the lab, not the scientific methods or lab processes. The conclusion offers a quick summary of the points already explored. Research is cited in MLA format, and the only visual is a microbe cartoon.
 
-![A second mock poster, Microbiome Presence in Riverbank Soil by Akeelah Jones, laid out quite differently. A banner abstract runs across the top, then Introduction, Methods as a numbered list with photographs of samples, Results with a microscope image of three plates, Study Limitations, Conclusion and References in three columns, with Acknowledgements as a band across the foot.](assets/figure-p004-1.png)\
+![A second mock poster, Microbiome Presence in Riverbank Soil by Akeelah Jones, laid out quite differently. A banner abstract runs across the top, then Introduction, Methods as a numbered list with photographs of samples, Results with a microscope image of three plates, Study Limitations, Conclusion and References in three columns, with Acknowledgements as a band across the foot.](assets/figure-p004-1.png){width=315.0pt}\
 Figure 2: Akeelah’s scientific poster, mock examples created by the author. This poster starts with an abstract. Its introduction is short, offering brief context for the project. The methods are a simple list that focuses on scientific lab processes and includes a figure showing the three stages of development. The results also include a single takeaway with an image showing the antimicrobial activity in its microscopic form. There is a section on limitations. The conclusion offers a brief summary and calls for the Tiny Earth project to be continued to promote pharmaceutical research among young scientists. References are in APA format.
 
 Angel’s challenge isn’t uncommon for students as they move into their discipline-specific courses (also called courses in the major). Angel’s composition professor had taught them the importance of audience, purpose, and genre, and they had been successful applying those concepts in their composition course. However, it was more difficult for Angel to apply those concepts and manage their writing process in this new discipline-specific course. Prof. Smith expected Angel to do the work of learning about writing within the scientific community and the genre of a scientific poster more independently. Prof. Smith also didn’t provide checkpoints in draft development like Angel’s composition professor had, making it easy for Angel to wait to begin the project until just before it was due.
 
-Table 1 A comparison between Angel’s and Akeelah’s posters
+Table 1\
+A comparison between Angel’s and Akeelah’s posters
 
 |  | Angel’s Poster | Akeelah’s Poster |
 | --- | --- | --- |
@@ -71,7 +73,7 @@ Table 1 A comparison between Angel’s and Akeelah’s posters
 
 This chapter will help you understand how you can use the rhetorical concepts you learned in your composition course to decode new writing situations and genres that you’ll likely encounter in your upper-level, discipline-specific courses in your major. You might assume that writing is just writing, but Angel’s scientific poster shows that is not the case. While you might receive more support in your discipline-specific courses than Prof. Smith provided in the example, you will be expected to be more independent as you develop and revise your writing projects. You also could be expected to learn about disciplinary writing styles and genre conventions by seeking out resources on your own.
 
-# Discipline-Specific Courses and Discourse Communities
+## Discipline-Specific Courses and Discourse Communities
 
 In Volume 3 of *Writing Spaces*, Dan Melzer helps readers learn about discourse communities, which are named so because they have specific communal expectations related to speaking and writing. Your majors represent discourse communities created by individuals within your discipline and future profession: biologists, nutritionists, professional writers, athletic trainers, hospitality professionals, nurses, and engineers are all different discourse communities.
 
@@ -87,7 +89,7 @@ The rest of this chapter will help you develop strategies for using rhetorical c
 
 Each rhetorical concept below has a general definition alongside how the concept might be applied in your discipline-specific courses. These terms give us a language to talk about our writing choices and transfer existing writing knowledge to new contexts (Rounsaville 12).
 
-# Purpose
+## Purpose
 
 Every communicative act has a purpose, or an impact you would like your writing to have on your audience. In Angel’s case, their scientific poster was intended to communicate a research experience and its findings to other scientists. Your purpose can be affected by other situational details, like the topic, audience, and genre. Similarly, your purpose can impact your writing style and word choice (i.e., are you writing to inform, persuade, call to action?).
 
@@ -97,7 +99,7 @@ The purpose of writing in your discipline-specific courses might not always be c
 
 Consider how Angel and Akeelah each used visuals in their poster examples: Angel included a single, cartoonish visual while Akeelah included several labeled figures from her lab research. It’s appropriate for you to ask your professor to explain the single or multiple purposes of an assignment, either during class, in an email, or during office hours. You might say something like, “I know that there should be a specific purpose this writing assignment aims to achieve. Can you help me understand it?”
 
-# Audience
+## Audience
 
 The people you are writing to engage, which in turns affects your writing style, format, and choices. When writing for an audience, you will want to consider their shared experiences and needs and write with those details in mind.
 
@@ -105,7 +107,7 @@ The people you are writing to engage, which in turns affects your writing style,
 
 Your audience can vary widely depending on the assignment. A good first question to ask is if your audience will be other experts in your discipline. To revisit our example, scientific posters can differ by their audience. Expert audiences will expect to see methods and terminology that show you are also an expert in their field and that your research project meets rigorous research expectations. If you are writing to other experts in your profession, you can use more technical language and assume a certain level of background knowledge. General audiences care more about the larger implications your research has on the general public, but they may need your help understanding the scientific concepts and terms. If your audience is not in your professional community, you will need to write using language and a style that is approachable to someone who does not have background knowledge in your discipline.
 
-# Rhetoric
+## Rhetoric
 
 The words, images, media, sounds, and body language you use to communicate your purpose to your audience. Choose rhetoric that will be effective and meaningful for your audience.
 
@@ -113,7 +115,7 @@ The words, images, media, sounds, and body language you use to communicate your 
 
 Rhetoric in your disciplinary communities includes more than written words: graphics, figures, and design (e.g., section headings, font size, color choice, layout) also hold value. You’ll want to remember this as you are investigating new genres. For example, when viewing a scientific poster, you’ll want to pay attention to how visuals like graphics and figures are used to communicate data as well as how design helps make the complex scientific topic being discussed more approachable to the audience. Further, when presenting your poster, your body language and oral delivery can be as influential as your word choice and poster design in helping your audience understand your research.
 
-# Genre
+## Genre
 
 Most people think about genres that appear on their Netflix account: action, drama, documentary. But in writing, genres are different forms of writing. These formats have come to exist over time as individuals responded to the same rhetorical situation and needed to solve recurring communication problems. For instance, a resume is a particular genre that quickly tells an employer about your qualifications and background before the interview stage of hiring. You write a resume for a specific audience to achieve a particular purpose, persuading them to offer you an interview or job. Resumes help employers solve a problem: how can they review every applicant without expending too much time or labor?
 
@@ -121,9 +123,9 @@ While genres do not have concrete rules, they do contain conventions related to 
 
 # Applying Genre to New Writing Situations
 
-Inevitably, you will encounter new genres in your discipline-specific courses: lab reports, presentations, memos, posters, case studies. It is important to ask questions and learn about new genres as they represent ways that professionals in your discourse community communicate with one another. The first time you complete a writing assignment in a new genre, it is common to struggle and want additional support. As you develop drafts of these assignments, seek out models of successful examples, feedback from peers and experts in your discipline (like your professor), and writing about the genre, which may exist within your professional community (for an example, see Andrea Gilpin and Patricia Patchet-Golubev’s *A Guide to* *Writing in the Sciences* or Suzan Last’s *Technical Writing Essentials: Introduction to Professional Communications in the Technical Fields*). Prof. Smith included some of these resources in her syllabus, but Angel had forgotten about them. You may want to refer to course documents, like the syllabus, or other institutional resources, like subject-librarians.
+Inevitably, you will encounter new genres in your discipline-specific courses: lab reports, presentations, memos, posters, case studies. It is important to ask questions and learn about new genres as they represent ways that professionals in your discourse community communicate with one another. The first time you complete a writing assignment in a new genre, it is common to struggle and want additional support. As you develop drafts of these assignments, seek out models of successful examples, feedback from peers and experts in your discipline (like your professor), and writing about the genre, which may exist within your professional community (for an example, see Andrea Gilpin and Patricia Patchet-Golubev’s *A Guide to Writing in the Sciences* or Suzan Last’s *Technical Writing Essentials: Introduction to Professional Communications in the Technical Fields*). Prof. Smith included some of these resources in her syllabus, but Angel had forgotten about them. You may want to refer to course documents, like the syllabus, or other institutional resources, like subject-librarians.
 
-# Conventions
+## Conventions
 
 The characteristics that an audience associates with a particular genre and thus expects to see. These conventions can relate to the writing’s purpose, content, structure, organization, style, tone, language, and formatting.
 
@@ -135,48 +137,99 @@ Conventions can vary because of your audience, discipline, or culture. For insta
 
 Writers do sometimes purposefully reject conventions because they want to challenge the expected to impact the audience. You should always deviate from conventions intentionally. Because conventions come to be expected by your audience, deviating from them might leave your audience confused or questioning your expertise. For instance, a biologist presenting their scientific poster to an audience of high schoolers might reduce their technical terms and play with a more colorful, creative design. Departing from conventions in this case makes the information more accessible and appealing to the biologist’s audience and helps the biologist achieve their purpose: to engage high schoolers in learning about biology research.
 
-Table 1 This table briefly summarizes these rhetorical concepts and offers some guiding questions to get you thinking about these concepts in your writing.
+Table 1\
+This table briefly summarizes these rhetorical concepts and offers some guiding questions to get you thinking about these concepts in your writing.
 
-| RHETORICAL CONCEPT | DEFINITION | GUIDING QUESTIONS |  |
-| --- | --- | --- | --- |
-| Purpose | An impact you would like your writing to have on your audience (e.g., inform, persuade, call to act) | • What do I want readers to do while and after engaging with this writing? • Where do professionals use this type of writing in the real world? • When will I use this type of writing after graduation? • How do my choices in writing style and design align with this writing’s purpose? |  |
-| Audience | The people you are writing to engage, which in turns affects your writing style, format, and choices. When writing for an audience, you will want to consider their shared experiences and needs. |  | • What does my audience know about my topic? What |
-|  |  |  | background information should I assume they already |
-|  |  |  | know, and what information will need to be introduced |
-|  |  |  | or explained to them? |
-|  |  |  | • What does my audience expect to see because of the |
-|  |  |  | genre I’m writing in? How can I meet those expectations |
-|  |  |  | or intentionally stray from them to achieve a greater |
-|  |  |  | rhetorical impact? |
-|  |  |  | • What specific needs, interests, and goals do members of |
-|  |  |  | my audience share? |
-| Rhetoric | The words, images, media, sounds, and body language you use to communicate your purpose to your audience | • How can my writing be designed to achieve a visual impact? Can I bold, italicize, or otherwise format my words for rhetorical effect? Can I break my ideas down into sections, subsections, and lists for brevity? • What visual elements, like figures and graphs, can I include to support my audience’s understanding? • What visual genres might be most appealing to my audience? Would they be more likely to engage with infographics, short videos, or one-page overviews rather than the traditional essay? |  |
-| Genre | Different forms of writing that have come to exist because they solve communication problems. Because genres recur, audiences come to expect to see certain genre conventions. |  | • What problem does this genre solve? What is its purpose? |
-|  |  |  | • What similarities are shared by successful examples of this |
-|  |  |  | genre? |
-|  |  |  | • What writing resources exist that discuss how one can |
-|  |  |  | approach writing in this genre? |
-|  |  |  | • What does my audience expect to see because of the |
-|  |  |  | genre I’m writing in? How can I meet those expectations |
-|  |  |  | or intentionally stray from them to achieve a greater |
-|  |  |  | rhetorical impact? |
-| Genre Conventions | The characteristics that an audience associates with a particular genre and thus expects to see. These conventions can relate to the writing’s purpose, content, structure, organization, style, tone, language, and formatting. | • What expectations are identified in the assignment sheet and rubric? • What conventions can I observe by looking at successful examples of this genre in my discipline? • What does my audience expect to see because of the genre I’m writing in? How can I meet those expectations or intentionally stray from them to achieve a greater rhetorical impact? • Do I want to follow the genre conventions, or should I intentionally subvert or deviate from them to impact my audience in a particular way? |  |
++----------------+----------------------------+----------------------------------------------+
+| RHETORICAL     | DEFINITION                 | GUIDING QUESTIONS                            |
+| CONCEPT        |                            |                                              |
++================+============================+==============================================+
+| **Purpose**    | An impact you would like   | - What do I want readers to do while and     |
+|                | your writing to have on    |   after engaging with this writing?          |
+|                | your audience (e.g.,       | - Where do professionals use this type of    |
+|                | inform, persuade, call to  |   writing in the real world?                 |
+|                | act)                       | - When will I use this type of writing       |
+|                |                            |   after graduation?                          |
+|                |                            | - How do my choices in writing style and     |
+|                |                            |   design align with this writing’s           |
+|                |                            |   purpose?                                   |
++----------------+----------------------------+----------------------------------------------+
+| **Audience**   | The people you are writing | - What does my audience know about my        |
+|                | to engage, which in turns  |   topic? What background information         |
+|                | affects your writing       |   should I assume they already know, and     |
+|                | style, format, and         |   what information will need to be           |
+|                | choices. When writing for  |   introduced or explained to them?           |
+|                | an audience, you will want | - What does my audience expect to see        |
+|                | to consider their shared   |   because of the genre I’m writing in? How   |
+|                | experiences and needs.     |   can I meet those expectations or           |
+|                |                            |   intentionally stray from them to achieve   |
+|                |                            |   a greater rhetorical impact?               |
+|                |                            | - What specific needs, interests, and        |
+|                |                            |   goals do members of my audience share?     |
++----------------+----------------------------+----------------------------------------------+
+| **Rhetoric**   | The words, images, media,  | - How can my writing be designed to          |
+|                | sounds, and body language  |   achieve a visual impact? Can I **bold,**   |
+|                | you use to communicate     |   *italicize***,** or otherwise format my    |
+|                | your purpose to your       |   words for rhetorical effect? Can I break   |
+|                | audience                   |   my ideas down into sections,               |
+|                |                            |   subsections, and lists for brevity?        |
+|                |                            | - What visual elements, like figures and     |
+|                |                            |   graphs, can I include to support my        |
+|                |                            |   audience’s understanding?                  |
+|                |                            | - What visual genres might be most           |
+|                |                            |   appealing to my audience? Would they be    |
+|                |                            |   more likely to engage with infographics,   |
+|                |                            |   short videos, or one-page overviews        |
+|                |                            |   rather than the traditional essay?         |
++----------------+----------------------------+----------------------------------------------+
+| **Genre**      | Different forms of writing | - What problem does this genre solve? What   |
+|                | that have come to exist    |   is its purpose?                            |
+|                | because they solve         | - What similarities are shared by            |
+|                | communication problems.    |   successful examples of this genre?         |
+|                | Because genres recur,      | - What writing resources exist that          |
+|                | audiences come to expect   |   discuss how one can approach writing in    |
+|                | to see certain genre       |   this genre?                                |
+|                | conventions.               | - What does my audience expect to see        |
+|                |                            |   because of the genre I’m writing in? How   |
+|                |                            |   can I meet those expectations or           |
+|                |                            |   intentionally stray from them to achieve   |
+|                |                            |   a greater rhetorical impact?               |
++----------------+----------------------------+----------------------------------------------+
+| **Genre        | The characteristics that   | - What expectations are identified in the    |
+| Conventions**  | an audience associates     |   assignment sheet and rubric?               |
+|                | with a particular genre    | - What conventions can I observe by          |
+|                | and thus expects to see.   |   looking at successful examples of this     |
+|                | These conventions can      |   genre in my discipline?                    |
+|                | relate to the writing’s    | - What does my audience expect to see        |
+|                | purpose, content,          |   because of the genre I’m writing in? How   |
+|                | structure, organization,   |   can I meet those expectations or           |
+|                | style, tone, language, and |   intentionally stray from them to achieve   |
+|                | formatting.                |   a greater rhetorical impact?               |
+|                |                            | - Do I want to follow the genre              |
+|                |                            |   conventions, or should I intentionally     |
+|                |                            |   subvert or deviate from them to impact     |
+|                |                            |   my audience in a particular way?           |
++----------------+----------------------------+----------------------------------------------+
 
 # Strategies for Approaching New Writing Situations in Your Discipline
 
 This section will lead you through strategies that can help you intentionally apply these rhetorical concepts in new writing situations. Before you begin writing,
 
-> • Carefully examine materials, like assignment sheets and rubrics. Pay attention to the purpose in the prompt (it can usually be identified through the verbs that are used, like “justify,” “reflect,” “analyze,” “research”). Nelms and Dively remind us that these verbs can take on different meanings across the disciplines: “research” might imply reviewing library sources in a writing course but might refer to data collected in a lab setting in science courses (227). When unclear, you should ask professors for examples and further explanation. • Identify each rhetorical concept for the assignment and check that what you’ve identified matches what the professor is requiring. • Genre matters! Ask experts to talk to you about genre conventions. If possible, locate examples of this genre from within your discipline and analyze the rhetorical moves that the writer is making. Then, reflect on the rhetorical choices you made in your draft and why you made them. Consider how you would justify *why* you wrote the project in this way if asked. • Locate resources related to writing in your discipline, like examples and guidebooks. Seek out feedback from your peers in the course, professor, subject-librarians, TAs, writing center tutors, among others. • Make a plan: when will you begin the project, how will you get feedback, and what resources will you draw from when you have questions? Give yourself time to engage in a writing process. This means you’ll need to start a project when it’s introduced to have ample time to revise higher-order elements like organization and structure as well as lower-order elements like sentence-level clarity, consistency in language, and proofreading.
+- Carefully examine materials, like assignment sheets and rubrics. Pay attention to the purpose in the prompt (it can usually be identified through the verbs that are used, like “justify,” “reflect,” “analyze,” “research”). Nelms and Dively remind us that these verbs can take on different meanings across the disciplines: “research” might imply reviewing library sources in a writing course but might refer to data collected in a lab setting in science courses (227). When unclear, you should ask professors for examples and further explanation.
+- Identify each rhetorical concept for the assignment and check that what you’ve identified matches what the professor is requiring.
+- Genre matters! Ask experts to talk to you about genre conventions. If possible, locate examples of this genre from within your discipline and analyze the rhetorical moves that the writer is making. Then, reflect on the rhetorical choices you made in your draft and why you made them. Consider how you would justify *why* you wrote the project in this way if asked.
+- Locate resources related to writing in your discipline, like examples and guidebooks. Seek out feedback from your peers in the course, professor, subject-librarians, TAs, writing center tutors, among others.
+- Make a plan: when will you begin the project, how will you get feedback, and what resources will you draw from when you have questions? Give yourself time to engage in a writing process. This means you’ll need to start a project when it’s introduced to have ample time to revise higher-order elements like organization and structure as well as lower-order elements like sentence-level clarity, consistency in language, and proofreading.
 
 After doing this work, I would still recommend visiting your professor during office hours to confirm that what you’ve found aligns with their expectations for the assignment. Coming to office hours with questions that have emerged from this investigatory process will show your initiative as a student while also ensuring you meet expectations. Remember, joining a discipline takes time. Don’t be discouraged if you struggle at first. Being able to use feedback to grow and learn will help you gain the disciplinary expertise that you need to feel more confident as a writer in this new space.
 
-# Applying These Strategies to a Scenario
+## Applying These Strategies to a Scenario
 
 Let’s revisit Angel’s story again. This time, consider what you would do if you were in their position:
 
 In BIO 2030, Prof. Smith, introduced a new assignment, a scientific poster. The assignment prompt asks students to communicate the research they’ve been doing in their labs to a scientific audience. The assignment will be due in one month but will not be worked on during the class although some of the readings and lectures might be relevant to the assignment. What should Angel do next? Help them consider the important questions they should ask as well as what resources they can locate to help them begin their project.
 
-# What Might Angel Do Next?
+## What Might Angel Do Next?
 
 I hope you had some sensible advice for Angel this time around. For one, they should begin by seeing if there is an extended assignment sheet or rubric that they can reference to get more information on the purpose, audience, genre, and conventions. They should also look back to the course syllabus to see if additional writing resources are listed there.
 
@@ -202,11 +255,11 @@ Bunn, Mike. “How to Read Like a Writer.” *Writing Spaces, Vol. 2*. Parlor Pr
 
 Gilpin, Andrea and Patricia Patchet-Golubev. *A Guide to Writing in the Sciences*. University of Toronto Press, 2000.
 
-Kinsley, Karin. *A Student Handbook for Writing in Biology, 3rd edition.* Sinauer Associates, Inc. and W.H. Freeman and Co, 2009.
+Kinsley, Karin. *A Student Handbook for Writing in Biology, 3^rd^ edition.* Sinauer Associates, Inc. and W.H. Freeman and Co, 2009.
 
 Last, Suzan. *Technical Writing Essentials: Introduction to Professional Communications in the Technical Fields*. British Columbia/Yukon Open Authoring Platform, 2021. Retrieved from https://pressbooks.bccampus.ca/technicalwriting/.
 
-Melzer, Dan. “Understanding Discourse Communities.” *Writing Spaces. Vol.* *3.* Parlor Press and WAC Clearinghouse, 2020, pp.100--115. Retrieved from https://writingspaces.org/sites/default/files/melzer-understanding-discourse-communities.pdf.
+Melzer, Dan. “Understanding Discourse Communities.” *Writing Spaces. Vol. 3.* Parlor Press and WAC Clearinghouse, 2020, pp.100--115. Retrieved from https://writingspaces.org/sites/default/files/melzer-understanding-discourse-communities.pdf.
 
 Miller, Carolyn R. “Genre as Social Action.” *Quarterly Journal of Speech,* vol. 70, 1984, pp.151--167.
 
@@ -216,7 +269,7 @@ Rounsaville, Angela. “Selecting Genres for Transfer: The Role of Uptake in Stu
 
 Soliday, Mary. *Everyday Genres: Writing Assignments across the Disciplines*. Southern Illinois University Press, 2011.
 
-Weaver, Ella, Kylienne A. Shaul, Henry Griffy, and Brian H. Lower. *Scientific* *Posters: A Learner’s Guide.* National Science Foundation and The Ohio State University, n.d., https://ohiostate.pressbooks.pub/scientificposterguide/. Accessed 1 April 2022.
+Weaver, Ella, Kylienne A. Shaul, Henry Griffy, and Brian H. Lower. *Scientific Posters: A Learner’s Guide.* National Science Foundation and The Ohio State University, n.d., https://ohiostate.pressbooks.pub/scientificposterguide/. Accessed 1 April 2022.
 
 # Teacher Resources for “‘I Passed First-Year Writing---What Now?’ Adapting Strategies from First-Year Writing in the Disciplines
 
@@ -232,7 +285,7 @@ I encourage you to use this chapter alongside other WAC/WID activities, such as 
 
 Please use these discussion questions to guide synchronous or asynchronous discussion. They are broken into two sections: one that asks about the chapter’s content and another that asks students to begin reflecting on their future disciplinary writing.
 
-# Reviewing the Chapter’s Content
+## Reviewing the Chapter’s Content
 
 1. Review the key rhetorical concepts that the author uses in this chapter. Which concepts are familiar to you and which are new? How do you see these concepts at work in the writing you’ve done for this course?
 
@@ -240,7 +293,7 @@ Please use these discussion questions to guide synchronous or asynchronous discu
 
 3. The author has a list of writing strategies that she encourages you to consider. In looking over this list, which strategies complement your writing process? Which strategies do you think would be more difficult to integrate into your writing habits?
 
-# Reflecting as a Writer
+## Reflecting as a Writer
 
 1. The author mentions the role that failure and frustration plays in adapting to new writing situations. Think about a particular time you felt frustrated by a writing situation: what did you do? How did you overcome the challenges? What would you have done differently? How did this past challenge prepare you to better respond to future writing-related challenges?
 
@@ -250,15 +303,15 @@ Please use these discussion questions to guide synchronous or asynchronous discu
 
 # Optional Activities: Read-Like-a-Writer
 
-*This activity has been developed from Mike Bunn’s chapter “How to Read Like* *a Writer” chapter in* Writing Spaces, *vol. 2.*
+*This activity has been developed from Mike Bunn’s chapter “How to Read Like a Writer” chapter in* Writing Spaces, *vol. 2.*
 
-# For Teachers
+## For Teachers
 
 I use this brainstorming activity to open a genre analysis assignment. I model with students how to engage in answering these questions. If it’s early in the semester, I model using the syllabus (which can actually be helpful in teaching students how to read syllabi), but if that is not a timely suggestion, you can use pop culture genres (like Instagram posts, memes, blogs) or other familiar genres. When I’m teaching online, this is a shared discussion board, Google doc, or Padlet thread that everyone contributes to. When I’m teaching face-to-face, we orally discuss the example while I take notes on a shared doc or visible whiteboard. After we discuss a shared example, I ask students to complete the read-like-a-writer questions for the genre they would like to focus on the for the genre analysis. Students will then build on their answers to these questions to create a first draft of their genre analysis assignment.
 
 Disciplinary instructors could use this activity to introduce a genre that students will be creating---like a scientific poster. This will help students learn about the new genre and create a conversational space where the instructor can emphasize assignment expectations.
 
-# For Students
+## For Students
 
 Find 1--3 examples of a genre used by your professional community. If you are working with a longer genre, just read one part across all examples (e.g., if you are reading academic journal articles in your future discipline, maybe just look at a single section of each article).
 
@@ -310,4 +363,4 @@ Take time to read through each example. Instead of worrying about the content, r
 
 4. What resources or support could help you write in this genre for this audience and purpose?
 
-[^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use. 168
+[^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

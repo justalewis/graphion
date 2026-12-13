@@ -4,12 +4,12 @@ author:
 - name: Lance Cummings
 - name: Rin Jackson
 - name: Moriah Yancey
-abstract: Most students dread that fateful “group project,” often for good reasons. Our past experiences with group work sometimes don’t speak well to this kind of project.* But most writing in the 21st century is deeply collaborative and happens mostly in digital spaces. Observing the writing process in the professional world can give us new ways of looking at the collaborative writing process. In the end, good writing is built on trust---trust in people and trust in systems put in place to help you communicate. This chapter reviews new collaborative technologies used to manage writing projects in the professional world, gives examples of trust at work in a thriving software company, and discusses how to transfer these strategies to university writing projects.
+abstract: Most students dread that fateful “group project,” often for good reasons. Our past experiences with group work sometimes don’t speak well to this kind of project.[^licence] But most writing in the 21st century is deeply collaborative and happens mostly in digital spaces. Observing the writing process in the professional world can give us new ways of looking at the collaborative writing process. In the end, good writing is built on trust---trust in people and trust in systems put in place to help you communicate. This chapter reviews new collaborative technologies used to manage writing projects in the professional world, gives examples of trust at work in a thriving software company, and discusses how to transfer these strategies to university writing projects.
 short-title: Technologies of Trust
-short-authors: Cummings, Jackson, and Yancey
+short-authors: Lance Cummings, Rin Jackson, and Moriah Yancey
 volume: 4
 year: 2022
-start-page: 57
+start-page: 69
 chapter-number: 5
 source-file: cummings.pdf
 volume-title: Writing Spaces 4
@@ -18,11 +18,15 @@ license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 images-of-text:
 - figure-p007-1.png
+start-page-locked: true
+teacher-start-page: 83
 ---
-
 Okay, we get it. You hate group projects. We’re sure you’ve heard teachers say, “Group work is inevitable.” But have you considered why you hate group work so much? Is it because you hate people? Yeah, people can be difficult to work with, but that seems a little harsh. When asked, students often talk about the following:
 
-> • Unfair distribution of work or award • Difficulty organizing effective meetings • The panicked last-minute push to get things done • Not knowing the status of the project
+- Unfair distribution of work or award
+- Difficulty organizing effective meetings
+- The panicked last-minute push to get things done
+- Not knowing the status of the project
 
 So, maybe it’s not that you hate people, but the way you’ve worked in groups before has been stressful.
 
@@ -40,7 +44,9 @@ To better understand how professional writers build goodwill, two of us, Rin and
 
 nCino is a cloud-based software company that builds an innovative Bank Operating System. Understanding this software isn’t as important as understanding how the writing process has changed. In most writing classes, your project will be organized in what’s called the *waterfall method*, which should look very familiar to you:
 
-![Waterfall versus Agile. At the left, five boxes descending like a staircase: requirements, design, implementation, testing, maintenance. At the right, a ring of five segments turning through design, define, analyse, test and back, with Agile at the centre, Backlog entering it and Deploy leaving by an arrow.](assets/figure-p003-1.jpg)\
+Brainstorming → Research → Rough draft → Feedback → Revision → Final Project
+
+![Waterfall versus Agile. At the left, five boxes descending like a staircase: requirements, design, implementation, testing, maintenance. At the right, a ring of five segments turning through design, define, analyse, test and back, with Agile at the centre, Backlog entering it and Deploy leaving by an arrow.](assets/figure-p003-1.jpg){width=315.0pt}\
 Figure 1. Waterfall vs. Agile. Image shows the two design methods and their steps.“Waterfall_Vs_Agile” via Wikimedia Commons is licensed under CC BY-SA 4.0
 
 The waterfall system can’t always be trusted, especially for collaborative work. As your projects get larger and more complex, this idea of a draft becomes more intimidating.
@@ -51,7 +57,7 @@ This problem is compounded in technology companies. To write instructions for so
 
 > The workflow for technical writing is different than what we were taught in academic writing. There is no syllabus or rubric that we can reference. Technical writers are responsible for determining how to write and what to write, and essentially act as their own project managers. However, everyone on the team is responsible for the success of the whole project, from the code to the documentation.
 
-To solve this problem, a group of software developers created what’s called “agile project management” (Beck, et al.). The core element of *agile* *processes* is adaptability and constant communication. Moriah illustrates the importance of this new way of understanding writing projects with her experience as a technical writer:
+To solve this problem, a group of software developers created what’s called “agile project management” (Beck, et al.). The core element of *agile processes* is adaptability and constant communication. Moriah illustrates the importance of this new way of understanding writing projects with her experience as a technical writer:
 
 > Every release, the technical writers follow an agile process to write release documentation. Although nCino strives to create new, innovative features, they also endeavor to improve their existing products. When we create new documentation for every release, we also edit current articles to provide information about new functions of existing features. While we are working on creating new documentation, either from scratch or from existing articles, we are also answering document comments that come from the last release’s articles.
 
@@ -85,15 +91,19 @@ Try thinking about your own team in this way. You are not trying to make everyon
 
 When collaborating on large projects, maintaining this goodwill requires constant communication. James Porter, a scholar who studies how people communicate in networks, calls this *phatic communication* or the skill “of creating effective communication channels, keeping them open, and establishing ongoing and fruitful relationships” (174). Under this lens, writing and communication becomes less about transmitting information or persuading people and more about building relationships through “good will, trust, cooperation, partnership, and harmony” (175). The whole point of communication is to interact and build connections with others. This fundamentally changes how we think about writing:
 
-> • A political essay is about building better connections with people of other persuasions that we need to make political change. • A business proposal is about creating goodwill between an entrepreneur and an investor or bank. • A business tweet is about maintaining connections with customers. • A scholarly article is about keeping channels of communication open between people researching similar things.
+- A political essay is about building better connections with people of other persuasions that we need to make political change.
+- A business proposal is about creating goodwill between an entrepreneur and an investor or bank.
+- A business tweet is about maintaining connections with customers.
+- A scholarly article is about keeping channels of communication open between people researching similar things.
 
 In Ancient Greece, accomplishing any of these meant that communicators needed to be good people---what they called *ethos*. You might look at group work as a character-building experience. You are not just “getting something done,” you are learning to build and maintain productive relationships.
 
-# Cultivating Your Group Culture
+## Cultivating Your Group Culture
 
 The first step of establishing ongoing fruitful relationships is to make sure everyone is on the same page. This is why most organizations have a clear mission statement, such as the following from nCino: “To transform the financial services industry through innovation, reputation and speed” (“Culture and Careers”). Every employee knows their goal is to help nCino create innovative banking software fast. Note, though, the importance of “ethos”. nCino doesn’t just want to get things done, they want to build a reputation that creates a tight community with banks and their customers. Sometimes organizations even explicitly state what kind of culture or community they want to maintain.
 
-![A company values page headed at nCino, we are guided by six core values, with an illustrated badge for each: Bring Your A-game, Do the Right Thing, Respect Each Other, Make Someone's Day, Have Fun, Be a Winner.](assets/figure-p007-1.png)
+![A company values page headed at nCino, we are guided by six core values, with an illustrated badge for each: Bring Your A-game, Do the Right Thing, Respect Each Other, Make Someone's Day, Have Fun, Be a Winner.](assets/figure-p007-1.png){width=315.0pt}\
+Figure 2. nCino Cultural Code showing six core values: “Bring You’re A-game,” “Do the Right Thing,” “Respect Each Other,” “Make Someone’s Day,” “Have Fun,” and “Be a Winner!”. Screen shot from nCino.com and used with permission.
 
 Check out nCino’s cultural code in figure 2. Note that only two of their core values are about getting things done. The rest are about building and maintaining strong relationships. In your own group, think about what kind of “culture” you want to create for this project. Is your goal simply to get an A or just to pass reasonably well? If not everyone is interested in an A, then not everyone is going to put in the same effort. It might help to think outside the classroom. How might your project impact the community, the university, or students? Or is there something specific that you want to learn?
 
@@ -109,11 +119,11 @@ Since your project management needs will vary from those of software developers,
 
 3. Create opportunity for multiple iterations
 
-4. Keep communication channels open If you try to keep all the tasks and processes in your head, you will not
+4. Keep communication channels open
 
-only create more stress for yourself, but also more opportunities for your collaboration to fall apart. If you can rely on your system, then you don’t need to fret and worry about the project when you are working on it or meeting as a group.
+If you try to keep all the tasks and processes in your head, you will not only create more stress for yourself, but also more opportunities for your collaboration to fall apart. If you can rely on your system, then you don’t need to fret and worry about the project when you are working on it or meeting as a group.
 
-# 1. Limit the Scope
+## 1. Limit the Scope
 
 A trustworthy system always keeps the scope manageable. You can’t write the definitive book on any topic for a semester-long class. Be specific about what you want to do, and then be specific about what steps will get you there. For example, if you are writing a student guide on voting, the first step is to ask students why they don’t vote and write a small section about that to see if you are on the right track.
 
@@ -121,7 +131,7 @@ Many companies divide large projects in what they call sprints. These are much s
 
 So, before you even begin your project, list out all the tasks required to get that project done. If you end up with an overwhelming list that is difficult to schedule in sprints or sections, then your scope is too large (students rarely have scopes that are too small, so get as small as possible). Identify important milestones for each class meeting or for two to three checkpoints each week.
 
-# 2. Prioritize & Organize
+## 2. Prioritize & Organize
 
 For software developers, a “complete” text is impossible. Software is too big, complicated, and always changing. Let’s be honest, it’s possible you won’t get all the tasks done on your list. So, look at the assignment sheet and determine which tasks are essential and which are not.
 
@@ -142,7 +152,7 @@ Creating a Kanban system is one of the easiest ways to accomplish this. Though t
 
 > Inbox or Backlog → To Do (or Next) → Doing → Done
 
-![A whiteboard ruled into three columns headed To Do, Doing and Done. Sticky notes sit in each: under To Do, use Kanban and try Kanban tool; under Doing, learn about Kanban; under Done, get some sticky notes and get a whiteboard.](assets/figure-p010-1.jpg)\
+![A whiteboard ruled into three columns headed To Do, Doing and Done. Sticky notes sit in each: under To Do, use Kanban and try Kanban tool; under Doing, learn about Kanban; under Done, get some sticky notes and get a whiteboard.](assets/figure-p010-1.jpg){width=315.0pt}\
 Figure 3. Kanban Board showing the “To Do,” “Doing,” and “Done” columns. Image by Jeff.lasovski licensed under CC BY-SA 3.0.
 
 As a team, everyone decides what are the most important tasks and places them in the To-Do or Next column. When a team member is looking for a new task, they simply go to this column and find the most important. They write their name on the sticky note and move it to the Doing column. Everyone knows that task is being worked on and can move on to a different task. This also provides a sense of accountability, especially if a task is dependent on someone else finishing their work.
@@ -167,17 +177,22 @@ Thinking back to the agile techniques of audience dialogue and adapting to chang
 
 Your group goals should guide your prioritization. If your goal is to get an A, prioritize the tasks that connect to the instructor’s rubric or assignment sheet. If your goal is to create a project that can be used by students, prioritize those tasks. It is usually a good idea to do the most difficult first. Also, decide on a convenient space where everyone can keep close track of all the tasks and how they are progressing.
 
-# 3. Create Opportunities for Multiple Iterations
+## 3. Create Opportunities for Multiple Iterations
 
-At the end of each sprint, you should have what is usually called a *deliverable*---this is not a draft. You might call this a prototype or a piece of a draft. The draft that you bring to peer review or workshop should not be your first deliverable. Each sprint should end with something you can show your instructor, a user, a potential audience, or just your fellow team members. Here are just a few examples:
+At the end of each sprint, you should have what is usually called a *deliverable***—**this is not a draft. You might call this a prototype or a piece of a draft. The draft that you bring to peer review or workshop should not be your first deliverable. Each sprint should end with something you can show your instructor, a user, a potential audience, or just your fellow team members. Here are just a few examples:
 
-> • Analysis of some research • Introduction draft that tests your idea of audience • Outline • Group of images you might use • Draft survey or interview questions • Audio/Visual Demo
+- Analysis of some research
+- Introduction draft that tests your idea of audience
+- Outline
+- Group of images you might use
+- Draft survey or interview questions
+- Audio/Visual Demo
 
 Keep in mind that you may never use any particular deliverable in a final draft. Or you might use it with some alterations. Or you might completely rewrite or redo the deliverable. Though it is always useful to have something that can go into your final project, the goal here is to get feedback. Perfection is unnecessary and counterproductive.
 
 Before starting a project, identify a deliverable for each sprint or timeline. Sometimes your instructor will not assign opportunities for these kinds of small deliverables, though check the schedule and assignment sheet. Now align your tasks with each deliverable. You’ve just created your sprints. After each deliverable, it is important to reflect and discuss with your team how your project is going, so that you can make adjustments.
 
-# 4. Keep Communication Channels Open
+## 4. Keep Communication Channels Open
 
 Perhaps the most important element of any project management system is communication. Most agile projects involve what are called stand-up meetings. When you are working at a company, these happen every day to make sure everyone knows what everyone else is doing and what issues have come up. The three main questions are:
 
@@ -185,15 +200,18 @@ Perhaps the most important element of any project management system is communica
 
 2. What will you do?
 
-3. What challenges have arisen? These should be very short meetings; each person talks for no longer
+3. What challenges have arisen?
 
-than a minute. If everyone stands-up, it is much more likely that people will stick to this rule.
+These should be very short meetings; each person talks for no longer than a minute. If everyone stands-up, it is much more likely that people will stick to this rule.
 
 Communicating about each task and your group’s overall workflow is key, regardless of what kind of system you use. If you are using sticky notes, you can annotate each note as you work on the tasks and talk about them as a group. If you are using Trello or MS projects, you can assign tasks to group members, make notes, and add attachments.
 
 These days it is also important to have another channel of communication, besides email, to keep each other up to date. Most businesses now use what are called *Enterprise Social Networks* (ESN) --- basically, social media just for the organization or company. Chances are your university has one that faculty may or may not be using. Here are just a few popular ones:
 
-> • Facebook Workplace • Google Chat • Microsoft Teams • Slack
+- Facebook Workplace
+- Google Chat
+- Microsoft Teams
+- Slack
 
 Employees (and probably students) find email overwhelming and difficult to maintain. If you email a teammate a short question, it is likely to get buried. Most workers these days reserve email for more formal exchanges with groups of employees, management, or external stakeholders. Teams use ESNs to keep communication channels open, give updates, and ask quick questions
 
@@ -219,7 +237,7 @@ Debs, Mary Beth. “Corporate Authority Sponsoring Rhetorical Practice.” *Writ
 
 Hemp, Paul. “Where We Find Tomorrow’s Leaders?” *Harvard Business Review,* 1 January 2008, https://hbr.org/2008/01/where-will-we-find-tomorrows-leaders. Accessed 21 April 2021.
 
-Porter, James E. “Professional Communication as Phatic: From Classical *Eunoia* to Personal Artificial Intelligence.” *Business and Professional Communication* *Quarterly*, vol. 2, no. 4, 2017, pp. 174-93.
+Porter, James E. “Professional Communication as Phatic: From Classical *Eunoia* to Personal Artificial Intelligence.” *Business and Professional Communication Quarterly*, vol. 2, no. 4, 2017, pp. 174-93.
 
 # Teacher Resources for Technologies of Trust: Creating Networks of Goodwill for Collaboration
 
@@ -239,22 +257,22 @@ This chapter really just scratches the surface by highlighting the most salient 
 
 # Activities
 
-# Team Charter
+## Team Charter
 
 Spend a class in groups getting to know each other and learning what drives each person in the group. Have students create a team charter together on Google Docs. Team charters often include things like:
 
-> • Mission statement • Assessment strategy (How will we know we’ve succeeded?) • Cultural code or respect compact • Communication processes • Other ground rules or working agreements
+- Mission statement
+- Assessment strategy (How will we know we’ve succeeded?)
+- Cultural code or respect compact
+- Communication processes
+- Other ground rules or working agreements
 
-# App Analysis
+## App Analysis
 
 Explore with your class the biggest concerns about group work, then identify a group of apps or tools that might mitigate those concerns. For example, if lack of communication is a concern, then choose some messaging apps. Have each group explore one of these apps for a couple days and report back to the class with their findings.
 
-# Workplace Culture
+## Workplace Culture
 
 Have students discuss what kinds of culture they’ve encountered in their workplaces or in different school settings. Have each group choose an organization and analyze their mission or culture page on the web. Discuss what cultural elements might transfer to your particular group project.
 
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
-
-Brainstorming → Research → Rough draft → Feedback → Revision → Final Project
-
-Figure 2. nCino Cultural Code showing six core values: “Bring You’re A-game,” “Do the Right Thing,” “Respect Each Other,” “Make Someone’s Day,” “Have Fun,” and “Be a Winner!”. Screen shot from nCino.com and used with permission.
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

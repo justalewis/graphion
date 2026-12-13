@@ -5,21 +5,22 @@ author:
 - name: Silvia Vaccino-Salvadore
 abstract: 'For many students, the word “plagiarism” invokes a sense of fear: a fear of being caught for doing something wrong and facing sometimes very harsh penalties such as receiving a failing grade on an assignment or being expelled from college.[^1] You might be familiar with these feelings and associating plagiarism with stealing someone else’s words and ideas and claiming them as your own. But, as we hope you understand by the end of this chapter, plagiarism is much more complex, especially as some of you can probably remember a writing instructor at some point telling you to write a text “in your own words.” So, when does an idea or a word become your own? When does an idea or language that you read need to be cited and when is it “common knowledge”? In this chapter, we hope to dispel some of the fear you might have about plagiarism by sharing experiences of our own students, presenting some academic definitions of plagiarism, and then discussing an activity that we completed with Rachel’s students in a first year writing course at a 4-year university in the United Arab Emirates. We’ll end with some ways you can better identify plagiarism in your own writing, especially when writing a research paper so you’ll be able to focus on how to develop ownership of your own language and ideas rather than being concerned about the consequences of plagiarism.'
 short-title: “Doing Research Is Fun; Citing Sources Is Not”
-short-authors: Buck and Vaccino-Salvadore
+short-authors: Rachel Buck and Silvia Vaccino-Salvadore
 volume: 5
 year: 2023
-start-page: 201
+start-page: 217
 chapter-number: 13
 source-file: 13Hall-Buck-Vaccino-Salvadore.pdf
 volume-title: Writing Spaces 5
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 226
 ---
-
 # Introduction
 
-After spending an entire unit researching a paper about the relationship between childhood trauma and serial killers, Mueller[^1], a first-year engineering student, determined that “researching about a topic is interesting, citing the sources is not. Although, citing needs to be done to avoid plagiarism.” Many of you might agree with this sentiment. You get really excited when you learn about a new topic that interests you, but actually finding sources to incorporate into the paper without being accused of plagiarism can be stressful. You might even feel that you don’t understand what plagiarism actually is and how you’re supposed to avoid it. So what is plagiarism? Let’s look at a couple of definitions.
+After spending an entire unit researching a paper about the relationship between childhood trauma and serial killers, Mueller[^2], a first-year engineering student, determined that “researching about a topic is interesting, citing the sources is not. Although, citing needs to be done to avoid plagiarism.” Many of you might agree with this sentiment. You get really excited when you learn about a new topic that interests you, but actually finding sources to incorporate into the paper without being accused of plagiarism can be stressful. You might even feel that you don’t understand what plagiarism actually is and how you’re supposed to avoid it. So what is plagiarism? Let’s look at a couple of definitions.
 
 # Definitions of Plagiarism
 
@@ -29,11 +30,18 @@ One often cited definition of plagiarism is when you present “words or ideas a
 
 Let’s compare your institution’s policy with the two examples from US universities below. You will notice similarities, but also that much of the language and what counts as plagiarism changes between policies.
 
-1. At the University of Berkeley, plagiarism is defined as the “use of intellectual material produced by another person without acknowledging its source,” for example: • Wholesale copying of passages from works of others into your homework, essay, term paper, or dissertation without acknowledgment. • Use of the views, opinions, or insights of another without acknowledgment. • Paraphrasing of another person’s characteristic or original phraseology, metaphor, or other literary device without acknowledgment. (“Academic Honesty”)
+1. At the University of Berkeley, plagiarism is defined as the “use of intellectual material produced by another person without acknowledging its source,” for example:
+    - Wholesale copying of passages from works of others into your homework, essay, term paper, or dissertation without acknowledgment.
+    - Use of the views, opinions, or insights of another without acknowledgment.
+    - Paraphrasing of another person’s characteristic or original phraseology, metaphor, or other literary device without acknowledgment. (“Academic Honesty”)
+2. In Arizona State University’s (ASU) plagiarism policy, the school gives students some helpful advice about what doesn’t need to be cited in research papers:
+    - Your opinion
+    - Common knowledge
+    - Accepted factual information
+    - Things you personally observe and record
+    - Personal experiences (“Plagiarism”).
 
-2. In Arizona State University’s (ASU) plagiarism policy, the school gives students some helpful advice about what doesn’t need to be cited in research papers: • Your opinion • Common knowledge • Accepted factual information • Things you personally observe and record • Personal experiences (“Plagiarism”). At Berkeley, it is plagiarism to use the “views, opinions and insights
-
-without acknowledgement.” At ASU, your own opinion does not need to be cited, however, your opinions and ideas are so often influenced by what we have read, especially in higher education classrooms where it’s expected that your opinions are formed by reading others’ works. In other words, at what point does your opinion, which has likely been influenced by another’s, need to be cited? If you have read some idea or opinion that you readily agree with, do you need to cite that person if you feel like you now own the sentiment? Determining when opinions need to be cited can be problematic because we often feel that we align ourselves with certain ideas and opinions, but these still often need to be cited.
+At Berkeley, it is plagiarism to use the “views, opinions and insights without acknowledgement.” At ASU, your own opinion does not need to be cited, however, your opinions and ideas are so often influenced by what we have read, especially in higher education classrooms where it’s expected that your opinions are formed by reading others’ works. In other words, at what point does your opinion, which has likely been influenced by another’s, need to be cited? If you have read some idea or opinion that you readily agree with, do you need to cite that person if you feel like you now own the sentiment? Determining when opinions need to be cited can be problematic because we often feel that we align ourselves with certain ideas and opinions, but these still often need to be cited.
 
 # What Is Being Plagiarized?
 
@@ -47,9 +55,9 @@ As you read through the following quotes from popular social media pages from fo
 
 3. “Reading is like inhaling. Writing is like exhaling.” ---Aditi Bharadwaj.
 
-4. “Reading is like breathing in. Writing is like breathing out.”---Pam Allyn. Do you think the idea or the language is plagiarized? What else do you
+4. “Reading is like breathing in. Writing is like breathing out.”---Pam Allyn.
 
-think you need to know to determine if this is plagiarism?
+Do you think the idea or the language is plagiarized? What else do you think you need to know to determine if this is plagiarism?
 
 In our classroom, one group of students agreed that this is an example of plagiarism saying: “The meaning behind each picture [showing quotes about reading and writing] is the same for all four quotes. They are all structured in the same way where reading comes first then writing comes next. They all tried to use different words between the sentences however, their idea is the same” (Jade and Tea). Another group agreed saying: “we don’t know who is the original source of this quote and there are many quotes that give the same idea by changing the wording. The idea is being plagiarized because they all share the same thought about reading and writing, but they paraphrased the original quote” (Mishoo and Zamir). Most of the students in the class agreed the four quotes are an example of plagiarism, but one group also disagreed: “The idea seems to be more plagiarized than the language. Since there is no stark difference in the idea and language of the given example, we believe that this is an example of plagiarism. And since the use of different words can subtly alter the meaning of the phrase, some of us believe that this is not an example of plagiarism” (Sneha, Bilbo, and Talida).
 
@@ -85,7 +93,7 @@ You might feel some pressure to come up with original ideas for your papers, but
 
 So how do you keep track of all these concepts as you write your own research paper? Diane Pecorari, a scholar of students’ source use and plagiarism, suggests that skilled writers “articulate more consciously what they have learned from which sources” (68). In order to do this, Rachel had students in her class keep a research log that helped them better see how the sources they were reading influenced their understanding of their chosen research topic, but also gave them a clearer idea of how to cite the particular source in their final paper. Before beginning the research paper, it is helpful to first write down what you know about your chosen topic. Then you can more easily see how each of your sources is adding to or changing your current understanding. You can also see ways to incorporate the source into your final paper. For example, let’s look at one entry in Maddi’s Research Log:
 
-| Article citation (APA) | Clark, P. A. (2006). Physician participation in executions: Care giver or executioner? The Journal of Law, Medicine &Ethics, 34(1), 95--104. doi:10.1111/j.1748-720x.2006. 00012.x |
+| Article citation (APA) | Clark, P. A. (2006). Physician participation in executions: Care giver or executioner? *The Journal of Law, Medicine &Ethics*, *34*(1), 95--104. doi:10.1111/j.1748-720x.2006. 00012.x |
 | --- | --- |
 | How did this article change or add to your understanding of the topic? | Other than being a reliable source, this article allowed me to understand the topic in terms of known ethical principles rather than in the terms of the physician’s personal ethical stance. |
 
@@ -108,9 +116,11 @@ Above all, we want you to ask your instructor when you have questions! So many s
 
 Drabold, Will. “Watch Melanie Trump’s Speech at the Republican Convention.” *Time*, 18 Jul. 2016. https://time.com/4412008/republican-convention-melania-trump-2/. Accessed 27 Jan. 2021.
 
-Edwards, Dustin, and Enrique Pas. “Only Geniuses can be Writers.” *Bad Ideas* *about Writing*, edited by Cheryl E. Ball and Drew M. Loewe, West Virginia University Libraries, 2017, pp. 64-70.
+Edwards, Dustin, and Enrique Pas. “Only Geniuses can be Writers.” *Bad Ideas about Writing*, edited by Cheryl E. Ball and Drew M. Loewe, West Virginia University Libraries, 2017, pp. 64-70.
 
-Elbow, Peter. *Writing Without Teachers*. 2nd ed., Oxford University Press, 1998. Farooqui, Mazhar. “College Essays, Thesis for Sale in the UAE.” *Gulf News*, 9 March 2020. https://gulfnews.com/uae/college-essays-thesis-for-sale-in-theuae-1.69509784. Accessed 9 Jan. 2022.
+Elbow, Peter. *Writing Without Teachers*. 2nd ed., Oxford University Press, 1998.
+
+Farooqui, Mazhar. “College Essays, Thesis for Sale in the UAE.” *Gulf News*, 9 March 2020. https://gulfnews.com/uae/college-essays-thesis-for-sale-in-the-uae-1.69509784. Accessed 9 Jan. 2022.
 
 Howard, Rebecca Moore. “Plagiarisms, Authorships, and the Academic Death Penalty.” *College English*, vol. 57, 1995, pp. 788-806.
 
@@ -118,7 +128,7 @@ Obama, Michelle. “Transcript: Michelle Obama’s Convention Speech.” *NPR*, 
 
 Pecorari, Diane. *Teaching to Avoid Plagiarism: How to Promote Good Source Use*. Open University Press, 2013.
 
-“Plagiarism.” *ASU Library*, Arizona State University, 2021. https://libguides.asu. edu/citing/AcadIntegrity. Accessed 27 Jan. 2021.
+“Plagiarism.” *ASU Library*, Arizona State University, 2021. https://libguides.asu.edu/citing/AcadIntegrity. Accessed 27 Jan. 2021.
 
 White, Edward M. “Student Plagiarism as an Institutional and Social Issue.” *Perspectives on Plagiarism and Intellectual Property in a Postmodern World*, edited by Lise Buranen and Alice Myers Roy, SUNY Press, 1999, pp. 205-210.
 
@@ -142,6 +152,6 @@ The chapter describes three activities (the similar quotes activity, the two spe
 
 5. In what ways do you think you “own” your final research paper?
 
-[^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
 
-[^1]: Mueller, and all student names mentioned in this chapter, are self-selected pseudonyms by the students in Rachel’s class.
+[^2]: Mueller, and all student names mentioned in this chapter, are self-selected pseudonyms by the students in Rachel’s class.

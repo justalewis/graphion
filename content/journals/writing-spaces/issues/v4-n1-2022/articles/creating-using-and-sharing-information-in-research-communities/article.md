@@ -3,25 +3,24 @@ title: Creating, Using and Sharing Information in Research Communities
 author:
 - name: Cassie Hemstrom
 - name: Kathy Anders
-abstract: This chapter extends John Swales’ theory of discourse communities into the sphere of information literacy, as it is conceptualized in the ACRL *Framework for Information Literacy for Higher Education. We propose the concept of research communities, where discourse communities with the common goal of research use, share, and create information in particular ways. After opening with a personal narrative of how one of us found and joined a research community related to podcasting, the chapter identifies and offers examples of the features of research communities. Finally, the chapter concludes by showing how learning to analyze research communities can help students become more effective information users and creators.
-short-title: Creating, Using and Sharing Information in Research
-short-authors: Hemstrom and Anders
+abstract: This chapter extends John Swales’ theory of discourse communities into the sphere of information literacy, as it is conceptualized in the ACRL *Framework for Information Literacy for Higher Education*.[^licence] We propose the concept of research communities, where discourse communities with the common goal of research use, share, and create information in particular ways. After opening with a personal narrative of how one of us found and joined a research community related to podcasting, the chapter identifies and offers examples of the features of research communities. Finally, the chapter concludes by showing how learning to analyze research communities can help students become more effective information users and creators.
+short-title: Creating, Using and Sharing Information in Research Communities
+short-authors: Cassie Hemstrom and Kathy Anders
 volume: 4
 year: 2022
-start-page: 150
+start-page: 184
 chapter-number: 11
 source-file: hemstrom.pdf
 volume-title: Writing Spaces 4
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 196
 ---
-
 # Research Communities
 
-If you wanted to start a podcast, but didn’t know how, where would you start? Would you listen to every podcast you could find, or focus on podcasts in a specific area? Or maybe talk with people who have made podcasts before? What information would you need, and where would you go to find that information? You’d probably want to know what kinds of equipment you need to record and edit a podcast, and how you post the episodes for other people to hear. And the less tangible things would probably come to mind next, like finding out how people choose a topic or what
-
-the best length for a podcast is. You could probably find the equipment you need pretty easily on Amazon, but where would you go to get advice and insight on everything else?
+If you wanted to start a podcast, but didn’t know how, where would you start? Would you listen to every podcast you could find, or focus on podcasts in a specific area? Or maybe talk with people who have made podcasts before? What information would you need, and where would you go to find that information? You’d probably want to know what kinds of equipment you need to record and edit a podcast, and how you post the episodes for other people to hear. And the less tangible things would probably come to mind next, like finding out how people choose a topic or what the best length for a podcast is. You could probably find the equipment you need pretty easily on Amazon, but where would you go to get advice and insight on everything else?
 
 One of the authors of this chapter, Cassie, is an avid podcast listener, and a few years ago, the inevitable happened---she said to a friend, “We should start a podcast!” She found the information she needed to create her podcast by seeking out what we call a research community. If you find a community of people who are actively engaged in creating and sharing information about a specific topic or field, you can learn about that topic, find mentors, and become a respected contributing part of the community yourself!
 
@@ -31,7 +30,12 @@ The reason why you would look for information for a college essay in a different
 
 In this particular chapter we are talking about *research communities*, which might be thought of as a subset of discourse communities, as they are defined by a scholar named John Swales. Discourse communities, according to Swales (24-27), have six key features that we’ll summarize as follows:
 
-> • they generally agree upon and publicly share a set of goals • they have methods for communicating with each other • they use these methods of communication in order to share information and offer commentary with/to each other • they use at least one particular genre to achieve their shared goals • they have a specialized vocabulary • they have experts in the community who can help people new to the community to learn the ropes and gain expertise
+- they generally agree upon and publicly share a set of goals
+- they have methods for communicating with each other
+- they use these methods of communication in order to share information and offer commentary with/to each other
+- they use at least one particular genre to achieve their shared goals
+- they have a specialized vocabulary
+- they have experts in the community who can help people new to the community to learn the ropes and gain expertise
 
 Dan Melzer, in his chapter “Understanding Discourse Communities,” explains that, for college students, “understanding what a discourse community is and the ways that genres perform social actions in discourse communities can help you better understand where your college teachers are coming from in their writing assignments and also help you understand why there are different writing expectations and genres for different classes in different fields” (110). The same is true for groups that perform research in conversation with each other. Research communities have the same features of discourse communities, but with the common goal of engaging in research, or the purposeful investigation and creation of information. Just as discourse communities help us to be aware of the writing choices made for specific purposes to help writers achieve their goal in particular contexts, understanding research communities help us develop information literacy. Information literacy is “the set of integrated abilities encompassing the reflective discovery of information, the understanding of how information is produced and valued, and the use of information in creating new knowledge and participating ethically in communities of learning” (*ACRL Framework*). Breaking that definition down, it means that if you have strong information skills you are able to find and use information well. And it goes beyond just finding information---information literacy is also about seeing how what is ethical or not ethical in research might change in different contexts and understanding how information can best be used to achieve your purposes and shared in a way that helps others see its worth and credibility. And finally, information literacy is about actively, ethically contributing your new information in communities of learning.
 
@@ -41,7 +45,12 @@ By bringing together discourse communities and information literacy, we can give
 
 Research communities create, share, and use information in ways that are particular to that community. A research community will have the following features:
 
-> • they create and share information in cycles and specific locations • they create and share information in a conversational way • they use particular genres, formats, and media for creating and sharing information • they use specific terminologies • they have expertise levels that are particular to their communities and methodologies • they have ethical norms for the creation and sharing of information[^1]
+- they create and share information in cycles and specific locations
+- they create and share information in a conversational way
+- they use particular genres, formats, and media for creating and sharing information
+- they use specific terminologies
+- they have expertise levels that are particular to their communities and methodologies
+- they have ethical norms for the creation and sharing of information[^1]
 
 Considering how a research community works in each of these areas will make it easier to see how to join that community. Let us consider each of these features in more detail.
 
@@ -57,7 +66,7 @@ Table 1. Discourse Communities and Research Communities[^2]
 | Have a specialized vocabulary | Have expertise levels that are particular to their communities and methodologies |
 | Have experts who can help people new to the community learn the ropes and gain expertise | Have ethical norms for the creation and sharing of information |
 
-# Cycles and Locations
+## Cycles and Locations
 
 The availability of information on the open web makes it seem like you can find anything online. However, any information you find on the web has a home location in an information storage system. Online content has to be stored and made accessible from somewhere, and there is a great deal of information that is not available on the web. Information in research communities may be housed in libraries, archives, databases, intranets, or secure servers. Information in research communities is often housed in particular places. For example, a group of researchers working in a lab will house experiment information in files that lab mates might share, but that the outside public won’t be able to access. Once they are ready to share the results of the experiment more broadly, they will write a scholarly article that will be published and made available to readers who subscribe to the journal. If you wanted to get access to this article, you would have to go through your academic library to get access to the article, since libraries pay the subscription fees for their users.
 
@@ -65,7 +74,7 @@ Note that in the example above, the information for the narrow and then broader 
 
 Notice, too, how in the above example the information the research community produced went through a cycle of raw data and then a publication. Information for research communities may move through cycles. Taking up the example of the lab data above, after the article was published, the news might write about the experiment if the results were groundbreaking. Eventually that information might be included in books or reference materials, like encyclopedias. With each part of the cycle, the information will be housed in a new place, so it is helpful to know where a research community shares its information at a given step in the information cycle.
 
-# Conversational Information
+## Conversational Information
 
 The ACRL *Framework* considers “scholarship as conversation,” and Swales notes that discourse communities have “participatory mechanisms” (26). What this means in practices is that information sharing is one of the primary goals of research communities, and as such it is conversational in nature. Members of research communities communicate with one another. Scholarly research communities have conversations through publications and conference presentations. Research community members in a business may share conversational information through memos, reports, and business presentations. These pieces of information are intended to be read or experienced by an audience that will respond in some way, such as publishing subsequent articles in response or sending follow-up memos.
 
@@ -73,7 +82,7 @@ These conversations are not limited to a short moment in time. One scientist mig
 
 The conversational nature of information in research communities means that even as a new member joining a community you have a voice to contribute. When you formulate responses to authors in your community, whether by citing them, evaluating them, or directly responding, you are entering the conversation. Researching is an active, not a passive, effort. It may be helpful to you to think of yourself as having a discussion with other people pursuing a similar goal when you create information and texts in a research community.
 
-# Genres, Formats, and Media
+## Genres, Formats, and Media
 
 Research communities use and create information that comes in particular genres. Sometimes we think of genres as works sharing common goals and internal features, like motifs. In artistic literary works, you may associate the term genre with horror, comedy, tragedy, or romance. John Swales defines genre as “a class of communicative events, the members of which share some set of communicative purposes…[and] patterns of similarity in terms of structure, style, content and intended audience” (58). In her chapter, “Navigating Genres,” Kerry Dirk proposes thinking of genres practically as a writer. Dirk says that we can start to figure out how to compose a type of text that is new to us by looking for other examples of the genre---similar types of texts written in response to similar situations (250). That way, we can see what strategies other writers have used to achieve a goal that we share. Genre, in a research community, applies to the type of information the research community members post. For example, in scholarly research communities members might create lab reports, scholarly articles, and conference presentations.
 
@@ -81,17 +90,17 @@ Closely tied to the idea of genre is format, and sometimes the words are used in
 
 Finally, information in research communities is shared in a common medium. Medium refers to material of the information. For example, a book can exist in either a digital or a paper medium. A movie can be in a streaming digital file, on a DVD or Blu-Ray disk, or even a VHS tape. Many types of information are now in digital media available online, and so the distinction of medium is less notable than it used to be. Most research communities, even if they produce information in physical media such as paper books or journals, now also produce the same items in a digital medium as well.
 
-# Specific Terminologies
+## Specific Terminologies
 
 Research communities use specific terminologies because groups of people doing research use precise terms to refer to things in ways that other groups of people would find meaningless or for which they would use other terms. For example, in the gaming community people might use the term “spawn” to talk about a character regenerating after it dies. Outside of the gaming community, “spawn” refers to the offspring of amphibians or fish. Likewise, in the medical community doctors, nurses, and researchers use the term “otitis media,” where members of the general population would say “middle ear infection.” Medical professions use specific words for medical conditions that the general public does not use. Understanding the lexis used research communities is necessary not only for understanding and participating in the community, but for finding information as well. If you went to a library database and searched for just “middle ear infection” and not “otitis media” as well, you would miss finding many scholarly articles, because “otitis media” is a term that medical researchers writing articles use in scholarly journals. Since medical research communities use scientific language in much of their writing, it is necessary to use those terms as well in order to find and use information about those topics.
 
-# Expertise
+## Expertise
 
 Research communities have experts who lead the community in providing information that is considered reliable by that community. In order to provide this type of mentorship, there need to be a sufficient number of experts to balance less experienced members in the group. What counts as expertise is determined by the members of the research community, and those standards can vary from one group to the next (ACRL *Framework*). For some research communities, lived experiences are necessary for expertise. For other groups, it may be some type of education or training. In yet other groups public successes may be the criteria for expertise. It is the members of the research community that decide what counts. For example, in the case of a YouTube research community, someone who has not created a successful YouTube channel might not be considered an expert, while someone who has a large number of subscribers might be. With doctors, expertise comes through a combination of education (a medical degree, and in some cases a Ph.D.) and hands-on training (a residency).
 
 As you participate in a research community, pay attention to what criteria community members use to evaluate expertise. Determining those factors will help you figure which voices stand out as being reliable sources of information. Figuring out those criteria, when it is having a certain type of training, or using a certain type of research method, or demonstrating previous experience will help you as you develop as a member of that community.
 
-# Ethical Norms
+## Ethical Norms
 
 Groups of people doing research have ethical codes about how information can be used and shared in that community. For example, in medical research groups patient information must not be publicly released, both by law and by moral code. In the YouTube community, creators are careful to respect intellectual property and copyright laws, so copying someone else’s video and uploading it as your own is considered unethical. It is also a copyright violation. In the academic world, plagiarism, or using someone’s words or ideas without giving them credit, is a serious offense.
 
@@ -103,7 +112,15 @@ Anyone looking to join a research community can look for the laws, best practice
 
 Let’s play out what these features actually mean, and how you can use your understanding of research communities to find and share knowledge. We’ll use an anecdote about joining a new research community from Cassie (one of the co-authors of this chapter) to work through the process of identifying the features of a specific research community.
 
-> Cassie: A couple of years ago, a friend and I wanted to start our own podcast. As we started planning, I realized there is so much more that goes into building a podcast. It involves a lot of research, about both the topics discussed in the podcast itself and the art of creating a successful podcast. Sometimes I start at Wikipedia to get an overview of the topic, then follow the links at the bottom of the page to more stable and reliable sources[^3]. But researching a more complex concept is a bit trickier---what I was looking for was not just information, but a community of information. When beginning a podcast, you need to consider who your audience will be, and where or how they will listen. You need to have a good title and a quick and catchy tagline. You need to decide how long to make your episodes, if you want to have seasons, and so much more. And the research! I wanted to talk about animals, and I knew that I wanted to use reliable information and show that their listeners could trust my cohost and me. But what research sources are appropriate to use in a podcast made for all ages? And how the heck do you cite research in a podcast? You definitely can’t use an MLA in-text citation and Works Cited page! I had educated guesses for a lot of this, but that wasn’t going to cut it. I needed to hear from the experts. I needed to find out where podcasters share personal experiences, best practices, and tips and strategies. I needed to see where they communicate with each other. I also needed to learn where they do their research on podcasting---what sources exist and are considered reliable and trustworthy for sharing expert knowledge about how to podcast. What it came down to was that my cohost and I were going to have to learn how to create media in a genre that was new to us, and to do so, we would need to find the communities of knowledge about this genre. So before we even recorded our first episode, I started searching for research communities focused on podcasting. I found several great groups on Facebook and communities on Twitter, and after lurking for a bit to see how people talked to each other and what sorts of information and feedback they shared, I started engaging in two groups: *Underdog Podcasts* and the *Lady Pod Squad*. Both were extremely open to offering kind advice to newbies. The members shared advice, asked questions, linked to interesting resources, and carried on constructive discussions. The posters weren’t just trying to promote their own podcasts and get more listeners from the group; they were making connections, building collaborations, and working together so that everyone could create better podcasts. Participating in these locations of podcast research communities helped me and my cohost take that final leap into recording. Two years later, I am an active member of both of these groups, still learning from the other members, but helping to contribute to that shared goal of creating excellent podcasts. What I found in these groups were communities where people share information and strategies for researching - places that, like the discourse communities, help people to engage in discussing, learning, and building knowledge about a field or a topic.
+> Cassie: A couple of years ago, a friend and I wanted to start our own podcast. As we started planning, I realized there is so much more that goes into building a podcast. It involves a lot of research, about both the topics discussed in the podcast itself and the art of creating a successful podcast. Sometimes I start at Wikipedia to get an overview of the topic, then follow the links at the bottom of the page to more stable and reliable sources[^3]. But researching a more complex concept is a bit trickier---what I was looking for was not just information, but a community of information.
+>
+> When beginning a podcast, you need to consider who your audience will be, and where or how they will listen. You need to have a good title and a quick and catchy tagline. You need to decide how long to make your episodes, if you want to have seasons, and so much more. And the research! I wanted to talk about animals, and I knew that I wanted to use reliable information and show that their listeners could trust my cohost and me. But what research sources are appropriate to use in a podcast made for all ages? And how the heck do you cite research in a podcast? You definitely can’t use an MLA in-text citation and Works Cited page!
+>
+> I had educated guesses for a lot of this, but that wasn’t going to cut it. I needed to hear from the experts. I needed to find out where podcasters share personal experiences, best practices, and tips and strategies. I needed to see where they communicate with each other. I also needed to learn where they do their research on podcasting---what sources exist and are considered reliable and trustworthy for sharing expert knowledge about how to podcast.
+>
+> What it came down to was that my cohost and I were going to have to learn how to create media in a genre that was new to us, and to do so, we would need to find the communities of knowledge about this genre. So before we even recorded our first episode, I started searching for research communities focused on podcasting. I found several great groups on Facebook and communities on Twitter, and after lurking for a bit to see how people talked to each other and what sorts of information and feedback they shared, I started engaging in two groups: *Underdog Podcasts* and the *Lady Pod Squad*. Both were extremely open to offering kind advice to newbies. The members shared advice, asked questions, linked to interesting resources, and carried on constructive discussions. The posters weren’t just trying to promote their own podcasts and get more listeners from the group; they were making connections, building collaborations, and working together so that everyone could create better podcasts.
+>
+> Participating in these locations of podcast research communities helped me and my cohost take that final leap into recording. Two years later, I am an active member of both of these groups, still learning from the other members, but helping to contribute to that shared goal of creating excellent podcasts. What I found in these groups were communities where people share information and strategies for researching - places that, like the discourse communities, help people to engage in discussing, learning, and building knowledge about a field or a topic.
 
 Thinking about research communities and the features of research communities is useful for when you need to conduct research in a field that is new to you or contribute to the creation and exchange of information in a field in ways you haven’t previously. Asking yourself some questions and looking to see where the answers might be found will help you find your footing and feel confident about entering into new research communities. In order to engage in a research community, you can analyze the features of the community as Cassie does in this example, and teach yourself how members of the community create and share information in specific locations, how they use genres, media and formats, who the experts in the community are and how to recognize their credibility, what terminology they use, and what their ethical norms are for creating, sharing and using information
 
@@ -135,9 +152,9 @@ Dirk, Kerry. “Navigating Genres.” *Writing Spaces: Readings on Writing*, edi
 
 McClure, Randall. “Googlepedia: Turning Information Behaviors into Research Skills.” *Writing Spaces: Readings on Writing*, edited by Charles Lowe and Pavel Zemliansky, vol. 2, Parlor Press, 2011. https://www.writingspaces.org/ mcclure--googlepedia.
 
-Melzer, Dan. “Understanding Discourse Communities.” *Writing Spaces: Readings* *on Writing*, edited by Dana Driscoll, Mary Stewart, and Matthew Vetter, vol. 3, Parlor Press, 2020, https://writingspaces.org/node/1714.
+Melzer, Dan. “Understanding Discourse Communities.” *Writing Spaces: Readings on Writing*, edited by Dana Driscoll, Mary Stewart, and Matthew Vetter, vol. 3, Parlor Press, 2020, https://writingspaces.org/node/1714.
 
-Purdy, James P. “Wikipedia Is Good for You!?” *Writing Spaces: Readings on* *Writing*, edited by Charles Lowe and Pavel Zemliansky, vol. 1, Parlor Press, 2010. https://www.writingspaces.org/sites/default/files/purdy--wikipedia-isgood-for-you.pdf.
+Purdy, James P. “Wikipedia Is Good for You!?” *Writing Spaces: Readings on Writing*, edited by Charles Lowe and Pavel Zemliansky, vol. 1, Parlor Press, 2010. https://www.writingspaces.org/sites/default/files/purdy--wikipedia-isgood-for-you.pdf.
 
 Swales, John M. Genre Analysis: English in Academic and Research Settings. Cambridge UP, 1990.
 
@@ -149,7 +166,14 @@ Teaching students about research communities will work best when they already ha
 
 # Discussion Questions
 
-1. The authors begin the chapter with an example of a research community. What is a research community that you participate in? How does it meet the following criteria: • Where is information in the community created and shared? • What questions and conversations are people in this community sharing? • What genres do researchers use when they create information? Are there multiple genres? Multiple formats or media? • What are the particular terms that this community uses to refer to objects, events, or ideas? • Who are the experts in the community? Why are they considered experts? • What are the values and norms about research and information in the community?
+1. The authors begin the chapter with an example of a research community. What is a research community that you participate in? How does it meet the following criteria:
+
+   - Where is information in the community created and shared?
+   - What questions and conversations are people in this community sharing?
+   - What genres do researchers use when they create information? Are there multiple genres? Multiple formats or media?
+   - What are the particular terms that this community uses to refer to objects, events, or ideas?
+   - Who are the experts in the community? Why are they considered experts?
+   - What are the values and norms about research and information in the community?
 
 2. Discourse Community or Research Community? In a small group, share examples of communities you participate in---one example could be your writing course! Review the criteria for discourse communities and the criteria for research communities in the chapter. Decide as a group which of the examples shared by group members are discourse communities and which are research communities.
 
@@ -161,16 +185,26 @@ Teaching students about research communities will work best when they already ha
 
 Students can conduct research community analyses on a variety of different scales. For an in-class assignment, ask students to fill out the following analysis table.
 
-Table 3. Research Community Analysis Table Research Community Analysis Table Research Community Questions Does the community create and share information in cycles and specific locations? Where? Does the community create and share information in a conversational way? How? Research Community Analysis Table What particular genres, formats, and media do the community members use? Does the community use specialized terminology? Like what? Are there experts in researching in the community? What qualifies as expertise? Does the community have ethical norms for the creation and sharing of information? Like what?
+Table 3. Research Community Analysis Table
+
+| Research Community Analysis Table |  |
+| --- | --- |
+| Research Community Questions |  |
+| Does the community create and share information in cycles and specific locations? Where? |  |
+| Does the community create and share information in a conversational way? How? |  |
+| What particular genres, formats, and media do the community members use? |  |
+| Does the community use specialized terminology? Like what? |  |
+| Are there experts in researching in the community? What qualifies as expertise? |  |
+| Does the community have ethical norms for the creation and sharing of information? Like what? |  |
 
 Students might also have questions about how discourse communities and research communities differ. After asking students to explore the questions above individually or with a small group, pose this as a discussion question. You can open that question up to the class, asking them to use examples from the reading and also from their own experiences in order to see how discourse and research communities intersect and where they diverge.
 
 Students can also explore research communities as a longer stand-alone assignment wherein a final project might be a paper, video, or infographic demonstrating how a particular community meets the criteria for a research community. Alternatively, a research community analysis can be used as process-work for a larger assignment such as a literature review or for a more nuanced take on an annotated bibliography assignment.
-
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
 
 [^1]: Research communities are an adaptation of Swales’ work about discourse communities (24-27) that is integrated with the *Framework for Information Literacy for Higher Education*.
 
 [^2]: Discourse community text is adapted from Swales (24-27). Research community text is adapted from the *Framework for Information Literacy for Higher Education*.
 
 [^3]: Wikipedia can be a good point for beginning research projects, as James Purdy notes in “Wikipedia Is Good for You?!” (209). This is the familiar topic research journey that Randall McClure discussed in “Googlepedia: Turning Information Behaviors into Research Skills,” and it serves many students very well when researching and writing a topic-focused research paper.
+
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

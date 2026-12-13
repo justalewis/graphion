@@ -2,12 +2,11 @@
 title: 'Technical, Scientific, and Business Presentations: Strategies for Success'
 author:
 - name: Darina M. Slattery
-abstract: Throughout your time in college, you are likely to be asked to develop presentations, either on your own or with project team members.[^1] While many students find giving presentations stressful, the more practice you can get the better, because you are likely to have to give one or more presentations in your professional life. For example, if you end up working as a scientific or technical writer, you might have to give a presentation to the project manager about the status of a documentation project you are working on (perhaps some of your colleagues are not submitting their drafts on time, or perhaps you have identified some inconsistencies in writing style that need to be addressed). Or, if you end up working as a training needs analyst in a large technology corporation, you might have to give a presentation to management about employees’ training needs, while also outlining some solutions that will help meet those training needs.
 short-title: Technical, Scientific, and Business Presentations
-short-authors: Slattery
+short-authors: Darina M. Slattery
 volume: 6
 year: 2024
-start-page: 162
+start-page: 153
 chapter-number: 8
 source-file: 8Slattery.pdf
 volume-title: Technical Writing Spaces 6
@@ -17,17 +16,22 @@ teacher-resources: separate
 images-of-text:
 - figure-p007-1.jpg
 - figure-p008-1.jpg
+start-page-locked: true
+teacher-start-page: 169
 ---
 
-As a technical or scientific writer, you will need to be able to prepare different kinds of documents to meet the needs of audiences who have varying needs and goals. Presentations are often extensions of other technical writing ‘products,’ such as technical reports, product specifications, and user manuals, so you will need to think carefully about the purpose of your presentation and adapt the content, and your approach, accordingly. For example, a technical report about a new vaccine that is written for people in medical fields would need to provide detailed information about the vaccine (the ingredients, possible side effects, and the results of the clinical trials), whereas an oral presentation about that technical report might only summarize the *key* findings from the clinical trials, if the goal was to encourage the general public to get vaccinated. In other words, you need to
+Throughout your time in college, you are likely to be asked to develop presentations, either on your own or with project team members.[^1] While many students find giving presentations stressful, the more practice you can get the better, because you are likely to have to give one or more presentations in your professional life. For example, if you end up working as a scientific or technical writer, you might have to give a presentation to the project manager about the status of a documentation project you are working on (perhaps some of your colleagues are not submitting their drafts on time, or perhaps you have identified some inconsistencies in writing style that need to be addressed). Or, if you end up working as a training needs analyst in a large technology corporation, you might have to give a presentation to management about employees’ training needs, while also outlining some solutions that will help meet those training needs.
 
-provide different levels of detail, and present your content differently, in an oral presentation that is based on a technical report.
+As a technical or scientific writer, you will need to be able to prepare different kinds of documents to meet the needs of audiences who have varying needs and goals. Presentations are often extensions of other technical writing ‘products,’ such as technical reports, product specifications, and user manuals, so you will need to think carefully about the purpose of your presentation and adapt the content, and your approach, accordingly. For example, a technical report about a new vaccine that is written for people in medical fields would need to provide detailed information about the vaccine (the ingredients, possible side effects, and the results of the clinical trials), whereas an oral presentation about that technical report might only summarize the *key* findings from the clinical trials, if the goal was to encourage the general public to get vaccinated. In other words, you need to provide different levels of detail, and present your content differently, in an oral presentation that is based on a technical report.
 
 This chapter will outline the key phases of presentation development and delivery, and how best to go about them, with reference to theory and practice from the disciplines of technical communication and information design. While the purpose of this chapter is to prepare you for workplace presentations, some of the examples will refer to classroom presentations too, as that is where you will initially develop your presentation skills.
 
 The key phases discussed in this chapter will include:
 
-> • Identifying the audience and the purpose of the presentation • Choosing presentation tools • Developing the presentation • Delivering the presentation
+- Identifying the audience and the purpose of the presentation
+- Choosing presentation tools
+- Developing the presentation
+- Delivering the presentation
 
 These phases are key to developing effective presentations, because they allow you to address the needs of the audience (who they are and what they need to hear/learn), choose appropriate tools to convey the message of the presentation, apply best principles to the design and development of that presentation, and deliver the presentation in an effective way. As a presentation will often accompany other forms of documentation, the other skills you learn throughout this handbook will also help you to fine tune your presentation skills.
 
@@ -35,7 +39,10 @@ These phases are key to developing effective presentations, because they allow y
 
 In this section, we will consider the following ideas:
 
-• Audience demographics • Audience interests • Audience expectations • The purpose and scope of the presentation
+- Audience demographics
+- Audience interests
+- Audience expectations
+- The purpose and scope of the presentation
 
 This focus is key, for before you can begin to develop a presentation, you need to find out as much as possible about your target audience. Are you presenting to peers who have similar interests and abilities to you, to your professors, or to workplace colleagues?
 
@@ -49,7 +56,10 @@ Throughout your college and professional life, you might hear people say ‘know
 
 In this section, we will consider the following factors:
 
-> • The available software you can use for creating or giving presentations • Your technical proficiency (skills) with such software • Whether or not you are using a free trial version of the software • Output file formats available from different software
+- The available software you can use for creating or giving presentations
+- Your technical proficiency (skills) with such software
+- Whether or not you are using a free trial version of the software
+- Output file formats available from different software
 
 Such factors are important, for there are many commercial applications on the market, as well as free-to-download applications that you can use to develop presentations. Most tools offer similar features, including the ability to insert text, images, and other media, and to add special effects such as transitions (e.g., slides that fade in/out) and animations.
 
@@ -59,17 +69,32 @@ While there are many elaborate tools out there, you should consider the tools yo
 
 If you need to use software that you don’t currently have a license for, you may be able to download a free trial version. However, it’s important to note that these tend to have time limits (typically 30-60 days) and/ or feature limitations (e.g., you might not have access to the full range of features or there might be limits on the number of presentations you can save). But quite often the free trials will suffice for college presentations, which typically only span a few weeks. For workplace presentations, you should ideally have access to the full version, with no feature limitations, so you will need to check this out with your I.T. department.
 
+::: {.tip}
+**Useful tip:** Don’t install a trial version until you are ready to start working on the presentation and make sure the trial license will remain valid until your deadline.
+:::
+
 You need to find out if your target audience (this could be your professor or an employer) has requested specific file formats. Typically, Microsoft PowerPoint presentations have a ppt or pptx filename extension, but sometimes you may be asked for a pdf file, which can be viewed in a Web browser. Fortunately, PowerPoint enables you to export ppt files as pdf files, so that won’t be an issue. Google Slides also enables you to save presentations in ppt or pptx formats. If you are giving a live presentation, you should also ensure that the software you have used will work in the presentation venue---I’ve attended a number of presentations over the years where the presenter did not check this beforehand and was unable to show their presentation slides (also known as a slide deck). We will talk more about technology considerations later in this chapter.
+
+::: {.tip}
+**Useful tips:**
+
+- Check out the room facilities a few days before your live presentation to make sure you will have access to the software you are using. Ideally, do a trial run beforehand, to ensure your presentation displays as intended. You don’t want any surprises on the day!
+- If you cannot access the venue before your live presentation, save your file in a variety of common formats (e.g., ppt and pdf) to give yourself a greater chance of your presentation working as intended.
+- Bring a copy of your presentation with you on a USB (pen) drive but also email yourself a copy in case the USB drive fails to work. Being prepared will also boost your confidence.
+:::
 
 # Developing the Presentation
 
 In this section, we will consider the following questions:
 
-> • How should you structure technical, scientific, and business presentations? • What are the considerations for writing style and tone? • How should the information be designed, in terms of text formatting, use of color, and incorporation of tables, charts, and diagrams? • What are the advantages and disadvantages of using presentation templates?
+- How should you structure technical, scientific, and business presentations?
+- What are the considerations for writing style and tone?
+- How should the information be designed, in terms of text formatting, use of color, and incorporation of tables, charts, and diagrams?
+- What are the advantages and disadvantages of using presentation templates?
 
 Let’s look at each of these topics in a bit more detail.
 
-# Structuring the Presentation
+## Structuring the Presentation
 
 A presentation typically comprises three sections: an opening, a body, and a closing. In the opening, you should first gain the attention of your audience by providing some context for the presentation you are giving. For example, if you are giving a presentation to your professor about your team’s brochure redesign assignment, you might present a screenshot of the finished brochure on the opening slide. In the opening section, you should also outline what the presentation will cover---think of this outline slide as a ‘table of contents’ for what will follow and present it in bullet points, rather than in paragraph format. The goal of the opening is to capture the attention of the audience and let them know what you are going to address in your presentation.
 
@@ -77,9 +102,13 @@ In the body of your presentation, you present the main message. Continuing with 
 
 In the closing section, you should wrap up your presentation by summarizing the key points of the presentation. Students sometimes struggle with summaries, as they’re not sure which points to repeat and which ones to leave out. Imagine that your audience will only look at the summary---what are the key points (findings) they must take away? What lessons will they learn? What are the next points of action? You also need to make it clear to your audience that you have finished the presentation, to avoid any awkward moments of silence at the end. One way to do this is by closing with the statement ‘Thank you for your attention. Have you any questions?’ We will talk more about delivery and how to wrap up a live presentation, in a later section.
 
-# Writing and Formatting the Presentation
+## Writing and Formatting the Presentation
 
 Once you have picked your presentation tool, start laying out your slide deck. Many tools offer templates, which are pre-defined designs that you can customize to your own use. Templates are really useful if you are caught for time, do not have good design skills, or just want to get inspiration. Usually, the templates and design ideas are informed by good practice, so you can be reasonably confident that the type style, sizes, and colors work well together.
+
+::: {.tip}
+**Useful tip:** Presentation software templates are a great starting point if you are looking for inspiration about colors and typography that work well together. Even if you’re not creating a presentation, you can look at the color schemes and layouts that have been built into the templates to get ideas for your other documentation projects.
+:::
 
 While templates are always an option, you might prefer to design your own layout; if so, you should keep the following guidelines in mind:
 
@@ -91,12 +120,16 @@ Finally, limit the amount of text you place on each slide. You may have heard th
 
 As discussed earlier, the tone you adopt and the language you use should be informed by the audience you are addressing. If the audience comprises people who might not be experts in your discipline or field, or who may be non-native English speakers, you should avoid using jargon, colloquialisms, clichés, and acronyms.
 
+::: {.tip}
+**Useful tip:** Plain English is a style of writing that ensures the content is more readily understood by everyone. You can read about the Federal Plain English Guidelines at https://plainlanguage.gov/guidelines/.
+:::
+
 In Figure 8.2, note how a table has been used to present essentially the same information as Figure 8.1, but in a more user-friendly way. It is better to use a table to present multiple numerical values as you can present the information in a relatively small space and the audience will find it easier to compare the values (Rubens 336-337). A table will also help you during your presentation as you won’t have to remember the data and can elaborate on what the data means, in your own words.
 
-![A slide headed Rationale for the Typography Choices, filled with a single dense paragraph: that blue, hex 00A6FF, was chosen for main headings and sub-headings because it matches the original brochure's logo and contrasts well with white, that body text and figure captions were black, hex 000000, and that the sizes used were 30 for main headings, 24 for sub-headings, 20 for body text and 16 for figure and table captions.](assets/figure-p007-1.jpg)\
+![A slide headed Rationale for the Typography Choices, filled with a single dense paragraph: that blue, hex 00A6FF, was chosen for main headings and sub-headings because it matches the original brochure's logo and contrasts well with white, that body text and figure captions were black, hex 000000, and that the sizes used were 30 for main headings, 24 for sub-headings, 20 for body text and 16 for figure and table captions.](assets/figure-p007-1.jpg){width=276.0pt}\
 Figure 8.1: Example of a Poorly Designed Slide
 
-![The same slide redesigned: the heading kept, the paragraph replaced by a four-row table with columns for type size and type colour. Main headings 30, hex 00A6FF. Sub-headings 24, hex 00A6FF. Main body text 20, hex 000000. Figure and table captions 16, hex 000000. A bracket at the right notes that to make this more appealing the first two rows would be shown in blue type.](assets/figure-p008-1.jpg)\
+![The same slide redesigned: the heading kept, the paragraph replaced by a four-row table with columns for type size and type colour. Main headings 30, hex 00A6FF. Sub-headings 24, hex 00A6FF. Main body text 20, hex 000000. Figure and table captions 16, hex 000000. A bracket at the right notes that to make this more appealing the first two rows would be shown in blue type.](assets/figure-p008-1.jpg){width=276.0pt}\
 Figure 8.2: Example of an Improved Slide Design
 
 You can often use figures, diagrams, and charts to explain complex concepts and to appeal to attendees who prefer visuals to text. If you are presenting the results of a survey, for example, you might use a pie chart or bar graph to convey the data, rather than present the figures on their own. If you are presenting a workflow or process, a flowchart can work well.
@@ -107,9 +140,14 @@ When choosing graphics, try to avoid using clipart (particularly in workplace pr
 
 Use blank space as a design feature. Fortunately, it doesn’t cost any more to add another slide (unlike printing additional pages in a hard copy of a document!) so don’t be afraid to spread a topic over multiple slides. It’s easier on the eye if there is a healthy blend of text, visuals, and blank space, so be generous with the margins too (top, bottom, left, and right).
 
-You should carefully consider the colors you use in your presentation. If you are giving a classroom presentation, you may have flexibility in the colors you use, or you might find some inspiration in the theme of your presentation. For example, a presentation about a brochure assignment
+You should carefully consider the colors you use in your presentation. If you are giving a classroom presentation, you may have flexibility in the colors you use, or you might find some inspiration in the theme of your presentation. For example, a presentation about a brochure assignment might incorporate similar color schemes to those used in the brochure. In a workplace setting, the corporation might already have pre-determined templates that you must use, which will usually be aligned with other corporate materials. But in the absence of corporate templates, you should use professional looking templates that use *appropriate* type styles and colors.
 
-might incorporate similar color schemes to those used in the brochure. In a workplace setting, the corporation might already have pre-determined templates that you must use, which will usually be aligned with other corporate materials. But in the absence of corporate templates, you should use professional looking templates that use *appropriate* type styles and colors.
+::: {.tip}
+**Useful tip:** If a topic needs to span more than one slide, you can use a convention like this for the slide headings, where ‘1 of 2’ means the first slide of 2 on that topic:
+
+- Rationale for the typography choices (1 of 2)
+- Rationale for the typography choices (2 of 2)
+:::
 
 Regardless of templates and corporate guidelines, you should always ensure that your color choices provide sufficient contrast. Black text on a white background provides maximum contrast, but it can look very stark, so you might like to consider dark shades of grey or navy type on an offwhite, cream, or pale-yellow background. You may need to experiment with a number of color combinations to get it ‘just right’. You should also bear in mind that some colors have cultural connotations that will deem them inappropriate.
 
@@ -121,15 +159,30 @@ Attendees with dyslexia will benefit greatly from appropriate font choices---san
 
 Finally, you can help attendees who are hard of hearing by wearing a microphone and speaking clearly and slowly. Attendees who are deaf will benefit from receiving copies of your presentation notes in advance, so they can follow the presentation in text form.
 
+::: {.tip}
+**Useful tips:**
+
+- This article outlines color and cultural design considerations: https://www.webdesignerdepot.com/2012/06/color-and-cultural-design-considerations/.
+- You can read about color blindness on this website: https://www.colourblindawareness.org/colour-blindness/.
+- You can test your own color vision on this website: https://enchroma.com/pages/color-blind-test.
+- Many presentation tools can check for common accessibility issues such as missing alt text and poor contrast between foreground and background. Look for ‘accessibility’ features.
+- This website, by the World Wide Web Consortium, offers useful tips for writing, designing, and developing accessible content: https://www.w3.org/WAI/design-develop/.
+:::
+
 # Delivering the Presentation
 
 In this section, we will consider the following questions:
 
-> • What are the most important technology and room facility considerations when delivering a synchronous, in-person presentation? • Why is it important to do rehearsals before a live presentation? • What are the different styles of delivery? • How can presenters plan for interaction? • How should you use supplementary resources and follow-up with attendees? • What are the additional considerations when delivering a synchronous, virtual presentation?
+- What are the most important technology and room facility considerations when delivering a synchronous, in-person presentation?
+- Why is it important to do rehearsals before a live presentation?
+- What are the different styles of delivery?
+- How can presenters plan for interaction?
+- How should you use supplementary resources and follow-up with attendees?
+- What are the additional considerations when delivering a synchronous, virtual presentation?
 
 These factors are key to giving effective presentations that address many of the items noted in the previous sections of this chapter.
 
-# Technology and Room Facility Considerations
+## Technology and Room Facility Considerations
 
 As mentioned earlier in the section on choosing tools, you need to make sure that your presentation will run in the presentation room, as not every PC has the same setup as yours. To give you time to sort out any unexpected issues, you should test-run your presentation a few days before the live presentation. You should also ensure that you know how to operate the overhead projector, as some venues use remote controls to operate overhead displays, and they can take a little getting used to.
 
@@ -139,7 +192,7 @@ Ideally, you should also do a sound check before the live event by asking a coll
 
 If you are comfortable using a pointer device, you might want to consider using one. These devices usually come in two parts---one part plugs into the USB drive and you hold the other in your hand. You can use the pointer to highlight areas on the screen (they usually have a red LED light) and also to progress through your slides---this latter feature is particularly useful if you need to move around the room during your presentation, as you won’t have to rush back to the PC to advance the slide deck every time. We will talk more about styles of delivery later in this chapter.
 
-# Rehearsing the Presentation
+## Rehearsing the Presentation
 
 I have been giving presentations at conferences for twenty years, but I still feel nervous beforehand. I even feel nervous before giving a lecture, but I usually know *that* audience, so the nerves tend to dissipate sooner! I find the best way to deal with stage fright is to spend time developing the presentation and practicing it multiple times.
 
@@ -147,7 +200,7 @@ It is important to time your presentation also, to make sure you have enough to 
 
 You should also factor in time for questions at the end. Sometimes, the audience will not have any questions, but it’s important to allow some time, just in case. If you are giving a presentation in college, your instructor will likely tell you how long the presentation must be and how much time you must allocate to Q&A. In a workplace setting, you should always allow time for questions, as it’s likely that you are trying to convince your audience that your proposal or approach is a good one.
 
-# Styles of Delivery
+## Styles of Delivery
 
 Have you ever attended a presentation where the presenter read their slides from start to finish? Quite often, presenters know they shouldn’t do this, but they are either too nervous to address the audience directly or they cannot remember what is on each of the slides (sometimes it is a mixture of both!). If you are going to read the slides out word-for-word, you might as well just distribute the slides to the audience by email, rather than invite them to the presentation venue.
 
@@ -155,9 +208,19 @@ There are many different presentation styles. I like to be very well prepared an
 
 If you have practiced extensively, you might feel comfortable delivering the presentation from memory, just referring back to the slides as you progress through the presentation. However, if you feel the need to have notes in your hand, that is perfectly acceptable, provided you don’t read them from start to finish. If you find yourself having to consult them regularly, take time to make eye contact with the audience as often as possible.
 
+::: {.tip}
+**Useful tips:**
+
+- At the start of the presentation, ask the attendees if they can all hear you properly. If some people are having difficulty hearing you but you don’t have a microphone, you could invite them to move further up the room if seats are still available; if not, you could present from a mid-point in the room to enable more people to hear you.
+- Don’t forget to breathe during your presentation. It will make you feel more relaxed and gives you time to gather your thoughts.
+- Feel free to take sips of water whenever you need to quench your thirst.
+- If you plan to consult your notes during the presentation, make sure the pages are numbered and correctly sequenced, so you can quickly find the page you need when you need it.
+- This website presents the eight types of presentation styles: https://blog.hubspot.com/sales/types-of-presentation-styles.
+:::
+
 Some presenters like to ‘own the room’; in other words, they like to walk around and interact closely with attendees. Other presenters (myself included) tend to use the podium as their base and move from time-totime around the top of the room, not venturing too far from the base. Either approach is acceptable once you make sufficient eye contact with attendees. For example, if you are giving attendees an overview of a software application and then want them to try the software themselves, you might walk around the room and offer one-to-one advice. It is perfectly acceptable to adopt different styles during your presentation also.
 
-# Planning for Interaction
+## Planning for Interaction
 
 I mentioned earlier that you should always allow for Q&A at the end of your presentation. Some presenters also like to give attendees the option of asking questions *during* the presentation---if this works for you, I suggest you let the attendees know at the start that you are happy to answer questions at any point during your presentation. If you would prefer attendees to wait until the end, you should also let them know. If you are not very confident giving the presentation, it might suit you better to leave all questions until the end, to avoid distractions. When someone asks a question, it is good practice to repeat the question, as some members of the audience might not have heard it; this strategy also helps you confirm that you have heard it correctly, before you respond.
 
@@ -167,11 +230,18 @@ You should also factor in the time required for interactive activities. What mig
 
 One of the biggest concerns that most presenters face is dealing with a difficult question. Rest assured that every presenter has been faced with difficult questions at one point or another. Over the years, I’ve learned two things from those experiences: 1) it’s ok not to know the answer to every question, and 2) you should admit that you don’t know the answer but that you will find out. I find that attendees are usually satisfied once you say you will get back to them afterwards with the answer (but don’t forget to do this!). Sometimes, you will remember the answer when your presentation is over, when you are more relaxed, but that’s ok too.
 
-# Using Supplementary Resources and Following Up
+## Using Supplementary Resources and Following Up
 
 Quite often, presenters like to distribute handouts during or after their presentations. You might, for example, like to distribute a hard copy of your slide deck, so participants can write notes on them during your presentation, or consult them later. As mentioned in the previous section, make sure you ask the event organizer how many people are likely to attend and bring spare copies. If you cannot print out a copy for attendees beforehand, you can offer to circulate them afterwards via email. Circulating them afterwards also enables you to follow up on any outstanding questions that could not be addressed due to time constraints.
 
-# Synchronous Virtual Presentations
+::: {.tip}
+**Useful tips:**
+
+- Most presentation tools enable you to print your slide deck in different formats e.g., one slide per page or two to six slides per page. While it will save paper if you print a large number of slides per page, you need to ensure that attendees can still read the content on the slides. I usually print two to four slides per page to ensure they are sufficiently legible.
+- If someone else is organizing the presentation, ask them to take an attendee list so you can send the supplementary resources afterwards. If not, have a sheet of paper ready and ask attendees to add their details (names and email addresses) and pass it around, during your presentation.
+:::
+
+## Synchronous Virtual Presentations
 
 Sometimes, due to travel restrictions or simple convenience, you will be asked to give a virtual presentation (also known as a webinar or videoconference), where you will not meet the attendees physically. While many of the guidelines that apply to face-to-face presentations also apply, there are additional considerations you need to bear in mind for a virtual presentation.
 
@@ -184,6 +254,18 @@ Thirdly, in terms of interaction, you need to think carefully about how your att
 Fourthly, you should also decide in advance if you want attendees to turn on their cameras or leave them off. If there are bandwidth issues, you might need to ask attendees to leave their cameras off until question time; however, the downside to this is that you may feel like there is no one in the audience, as you will not see their faces---you will likely only see thumbnail photos (if you are fortunate) or the initials of each attendee (if you are less fortunate). This kind of presentation environment takes some getting used to but rest assured that you will become more used to it in time.
 
 Finally, common issues that presenters run into during virtual presentations include faulty microphones and webcams, so make sure yours are working and try to have backup equipment if possible. You also need to familiarize yourself with the mute/unmute feature, as sometimes presenters start speaking but the audience cannot hear them (note that you might have a mute button on your microphone as well as in the presentation tool itself). Presenters also sometimes have issues sharing their slide decks with attendees, so make sure you are comfortable sharing and un-sharing files.
+
+::: {.tip}
+**Useful tips:**
+
+- Do a few trial runs of the presentation software with a colleague, to familiarize yourself with how the tool works. Delivering a presentation online can be daunting, and it can feel as though there is no one present if the cameras are off, so you need to be comfortable.
+- Make sure you are familiar with the mute/unmute features.
+- At the start of the presentation, ask the attendees if they can hear and see you. Also ask them if they can see your slide deck once you share it with the audience. If their cameras are off, they might answer via the chat area, so keep an eye on chat too.
+- Have your slide deck open in the background and close any unnecessary windows and folders just in case you accidentally share a screen you don’t intend on sharing. This happens to nearly everyone at some stage, and it can be embarrassing if you are not prepared for it.
+- Put your cell phone on mute and place a ‘do not disturb’ sign on your door, so no one disturbs you during your presentation.
+- Communicate clearly with attendees about the strategy for asking questions. If you’d prefer them to post questions in chat only and/or to hold all questions until the end, then state that clearly at the beginning of your presentation.
+- If you cannot mute all attendees before they join, then ask them to mute at the start of the presentation. It can be very distracting when attendees unmute their microphones (sometimes accidentally) while you are presenting, so you need to be ready to deal with it.
+:::
 
 # Conclusion
 
@@ -199,7 +281,7 @@ Schriver, Karen A. *Dynamics in Document Design*. John Wiley & Sons, 1997.
 
 # Teacher Resources
 
-# Overview and Teaching Strategies
+## Overview and Teaching Strategies
 
 While presentation skills are typically taught in later technical writing classes, once students have learned the foundation of technical writing and have developed their confidence as higher education students, they can be taught in an introductory class.
 
@@ -209,7 +291,7 @@ One of the key messages from this chapter is that a presentation is often an ext
 
 If presentation skills are to be taught in an introductory course, instructors may wish to reference this essay in the latter half of the course and ask students to develop a presentation that showcases how they approached an earlier assignment (e.g., how they approached a brochure or user manual assignment). In doing so, students will not only develop their presentation skills, they will also have a tangible goal for the presentation. The appendix provides a checklist that students can use when designing, developing, and delivering their own presentations.
 
-# Discussion Questions
+## Discussion Questions
 
 To engage your students with the ideas discussed in this chapter, consider having them address---individually, in small groups, or as an overall class---the following questions:
 
@@ -257,24 +339,8 @@ To engage your students with the ideas discussed in this chapter, consider havin
 |  | • If you are delivering a virtual presentation, have you familiarized yourself with the software so that you know how to mute/unmute attendees and share/un-share files? |  |
 |  | • If you are delivering a virtual presentation, have you devised a workable strategy for interaction during the presentation (e.g., should attendees ask questions in live chat only or by putting their hands up)? |  |
 
-1 This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
 
-Useful tip: Don’t install a trial version until you are ready to start working on the presentation and make sure the trial license will remain valid until your deadline.
+[^2]: You can read more about Microsoft PowerPoint at https://www.microsoft.com/en-us/ microsoft-365/powerpoint. You can access Google Docs at https://docs.google.com.
 
-2 You can read more about Microsoft PowerPoint at https://www.microsoft.com/en-us/ microsoft-365/powerpoint. You can access Google Docs at https://docs.google.com. Useful tips: • Check out the room facilities a few days before your live presentation to make sure you will have access to the software you are using. Ideally, do a trial run beforehand, to ensure your presentation displays as intended. You don’t want any surprises on the day! • If you cannot access the venue before your live presentation, save your file in a variety of common formats (e.g., ppt and pdf) to give yourself a greater chance of your presentation working as intended. • Bring a copy of your presentation with you on a USB (pen) drive but also email yourself a copy in case the USB drive fails to work. Being prepared will also boost your confidence.
-
-Useful tip: Presentation software templates are a great starting point if you are looking for inspiration about colors and typography that work well together. Even if you’re not creating a presentation, you can look at the color schemes and layouts that have been built into the templates to get ideas for your other documentation projects.
-
-Useful tip: Plain English is a style of writing that ensures the content is more readily understood by everyone. You can read about the Federal Plain English Guidelines at https://plainlanguage.gov/guidelines/.
-
-3 Pexels can be found at https://www.pexels.com. Creative Commons can be found at https://search.creativecommons.org.
-
-Useful tip: If a topic needs to span more than one slide, you can use a convention like this for the slide headings, where ‘1 of 2’ means the first slide of 2 on that topic: • Rationale for the typography choices (1 of 2) • Rationale for the typography choices (2 of 2)
-
-Useful tips: • This article outlines color and cultural design considerations: https://www. webdesignerdepot.com/2012/06/color-and-cultural-design-considerations/. • You can read about color blindness on this website: https://www.colourblindawareness.org/colour-blindness/. • You can test your own color vision on this website: https://enchroma.com/ pages/color-blind-test. • Many presentation tools can check for common accessibility issues such as missing alt text and poor contrast between foreground and background. Look for ‘accessibility’ features. • This website, by the World Wide Web Consortium, offers useful tips for writing, designing, and developing accessible content: https://www.w3.org/WAI/ design-develop/.
-
-Useful tips: • At the start of the presentation, ask the attendees if they can all hear you properly. If some people are having difficulty hearing you but you don’t have a microphone, you could invite them to move further up the room if seats are still available; if not, you could present from a mid-point in the room to enable more people to hear you. • Don’t forget to breathe during your presentation. It will make you feel more relaxed and gives you time to gather your thoughts. • Feel free to take sips of water whenever you need to quench your thirst. • If you plan to consult your notes during the presentation, make sure the pages are numbered and correctly sequenced, so you can quickly find the page you need when you need it. • This website presents the eight types of presentation styles: https://blog.hubspot.com/sales/types-of-presentation-styles.
-
-Useful tips: • Most presentation tools enable you to print your slide deck in different formats e.g., one slide per page or two to six slides per page. While it will save paper if you print a large number of slides per page, you need to ensure that attendees can still read the content on the slides. I usually print two to four slides per page to ensure they are sufficiently legible. • If someone else is organizing the presentation, ask them to take an attendee list so you can send the supplementary resources afterwards. If not, have a sheet of paper ready and ask attendees to add their details (names and email addresses) and pass it around, during your presentation.
-
-Useful tips: • Do a few trial runs of the presentation software with a colleague, to familiarize yourself with how the tool works. Delivering a presentation online can be daunting, and it can feel as though there is no one present if the cameras are off, so you need to be comfortable. • Make sure you are familiar with the mute/unmute features. • At the start of the presentation, ask the attendees if they can hear and see you. Also ask them if they can see your slide deck once you share it with the audience. If their cameras are off, they might answer via the chat area, so keep an eye on chat too. • Have your slide deck open in the background and close any unnecessary windows and folders just in case you accidentally share a screen you don’t intend on sharing. This happens to nearly everyone at some stage, and it can be embarrassing if you are not prepared for it. • Put your cell phone on mute and place a ‘do not disturb’ sign on your door, so no one disturbs you during your presentation. • Communicate clearly with attendees about the strategy for asking questions. If you’d prefer them to post questions in chat only and/or to hold all questions until the end, then state that clearly at the beginning of your presentation. • If you cannot mute all attendees before they join, then ask them to mute at the start of the presentation. It can be very distracting when attendees unmute their microphones (sometimes accidentally) while you are presenting, so you need to be ready to deal with it.
+[^3]: Pexels can be found at https://www.pexels.com. Creative Commons can be found at https://search.creativecommons.org.

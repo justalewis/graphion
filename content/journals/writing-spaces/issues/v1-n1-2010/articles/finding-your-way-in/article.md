@@ -3,18 +3,19 @@ title: '“Finding Your Way In”: Invention as Inquiry Based Learning in First 
 author:
 - name: Steven Lessner
 - name: Collin Craig
-abstract: Imagine the initial meeting of your first year writing course.* After welcoming you to the course and going over the basics, your writing instructor prompts you and the other students to reflect on how you typically begin to think about approaching a writing assignment. Several hands raise and you listen as students begin answering. One student hesitantly states that he normally waits until the last minute to think about it and stays up all night before it’s due, working away. Another student asserts that she often has trouble choosing and then narrowing down a topic. Disagreeing about this shared response, a student sitting near you asserts that he has trouble generating more supporting ideas once he has chosen a topic to explore. Still someone else states that she tries to get ideas from the readings she is supposed to write about in essays---often without success. After hearing from these students, your writing instructor tells the class that this is a good time to start talking about invention and helpful activities to use when approaching and starting a writing assignment.
-short-title: “Finding Your Way In”
-short-authors: Lessner and Craig
+short-title: Invention as Inquiry Based Learning in First Year Writing
+short-authors: Steven Lessner and Collin Craig
 volume: 1
 year: 2010
-start-page: 128
+start-page: 126
 source-file: lessner-and-craig--finding-your-way-in.pdf
 volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivs 3.0 United States License (CC BY-NC-ND 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-nd/3.0/us/
 chapter-number: 9
+start-page-locked: true
 ---
+Imagine the initial meeting of your first year writing course.[^licence] After welcoming you to the course and going over the basics, your writing instructor prompts you and the other students to reflect on how you typically begin to think about approaching a writing assignment. Several hands raise and you listen as students begin answering. One student hesitantly states that he normally waits until the last minute to think about it and stays up all night before it’s due, working away. Another student asserts that she often has trouble choosing and then narrowing down a topic. Disagreeing about this shared response, a student sitting near you asserts that he has trouble generating more supporting ideas once he has chosen a topic to explore. Still someone else states that she tries to get ideas from the readings she is supposed to write about in essays---often without success. After hearing from these students, your writing instructor tells the class that this is a good time to start talking about invention and helpful activities to use when approaching and starting a writing assignment.
 
 Your first year college writing course often becomes a primary place where new writing techniques and tools are presented to help smoothen your transition into college-level writing. We hope this chapter will encourage you to see the diverse invention possibilities available when beginning a writing assignment. For instance, have you ever felt a blank sheet of paper or empty word processing screen intently staring at you while you decide what to say? Learning potential invention activities for writing can help you feel more comfortable as a writer in college by giving you many more places to begin. As college writing teachers, we know that first year writing students have plenty of generative ideas to share and many insightful connections to make in their writing. Knowing that a wide range of invention activities are available to try out may be all you need to begin approaching writing assignments with more effectiveness, clarity and creativity.
 
@@ -22,7 +23,7 @@ In his piece entitled “Inventing Invention” from *Writing Inventions: Identi
 
 In considering your previous experiences, you may have been taught that invention “is a single art form, or a single act of creativity” (DeWitt 23). When taught in this way, readers and writers may be misled to understand invention as something that takes place in one definite moment that can’t be revisited while in the middle of writing. Viewing invention as a one time, hit or miss event does not allow the construction and development of ideas to be seen as a continuing process a writer employs throughout the act of writing. In looking at invention as a “single act,” you might miss how helpful invention can really be as an ongoing developmental practice that allows new ideas and exciting connections to be made.
 
-The invention activities we offer in this chapter will help you begin to see invention as more than formulaic correct or incorrect approaches for producing writing. We want these invention activities to be ones that you can try out and, ultimately, make your own as college readers and writers. Let us be clear in stating that no one invention activity may work for all writers. Some of these approaches for beginning your writing assignments will be more useful than others. However, each invention activity has been crafted with you in mind and as a generative way for you to begin thinking about your writing assignments. Through the invention strategies of reading rhetorically, freewriting, focused freewriting, critical freewriting, flexible outlining, bulleting, visual outlining and auditory/dialogic generative outlining, you will begin inventing in ways that stretch your writerly muscles. You will see how beginning papers can be a process that invites you as a participant to share and build on your experiences and knowledge in productive ways. And much like Professor DeWitt’s engineering father with his tools in a garage, you will learn to choose your invention tools with care when starting to write.
+The invention activities we offer in this chapter will help you begin to see invention as more than formulaic correct or incorrect approaches for producing writing**.** We want these invention activities to be ones that you can try out and, ultimately, make your own as college readers and writers. Let us be clear in stating that no one invention activity may work for all writers. Some of these approaches for beginning your writing assignments will be more useful than others. However, each invention activity has been crafted with you in mind and as a generative way for you to begin thinking about your writing assignments. Through the invention strategies of reading rhetorically, freewriting, focused freewriting, critical freewriting, flexible outlining, bulleting, visual outlining and auditory/dialogic generative outlining, you will begin inventing in ways that stretch your writerly muscles. You will see how beginning papers can be a process that invites you as a participant to share and build on your experiences and knowledge in productive ways. And much like Professor DeWitt’s engineering father with his tools in a garage, you will learn to choose your invention tools with care when starting to write.
 
 # Reading Rhetorically
 
@@ -30,31 +31,18 @@ As a college reader, finding an author’s intent is a commonly learned critical
 
 Rhetorical reading is our approach for understanding the tools that writers use to persuade or effectively communicate ideas. This critical reading approach will have you analyze, interpret, and reflect on choices that writers make to convey a thought or argument. Reading rhetorically develops critical thinking skills that not only interrogate ideas but also situates them within a rhetorical situation (context) and works towards determining how the message, intended audience, and method of delivery work together for the purpose of persuasion and effective communication. For example, when reading a New York Times op-ed about the war in Iraq, you might consider the traditional political stance the newspaper has taken on the war in the Middle East and how this might determine how Iraqi citizens are spoken for, or how visual images are used to invoke an emotion about the Muslim faith in times of war. You will find that the ability to perform specific analytical moves in your reading can make you
 
-• more aware of your own intentions as a writer;
-
-• more specific in developing methods of delivery;
-
-• and, more cognizant of how you want your intended audience
-
-> to respond to your ideas.
+- more aware of your own intentions as a writer;
+- more specific in developing methods of delivery;
+- and, more cognizant of how you want your intended audience to respond to your ideas.
 
 This critical reading exercise encourages you to think about reading as a social interaction with the writer. Take a look at an assigned reading by an author for your course. What questions might you ask the author about the writing moves that he/she makes to draw readers in?
 
 Here are some sample questions to get you started towards reading rhetorically.
 
-• How does the author organize events, evidence, or arguments
-
-> throughout the text?
-
-• What stylistic moves does the text do to draw readers in?
-
-• Does the author rely on experts, personal experience, statistics,
-
-> etc. to develop an argument or communicate an idea? Is this rhetorical approach effective?
-
-• Who might we suggest is the intended audience? How does
-
-> the author make appeals or cater her message to this audience specifically?
+- How does the author organize events, evidence, or arguments throughout the text?
+- What stylistic moves does the text do to draw readers in?
+- Does the author rely on experts, personal experience, statistics, etc. to develop an argument or communicate an idea? Is this rhetorical approach effective?
+- Who might we suggest is the intended audience? How does the author make appeals or cater her message to this audience specifically?
 
 In a writing situation that asks you to effectively communicate a specific idea to a target audience, knowing how to respond will develop your critical reading skills and provide you with effective strategies for writing in multiple genres. Having a rhetorical knowledge of how genres of writing work will also prepare you with tools for generating inquiry-based writing for multiple audiences.
 
@@ -72,23 +60,11 @@ Below is an excerpt from Gloria Anzaldua’s “How to Tame a Wild Tongue,” an
 
 Here are a few rhetorical questions you might consider asking:
 
-• What is the rhetorical situation in which Anzaldua finds her-
-
-> self using different language forms? (Rhetorical situation refers to the context, intended audience, and purpose for writing.)
-
-• Does Anzaldua’s writing attempt to invoke an emotional re-
-
-> sponse from its readers?
-
-• What makes Anzaldua credible to speak about language prac-
-
-> tices as a condition of access into a community?
-
-• Does the author make any logical appeals to persuade readers?
-
-• What assumptions about culture can we make based on the
-
-> content of Anzaldua’s text?
+- What is the rhetorical situation in which Anzaldua finds herself using different language forms? (Rhetorical situation refers to the context, intended audience, and purpose for writing.)
+- Does Anzaldua’s writing attempt to invoke an emotional response from its readers?
+- What makes Anzaldua credible to speak about language practices as a condition of access into a community?
+- Does the author make any logical appeals to persuade readers?
+- What assumptions about culture can we make based on the content of Anzaldua’s text?
 
 Asking rhetorical questions provokes a process of inquiry-based thinking that is useful for learning how to participate in academic conversations in a way that investigates the decisions writers make when they compose and arrange compositions. As you read, get in the habit of asking rhetorical questions about the composition of texts. This will further guide your prewriting process of brainstorming and frame decisions for how you might compose your own texts. Freewriting can be an initial invention exercise that begins your composing process.
 
@@ -112,13 +88,8 @@ Exercise 2
 
 Take about ten minutes to focus freewrite on one of the topics below. As with initial freewriting, write without stopping. But this time, pay closer attention to maintaining a focus and developing continuity while building upon and connecting ideas.
 
-• What writing moves can you learn from a close rhetorical read-
-
-> ing of Anzaldua’s text to compose your own text?
-
-• Write about an important language practice that you partici-
-
-> pated in or experienced that is not school related.
+- What writing moves can you learn from a close rhetorical reading of Anzaldua’s text to compose your own text?
+- Write about an important language practice that you participated in or experienced that is not school related.
 
 Kelsey, a first year writer on the university basketball team, offers an example of a focused freewrite she performed in her college writing course about learning how to talk to her baby sister.
 
@@ -130,13 +101,10 @@ Critical Freewriting
 
 Critical freewriting asks writers to think more analytically about a topic or subject for writing. When we say “critical,” we do not mean it simply as an analytical approach focused solely on creating an opposing viewpoint. We use the term critical to define a reflection process during freewriting that includes
 
-• asking questions
-
-• responding
-
-• engaging with opposing points of view
-
-• developing new perspectives and then asking more questions
+- asking questions
+- responding
+- engaging with opposing points of view
+- developing new perspectives and then asking more questions
 
 Critical freewriting gives you permission to grapple with an idea and even explore the basis for your own beliefs about a topic. It involves going beyond writing freely about a subject, and placing it in relationship to larger existing conversations. For example, you might ask, “How does my stance on teenage pregnancy align with existing viewpoints on abortion?” or “What are the consequences for sex education in high schools?” Critical freewriting provides you the opportunity to use reflection and inquiry as inventive strategies towards exploring multiple angles into a writing topic.
 
@@ -150,13 +118,8 @@ Exercise 3
 
 Spend ten minutes critical freewriting on one of the following topics.
 
-• What is a type of writing that you do that is not school related?
-
-> How does your knowledge about the context (people, place, or occasion) of writing determine how you communicate in this writing situation?
-
-• How has writing contributed to your experiences as a mem-
-
-> ber of an online community (ex. Facebook, Twitter, writing emails)?
+- What is a type of writing that you do that is not school related? How does your knowledge about the context (people, place, or occasion) of writing determine how you communicate in this writing situation?
+- How has writing contributed to your experiences as a member of an online community (ex. Facebook, Twitter, writing emails)?
 
 Critical freewriting encourages recursive thinking that enables you to create a body of ideas and to further decide which ones might be worth researching and which themes might work together in constructing a coherent, yet flexible pattern of ideas. We value flexibility because we believe it complements how ideas are never final and can always be revised or strengthened. Flexible outlining enables this process of ongoing revision, no matter what writing stage you are in.
 
@@ -168,25 +131,11 @@ Bulleting
 
 After generating a body of ideas from freewriting, bulleting your ideas can be the next step towards conceptualizing a map of your writing project. Organizing your thoughts in bullets can generate possibilities for how you might sequence coherent streams of ideas, such as main points, examples, or themes. For instance, if you chose to critically freewrite about writing that is not school related as prompted in Exercise 3 above, itemizing the ideas in your response through bulleting allows you to isolate prospective themes and decide if they are worth exploring. Below is an example bulleted list generated from the above critical freewriting demonstration about text messaging as an alternative writing practice.
 
-• Text messaging allows me to keep in touch with those I am
-
-> close to that live far away and nearby me as well.
-
-• Text messaging is a kind of writing that I use everyday in situ-
-
-> ations, like when I’m bored with schoolwork.
-
-• Text messaging is very similar to instant messaging in how
-
-> it avoids weird silences that happen in face-to-face or phone conversations.
-
-• Text messaging may create bad habits of passivity that might
-
-> cause missing out on human interaction.
-
-• Text messaging does not allow emotions to be fully understood
-
-> like listening to someone’s audible voice.
+- Text messaging allows me to keep in touch with those I am close to that live far away and nearby me as well.
+- Text messaging is a kind of writing that I use everyday in situations, like when I’m bored with schoolwork.
+- Text messaging is very similar to instant messaging in how it avoids weird silences that happen in face-to-face or phone conversations.
+- Text messaging may create bad habits of passivity that might cause missing out on human interaction.
+- Text messaging does not allow emotions to be fully understood like listening to someone’s audible voice.
 
 Visual Outlining
 
@@ -202,24 +151,19 @@ Exercise 4
 
 Take some time to draw your own visual outline using the ideas developed from your critical freewriting. Think about reoccurring cen-
 
-![A mind map growing upward from a single rounded box at the foot reading Text Messaging As Alternative Writing. Four branches rise from it. Social Impacts carries reduces social anxiety and texting versus talking; Other Values carries entertainment, efficiency and literacy; Personal Experiences carries in college and back home; Keeping in Touch carries family and friends.](assets/figure-p014-1.png)\
+![A mind map growing upward from a single rounded box at the foot reading Text Messaging As Alternative Writing. Four branches rise from it. Social Impacts carries reduces social anxiety and texting versus talking; Other Values carries entertainment, efficiency and literacy; Personal Experiences carries in college and back home; Keeping in Touch carries family and friends.](assets/figure-p014-1.png){width=297.0pt}\
 Figure 1. Tree Outline
 
 tral theme(s) that surface. Decide which ones can be foundational in building supporting arguments or potential alternative perspectives.
 
 Reflection
 
-• From looking at your visual outline, what directions might you
-
-> first consider pursuing in the process of developing and organizing an essay?
-
-• In what ways did using an image as a medium for outlining
-
-> allow you to think about how you might arrange your ideas?
+- From looking at your visual outline, what directions might you first consider pursuing in the process of developing and organizing an essay?
+- In what ways did using an image as a medium for outlining allow you to think about how you might arrange your ideas?
 
 Auditory/Dialogic Generative Outlining
 
-We also want to suggest an interactive outlining process that allows you to get more immediate feedback from your peers about the directions you may want to take in your writing. In her work *Remembered* *Rapture: The Writer at Work*, author and cultural critic bell hooks writes about how her outlining process is improved through communication with others. When trying to write her autobiography, hooks recalls that memories “came in a rush, as though they were a sudden thunderstorm” (83). Often, she found that her remembering and categorizing process in recalling old memories of her younger life were best to “talk about” with others before she began writing (83).
+We also want to suggest an interactive outlining process that allows you to get more immediate feedback from your peers about the directions you may want to take in your writing. In her work *Remembered Rapture: The Writer at Work*, author and cultural critic bell hooks writes about how her outlining process is improved through communication with others. When trying to write her autobiography, hooks recalls that memories “came in a rush, as though they were a sudden thunderstorm” (83). Often, she found that her remembering and categorizing process in recalling old memories of her younger life were best to “talk about” with others before she began writing (83).
 
 For this exercise, you will want to return to the original bulleted list that you generated from your critical freewriting. If you find it helpful, you can use the example bullet list about text messaging we provided in the “Bulleting” section above.
 
@@ -227,25 +171,11 @@ Step #1
 
 As you did with your visual outline, take some time to think about the central idea in your bulleted list that you created from critical freewriting. Highlight, underline or circle these main ideas in your bullets. You may want to use different color highlighters to differentiate between your starting, central idea and those that are supportive and expanding. Below, we have provided an example of coding in our created bulleted list by making starting, central ideas bold and expanding, supportive points italicized.
 
-• Text messaging allows me to keep in touch with *those I am*
-
-> *close to that live far away and nearby me as well.*
-
-• Text messaging is a kind of writing *that I use everyday in situ-*
-
-> *ations like when I’m bored with schoolwork.*
-
-• Text messaging is very similar to instant messaging in how
-
-> *it avoids weird silences that happen in face-to-face or phone conversations.*
-
-• Text messaging may create bad habits of passivity *that might*
-
-> *cause missing out on human interaction.*
-
-• Text messaging does not allow emotions to be heard l*ike in*
-
-> *someone’s audible voice.*
+- **Text messaging allows me to keep in touch** with *those I am close to that live far away and nearby me as well.*
+- **Text messaging is a kind of writing** *that I use everyday in situations like when I’m bored with schoolwork.*
+- **Text messaging is very similar to instant messaging** in how *it avoids weird silences that happen in face-to-face or phone conversations.*
+- **Text messaging may create bad habits of passivity** *that might cause missing out on human interaction.*
+- **Text messaging does not allow emotions to be heard** l*ike in someone’s audible voice.*
 
 Please note that the distinctions between your central and supporting ideas do not have to be finalized. Some initial thoughts may be part of your supporting points. Or you may still be in the process of solidifying an idea. This is perfectly fine. Just do your best to make as many distinctions as you can.
 
@@ -257,9 +187,9 @@ Step #2
 
 For the next piece of this outlining strategy, work with a peer. In discussing the interactive nature of writing and communication, Elbow points out “there is a deep and essential relationship between writing and the speaking voice” (22). In speaking face to face with another student in your class that is writing the same assignment, you may find a higher level of comfort in conveying your ideas. However, you could also choose to share your bullets with another individual outside your class, such as a friend or family member.
 
-Instruction #1 for the Writer: Look closely at your central, starting point(s) (coded in bold in the example above). Find a partner in class. Give them your coded list.
+**Instruction #1 for the Writer:** Look closely at your central, starting point(s) (coded in bold in the example above). Find a partner in class. Give them your coded list.
 
-Instruction #1 for the Reader/Recorder: Read aloud each of the writer’s central starting points (coded in bold in the example above). Then frame a question for the writer that relates to their central points. An example question can be, “You have a lot of starting points that talk about text messaging and its relationship to something else (writing, instant messaging, bad habits of passivity, emotions). Why do these relationships to text messaging keep coming up in your ideas?”
+**Instruction #1 for the Reader/Recorder:** Read aloud each of the writer’s central starting points (coded in bold in the example above). Then frame a question for the writer that relates to their central points. An example question can be, “You have a lot of starting points that talk about text messaging and its relationship to something else (writing, instant messaging, bad habits of passivity, emotions). Why do these relationships to text messaging keep coming up in your ideas?”
 
 Below is a list of three other example questions a reader/recorder might ask in relationship to the writer’s central starting points about text messaging. These example questions are offered here to help you think about what types of questions you could ask as a reader/recorder to a writer.
 
@@ -269,7 +199,7 @@ Below is a list of three other example questions a reader/recorder might ask in 
 
 3. Three of your central starting points (“Text messaging allows me to keep in touch . . . ,” “Text messaging may create bad habits of passivity . . . ,” “Text messaging does not allow emotions to be heard . . .”) appear to deal with human emotions and their relationships to text messaging. Is this relationship between human emotions and text messaging something you find interesting and want to further explore? If so, how?
 
-Instruction #2 for the Writer: After the reader asks you a question about your central, starting points, start talking. While you want to try to remember the supporting details (coded in the example above in italics), do not hesitate to speak on new thoughts that you are having.
+**Instruction #2 for the Writer:** After the reader asks you a question about your central, starting points, start talking. While you want to try to remember the supporting details (coded in the example above in italics), do not hesitate to speak on new thoughts that you are having.
 
 Below, we have provided samples of what a writer might say in response to each of the above reader/recorder questions.
 
@@ -279,9 +209,9 @@ Below, we have provided samples of what a writer might say in response to each o
 
 3. Yea, I find that pretty interesting. I mean, text messaging can have certain inside jokes in it, but you don’t get to hear someone’s voice when texting. Also, you don’t get to give someone a high five, handshake, or hug. But yet, texting does allow you to keep in touch with some people far away from you. And texting is so much easier to use when trying to communicate with some friends rather than calling or visiting, know what I mean?
 
-Instruction #2 for the Reader/Recorder: Write down what the writer is telling you about the question you asked, recording as much as you can on a sheet of paper. After you have finished taking notes, look back over what the writer has given you as supporting points (coded in the example above in italics) in his/her highlighted bulleted list. Check off ones that are mentioned by the writer. Then hand back the original paper with your check marks.
+**Instruction #2 for the Reader/Recorder:** Write down what the writer is telling you about the question you asked, recording as much as you can on a sheet of paper. After you have finished taking notes, look back over what the writer has given you as supporting points (coded in the example above in italics) in his/her highlighted bulleted list. Check off ones that are mentioned by the writer. Then hand back the original paper with your check marks.
 
-If you look at the samples above (under subheading Instruction #2 for the Writer), you would most likely place check marks next to the following ideas that were original supporting points of the writer. While you would not have written everything the writer said word by word, your notes should be able to provide you with his/her original, could place check marks by them.
+If you look at the samples above (under subheading Instruction #2 for the Writer), you would most likely place check marks next to the following ideas that were original supporting points of the writer. While you would not have written everything the writer said word by word, your notes should be able to provide you with his/her original, supporting points. These are listed below from the sample, and you could place check marks by them.
 
 1. missing out on human interaction
 
@@ -289,7 +219,7 @@ If you look at the samples above (under subheading Instruction #2 for the Writer
 
 3. you can’t hear someone’s voice when texting, but you can keep in touch with those that live far away
 
-Instruction #3 for Writer: Look through the recorded notes your reader/recorder took about what you referred to in regards to the question the reader/recorder asked. Reflect on what you may have talked about that was originally not on your list.
+**Instruction #3 for Writer:** Look through the recorded notes your reader/recorder took about what you referred to in regards to the question the reader/recorder asked. Reflect on what you may have talked about that was originally not on your list.
 
 Here, if you refer back to the samples above of the writer talking aloud (under subheading Instruction #2 for the Writer), you can see that much new information has been generated. Once again, the sample is not as detailed as what the reader/recorder would have written down. However, you should still be able to look through what the reader/recorder hands back and see new information that you generated while talking aloud. In our examples, this new information is listed below:
 
@@ -333,4 +263,4 @@ Elbow, Peter. *Writing With Power: Techniques for Mastering the Writing Process*
 
 hooks, bell. *Remembered Rapture: The Writer at Work*. New York: Henry and Holt Co.,1999.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

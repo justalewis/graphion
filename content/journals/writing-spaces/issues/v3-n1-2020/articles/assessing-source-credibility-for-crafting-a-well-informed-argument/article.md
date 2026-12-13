@@ -5,11 +5,11 @@ author:
 - name: Natasha Kovalyova
 - name: Cindy King
 abstract: This article walks students through how to use critical reading strategies to help them select credible sources for their research papers and helps them understand how critical reading assignments they may have completed earlier in the semester have prepared them for the difficult task of selecting sources. Through analysis of how logos, ethos, and pathos are used in potential sources, students will understand that these persuasive techniques can influence the overall credibility of a source. Seven questions are presented that aid in critical reading, and examples of student writing are provided that demonstrate the connection between the use of persuasive techniques and their effect on the credibility of a particular source. The chapter concludes with a brief evaluation of two Internet sources on the topic of animal shelters, providing students with an anchor for evaluating sources as they prepare their own research papers.
-short-title: Assessing Source Credibility for Crafting a Well-Informed
-short-authors: Warrington, Kovalyova, and King
+short-title: Assessing Source Credibility for Crafting a Well-Informed Argument
+short-authors: Kate Warrington, Natasha Kovalyova, and Cindy King
 volume: 3
 year: 2020
-start-page: 169
+start-page: 189
 chapter-number: 13
 source-file: warrington.pdf
 volume-title: Writing Spaces 3
@@ -19,13 +19,15 @@ teacher-resources: separate
 images-of-text:
 - figure-p010-1.jpg
 - figure-p012-1.png
+start-page-locked: true
+teacher-start-page: 202
 ---
 
-In your writing course, you’re likely to encounter a variety of assignments---reading, responding, writing essays---and each of these assignments is a building block to improved writing skills.* Research writing requires all of the skills learned in these kinds of assignments; it demands you put theory into practice, gather sources, synthesize them, and lend your voice to the ongoing conversation.
+In your writing course, you’re likely to encounter a variety of assignments---reading, responding, writing essays---and each of these assignments is a building block to improved writing skills.[^licence] Research writing requires all of the skills learned in these kinds of assignments; it demands you put theory into practice, gather sources, synthesize them, and lend your voice to the ongoing conversation.
 
 # Critical Reading for Writing
 
-# Establishing Credibility
+## Establishing Credibility
 
 You’ve probably noticed that establishing credibility (ethos) is one of the most important things an author can do, and nearly every aspect of the essay---its audience awareness, organization, and content---can affect the author’s credibility. Therefore, when determining the credibility of published sources for your research paper, you’ll have to be thorough and focused. Even though you may not realize it, if you have engaged in discussions or written responses to assigned readings in the past, you may already have had plenty of practice assessing an author’s credibility. For example, take a look at this excerpt from Jack’s reading response. Jack is responding to Dorothy Allison’s essay “What Did You Expect?” that was assigned in his Composition I class:
 
@@ -36,44 +38,40 @@ Jack has approached this reading assignment as an active and engaged reader. He 
 The qualities Jack looks for in Allison’s writing to evaluate her credibility are qualities that you can use to evaluate any author’s credibility. You can ask yourself:
 
 1. Who is the author?
+2. How do I know that he/she is knowledgeable about the subject?
 
-2. How do I know that he/she is knowledgeable about the subject? In Jack’s case, he knows who the author is because he read the introduc-
-
-tory material, and he believes Allison is knowledgeable about the subject because she writes about herself in a way that Jack perceives to be honest and forthright. It doesn’t hurt that Allison writes about herself, a topic that any reader would expect Allison to know more about than anyone else.
+In Jack’s case, he knows who the author is because he read the introductory material, and he believes Allison is knowledgeable about the subject because she writes about herself in a way that Jack perceives to be honest and forthright. It doesn’t hurt that Allison writes about herself, a topic that any reader would expect Allison to know more about than anyone else.
 
 Determining the credibility of an author can involve more than just knowing the author’s credentials and whether or not they are knowledgeable about the topic. Authors establish credibility with the way they construct their arguments. If an argument is illogical or seems to be biased in some way, this damages the author’s credibility. One common mistake writers make is to represent only one side of an argument, which could make the audience believe that the author is either not knowledgeable about other possible arguments or not interested in these arguments. If an author is forthright about presenting a biased viewpoint, then you might believe the author to be more credible than one who claims to be presenting both sides of the story but does not.
 
-# Assessing Source Bias
+## Assessing Source Bias
 
 The way authors choose to make their point is also important when evaluating sources for credibility. For example, you’ve probably seen the ASPCA commercials featuring melancholy music and heartbreaking pictures of sad or abused animals. The goal of these commercials is to persuade viewers to donate money to the ASPCA---and the appeal to emotions is hard to miss. The ASPCA and homeless pets have certainly benefitted from the generosity of viewers whose heartstrings were tugged by the use of emotion in these commercials.
 
 Appealing to the reader’s emotions (using pathos) can be very effective at helping the reader connect to the author’s main point, but when we select sources for research projects, we must make sure that an author’s appeal to emotion is not a sign of bias. Biased sources may cause readers to feel guilty about holding certain viewpoints or engaging in certain activities, which may be the goal of the source. For example, Lisa writes in her reading journal about Kasper Hauser’s “Skymaul”---a parody of the Sky-Mall catalog that used to be found in most airlines’ seatback pockets. She understands that Kasper Hauser is poking fun at consumer culture while realizing that she is an active part of that culture:
 
-> We don’t necessarily need any of the things advertised in the media or even in magazines though we more than often desire the things that might not even benefit our everyday lives… I find the pepper self-spray quite ironic; maybe it’s just me but sometimes I feel like I’m actually pepper spraying myself when I purchase such things like are sold in the Skymall catalogue because maybe it just wasn’t worth it or it didn’t function as advertised. (Lisa (pseudonym). Reader Response to “Skymaul?”).
+We don’t necessarily need any of the things advertised in the media or even in magazines though we more than often desire the things that might not even benefit our everyday lives… I find the pepper self-spray quite ironic; maybe it’s just me but sometimes I feel like I’m actually pepper spraying myself when I purchase such things like are sold in the Skymall catalogue because maybe it just wasn’t worth it or it didn’t function as advertised. (Lisa (pseudonym). Reader Response to “Skymaul?”).
 
 In her response, Lisa knows that Kasper Hauser is presenting a particular side of the argument about consumer culture. Viewing the parody makes her feel a bit stupid for participating in this kind of culture---like she’s “pepper spraying” herself. Kasper Hauser’s “Skymaul” is biased because it only presents one side of the argument about consumerism, and it makes the reader aware of his or her place in the culture the group critiques---even causing the viewer to feel guilty or stupid for being part of that culture.
 
 Using biased sources in your research can be problematic, particularly if you do not acknowledge that the source is biased. When you are engaging in critical reading assignments and/or evaluating sources for your research, ask yourself these questions to determine the degree to which a source is biased:
 
 3. Is the author using emotional appeals/manipulation in his or her argument?
+4. Does the author use “loaded” language to distract readers from relevant reasons and evidence?
 
-4. Does the author use “loaded” language to distract readers from relevant reasons and evidence? Sometimes authors dismiss opposing arguments by claiming that these
+Sometimes authors dismiss opposing arguments by claiming that these arguments are “uninformed” or “nonsensical.” Some less savvy authors will be as bold as to claim another viewpoint is “stupid.” Watch for these kinds of words because they are signs of bias.
 
-arguments are “uninformed” or “nonsensical.” Some less savvy authors will be as bold as to claim another viewpoint is “stupid.” Watch for these kinds of words because they are signs of bias.
-
-# Evaluating an Argument’s Support
+## Evaluating an Argument’s Support
 
 How authors put arguments together and what support they use to bolster their arguments can affect the credibility of the source. If an author makes an argument that remains logical and consistent from beginning to end, then readers are likely to be persuaded. When an author presents an illogical argument or an argument that seems to change as it develops, the author’s credibility and persuasiveness is damaged. For instance, in John Freyer’s “All My Life for Sale” some readers might sense that the stated purpose of the essay doesn’t seem to match up with its tone. Telling his story, Freyer reflects on a project where he set up a Web site and sold all of his belongings over the Internet. He kept track of where many of his belongings went and attempted to visit his old belongings and the people who purchased them. While the reader might appreciate the author’s creativity and a sense of adventure, deriving further “gains” from the initial project and publishing an essay might appear to some as merely a promotional campaign. A cautious reader might even suspect a hidden agenda behind the Freyer’s project in which personal attachments were mined for money-making opportunities.
 
 Despite Freyer’s disclaimer that his motivations were more complex than just to make some money, readers who believe that his project as a whole and his essay in particular is an attempt at self-promotion will be questioning the essay with the following:
 
 5. Is the support for the argument appropriate to the claim?
-
 6. Are all the statements believable?
+7. Is the argument consistent and complete?
 
-7. Is the argument consistent and complete? Like questions 1-4, questions 5, 6, and 7 also can help you to determine
-
-whether an author is credible; these three questions address whether the argument is logically acceptable. The more logical an argument is, the more likely the reader will be persuaded.
+Like questions 1-4, questions 5, 6, and 7 also can help you to determine whether an author is credible; these three questions address whether the argument is logically acceptable. The more logical an argument is, the more likely the reader will be persuaded.
 
 When you evaluate a piece of writing using these seven questions, you are using critical reading and thinking skills. These are the same skills you will use when you are evaluating sources for the research essay you are preparing. You are going to want to establish your own credibility in your writing. If you use sources that aren’t credible, then your own credibility will suffer.
 
@@ -86,20 +84,14 @@ Striking as it might sound, credibility is not an innate quality. Credibility is
 How do you find good sources, then? Earlier in this chapter, we listed seven questions that can help you to determine the credibility of your sources:
 
 1. Who is the author?
-
 2. How do I know that he/she is knowledgeable about the subject?
-
 3. Is the author using emotional appeals/manipulation in his or her argument?
-
 4. Does the author use “loaded” language to distract readers from relevant reasons and evidence?
-
 5. Is the support for the argument appropriate to the claim?
-
 6. Are all the statements believable?
+7. Is the argument consistent and complete?
 
-7. Is the argument consistent and complete? These questions will help you select the sources that contribute best to
-
-your credibility as a writer. You may come across an insightful comment on your topic in a book, on a flyer, in an email, or a blog. You may hear important information in a radio program or on a late-night TV show. No media should be banned from your search effort, but you should be very picky about making the source yours. Remind yourself that sources are people and that you are about to jump into a conversation they have been having. To do so effectively, take a critical view of their conversation first. In other words, evaluate your sources.
+These questions will help you select the sources that contribute best to your credibility as a writer. You may come across an insightful comment on your topic in a book, on a flyer, in an email, or a blog. You may hear important information in a radio program or on a late-night TV show. No media should be banned from your search effort, but you should be very picky about making the source yours. Remind yourself that sources are people and that you are about to jump into a conversation they have been having. To do so effectively, take a critical view of their conversation first. In other words, evaluate your sources.
 
 Evaluating sources and critical reading go hand-in-hand. You read a piece critically in order to understand it. You evaluate the same piece in order to make an informed decision about “inviting” the writer to have a conversation with you on a topic. Simply put, when evaluating, you “read with an attitude” (Palmquist 49). The following advice might be useful:
 
@@ -129,35 +121,29 @@ You have a zillion questions to ask. How many animal shelters are currently in o
 
 Following in the steps of dozens of your fellow classmates, you opened a Google search and typed in “animal shelter” (see figure 1). Among the top results, you saw links to your local animal shelters and other rescue organizations.
 
-![A Google results page for animal shelter, about 1,450,000,000 results. Four advertisements head the list: the Humane Society of North Texas, Dallas Pets Alive Pet Rescue, Dfw Humane Society and Houston SPCA, each with its web address and two lines of description.](assets/figure-p010-1.jpg)\
+![A Google results page for animal shelter, about 1,450,000,000 results. Four advertisements head the list: the Humane Society of North Texas, Dallas Pets Alive Pet Rescue, Dfw Humane Society and Houston SPCA, each with its web address and two lines of description.](assets/figure-p010-1.jpg){width=261.4pt}\
 Figure 1. Google search for “animal shelter” shows several ad results, including “Humane Society of North Texas,” “Dallas Pets Alive Pet Rescue,” DFW Humane Society,” and “Houston SPCA.”
 
 When searching for “animal shelter,” you receive more than one billion results. You are now faced with a formidable evaluation task, but you can’t possibly look at all of these sources. You could choose to narrow your search terms to something like “animal shelters and lost pets” (which yields 66,200,000 results) or take Google’s apparent suggestion and focus your search on animal shelters in your local area. Let’s say you decide to focus on the Humane Society of North Texas, the first result from your original search (see figure 2).
 
-![The Humane Society of North Texas home page. Its shield logo sits at the left of a menu reading Home, Adopt, Services, Volunteer, Donate and Contact Us, with social media icons at the right. Below, a photograph of a grey pit bull leaning out of a red car window beside a green panel headed Donate Your Vehicle and a Learn More button.](assets/figure-p011-1.jpg)\
+![The Humane Society of North Texas home page. Its shield logo sits at the left of a menu reading Home, Adopt, Services, Volunteer, Donate and Contact Us, with social media icons at the right. Below, a photograph of a grey pit bull leaning out of a red car window beside a green panel headed Donate Your Vehicle and a Learn More button.](assets/figure-p011-1.jpg){width=306.0pt}\
 Figure 2. The Humane Society of North Texas homepage shows the organization’s logo, a basic navigational menu, and a photo of a large dog looking out a car window into the camera. Text next to the dog encourages viewers to donate their vehicle in support of the Humane Society.
 
 To guide you during this evaluation process are the critical reading questions that we discussed earlier.
 
 1. Who is the author?
-
 2. How do I know that he/she is knowledgeable about the subject?
-
 3. Is the author using emotional appeals/manipulation in his or her argument?
-
 4. Does the author use “loaded” language to distract readers from relevant reasons and evidence?
-
 5. Is the support for the argument appropriate to the claim?
-
 6. Are all the statements believable?
-
 7. Is the argument consistent and complete?
 
-# Using the Questions to Determine Credibility
+## Using the Questions to Determine Credibility
 
 Just by looking at the homepage, it is clear that the Humane Society of North Texas sponsors and maintains the site. After clicking on some of the more specific links on the top of the page, you locate some press releases that name individual authors and their titles. For example, if you clicked on the item “Newsroom” from the drop-down menu under “Home,” then on the press release titled “We Like Big Mutts and We Cannot Lie (Ok-Cats, Too)!,” you will be directed to the page shown here in Figure 3. Notice that the author is Cassie Lackey, who is the Director of Communications for the Humane Society of North Texas. Because Lackey works for the Humane Society of North Texas, she likely has access to accurate information about this organization. Her role as Director of Communications is to inform the community about news related to the Humane Society, so from what we can tell so far, she appears to be a credible author (see figure 3).
 
-![A press release from the Humane Society of North Texas, dated 24 May 2019 and headed We Like Big Mutts and We Cannot Lie (Ok, Cats, Too). It announces a flight of 160 dogs and cats to Washington and Idaho with Wings of Rescue, GreaterGood.org and the ASPCA, explains that large dogs are surrendered constantly and are harder to adopt out locally, and quotes Cassie Lackey, Director of Communications, on needing to find homes for larger dogs. The contact block at the top gives her name, telephone and email.](assets/figure-p012-1.png)\
+![A press release from the Humane Society of North Texas, dated 24 May 2019 and headed We Like Big Mutts and We Cannot Lie (Ok, Cats, Too). It announces a flight of 160 dogs and cats to Washington and Idaho with Wings of Rescue, GreaterGood.org and the ASPCA, explains that large dogs are surrendered constantly and are harder to adopt out locally, and quotes Cassie Lackey, Director of Communications, on needing to find homes for larger dogs. The contact block at the top gives her name, telephone and email.](assets/figure-p012-1.png){width=306.0pt}\
 Figure 3. “We Like Big Mutts and We Cannot Lie (Ok-Cats, Too)!” press release was found by following the “Newsroom” link from hsnt.org. The release discusses a partnership with several organizations that will allow them to fly larger dogs to other states to be adopted, thus increasing rates of adoption. Source: The Human Society of North Texas.
 
 While it appears as if this source has a credible author, we should look for other clues to help us feel certain about its credibility. The extension .org in the URL indicates that this Web site is not set up for commercial purposes---that is, not for deriving profit from the activity on the site. In fact, the central features of the site are the menu items at the top of the home page: Adopt, Services Volunteer, and Donate. The information appears very straightforward and oriented toward a clear purpose: to help people adopt animals or volunteer their time and money to help homeless animals.
@@ -178,7 +164,7 @@ This chapter has taken you step-by-step through the process of how to critically
 
 # Works Cited
 
-Allison, Dorothy. “What Did You Expect?” Atwan, pp. 588-594. Atwan, Robert. *Convergences.* 3rd ed., Bedford/St. Martin’s, 2009. Freyer, John. “All My Life For Sale.” Atwan, pp. 80-92. Hauser, Kasper. “Skymaul.” Atwan, pp. 560-561. *Humane Society of North Texas*, 2019, Hsnt.org. Accessed 28 May 2019. Lisa (pseudonym). “Reader response to ‘Skymaul.’” *University of North Texas Dallas*, November 3, 2010. Electronic posting on class discussion board. Jack (pseudonym). “Reader response to ‘What did you Expect.’” *University of* *North Texas Dallas*, September 29, 2010. Electronic posting on class discussion board.
+Allison, Dorothy. “What Did You Expect?” Atwan, pp. 588-594. Atwan, Robert. *Convergences.* 3rd ed., Bedford/St. Martin’s, 2009. Freyer, John. “All My Life For Sale.” Atwan, pp. 80-92. Hauser, Kasper. “Skymaul.” Atwan, pp. 560-561. *Humane Society of North Texas*, 2019, Hsnt.org. Accessed 28 May 2019. Lisa (pseudonym). “Reader response to ‘Skymaul.’” *University of North Texas Dallas*, November 3, 2010. Electronic posting on class discussion board. Jack (pseudonym). “Reader response to ‘What did you Expect.’” *University of North Texas Dallas*, September 29, 2010. Electronic posting on class discussion board.
 
 Palmquist, Mike. *The Bedford Researcher*. 3rd ed., Bedford/St Martin’s, 2009. *People for the Ethical Treatment of Animals,* 2019, peta.org. Accessed 28 May 2019.
 
@@ -191,25 +177,21 @@ This essay is ideally taught in preparation for collecting sources for research 
 # Questions
 
 1. How, if at all, do sources dealing with certain subjects and/or arguments call for a more rigorous scrutiny of credibility? For example, do those that are emotionally charged demand a closer look? Do sources in highly specialized fields require you to scrutinize the structure of their arguments more carefully?
-
 2. To what extent should you consider an author’s credentials when determining his or her knowledge of the field, and ultimately the credibility of the source? When, for example, might a source written by a layperson be as valuable as one by an expert in the field? How might you compare, for instance, an article on juvenile delinquency written by a legislator to one produced by a social psychologist? How might you treat a book written by a physician who is also a TV personality?
-
 3. Do certain subjects, purposes, and audiences allow for a less critical evaluation of bias? How, specifically, might you determine when sources use emotional appeals without bias?
-
 4. What further challenges do Internet sources pose when it comes to gauging their credibility? How, for example, can you evaluate credibility when a Web site’s content comes from an indeterminate source or multiple authors?
-
 5. In what situations, if any, might you disregard credibility of a source? If a source lacks credibility according to your examination through critical reading, does it always mean you shouldn’t use it? How, if at all, might you use a source that lacks credibility in your essay?
 
 # Activities
 
 The following are two class activities that can help students put to action the advice and steps for critical reading discussed in the essay.
 
-# Critical Reading Practice
+## Critical Reading Practice
 
 To get students more comfortable with reading academic writing, have them practice these skills in small groups in a low-stakes environment. Hand out a short scholarly source (3 to 5 pages) on an accessible topic and give them time in class to read it. Then divide them into small groups and ask them to apply the seven questions presented in the essay to this source. Once they have done so, they present to the class their recommendation about whether the source is credible, and if they would or wouldn’t use it in their research paper. These presentations typically generate a vibrant class discussion.
 
-# Web source Evaluation Practice
+## Web source Evaluation Practice
 
 Since most students feel comfortable using the popular Internet to find sources for their research, offer them an opportunity to work through credibility of Internet sources during small group work in class. Ask each small group to choose a topic (it can be a topic they plan to work with for their research paper) and conduct an Internet search for sources on that topic. Once they have located a source that they believe looks like it has good information, ask them to locate basic information like the author/ sponsoring organization and publication date. In many cases, this information will be difficult to locate, which not only helps them to prepare for the challenges they may face citing Internet sources, but also helps them to take a second look at the credibility of Internet sources.
 
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and are subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and are subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

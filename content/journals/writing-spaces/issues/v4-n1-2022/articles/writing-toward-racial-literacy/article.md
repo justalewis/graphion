@@ -2,18 +2,20 @@
 title: Writing toward Racial Literacy
 author:
 - name: Mara Lee Grayson
-abstract: Curricula that engage students in reading and writing about race and racism are increasingly common in composition classrooms, but writing about race, even when guided by an instructor well-versed in critical race theory and critical pedagogy, isn’t easy.* Racial literacy requires that students develop a discursive toolbox with which to examine and respond to the functions of race and racism in society and in their daily lives. This chapter explores why reading, writing, and talking about race and racism matter in first year composition courses, previews some successes and struggles students may face, and offers strategies students can use to work through rhetorical and affective challenges of writing about race and racism. These strategies will help students critically examine and engage with the academic and social worlds they inhabit, communicate productively about often-sensitive subjects, and use their writing to challenge racism and other forms of marginalization and oppression.
+abstract: Curricula that engage students in reading and writing about race and racism are increasingly common in composition classrooms, but writing about race, even when guided by an instructor well-versed in critical race theory and critical pedagogy, isn’t easy.[^licence] Racial literacy requires that students develop a discursive toolbox with which to examine and respond to the functions of race and racism in society and in their daily lives. This chapter explores why reading, writing, and talking about race and racism matter in first year composition courses, previews some successes and struggles students may face, and offers strategies students can use to work through rhetorical and affective challenges of writing about race and racism. These strategies will help students critically examine and engage with the academic and social worlds they inhabit, communicate productively about often-sensitive subjects, and use their writing to challenge racism and other forms of marginalization and oppression.
 short-title: Writing toward Racial Literacy
-short-authors: Grayson
+short-authors: Mara Lee Grayson
 volume: 4
 year: 2022
-start-page: 136
+start-page: 166
 chapter-number: 10
 source-file: grayson.pdf
 volume-title: Writing Spaces 4
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 181
 ---
 
 At a dinner party a couple of years ago, I was seated across from a married couple I hadn’t met before. We started talking about our jobs. The woman was a doctor; the man was a high school teacher. I said I was a professor and that I was working on my second book about education. This piqued their interest. What was the book about? they asked.
@@ -24,7 +26,9 @@ At a dinner party a couple of years ago, I was seated across from a married coup
 
 This happens to me a lot, actually, and I’m not the only one who has had this experience. Education professor Yolanda Sealey-Ruiz also writes about someone she met who did everything possible to avoid talking about race: “Each time I tried to center race in our conversation, she would smile and politely change the subject” (385).
 
-Talking about race often makes people uncomfortable, and people who are uncomfortable talking about race generally avoid it, especially cross-racially. Talking about race, however, can actually help people develop *racial* *literacy*, a set of skills, behaviors, and literacy practices with which to “examine the effects of race and institutionalized systems on their experiences and representation” (Sealey-Ruiz 386).
+Talking about race often makes people uncomfortable, and people who are uncomfortable talking about race generally avoid it, especially cross-racially. Talking about race, however, can actually help people develop *racial literacy*, a set of skills, behaviors, and literacy practices with which to
+
+- “examine the effects of race and institutionalized systems on their experiences and representation” (Sealey-Ruiz 386).
 
 At this point, you might be wondering what this has to do with you and your writing. Well, you’re probably reading this because your teacher assigned it as part of a writing class you’re taking, which means that, at some point in your writing class, you’re probably going to be writing about race and racism. Like talking about race, writing about race, even when guided by an experienced instructor, isn’t easy. Writing about race requires a toolbox full of *cognitive* (mental), *discursive* (communicative), and *affective* (emotional) capacities. I’ll share some of those with you in this chapter.
 
@@ -54,11 +58,16 @@ To recognize and talk back to racist injustice, we need to “make legible racis
 
 When you practice racial literacy in a writing class, you can expect to do some of the following:
 
-> • examine the effects of race and racism on your lived experiences, • explore your identities as a writer and as a racialized person, • consider how your approaches to reading and interpreting published texts is situated in your experiences, • counter-narrate stereotypical and negative representations of communities of color, • read critically and metacognitively, and • develop rhetorical awareness and flexibility that will help you in future writing classes and outside of school.
+- examine the effects of race and racism on your lived experiences,
+- explore your identities as a writer and as a racialized person,
+- consider how your approaches to reading and interpreting published texts is situated in your experiences,
+- counter-narrate stereotypical and negative representations of communities of color,
+- read critically and metacognitively, and
+- develop rhetorical awareness and flexibility that will help you in future writing classes and outside of school.
 
 I won’t tell you that these are easy tasks. Your professor, however, will guide you through these practices and make sure that you are engaging productively but not unsafely. In the next few pages, I’ll share with you some strategies for talking, writing, and reading about race, based upon my research and my own experiences. These strategies can increase your understanding of race and racism and build the reading, writing, and rhetorical knowledge you’ll be expected to learn in your writing class.
 
-# Practice Critical Self-Reflection
+## Practice Critical Self-Reflection
 
 When I teach a racial literacy-focused writing class, I tell my students a little about myself and what I call my “racial literacy journey”---how I learned about racism. Your teacher may do this too. It might seem strange at first, especially if you’re not used to learning a lot about your teachers. You might wonder why your teacher is talking so much about themselves when you’re supposed to be talking about writing and racism. When I share this information, I’m trying to do two things: I’m trying to show my students how my perspectives are situated in my experiences in the world, and I’m trying to model the kind of critical self-reflection my students will be asked to do in my class.
 
@@ -74,7 +83,11 @@ When you practice critical self-reflection, you do more than identify your assum
 
 To reflect upon your positionality, you might be asked to write a racial autobiography, a personal narrative in which you consider how you learned about race, racism, and your own racial identities. You might be asked questions like:
 
-> • When did you first learn about race? • Was race talked about in your home when you were growing up? • Outside your home, were you surrounded by “people who looked like you, spoke your language, or shared similar customs” (Grayson 86)? • Have you ever been discriminated against because of your race or ethnicity? • Have you ever discriminated against someone else because of their race or ethnicity?
+- When did you first learn about race?
+- Was race talked about in your home when you were growing up?
+- Outside your home, were you surrounded by “people who looked like you, spoke your language, or shared similar customs” (Grayson 86)?
+- Have you ever been discriminated against because of your race or ethnicity?
+- Have you ever discriminated against someone else because of their race or ethnicity?
 
 These are just examples. Your teacher may create other questions to help you think about your experiences and identities. Critical self-reflection about race requires that you consider how your positionality has impacted your understandings of race and racism, so you may be asked to analyze, rather than just report upon, these experiences. You might be asked why these experiences are significant to you, if your view of these experiences has changed over time, how you think your experiences connect to your racial or ethnic identities, or how you imagine your experiences differ from the experiences of others.
 
@@ -86,7 +99,7 @@ In this excerpt, Veronique practices critical self-reflection by recognizing and
 
 Critical self-reflection is part of *transformative learning*, the process of transforming “taken-for-granted frames of reference (meaning perspectives, habits of mind, mind-sets)” into more inclusive, flexible, and reflective ways of knowing that enable you to continue to grow as a learner (Mezirow 7-8).
 
-# Read Critically
+## Read Critically
 
 When you read about race, you’ll likely encounter a lot of different types of texts, some of which are multimodal, meaning they aren’t only linguistic but instead incorporate visual, digital, or aural modes in addition to words and print. Depending upon what your teacher assigns, you might work with scholarly essays, newspaper articles, stories, movies, advertisements, song lyrics, or social media posts. You might also practice reading real world situations that you witness or experience in your own life as texts.
 
@@ -124,7 +137,7 @@ Learning how racism is already embedded within our reading and writing practices
 
 There are other benefits to thinking about writing this way as well. How much more comfortable might you feel in a classroom if you could use the variation of English you’re most familiar with? Or if you could *code-mesh* by combining the language(s) you use at home with the English you hear in school? How much easier might it be to express yourself in writing if you didn’t have to worry that someone would unfairly judge your language?
 
-# Sit with Productive Discomfort
+## Sit with Productive Discomfort
 
 I’ll warn you now: Chances are that, at some point, you’ll experience discomfort when you read and write about race. You might be uncomfortable writing about yourself. You may not be comfortable sharing personal stories or experiences. A comment made by one of your classmates or something you read in a course text might make you uncomfortable. You might be uncomfortable just thinking about it now.
 
@@ -151,18 +164,13 @@ These practices can help you become more mindful, examine the limitations of you
 According to sociologist France Winddance Twine, people who practice racial literacy do the following:
 
 1. recognize racism as a contemporary rather than historical problem,
-
 2. consider the ways in which race and racism are influenced by other factors such as class, gender, and sexuality,
-
 3. understand the cultural value of Whiteness,
-
 4. understand the constructedness and socialization of racial identity,
-
 5. are able to decode racialism in seemingly mundane situations, and
+6. develop language practices through which to discuss race, racism, and antiracism.
 
-6. develop language practices through which to discuss race, racism, and antiracism. The truth is that you may not get all of those in one semester. That’s
-
-okay. Think of it this way: For how long have you believed that White supremacy was limited to violent hate groups and not embedded in society’s institutional structures and belief systems? How many people have told you that you shouldn’t talk about race, or that you’re being too sensitive when you do?
+The truth is that you may not get all of those in one semester. That’s okay. Think of it this way: For how long have you believed that White supremacy was limited to violent hate groups and not embedded in society’s institutional structures and belief systems? How many people have told you that you shouldn’t talk about race, or that you’re being too sensitive when you do?
 
 My point is, when we practice racial literacy, we’re often learning to think about things differently, which takes a lot of unlearning, reorienting, and, simply, practice. It can help to think of racial literacy as a journey instead of a destination: “it is about learning rather than knowing” (Guinier 115). I encourage you to continue practicing these strategies after the semester ends. Ideally, you’ll find some classmates or friends with whom you can have productive conversations about race, identity, and racism. As you read and write about race and racism, you’ll increase your understanding of how writing functions in the context of a racialized society. When you share experiences, critically read and respond to texts, and exchange ideas, you become better prepared to communicate across cultures, form communities, and recognize and challenge racist rhetoric you experience or witness in your life. Ultimately, practicing racial literacy helps us work toward antiracism, the active challenging of the systems and structures that maintain racism and White supremacy.
 
@@ -170,23 +178,23 @@ The truth is that literacy may open some doors, but it won’t open all of them.
 
 # Works Cited
 
-Driscoll, Dana Lynn. “Connected, Disconnected, or Uncertain: Student Attitudes about Future Writing Contexts and Perceptions of Transfer from First Year Writing to the Disciplines.” *Across the Disciplines: A Journal of Language,* *Learning, and Academic Writing*, vol. 8, no. 2, 2011, pp. 1-29.
+Driscoll, Dana Lynn. “Connected, Disconnected, or Uncertain: Student Attitudes about Future Writing Contexts and Perceptions of Transfer from First Year Writing to the Disciplines.” *Across the Disciplines: A Journal of Language, Learning, and Academic Writing*, vol. 8, no. 2, 2011, pp. 1-29.
 
 Grayson, Mara Lee. *Teaching Racial Literacy: Reflective Practices for Critical Writing.* Rowman and Littlefield, 2018.
 
-Greenfield, Laura. “The ‘Standard English’ Fairy Tale: A Rhetorical Analysis of Racist Pedagogies and Commonplace Assumptions about Language Diversity.” *Writing Centers and the New Racism: A Call for Sustainable Dialogue and* *Change*, edited by Laura Greenfield and Karen Rowan. Utah State University Press, 2011, pp. 33-60.
+Greenfield, Laura. “The ‘Standard English’ Fairy Tale: A Rhetorical Analysis of Racist Pedagogies and Commonplace Assumptions about Language Diversity.” *Writing Centers and the New Racism: A Call for Sustainable Dialogue and Change*, edited by Laura Greenfield and Karen Rowan. Utah State University Press, 2011, pp. 33-60.
 
-Guinier, Lani. “From Racial Liberalism to Racial Literacy: Brown v. Board of Education and the Interest-divergence Dilemma.” *The Journal of American* *History*, vol. 91, no. 1, 2004, pp. 92-118.
+Guinier, Lani. “From Racial Liberalism to Racial Literacy: Brown v. Board of Education and the Interest-divergence Dilemma.” *The Journal of American History*, vol. 91, no. 1, 2004, pp. 92-118.
 
-Mezirow, Jack. “Learning to Think Like an Adult: Core Concepts of Transformation Theory.” *Learning as Transformation: Critical Perspectives on a Theory in* *Progress*, edited by Jack Mezirow and Associates, Jossey-Bass, 2000, pp. 3-33.
+Mezirow, Jack. “Learning to Think Like an Adult: Core Concepts of Transformation Theory.” *Learning as Transformation: Critical Perspectives on a Theory in Progress*, edited by Jack Mezirow and Associates, Jossey-Bass, 2000, pp. 3-33.
 
 Sealey-Ruiz, Yolanda. “Building Racial Literacy in First-Year Composition.” *Teaching English in the Two-Year College*, vol. 40, no. 4, 2013, pp. 384-98.
 
-Skiba, Russell J. “When is Disproportionality Discrimination? The Overrepresentation of Black Students in School Suspension.” *Zero Tolerance: Resisting* *the Drive for Punishment in Our Schools: A Handbook for Parents, Students,* *Educators, and Citizens*, edited by William Ayers, et al. , New Press, 2001, pp. 176-87.
+Skiba, Russell J. “When is Disproportionality Discrimination? The Overrepresentation of Black Students in School Suspension.” *Zero Tolerance: Resisting the Drive for Punishment in Our Schools: A Handbook for Parents, Students, Educators, and Citizens*, edited by William Ayers, et al. , New Press, 2001, pp. 176-87.
 
-St. Amant, Kirk. “Writing in Global Contexts: Composing Usable Texts for Audiences from Different Cultures.” *Writing Spaces: Readings on Writing, Volume* *3*, edited by Dana Driscoll, et al. Parlor Press, 2020, pp. 147-61.
+St. Amant, Kirk. “Writing in Global Contexts: Composing Usable Texts for Audiences from Different Cultures.” *Writing Spaces: Readings on Writing, Volume 3*, edited by Dana Driscoll, et al. Parlor Press, 2020, pp. 147-61.
 
-Tannen, Deborah. *The Argument Culture*. Random House, 1998. Twine, France Winddance. *A White Side of Black Britain: Interracial Intimacy and* *Racial Literacy.* Duke University Press, 2010.
+Tannen, Deborah. *The Argument Culture*. Random House, 1998. Twine, France Winddance. *A White Side of Black Britain: Interracial Intimacy and Racial Literacy.* Duke University Press, 2010.
 
 # Teacher Resources for Writing toward Racial Literacy
 
@@ -203,23 +211,26 @@ I include below a series of questions that invite students to reflect upon their
 # Discussion Questions
 
 1. This essay opens with a story about a conversation that stalled when the writer tried to talk about race. Have you experienced a situation like this? What happened? How would you approach a similar situation if it happened today?
-
 2. In the section on critical self-reflection, the writer talks briefly about their personal experiences with both discrimination and White privilege. Did this story impact your attitude toward the writer or your engagement with the essay? If so, why do you think that happened?
-
 3. The writer explains that “racism is already embedded in our reading and writing practices.” How, if at all, do you think this has impacted your experiences writing in academic settings? How do you think this might impact the writing you do in school from now on?
-
 4. In the section on productive discomfort, the writer explains that emotions and learning are closely connected. Based upon your experience, which emotions have helped you as a learner? Which have interfered with your learning? What might “productive discomfort” look like for you?
-
 5. The writer lists six characteristics of racial literacy. How many of these were familiar to you? Which were new? Since racial literacy is an ongoing practice, consider developing a plan for continuing the practice once you’re finished with this class. Make a list of the people you can have these discussions with, the activities you practiced in class that you’d like to continue, and the resources (texts, social media accounts, in-school programs, people) you’ll turn to if you need guidance or information.
 
 # Activity: The Racial Literacy Autobiography
 
 The racial literacy autobiography is similar to a literacy narrative. Instead of asking students to consider their earliest and most significant memories with reading and writing, this activity invites students to consider how they first learned about race and racism. The assignment is meant to invite critical self-reflection, so, rather than simply report upon their experiences, students should consider the ways in which their identities and social positionalities have contributed to the ways in which they decode and discuss race and racism. Here are some sample questions for students to consider, some of which are shared in the chapter:
 
-> • When did you first come to learn about the concept of race? • When did you first come to learn about racism? How? • Was race talked about in your home? • Did you grow up near people who looked like you, spoke your language, or shared similar customs? • What does the word “culture” mean to you? • Have you ever felt out of place because of your race, ethnicity, religion, socioeconomic class (or some part of your “culture,” however you define that term)? What happened? • Have you ever been discriminated against? How so? • Have you ever discriminated against someone else? How so? Why?
+- When did you first come to learn about the concept of race?
+- When did you first come to learn about racism? How?
+- Was race talked about in your home?
+- Did you grow up near people who looked like you, spoke your language, or shared similar customs?
+- What does the word “culture” mean to you?
+- Have you ever felt out of place because of your race, ethnicity, religion, socioeconomic class (or some part of your “culture,” however you define that term)? What happened?
+- Have you ever been discriminated against? How so?
+- Have you ever discriminated against someone else? How so? Why?
 
 The questions, of course, are highly customizable but should be at least somewhat open-ended to encourage reflection.
 
 This is best used as an informal assignment early in the semester. Depending upon the level of trust built with students, teachers may collect the assignment, or they may use it as an in-class free-write prior to a more critical discussion of positionality. Once students get to know one another, instructors may invite students to share their personal narratives in small groups. If this is the case, however, it is important that students are told beforehand that their peers may be part of the audience to ensure that they include only what they are willing to share. It is imperative that students are not pushed to share personal details pertaining to their identities or traumatic experiences with racism if they are not ready. Teachers can also build upon this assignment by inviting students to revise it at the end of the semester to incorporate some of the theory and critical framing students engage with throughout the semester.
 
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

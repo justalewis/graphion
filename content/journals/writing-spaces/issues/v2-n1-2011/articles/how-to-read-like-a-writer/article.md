@@ -2,24 +2,23 @@
 title: How to Read Like a Writer
 author:
 - name: Mike Bunn
-abstract: In 1997, I was a recent college graduate living in London for six months and working at the Palace Theatre owned by Andrew Lloyd Webber.* The Palace was a beautiful red brick, four-story theatre in the heart of London’s famous West End, and eight times a week it housed a three-hour performance of the musical *Les Miserables.* Because of antiquated fire-safety laws, every theatre in the city was required to have a certain number of staff members inside watching the performance in case of an emergency.
 short-title: How to Read Like a Writer
-short-authors: Bunn
+short-authors: Mike Bunn
 volume: 2
 year: 2011
-start-page: 70
+start-page: 71
 source-file: bunn--how-to-read.pdf
 volume-title: Writing Spaces 2
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 5
+start-page-locked: true
 ---
+In 1997, I was a recent college graduate living in London for six months and working at the Palace Theatre owned by Andrew Lloyd Webber.[^licence] The Palace was a beautiful red brick, four-story theatre in the heart of London’s famous West End, and eight times a week it housed a three-hour performance of the musical *Les Miserables.* Because of antiquated fire-safety laws, every theatre in the city was required to have a certain number of staff members inside watching the performance in case of an emergency.
 
 My job (in addition to wearing a red tuxedo jacket) was to sit inside the dark theater with the patrons and make sure nothing went wrong. It didn’t seem to matter to my supervisor that I had no training in security and no idea where we kept the fire extinguishers. I was pretty sure that if there *was* any trouble I’d be running down the back stairs, leaving the patrons to fend for themselves. I had no intention of dying in a bright red tuxedo.
 
-There was a Red Coat stationed on each of the theater’s four floors, and we all passed the time by sitting quietly in the back, reading books with tiny flashlights. It’s not easy trying to read in the dim light of a theatre---flashlight or no flashlight---and it’s even tougher with shrieks and shouts and gunshots coming from the stage. I had to focus intently on each and every word, often rereading a single sentence several times. Sometimes I got distracted and had to re-read entire para-
-
-graphs. As I struggled to read in this environment, I began to realize that the way I was reading---one word at a time---was exactly the same way that the author had written the text. I realized writing is a word-by-word, sentence-by-sentence process. The intense concentration required to read in the theater helped me recognize some of the interesting ways that authors string words into phrases into paragraphs into entire books.
+There was a Red Coat stationed on each of the theater’s four floors, and we all passed the time by sitting quietly in the back, reading books with tiny flashlights. It’s not easy trying to read in the dim light of a theatre---flashlight or no flashlight---and it’s even tougher with shrieks and shouts and gunshots coming from the stage. I had to focus intently on each and every word, often rereading a single sentence several times. Sometimes I got distracted and had to re-read entire paragraphs. As I struggled to read in this environment, I began to realize that the way I was reading---one word at a time---was exactly the same way that the author had written the text. I realized writing is a word-by-word, sentence-by-sentence process. The intense concentration required to read in the theater helped me recognize some of the interesting ways that authors string words into phrases into paragraphs into entire books.
 
 I came to realize that all writing consists of a series of choices.
 
@@ -37,7 +36,7 @@ The goal as you read like a writer is to locate what you believe are the most im
 
 Say you’re reading an essay in class that begins with a short quote from President Barack Obama about the war in Iraq. As a writer, what do you think of this technique? Do you think it is effective to begin the essay with a quote? What if the essay began with a quote from someone else? What if it was a much *longer* quote from President Obama, or a quote from the President about something other than the war?
 
-And here is where we get to the most important part: *Would you* *want to try this technique in your own writing?*
+And here is where we get to the most important part: *Would you want to try this technique in your own writing?*
 
 Would you want to start your own essay with a quote? Do you think it would be effective to begin your essay with a quote from President Obama? What about a quote from someone else?
 
@@ -45,7 +44,7 @@ You could make yourself a list. What are the advantages and disadvantages of sta
 
 The goal is to carefully consider the choices the author made and the techniques that he or she used, and then decide whether you want to make those same choices or use those same techniques in your own writing. Author and professor Wendy Bishop explains how her reading process changed when she began to read like a writer:
 
-> It wasn’t until I claimed the sentence as my area of desire, interest, and expertise---until I wanted to be a writer writing better---that I had to look underneath my initial readings . . . I started asking, *how---how* did the writer get me to feel, *how* did the writer say something so that it remains in my memory when many other things too easily fall out, *how* did the writer communicate his/her intentions about genre, about irony? (119--20)
+> It wasn’t until I claimed the sentence as my area of desire, interest, and expertise—until I wanted to be a writer writing better—that I had to look underneath my initial readings . . . I started asking, *how*—*how* did the writer get me to feel, *how* did the writer say something so that it remains in my memory when many other things too easily fall out, *how* did the writer communicate his/her intentions about genre, about irony? (119–20)
 
 Bishop moved from simply reporting her personal reactions to the things she read to attempting to uncover *how* the author led her (and other readers) to have those reactions. This effort to uncover how authors build texts is what makes Reading Like a Writer so useful for student writers.
 
@@ -83,11 +82,8 @@ One of the things that several students mentioned to do first, before you even s
 
 Among the contextual factors you’ll want to consider before you even start reading are:
 
-• Do you know the author’s purpose for this piece of writing?
-
-• Do you know who the intended audience is for this piece of
-
-> writing?
+- Do you know the author’s purpose for this piece of writing?
+- Do you know who the intended audience is for this piece of writing?
 
 It may be that you need to start reading before you can answer these first two questions, but it’s worth trying to answer them before you start. For example, if you know at the outset that the author is trying to reach a very specific group of readers, then his or her writerly techniques may seem more or less effective than if he/she was trying to reach a more general audience. Similarly---returning to our earlier example of beginning an essay with a quote from President Obama about the war in Iraq---if you know that the author’s purpose is to address some of the dangers and drawbacks of warfare, this may be a very effective opening. If the purpose is to encourage Americans to wear sunscreen while at the beach this opening makes no sense at all. One former student, Lola, explained that most of her reading assignments in college writing classes were designed “to provoke analysis and criticisms into the style, structure, and *purpose* of the writing itself.”
 
@@ -117,9 +113,8 @@ It is helpful to continue to ask yourself questions *as* you read like a writer.
 
 First, return to two of the same questions I suggested that you consider *before* reading:
 
-• What is the author’s purpose for this piece of writing?
-
-• Who is the intended audience?
+- What is the author’s purpose for this piece of writing?
+- Who is the intended audience?
 
 Think about these two questions again as you read. It may be that you couldn’t really answer them before, or that your ideas will change while reading. Knowing *why* the piece was written and *who* it’s for can help explain why the author might have made certain choices or used particular techniques in the writing, and you can assess those choices and techniques based in part on how effective they are in fulfilling that purpose and/or reaching the intended audience.
 
@@ -131,31 +126,20 @@ Clare tries to figure out why the author might have made a move in the writing t
 
 Here are some additional examples of the kinds of questions you might ask yourself as you read:
 
-• How effective is the language the author uses? Is it too formal?
-
-> Too informal? Perfectly appropriate?
+- How effective is the language the author uses? Is it too formal? Too informal? Perfectly appropriate?
 
 Depending on the subject matter and the intended audience, it may make sense to be more or less formal in terms of language. As you begin reading, you can ask yourself whether the word choice and tone/ language of the writing seem appropriate.
 
-• What kinds of evidence does the author use to support his/her
-
-> claims? Does he/she use statistics? Quotes from famous people? Personal anecdotes or personal stories? Does he/she cite books or articles?
-
-• How appropriate or effective is this evidence? Would a dif-
-
-> ferent type of evidence, or some combination of evidence, be more effective?
+- What kinds of evidence does the author use to support his/her claims? Does he/she use statistics? Quotes from famous people? Personal anecdotes or personal stories? Does he/she cite books or articles?
+- How appropriate or effective is this evidence? Would a different type of evidence, or some combination of evidence, be more effective?
 
 To some extent the kinds of questions you ask should be determined by the genre of writing you are reading. For example, it’s probably worth examining the evidence that the author uses to support his/ her claims if you’re reading an opinion column, but less important if you’re reading a short story. An opinion column is often intended to convince readers of something, so the kinds of evidence used are often very important. A short story *may* be intended to convince readers of something, sometimes, but probably not in the same way. A short story rarely includes claims or evidence in the way that we usually think about them.
 
-• Are there places in the writing that you find confusing? What
-
-> about the writing in those places makes it unclear or confusing?
+- Are there places in the writing that you find confusing? What about the writing in those places makes it unclear or confusing?
 
 It’s pretty normal to get confused in places while reading, especially while reading for class, so it can be helpful to look closely at the writing to try and get a sense of exactly what tripped you up. This way you can learn to avoid those same problems in your own writing.
 
-• How does the author move from one idea to another in the
-
-> writing? Are the transitions between the ideas effective? How else might he/she have transitioned between ideas instead?
+- How does the author move from one idea to another in the writing? Are the transitions between the ideas effective? How else might he/she have transitioned between ideas instead?
 
 Notice that in these questions I am encouraging you to question whether aspects of the writing are *appropriate* and *effective* in addition to deciding whether you liked or disliked them. You want to imagine how other readers might respond to the writing and the techniques you’ve identified. Deciding whether you liked or disliked something is only about you; considering whether a technique is appropriate or effective lets you contemplate what the author might have been trying to do and to decide whether a majority of readers would find the move successful. This is important because it’s the same thing you should be thinking about while you are writing: how will readers respond to this technique I am using, to this sentence, to this word? As you read, ask yourself what the author is doing at each step of the way, and then consider whether the same choice or technique might work in your own writing.
 
@@ -163,13 +147,9 @@ Notice that in these questions I am encouraging you to question whether aspects 
 
 The most common suggestion made by former students---mentioned by every single one of them---was to mark up the text, make comments in the margins, and write yourself notes and summaries both during and after reading. Often the notes students took while reading became ideas or material for the students to use in their own papers. It’s important to read with a pen or highlighter in your hand so that you can mark---right on the text---all those spots where you identify an interesting choice the author has made or a writerly technique you might want to use. One thing that I like to do is to highlight and underline the passage in the text itself, and then try to answer the following three questions on my notepad:
 
-• What is the technique the author is using here?
-
-• Is this technique effective?
-
-• What would be the advantages and disadvantages if I tried this
-
-> same technique in my writing?
+- What is the technique the author is using here?
+- Is this technique effective?
+- What would be the advantages and disadvantages if I tried this same technique in my writing?
 
 By utilizing this same process of highlighting and note taking, you’ll end up with a useful list of specific techniques to have at your disposal when it comes time to begin your own writing.
 
@@ -177,37 +157,23 @@ By utilizing this same process of highlighting and note taking, you’ll end up 
 
 Let’s go back to the opening paragraph of *this* essay and spend some time reading like writers as a way to get more comfortable with the process:
 
-> *In 1997, I was a recent college graduate living in London for six* *months and working at the Palace Theatre owned by Andrew* *Lloyd Webber. The Palace was a beautiful red brick, four-story* *theatre in the heart of London’s famous West End, and eight times* *a week it housed a three-hour performance of the musical* Les Miserables. *Because of antiquated fire-safety laws, every theatre* *in the city was required to have a certain number of staff members* *inside watching the performance in case of an emergency.*
+> *In 1997, I was a recent college graduate living in London for six months and working at the Palace Theatre owned by Andrew Lloyd Webber. The Palace was a beautiful red brick, four-story theatre in the heart of London’s famous West End, and eight times a week it housed a three-hour performance of the musical* Les Miserables*. Because of antiquated fire-safety laws, every theatre in the city was required to have a certain number of staff members inside watching the performance in case of an emergency.*
 
 Let’s begin with those questions I encouraged you to try to answer *before* you start reading. (I realize we’re cheating a little bit in this case since you’ve already read most of this essay, but this is just practice. When doing this on your own, you should attempt to answer these questions before reading, and then return to them as you read to further develop your answers.)
 
-• Do you know the author’s purpose for this piece of writing? I
-
-> hope the purpose is clear by now; if it isn’t, I’m doing a pretty lousy job of explaining how and why you might read like a writer.
-
-• Do you know who the intended audience is? Again, I hope that
-
-> you know this one by now.
-
-• What about the genre? Is this an essay? An article? What would
-
-> *you* call it?
-
-• You know that it’s published and not student writing. How
-
-> does this influence your expectations for what you will read?
-
-• Are you going to be asked to write something like this yourself?
-
-> Probably not in your college writing class, but you can still use RLW to learn about writerly techniques that you might want to use in whatever you do end up writing.
+- Do you know the author’s purpose for this piece of writing? I hope the purpose is clear by now; if it isn’t, I’m doing a pretty lousy job of explaining how and why you might read like a writer.
+- Do you know who the intended audience is? Again, I hope that you know this one by now.
+- What about the genre? Is this an essay? An article? What would *you* call it?
+- You know that it’s published and not student writing. How does this influence your expectations for what you will read?
+- Are you going to be asked to write something like this yourself? Probably not in your college writing class, but you can still use RLW to learn about writerly techniques that you might want to use in whatever you do end up writing.
 
 Now ask yourself questions *as* you read.
 
-> *In 1997, I was a recent college graduate living in London for six* *months and working at the Palace Theatre owned by Andrew* *Lloyd Webber. The Palace was a beautiful red brick, four-story theatre in the heart of London’s famous West End, and eight* *times a week it housed a three-hour performance of the musical* Les Miserables. *Because of antiquated fire-safety laws, every* *theatre in the city was required to have a certain number of staff* *members inside watching the performance in case of an emergency.*
+> *In 1997, I was a recent college graduate living in London for six months and working at the Palace Theatre owned by Andrew Lloyd Webber. The Palace was a beautiful red brick, four-story theatre in the heart of London’s famous West End, and eight times a week it housed a three-hour performance of the musical* Les Miserables. *Because of antiquated fire-safety laws, every theatre in the city was required to have a certain number of staff members inside watching the performance in case of an emergency.*
 
 Since this paragraph is the very first one, it makes sense to think about how it introduces readers to the essay. What technique(s) does the author use to begin the text? This is a personal story about his time working in London. What else do you notice as you read over this passage? Is the passage vague or specific about where he worked? You know that the author worked in a famous part of London in a beautiful theater owned by a well-known composer. Are these details important? How different would this opening be if instead I had written:
 
-> *In 1997, I was living in London and working at a theatre that* *showed* Les Miserables.
+> *In 1997, I was living in London and working at a theatre that showed* Les Miserables.
 
 This is certainly shorter, and some of you may prefer this version. It’s quick. To the point. But what (if anything) is lost by eliminating so much of the detail? I *chose* to include each of the details that the revised sentence omits, so it’s worth considering why. Why did I mention where the theater was located? Why did I explain that I was living in London right after finishing college? Does it matter that it was after college? What effect might I have hoped the inclusion of these details would have on readers? Is this reference to college an attempt to connect with my audience of college students? Am I trying to establish my credibility as an author by announcing that I went to college? Why might I want the readers to know that this was a theater owned by Andrew Lloyd Weber? Do you think I am just trying to mention a famous name that readers will recognize? Will Andrew Lloyd Weber figure prominently in the rest of the essay?
 
@@ -219,13 +185,13 @@ Think about what effect presenting this personal information might have on reade
 
 What about the language I use? Is it formal or more informal? This is a time when you can really narrow your focus and look at particular words:
 
-> *Because of antiquated fire-safety laws, every theatre in the city* *was required to have a certain number of staff members inside* *watching the performance in case of an emergency.*
+> *Because of antiquated fire-safety laws, every theatre in the city was required to have a certain number of staff members inside watching the performance in case of an emergency.*
 
 What is the effect of using the word “antiquated” to describe the fire-safety laws? It certainly projects a negative impression; if the laws are described as antiquated it means I view them as old-fashioned or obsolete. This is a fairly uncommon word, so it stands out, drawing attention to my choice in using it. The word also sounds quite formal. Am I formal in the rest of this sentence?
 
 I use the word “performance” when I just as easily could have written “show.” For that matter, I could have written “old” instead of “antiquated.” You can proceed like this throughout the sentence, thinking about alternative choices I could have made and what the effect would be. Instead of “staff members” I could have written “employees” or just “workers.” Notice the difference if the sentence had been written:
 
-> *Because of old fire-safety laws, every theatre in the city was required to have a certain number of workers inside watching the* *show in case of an emergency.*
+> *Because of old fire-safety laws, every theatre in the city was required to have a certain number of workers inside watching the show in case of an emergency.*
 
 Which version is more likely to appeal to readers? You can try to answer this question by thinking about the advantages and disadvantages of using formal language. When would you want to use formal language in your writing and when would it make more sense to be more conversational?
 
@@ -251,9 +217,9 @@ Are you ready to start reading?
 
 # Works Cited
 
-Bishop, Wendy. “Reading, Stealing, and Writing Like a Writer.” *Elements of* *Alternate Style: Essays on Writing and Revision.* Ed. Wendy Bishop. Portsmouth, NH: Boynton/Cook, 1997. Print.
+Bishop, Wendy. “Reading, Stealing, and Writing Like a Writer.” *Elements of Alternate Style: Essays on Writing and Revision.* Ed. Wendy Bishop. Portsmouth, NH: Boynton/Cook, 1997. Print.
 
-Jauss, David. “Articles of Faith.” *Creative Writing in America: Theory and* *Pedagogy.* Ed. Joseph Moxley. Urbana, IL: NCTE, 1989. Print.
+Jauss, David. “Articles of Faith.” *Creative Writing in America: Theory and Pedagogy.* Ed. Joseph Moxley. Urbana, IL: NCTE, 1989. Print.
 
 Moran, Charles. “Reading Like a Writer.” *Vital Signs 1.* Ed. James L. Collins. Portsmouth, NH: Boynton/Cook, 1990. Print.
 
@@ -263,4 +229,4 @@ Tate, Allen. “We Read as Writers.” *Princeton Alumni Weekly* 40 (March 8, 19
 
 Walker, Nancy. “The Student Reader as Writer.” *ADE Bulletin* 106 (1993) 35--37. Print.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.

@@ -2,7 +2,6 @@
 title: 'Introduction: Open Source Composition Texts Arrive for College Writers'
 author:
 - name: Robert E. Cummings
-abstract: 'Let me ask you this: which of the following statements is most memorable?*'
 short-title: Introduction
 short-authors: Cummings
 volume: 1
@@ -13,7 +12,11 @@ volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 1
+geometry-top: 62.75pt
+geometry-bottom: 59.9pt
 ---
+
+Let me ask you this: which of the following statements is most memorable?[^licence]
 
 A) Hasta la vista, baby.
 
@@ -21,55 +24,27 @@ B) I need your clothes, your boots, and your motorcycle.
 
 C) I’ll be bahk.
 
-D) From government to non-profit organizations, teachers to text-
-
-> book publishers, we all have a role to play in leveraging twentyfirst century technology to expand learning and better serve California’s students, parents, teachers and schools.
+D) From government to non-profit organizations, teachers to textbook publishers, we all have a role to play in leveraging twentyfirst century technology to expand learning and better serve California’s students, parents, teachers and schools.
 
 If you answered “D,” you might need to get out more often. But you will probably be proven correct.
 
-Of course all of these statements are the pronouncements of California’s current governor, Arnold Schwarzenegger. While in the first three instances he serves as a robotic killing machine (*Terminator 2* and *The Terminator*), in the last statement he serves as a harbinger of
-
-a major change in the way textbooks are written, reviewed, published, and distributed in America (“Free Digital”). Long after the Terminator is terminated in our collective pop culture memories, the effects of open source textbooks will be felt.
+Of course all of these statements are the pronouncements of California’s current governor, Arnold Schwarzenegger. While in the first three instances he serves as a robotic killing machine (*Terminator 2* and *The Terminator*), in the last statement he serves as a harbinger of a major change in the way textbooks are written, reviewed, published, and distributed in America (“Free Digital”). Long after the Terminator is terminated in our collective pop culture memories, the effects of open source textbooks will be felt.
 
 The arrival of open source texts for the classroom is coming in fits and starts, but with the debut of the first volume of *Writing Spaces*, college writing students can now join the movement. *Writing Spaces* combines peer-reviewed texts, composed for student writers, by teachers in the field, and arranged by topics student writers will immediately understand.
 
 What help are we offering for students learning to write in the college environment?
 
-• Understanding the shift from high school to college writing
-
-• Strategies for group writing
-
-• Defining and employing stages of the writing process
-
-• Finding real help in writing through an engagement with rhe-
-
-> torical concepts, such as the rhetorical triangle, or genre, or principles of the canon, such as invention
-
-• Coming to terms with plagiarism, how the academy defines it,
-
-> and how to avoid common traps
-
-• Appreciating the role of argument in the classroom, and con-
-
-> structively addressing fatigue with argumentation
-
-• Why you should use “I” in your writing
-
-• Metacognition and the necessary role of reflection in a robust
-
-> revision process
-
-• Strategies for recognizing the natural role of procrastination,
-
-> and how to defeat it
-
-• Realistic conceptions of online writing environments such as
-
-> Wikipedia, and information on how to use such sites to further the goals of composition
-
-• Creative strategies for generating writing ideas, including jour-
-
-> naling, conversation (face-to-face and electronic), role play, drumming, movement, and handwriting
+- Understanding the shift from high school to college writing
+- Strategies for group writing
+- Defining and employing stages of the writing process
+- Finding real help in writing through an engagement with rhetorical concepts, such as the rhetorical triangle, or genre, or principles of the canon, such as invention
+- Coming to terms with plagiarism, how the academy defines it, and how to avoid common traps
+- Appreciating the role of argument in the classroom, and constructively addressing fatigue with argumentation
+- Why you should use “I” in your writing
+- Metacognition and the necessary role of reflection in a robust revision process
+- Strategies for recognizing the natural role of procrastination, and how to defeat it
+- Realistic conceptions of online writing environments such as Wikipedia, and information on how to use such sites to further the goals of composition
+- Creative strategies for generating writing ideas, including journaling, conversation (face-to-face and electronic), role play, drumming, movement, and handwriting
 
 If you are struggling with a writing project, we think you will also appreciate the organization of *Writing Spaces*. Through the use of the keyword index on the website, you can quickly scan the table of contents to find chapters which help with your specific problems. Once a writer clicks on a particular keyword, only the articles which address that specific problem appear; we will also have an expanded index in the print edition. This “just in time delivery” method for the help writers need not only provides clear help in the moment of composing confusion, but also places the concept in the context of several approaches from multiple articles so that when writers have the cognitive space to look at the writing concept in context, the keyword system gives them the ability to do just that.
 
@@ -89,4 +64,4 @@ Like many open source projects, *Writing Spaces* is just beginning. While even t
 
 Williams, Sam. *Freedom: Richard Stallman’s Crusade for Free Software.* Sevastapol, CA: O’Reilly, 2002. Print. Also available online at <http://oreilly. com/openbook/freedom/>. 15 May 2010.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.

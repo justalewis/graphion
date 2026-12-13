@@ -3,23 +3,22 @@ title: Effectively and Efficiently Reading the Credibility of Online Sources
 author:
 - name: Ellen Carillo
 - name: Alice Horning
-abstract: Because reading and writing are related interpretive practices, attending to critical reading is an important part of teaching writing.* This chapter defines critical reading and offers students strategies for undertaking a specific kind of critical reading, namely reading for credibility, particularly of online sources. The chapter gives examples of the importance of reading for credibility in a variety of situations, including one’s day-to-day life and while engaged in academic projects. Specifically, students are introduced to what is called “lateral reading,” an approach that helps students determine a source’s credibility by leaving the source and seeing what is said about it elsewhere on the Web. To support this approach, the chapter provides definitions of misinformation and disinformation, addresses the difference between primary and secondary sources, and teaches students the importance of recognizing bias in sources and in themselves.
-short-title: Effectively and Efficiently Reading the Credibility of
-short-authors: Carillo and Horning
+abstract: Because reading and writing are related interpretive practices, attending to critical reading is an important part of teaching writing.[^licence] This chapter defines critical reading and offers students strategies for undertaking a specific kind of critical reading, namely reading for credibility, particularly of online sources. The chapter gives examples of the importance of reading for credibility in a variety of situations, including one’s day-to-day life and while engaged in academic projects. Specifically, students are introduced to what is called “lateral reading,” an approach that helps students determine a source’s credibility by leaving the source and seeing what is said about it elsewhere on the Web. To support this approach, the chapter provides definitions of misinformation and disinformation, addresses the difference between primary and secondary sources, and teaches students the importance of recognizing bias in sources and in themselves.
+short-title: Effectively and Efficiently Reading the Credibility of Online Sources
+short-authors: Ellen Carillo and Alice Horning
 volume: 4
 year: 2022
-start-page: 32
+start-page: 35
 chapter-number: 3
 source-file: carillo.pdf
 volume-title: Writing Spaces 4
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 48
 ---
-
-Both of us writing this chapter are scholars who teach our own students that good reading skills are essential to developing effective writing abilities. We have both published books and articles in this area and over the years have claimed to know a lot about the best ways to teach critical reading. With this background, you would think that we’d both be really effective critical readers, but Alice recently had her come-uppance at the hands of the Internet. Here’s what happened: At the height of the COVID-19 pandemic, when information about ways to stay safe was
-
-being circulated, Alice received an e-mail from a colleague she considers a highly reliable source. The message had been forwarded to her colleague from someone purporting to be a physician whose daughter works in infectious diseases at Johns Hopkins, one of the nation’s leading hospitals. It seemed like a good source: it contained a number of pieces of familiar, general advice about handwashing, social distancing, and masks, all information we have heard dozens of times. But it also contained what Alice later realized was some suspicious advice for killing the virus. For instance: “Any mix with 1 part bleach and 5 parts water directly dissolves the protein, breaks it down from the inside,” and “UV LIGHT on any object that may contain it breaks down the virus protein.” The email also described how alcohol could be used to kill the virus, but warned in all caps, “NO SPIRITS, NOR VODKA” but “Listerine will work---65% alcohol” (“Covid Precautions”).
+Both of us writing this chapter are scholars who teach our own students that good reading skills are essential to developing effective writing abilities. We have both published books and articles in this area and over the years have claimed to know a lot about the best ways to teach critical reading. With this background, you would think that we’d both be really effective critical readers, but Alice recently had her come-uppance at the hands of the Internet. Here’s what happened: At the height of the COVID-19 pandemic, when information about ways to stay safe was being circulated, Alice received an e-mail from a colleague she considers a highly reliable source. The message had been forwarded to her colleague from someone purporting to be a physician whose daughter works in infectious diseases at Johns Hopkins, one of the nation’s leading hospitals. It seemed like a good source: it contained a number of pieces of familiar, general advice about handwashing, social distancing, and masks, all information we have heard dozens of times. But it also contained what Alice later realized was some suspicious advice for killing the virus. For instance: “Any mix with 1 part bleach and 5 parts water directly dissolves the protein, breaks it down from the inside,” and “UV LIGHT on any object that may contain it breaks down the virus protein.” The email also described how alcohol could be used to kill the virus, but warned in all caps, “NO SPIRITS, NOR VODKA” but “Listerine will work---65% alcohol” (“Covid Precautions”).
 
 Looking back now, Alice realizes that various other wacky points appeared in the message. Still, she sent it along to friends and family including her daughters, one of whom is a public health nurse. Her daughter fired back quite soon to point out an assortment of errors and misleading claims, noting that she and her professional colleagues were very concerned about the amount of misinformation and disinformation being passed around in just this way. As a reading scholar who has taught others about the importance of credible sources, Alice was appalled and embarrassed. She had to send follow-up messages telling one and all to disregard what she had just sent. Where, oh where, were *her* critical reading skills?
 
@@ -33,7 +32,7 @@ You may be thinking to yourself, “I already know how to read.” We realize th
 
 If a source is credible, that means it is trustworthy. While you can trust the nonfiction and informational texts (e.g., textbooks and scholarly articles) that your instructors assign because these have likely already been vetted---or approved---by experts in that field, you will often find yourself in the position of needing to locate additional sources as you conduct research in a first-year writing course or as you move into your chosen major. The Web has plenty of credible information on it, but the sheer volume of information can make the process of finding this information more challenging. What we say in this chapter to help you judge a source’s credibility is applicable across disciplines and even in your personal life, too, as evidenced by the example that opened this chapter.
 
-# Moving Beyond Your Source to Evaluate Its Credibility
+## Moving Beyond Your Source to Evaluate Its Credibility
 
 There are many ways of evaluating sources, some of which you are likely familiar with. You may have experience applying different kinds of checklists---such as the CRAAP (Credibility, Relevance, Authority, Accuracy, and Purpose) Checklist, which allows you to determine whether the source you are reading is “CRAAP.” This approach, wherein you ask a series of questions about the source and answer these questions by looking more closely at the source itself, has been used for decades, but as Stanford University researcher Sarah McGrew and her colleagues explain:
 
@@ -45,17 +44,17 @@ McGrew and her colleague Sam Wineburg at Stanford introduced the concept of “l
 
 Professional fact-checkers capitalize on what the Web has to offer---a seemingly limitless number of other sources to use for the purpose of cross-referencing and corroboration. This practice holds promise for students as well (Rodrigue; Wineburg and McGrew; McGrew et al.; Caulfield). In the following sections, we share some steps for taking this approach to reading the credibility of online sources.
 
-# Steps for Reading Laterally to Assess the Credibility of Online Sources
+## Steps for Reading Laterally to Assess the Credibility of Online Sources
 
 1. Leave the site to do a quick check as to whether it appears on other fact-checking or hoax-busting sites. This step can save you a lot of time, especially if someone has already reported the site. You may already be familiar with Snopes, perhaps the most well-known fact-checking site, but there are other nonpartisan sites such as PolitiFact and FactCheck.org that can be helpful, too.
 
 2. Leave the site in question to explore more about the author of the piece. What can you find out about the author elsewhere on the Web? Does the author seem like an expert on the subject? What else has the author written? Is the author affiliated with any organizations or groups? How might this information allow you to recognize any biases the author may have?
 
-3. Leave the site in question to explore more about the site itself. If you did not locate the site on one of the fact-checking sites listed above, then do a simple Google search. What can you find out about the site? Who or what (i.e., a company or organization) sponsors or owns the site? Does that ownership suggest any biases? What seems to be the intended purpose of the site? Is the site selling anything? Who is the audience for the site? Are visitors to the site looking to purchase something? Does a commercial aspect the site may have potentially conflict with the information it provides? As you move through these steps you want to do so deliberately and
+3. Leave the site in question to explore more about the site itself. If you did not locate the site on one of the fact-checking sites listed above, then do a simple Google search. What can you find out about the site? Who or what (i.e., a company or organization) sponsors or owns the site? Does that ownership suggest any biases? What seems to be the intended purpose of the site? Is the site selling anything? Who is the audience for the site? Are visitors to the site looking to purchase something? Does a commercial aspect the site may have potentially conflict with the information it provides?
 
-“take your bearings” as you do so. The successful fact checkers in Wineburg and McGrew’s study regularly took their bearings, which amounted to making a plan for moving forward (12). Applying the steps above, the following plan emerges: Beginning with #1, keep track of any fact-checking sites that suggest the source/site in question is not credible. As you move onto #2 and #3 to other sites where you read about the author and the site in question, track the credibility of those sites, too. Move outward from them to read about those sites on at least three other sites or until you feel confident and have not found any conflicting information about their credibility. Make notes as you go. Finally, review your notes in order to make an informed determination about the credibility of the source in question.
+As you move through these steps you want to do so deliberately and “take your bearings” as you do so. The successful fact checkers in Wineburg and McGrew’s study regularly took their bearings, which amounted to making a plan for moving forward (12). Applying the steps above, the following plan emerges: Beginning with #1, keep track of any fact-checking sites that suggest the source/site in question is not credible. As you move onto #2 and #3 to other sites where you read about the author and the site in question, track the credibility of those sites, too. Move outward from them to read about those sites on at least three other sites or until you feel confident and have not found any conflicting information about their credibility. Make notes as you go. Finally, review your notes in order to make an informed determination about the credibility of the source in question.
 
-# Recognizing the Difference Between Primary Sources
+## Recognizing the Difference Between Primary Sources
 
 # and Secondary Sources While Reading Laterally
 
@@ -63,7 +62,7 @@ As you are reading laterally you will likely encounter both primary and secondar
 
 Going to a primary source can be an important part of reading laterally because it will allow you to recognize bias in the secondary sources you locate, which is important to judging the credibility of a source (more on that below). While finding different perspectives on a subject in the form of secondary sources is useful---and your instructor may require you to locate secondary sources---going to the primary source allows you to first form your own judgments, interpretations, and conclusions without being swayed by what others think. For example, an article that draws on a scientific study may contain a hyperlink to that study, the primary source. By reading the study before you read the article *about* the study (the secondary source) you can form your own ideas without allowing the article to influence you. Even if a secondary source does not contain a hyperlink to the primary source you can usually locate the primary source by consulting the reference information included either in the secondary source or on a reference page at its end. The Web is filled with secondary sources, which sometimes makes it difficult to find primary sources, but locating primary sources while reading laterally will give you the freedom to form your own judgments about the information rather than relying on a secondary source to do so for you.
 
-# Using Lateral Reading to Determine the Credibility of Online Images
+## Using Lateral Reading to Determine the Credibility of Online Images
 
 Lateral reading is a useful practice when it comes to determining the credibility of online images, too. The saying goes, “seeing is believing,” but with so many ways to manipulate images, seeing is no longer believing. Unfortunately, some primary sources, such as photographs, may be manipulated by Photoshop and other software that has become widely available. Photoshop and similar software have been used in many ways and to a range of ends. For example, Fox News cropped President Donald Trump from a picture in which he appears alongside convicted sex traffickers Jeffrey Epstein and Ghislane Maxwell (Davidoff Studios/Getty Images). You can see the original picture contains four people, including Trump, and the cropped picture, which appeared during a Fox News program, contains all but Trump (Fox News). Fox News later apologized for what was described as an error. In other instances, two or more photographs have been merged to do the exact opposite---to put someone alongside another person or people in order to discredit them. For example, as Senator John Kerry was campaigning for the Democratic Presidential nomination in 2004, a picture of him from 1971 was merged with a picture of Jane Fonda from 1972 (Mikkelson). The composite was intended to discredit Kerry, a Vietnam War veteran, by placing him alongside Fonda who was an anti-Vietnam war activist and thought to be unpatriotic by many Americans.
 
@@ -91,15 +90,15 @@ Recognizing confirmation bias, though, is a first step toward mitigating it, as 
 
 Reading laterally can help you assess the credibility of the information, including photographs and videos, you find online and help you read more deeply. To further support your lateral reading, we offer the following tips that draw on the lateral reading approach
 
-# Tip 1: Click on Hyperlinks
+## Tip 1: Click on Hyperlinks
 
 Research has shown that in many cases students don’t take full advantage of what the Web has to offer (Rodrigue; Wineburg and McGrew; McGrew et al.; Purdy). Even though studies suggest that students prefer texts with hyperlinks, particularly when they are conducting research, they don’t always click on them (Purdy; Vassileva and Chankova; Rodrigue). Does this characterize your way of reading online? Instead of clicking on hyperlinks embedded in news stories and other online texts students often simply read online texts as if they were print texts. Keep in mind that online texts are connected to other texts, and those texts are connected to others. Actively following hyperlinks can deepen your reading experience by directing you to primary sources, related sources, and texts that can provide additional context for what you are reading.
 
-# Tip 2: Open New Tabs
+## Tip 2: Open New Tabs
 
 Just as you can deepen your reading experience by following hyperlinks you can do the same by opening new tabs to further explore your subject. Not all online texts have hyperlinks embedded in them. As such, it may be up to you to take the initiative to seek out additional information. Like hyperlinks, opening new tabs can help you learn more about a subject, create some context for it, explore what others have said about it, and read up on relevant definitions or related ideas. The possibilities really are endless but only if you allow your curiosity to guide you.
 
-# Tip 3: Move Around the Web Deliberately
+## Tip 3: Move Around the Web Deliberately
 
 We have all had the experience of starting somewhere on the Web and then two hours later having no idea how we got to where we ended up. There’s nothing inherently wrong with this, and you can stumble upon useful material inadvertently. But, when you are conducting research for an assignment or out of a personal interest, it’s important to practice two behaviors that Wineburg and McGrew noticed the professional fact checkers engaging in: “taking bearings” and “click restraint.” As noted above, taking bearings involves “charting a plan for moving forward,” as do sailors, so that you are moving purposefully in a productive direction (Wineburg and McGrew 30). When you practice click restraint, you don’t trust that the first results that a search engine like Google Scholar generates are necessarily the most relevant, but instead you spend time “scanning the search engine results page and reading the snippets before clicking on any link” to make an informed decision about where to go (Wineburg and McGrew 28). Both of these practices slow you down, which is the first step toward a deeper reading experience.
 
@@ -121,9 +120,9 @@ Carillo, Ellen C. *MLA Guide to Digital Literacy*. MLA, 2019. Caulfield, Mike. �
 
 *CBC News*. https://www.cbc.ca/news. Accessed 29 Mar. 2021. The Citation Project: Reframing the Conversation Around Plagiarism, http:// www.citationproject.net/. Accessed 6 April 2021.
 
-“Covid Precautions.” Received by Alice Horning, 30 March 2020. Davidoff Studios Photography/Getty Images. Trump, Knauss, Epstein and Maxwell at Mar-a-Lago. Palm Beach, Florida. 12 February 2000. https://www. gettyimages.com/detail/news-photo/from-left-american-real-estate-developer-donald-trump-and-news-photo/700334384?adppopup=true “Dihydrogen Monoxide - DHMO Homepage.” *Dihydrogen Monoxide Research* *Division*, http://www.dhmo.org/. Accessed 29 Mar. 2021.
+“Covid Precautions.” Received by Alice Horning, 30 March 2020. Davidoff Studios Photography/Getty Images. Trump, Knauss, Epstein and Maxwell at Mar-a-Lago. Palm Beach, Florida. 12 February 2000. https://www. gettyimages.com/detail/news-photo/from-left-american-real-estate-developer-donald-trump-and-news-photo/700334384?adppopup=true “Dihydrogen Monoxide - DHMO Homepage.” *Dihydrogen Monoxide Research Division*, http://www.dhmo.org/. Accessed 29 Mar. 2021.
 
-Eberhardt, Jennifer L. *Biased: Uncovering the Hidden Prejudice that Shapes What* *We See, Think, and Do.* Viking, 2019.
+Eberhardt, Jennifer L. *Biased: Uncovering the Hidden Prejudice that Shapes What We See, Think, and Do.* Viking, 2019.
 
 *FactCheck.org*. https://www.factcheck.org/. Accessed 29 Mar. 2021. *Food Babe*. https://foodbabe.com/. Accessed 29 Mar. 2021. Fox News. “Ghislane Maxwell Charged in Connection to Jeffrey Epstein Case,” https://www.wishtv.com/wp-content/uploads/2020/07/Fox-crop.jpg. Accessed 15 April 2021.
 
@@ -139,11 +138,11 @@ McGrew, Sarah, et al. “Improving University Students’ Web Savvy: An Interven
 
 Purdy, James P. “Why First-year College Students Select Online Research Resources as Their Favorite.” *First Monday*, vol. 17, no. 9-3, 2012, http://firstmonday.org/article/view/4088/3289
 
-Rodrigue, Tanya K. “The Digital Reader, The Alphabetic Writer, and The Space Between: A Study in Digital Reading and Source-Based Writing” *Computers* *and Composition,* vol. 46, 2017, pp. 4-20 .
+Rodrigue, Tanya K. “The Digital Reader, The Alphabetic Writer, and The Space Between: A Study in Digital Reading and Source-Based Writing” *Computers and Composition,* vol. 46, 2017, pp. 4-20 .
 
 Sample, Ian. “What Are Deepfakes and How You Can Spot Them.” *The Guardian*, 13 Jan. 2020, https://www.theguardian.com/technology/2020/jan/13/ what-are-deepfakes-and-how-can-you-spot-them.
 
-*Snopes.com*. https://www.snopes.com/. Accessed 29 Mar. 2021. Stanford History Education Group. *Evaluating Information: The Cornerstone of* *Civic Online Reasoning.* https://sheg.stanford.edu/upload/V3LessonPlans/Executive%20Summary%2011.21.16.pdf. Accessed 25 Aug. 2020.
+*Snopes.com*. https://www.snopes.com/. Accessed 29 Mar. 2021. Stanford History Education Group. *Evaluating Information: The Cornerstone of Civic Online Reasoning.* https://sheg.stanford.edu/upload/V3LessonPlans/Executive%20Summary%2011.21.16.pdf. Accessed 25 Aug. 2020.
 
 “Status of Internet Privacy Legislation By State.” *American Civil Liberties Union*, https://www.aclu.org/issues/privacy-technology/internet-privacy/status-internet-privacy-legislation-state. Accessed 29 Mar. 2021.
 
@@ -167,9 +166,9 @@ Before you take students to the activities below and then on to their individual
 
 1. Buy Dehydrated Water: https://buydehydratedwatercom.weebly. com/
 
-2. The Taxonomy of Barney: https://www.improbable.com/airchives/ paperair/volume1/v1i1/barney.htm You might have students review these or other hoax sites by contrasting
+2. The Taxonomy of Barney: https://www.improbable.com/airchives/paperair/volume1/v1i1/barney.htm
 
-them with their own favorite sites or your school’s site. Your goal in class discussion should be to raise students’ awareness of ways in which information is presented online, whether true or false. These examples should help students see why it will be useful for them to have critical reading skills for their own work.
+You might have students review these or other hoax sites by contrasting them with their own favorite sites or your school’s site. Your goal in class discussion should be to raise students’ awareness of ways in which information is presented online, whether true or false. These examples should help students see why it will be useful for them to have critical reading skills for their own work.
 
 With this background, you can move directly to lateral reading as a strongly recommended approach to evaluating Web sources. Using the subject of an upcoming source-driven assignment as the focus, have students practice the steps of lateral reading as a class, in pairs, or in small groups to give them hands-on experience with this process as they explore sources on the assigned subject. Demonstrating the process and incorporating the additional tips we discuss (clicking hyperlinks, opening new tabs, and moving deliberately around the Web) will set students up to follow the lateral reading process. Students might also want to keep a sort of “lab notebook” of their Web searches with notes on the lateral reading steps they follow in their individual projects to be submitted with their final writing assignment.
 
@@ -185,4 +184,4 @@ The following are four class activities that can help students apply and practic
 
 4. Following the steps laid out in this chapter, read laterally about the Dihydrogen Monoxide Research Division in order to evaluate whether it is a credible scientific source about dihydrogen monoxide (“Dihydrogen Monoxide -- DHMO Homepage”). Share and compare your notes and your evaluation with those of your classmates. What’s the consensus?
 
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

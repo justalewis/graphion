@@ -5,24 +5,23 @@ author:
 - name: An Ha
 - name: AJ Outlar
 abstract: In this chapter, a community college writing professor and two of her first-year writing students collaboratively address the issue of Whiteness in academic writing.[^1] Specifically, we challenge the notion that academic language is neutral as well as the expectation that all academic writers should strive for uniformity. We question notions of correctness and clarity, adopting Jacqueline Jones Royster’s definition of voice as “the power and authority to speak and make meaning” (31), and we challenge students to ask hard questions about language, identity, and power. We explain the inextricable bonds between language and community, examine the connections between language and racial identity, and explore the political nature of language, all of which affect a person’s voice as Royster has defined it. Then, the two of us who are students share our experiences with writing for school, reflecting on what we’ve learned both in and out of school about our language and our voice. Together, we invite students to reflect on their own voice in academic writing, asking themselves, “Whose voice do I hear in my writing, and why? What does this voice reveal about my identity as a writer, and how do I feel about what I uncover? What might I want to do more or differently?”
-short-title: What Color Is My Voice? Academic Writing and the Myth of
-short-authors: Bailey, Ha, and Outlar
+short-title: What Color Is My Voice?
+short-authors: Kristin DeMint Bailey, An Ha, and Anthony J. Outlar
 volume: 5
 year: 2023
-start-page: 62
+start-page: 63
 chapter-number: 5
 source-file: 5DeMint-Bailey-Ha-Outlar.pdf
 volume-title: Writing Spaces 5
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 80
 ---
+> *. . . survival is not an academic skill. It is learning how to stand alone, unpopular and sometimes reviled, and how to make common cause with those others identified as outside the structures in order to define and seek a world in which we can all flourish. It is learning how to take our differences and make them strengths. For the master’s tools will never dismantle the master’s house. They may allow us temporarily to beat him at his own game, but they will never enable us to bring about genuine change.”*
 
-> . . . *survival is not an academic skill. It is learning how to* *stand alone, unpopular and sometimes reviled, and how to* *make common cause with those others identified as outside the*
-
-> *structures in order to define and seek a world in which we can* *all flourish. It is learning how to take our differences and make* *them strengths. For the master’s tools will never dismantle the* *master’s house. They may allow us temporarily to beat him at* *his own game, but they will never enable us to bring about* *genuine change.”*
-
-> ---Audre Lorde, *The Master’s Tools Will Never Dismantle the* *Master’s House*
+> ---Audre Lorde, *The Master’s Tools Will Never Dismantle the Master’s House*
 
 # Introduction
 
@@ -74,9 +73,9 @@ Language diversity in educational and professional spaces isn’t itself a *prob
 
 In other words, kids in the U.S. from ages 5-ish to 18-ish are required to learn and demonstrate proficiency in what Jordan calls “White English,” the language variety that has been standardized by people in power. In effect, the notion that written language must adhere to these standardized rules is a power play that inevitably reproduces white supremacist systems. It is the *systems* that are problematic, not the language differences within them.
 
-These systems are even more problematic because of how they influence our thoughts about one another. In judging language, we judge the *people* who use that language. Judgements[^1] are made through comparison, usually to some standard or ideal. So when someone who accepts standard language ideology judges our language, assessing it in terms of “correctness” and/or “appropriateness,” they’re effectively judging our own proximity to that ideal. In effect, they “devalue the intelligence and character of students, employees, and colleagues, who [...] don’t speak or write [‘standard’ English] by labeling their language improper, inappropriate, or incorrect,” explains writing scholar Anjali Pattanayak (84).
+These systems are even more problematic because of how they influence our thoughts about one another. In judging language, we judge the *people* who use that language. Judgements[^3] are made through comparison, usually to some standard or ideal. So when someone who accepts standard language ideology judges our language, assessing it in terms of “correctness” and/or “appropriateness,” they’re effectively judging our own proximity to that ideal. In effect, they “devalue the intelligence and character of students, employees, and colleagues, who [...] don’t speak or write [‘standard’ English] by labeling their language improper, inappropriate, or incorrect,” explains writing scholar Anjali Pattanayak (84).
 
-Over time, humans internalize beliefs about ourselves and others based on judgements of language. Elaine Richardson, an influential Black professor of Literacy Studies at The Ohio State University, writes about these judgements in her memoir, entitled *PHD (Po H# on Dope) to Ph.D.: How* *Education Saved My Life*: “I had entered this class, this university and been told in so many words that I was illiterate because the words I used were *awkward,* not recognized as college format, because I didn’t know how to punctuate sentences” (202). She later recaps feedback from a writing professor:
+Over time, humans internalize beliefs about ourselves and others based on judgements of language. Elaine Richardson, an influential Black professor of Literacy Studies at The Ohio State University, writes about these judgements in her memoir, entitled *PHD (Po H# on Dope) to Ph.D.: How Education Saved My Life*: “I had entered this class, this university and been told in so many words that I was illiterate because the words I used were *awkward,* not recognized as college format, because I didn’t know how to punctuate sentences” (202). She later recaps feedback from a writing professor:
 
 > Miss Richardson, when your prose breaks down it’s because your logic has broken down … syntax problems come up not just when someone doesn’t have a command of the language or grammar, but because he or she hasn’t thought the argument through carefully enough. The language from your home and neighborhood is fine in that context, but it doesn’t work for the kind of careful analysis and expression expected in academic writing. (207)
 
@@ -92,7 +91,7 @@ It is because of this shared concern that we urge you to ask, “What color is m
 
 As you’ll see in the narratives that follow, which were written by the two of us coauthors who were community college students in Kristin’s first-year writing courses, we believe this reflective work is an important first step in resisting white language supremacy. It’s especially important to do this work in educational settings, because education influences society, and because a collective voice (such as many voices of students in a class or a school) are more powerful than a single voice. We have three hopes for sharing our stories. We hope that those who’ve been forced to surrender their voice to an impossible standard will find solidarity. We hope that all readers will begin or continue to ask hard questions about voice and power. And we hope that all readers will do something in response, writing our way into finding our voice even in academic writing.
 
-# Writing Privileges from the “Good Writer”: An’s Story
+## Writing Privileges from the “Good Writer”: An’s Story
 
 I was lucky enough to grow up in a house that loved reading. My mom was a bookworm who read to me while I was still in the womb. Childhood was full of fairy tales and endless books using all kinds of language. The thee’s and the thou’s and the damsels in distress, I gobbled those stories up like Cheerios. Often, I would get busted for reading under the covers with my Hello Kitty flashlight. I’d say I was sorry, but it wasn’t my fault that stories got so much better after dark. Over the years my books and personal libraries were replaced by an iPhone, late-night reads became late-night texts, and “fancy language” went from being words of kings and queens to MLA format. As far away as childhood was, I can still say that my background affects the verbiage I use today.
 
@@ -102,93 +101,65 @@ My parents are Vietnamese immigrants who came to this country riding on the prom
 
 As an Early Childhood Education major, I am taking courses about childhood development, and some of the things I’ve learned have been truly eye opening. For example, one of my classes focuses on how to use Art Integration in all subjects in order to give students creative outlets. Something we recently discussed was the concept of “art scars.” Art scars refer to past traumas that students have around art. Often, in childhood, students will experience shame or harsh criticism of their creativity from their peers or their teachers. This trauma can cause people to lose their sense of creativity entirely and can affect them well into adulthood. An example we spoke about in class was a story of a student applying to college. He flew through his application with full confidence, but when he was asked to draw an image of what represented him as a person, he broke down in tears, and ended up throwing his application away.
 
-In the same way, I believe that people have “writing scars.” Throughout school, I had various friends tell me that they were bad at writing. I took that statement as a call to action and stepped in as human Grammarly---reading through numerous essays, tweaking them here and there so that they sounded “more academic.” What I ended up noticing is that the essays that they gave me ended up sounding nothing like the final product that I produced. In making their writing “better,” what I actually did was censor their voices, stripping their colorful essays of what made them profound and thought provoking. Without knowing it, I was reinforcing what their past writing scars had told them, that they were no good at writing and that their language was not deemed academic. Perhaps, and I hate to admit this, *I* was the one giving them the writing scars and making them feel inadequate about their writing ability. This realization especially sucks because at the time, I genuinely felt that I was being a good friend by helping. I now understand how critical it is to believe that everyone’s stories are important, not just those who use “suburban” vocab or have perfected their citations. Looking back, I wish that I had just encouraged them to use more of the language that made them feel comfortable and heard. Instead, I took their narratives and shoved them into a box when I should have been the friend to set them free.
+In the same way, I believe that people have “writing scars.” Throughout school, I had various friends tell me that they were bad at writing. I took that statement as a call to action and stepped in as human Grammarly—reading through numerous essays, tweaking them here and there so that they sounded “more academic.” What I ended up noticing is that the essays that they gave me ended up sounding nothing like the final product that I produced. In making their writing “better,” what I actually did was censor their voices, stripping their colorful essays of what made them profound and thought provoking. Without knowing it, I was reinforcing what their past writing scars had told them, that they were no good at writing and that their language was not deemed academic. Perhaps, and I hate to admit this*, I* was the one giving them the writing scars and making them feel inadequate about their writing ability. This realization especially sucks because at the time, I genuinely felt that I was being a good friend by helping. I now understand how critical it is to believe that everyone’s stories are important, not just those who use “suburban” vocab or have perfected their citations. Looking back, I wish that I had just encouraged them to use more of the language that made them feel comfortable and heard. Instead, I took their narratives and shoved them into a box when I should have been the friend to set them free.
 
 To me, writing is freedom.
 
-I am a woman who feels with ferocity, and I love to express those feelings and be loud and pissed off and powerful. Writing should be used to empower people, not make them doubt their abilities. Often, writing can be cathartic or an emotional release. I know that that is what it feels like to me. The problem is that the academic writing standards that we currently have in place are way too rigid and, quite frankly, boring. Which is not how it’s supposed to be. When it comes to my own assignments, I find that in order to do well, my deep connection to my writing is something that I have to erase completely. But that SUCKS! I want to write the way I speak and to be able to share my story. I want to use expressions and italics and exclamation points. I want my bold points to be bold and for my essays to make people laugh or cry. Ultimately, I want my writing to sound like *me.* I recognize that it is much easier for me to excel in writing than it is for others who do not share my background. All my life I have had every chance to do well in English class, and this in itself is a blessing. My language doesn’t get nearly as much scrutiny as others do, and that’s not fair. I am not “better” at writing, I am not smarter or superior or even the best at writing this. The only thing that separates me from someone who is deemed a “bad writer” is access to opportunities. *Everyone* is a good writer. Because everyone who writes tells a story.
+I am a woman who feels with ferocity, and I love to express those feelings and be loud and pissed off and powerful. Writing should be used to empower people, not make them doubt their abilities. Often, writing can be cathartic or an emotional release. I know that that is what it feels like to me. The problem is that the academic writing standards that we currently have in place are way too rigid and, quite frankly, boring. Which is not how it’s supposed to be. When it comes to my own assignments, I find that in order to do well, my deep connection to my writing is something that I have to erase completely. But that SUCKS! I want to write the way I speak and to be able to share my story. I want to use expressions and italics and exclamation points. I want my bold points to be **bold** and for my essays to make people laugh or cry. Ultimately, I want my writing to sound like *me.* I recognize that it is much easier for me to excel in writing than it is for others who do not share my background. All my life I have had every chance to do well in English class, and this in itself is a blessing. My language doesn’t get nearly as much scrutiny as others do, and that’s not fair. I am not “better” at writing, I am not smarter or superior or even the best at writing this. The only thing that separates me from someone who is deemed a “bad writer” is access to opportunities. *Everyone* is a good writer. Because everyone who writes tells a story.
 
 I have so much love for writing, and I wish that everyone else had the opportunity to feel the same. But truly, all it comes down to is the fact that I was lucky enough to grow up in a house that loved reading.
 
 # Writing While Black: AJ’s Story
 
-Growing up as a young Black man in the white suburbs of Chicago, I have experienced so much judgement and backlash when writing and how I’m viewed as uneducated due to my writing. *Even after completing my associate’s degree.* I still feel stuck in writer’s block every time I am tasked with a writing project or assignment. Recently I was involved in a motorcycle accident that temporarily made me unable to type. Both writer’s block and this accident have made it really hard to write this chapter. So what I decided to do is get creative and try from a different angle. Kristin and I decided to have a conversation, transcribe it, and share pieces of our conversation with you.[^2] Sometimes, life circumstances limit what we can do, so we gotta be flexible, and this is one of those situations.
+Growing up as a young Black man in the white suburbs of Chicago, I have experienced so much judgement and backlash when writing and how I’m viewed as uneducated due to my writing. ***Even after completing my associate’s degree.*** I still feel stuck in writer’s block every time I am tasked with a writing project or assignment. Recently I was involved in a motorcycle accident that temporarily made me unable to type. Both writer’s block and this accident have made it really hard to write this chapter. So what I decided to do is get creative and try from a different angle. Kristin and I decided to have a conversation, transcribe it, and share pieces of our conversation with you.[^2] Sometimes, life circumstances limit what we can do, so we gotta be flexible, and this is one of those situations.
 
-Kristin: Can you talk to me about some experiences you’ve had that
-
-> stand out to you about your writing for school?
-
-AJ: So you know how when you’re a kid, you’re taught---what is it
-
-> called, the---the correct *“English,”* or the correct way how you should write or say things. But then once you’re---as you grow up, especially when---growing up Black [...] it’s like learning two languages because you go to school and they teach you, “Oh, this word, you know, means this. And this is how you should use this word, this is how you should use it in a sentence, and you use this many words in a sentence and you use a comma, and this is how you properly do something.” And then you go home and then you pick up on vocabulary words, you pick up on how your [...] culture speaks and you’re [...] going in two different worlds because you tryna learn about your culture and how *they* speak, and then you grasp onto *that*. But then you going back to school and you tryna grasp onto *that*. But then let’s say a teacher writes you an assignment about “what do you think?” Oh, like a perfect question I just had recently asked: “What do you think, why is police recruiting down nationwide?” And then “what do you see as the problem, and do you see a remedy?” Now, you could choose two different options on how you can respond. [...] You can respond to the white version and use what you think that the audience would like, which is the white audience, or you could respond [...] how you truly feel about it, but when you try to respond how you truly feel about it, [...] you have to worry about who’s gonna be reading it and [...] what the type of audience is going to be reading it and how people will judge you on writing that. Does that make sense?
-
-Kristin: Yeah. So are you talking about the *response* that you give, or are
-
-> you talking about the way that you---your voice in your writing?
-
-AJ: Yeah---it’s kind of both [...], because if you give the response that
-
-> you believe in [...] I might get graded poorly on it, and I can’t voice how I really feel or speak how I really feel about the [thing I’m supposed to be writing about]. [...] In your mind you thinkin, am I writing for a white audience? When I get the assignment, I gotta think, “OK, who’s gonna be reading it?” If you know your teacher is white, then you’d be like, “OK, my teacher is white. So let me sound *this* way because I think this’ll impress my teacher, but I really don’t *like* how I’m putting this.” I’m not gonna really add *flavor* to it, or add how I really *feel* about it. But I wanna respond how I think that the teacher would like. Does that make sense?
-
-Kristin: Yeah. So would you say that race is the first, or one of the
-
-> first, considerations that you think about when you’re writing for someone else?
-
-AJ: Oh absolutely. That’s the *first* thing that comes to my mind.
-
-Kristin: So what about a topic that’s not about police, like anything
-
-> having to do with law enforcement, for example? Like for your meteorology class, or---
-
-AJ: Doesn’t matter. Because the first thing comes to my mind is
-
-> that---I’m writing something, right? I’m gonna get judged automatically about what I’m writing about. Regardless. And there’s always gonna be somebody that don’t like what I say, but [...] I’m gonna to try to sound *proper* [...] regardless of if I don’t know if the teacher is white or black, whatever. I’m gonna try to sound proper because if I try to speak [...] using African-American Ebonics language, if I speak with slang and talk using slang words, then I’m gonna be viewed as *uneducated* or poor---poor choice of words, you know. People are not gonna try to validate my argument because the type of words that I’m using. Now, if I were to sound very *proper,* I’m still gonna get judged, but I may have a slim chance than if I were to use slang words to explain where I’m coming from.
-
-Kristin: Have you ever felt like you could write in ways that felt really
-
-> authentic to you?
-
-AJ: No, I don’t think so. Not at all. I feel like it’s all sugar-coated and
-
-> watered down. It’s like you’re beating around the bush. You’re at the *top* of the surface, but you’re not going *underneath* the surface. Because why even try if [...] Black people incapable of, aren’t capable of writing in a efficient and proper way.
-
-Kristin: Where do you get that message from?
-
-AJ: I just think it’s the *experiences* like, you know---I think it has
-
-> to probably tie back to going to middle school and high school, being shamed in front of the whole class. I just feel like those experiences shape our way of thinking---when you go through an experience like that, it makes you think, like, damn, maybe I *am* not good enough to do this.
-
-Kristin: Would you be comfortable telling me about those experiences?
-
-AJ: Yeah. I had to write this essay for high school; it was called the
-
-> Pettus Bridge Essay. Of course, it was about violence against Black people, and I fucking hated it. It was traumatizing learning about that in a white setting when you’re one of the only Black people in the class. And this teacher---it’s not the shit that he would *say* that would be racist, it was the *antagonizing* shit that he would *do* that made me believe he was racist. We would turn in our essays on Friday, and during class on Monday, he would call groups of people up, have them stand in a line, give them back their essays, and talk to each person for 30 to 45 seconds on what they can do to improve. And he got to the last three people---and what a coincidence that we’re all Black---and everybody was up and down in their seats, and no problems. And then like, the three Black people, it was like---I feel like I was standing in the courtroom in front of a fuckin judge, because we’re *all* standing in front of him, he’s all telling us how, “Oh, this isn’t good. Look how all the Black students didn’t do well on their assignments.” We all got like Cs and Ds, and we still talk about it to this day, [the teacher said,] “Oh, if you want a good grade, you’ll have to rewrite it over again in a different way---if you do it this way, improve here and there. And that shapes the way of you writing in the future, because now you thinking like, “Damn, I can’t really explain how I feel or what I think about this situation, because now I’m second-guessing every goddamn thing, thinking like, ‘I don’t know where to start. Does this sound good?’” And you know, *that’s* what makes writing so difficult. That shit right there. Experiences like that. Where you have someone that kinda shames you growing up, or someone shames you for your writing like that, it shapes you into a way of thinking that you’re not capable of being a good writer or not being a good, efficient, and proper writer, because everything you do, you feel like it’s not good enough.
-
-Kristin: Are there situations in school where you’ve been having to
-
-> write and you felt like you *were* able to move past that writer’s block?
-
-AJ: It’s not something that you could just move past. I’m *still* not past
-
-> it, cuz it’s like even with different teachers, I still have that in the back of my mind when it comes to writing. That’s not the first experience of me dealing with something like that one teacher, but just that one experience could impact you writing in your whole life because it’s just like---that was just too much for me, you know? That was *sophomore year in high school*. And to this day, I *still* have that same problem of second-guessing everything, and that’s [...] why I hate writing assignments so much. I mean, I’ll rather do a essay than do math. But it’s just like it takes so much longer to write because you’re second guessing everything. You write two pages? “Oh, that don’t sound---that don’t---I don’t think that’s right.” You know? You’re thinking you’re not good enough to write. [. . .] All it takes is one experience, is a white person to say---or, put you, like, make you feel like you’re *beneath* them, and then it just impacts your writing, and then it’ll fuck you up writing moving forward.
-
-Kristin: And you can’t---
-
-AJ: And you can’t get past it because that one experience is in
-
-> your mind.
+> Kristin: Can you talk to me about some experiences you’ve had that stand out to you about your writing for school?
+>
+> AJ: So you know how when you’re a kid, you’re taught—what is it called, the—the correct ***“English,”*** or the correct way how you should write or say things. But then once you’re—as you grow up, especially when—growing up Black \[…\] it’s like learning two languages because you go to school and they teach you, “Oh, this word, you know, means this. And this is how you should use this word, this is how you should use it in a sentence, and you use this many words in a sentence and you use a comma, and this is how you properly do something.” And then you go home and then you pick up on vocabulary words, you pick up on how your \[…\] culture speaks and you’re \[…\] going in two different worlds because you tryna learn about your culture and how *they* speak, and then you grasp onto *that*. But then you going back to school and you tryna grasp onto *that*. But then let’s say a teacher writes you an assignment about “what do you think?” Oh, like a perfect question I just had recently asked: “What do you think, why is police recruiting down nationwide?” And then “what do you see as the problem, and do you see a remedy?” Now, you could choose two different options on how you can respond. \[…\] You can respond to the white version and use what you think that the audience would like, which is the white audience, or you could respond \[…\] how you truly feel about it, but when you try to respond how you truly feel about it, \[…\] you have to worry about who’s gonna be reading it and \[…\] what the type of audience is going to be reading it and how people will judge you on writing that. Does that make sense?
+>
+> Kristin: Yeah. So are you talking about the *response* that you give, or are you talking about the way that you—your voice in your writing?
+>
+> AJ: Yeah—it’s kind of both \[…\], because if you give the response that you believe in \[…\] I might get graded poorly on it, and I can’t voice how I really feel or speak how I really feel about the \[thing I’m supposed to be writing about\]. \[…\] In your mind you thinkin, am I writing for a white audience? When I get the assignment, I gotta think, “OK, who’s gonna be reading it?” If you know your teacher is white, then you’d be like, “OK, my teacher is white. So let me sound *this* way because I think this’ll impress my teacher, but I really don’t *like* how I’m putting this.” I’m not gonna really add *flavor* to it, or add how I really *feel* about it. But I wanna respond how I think that the teacher would like. Does that make sense?
+>
+> Kristin: Yeah. So would you say that race is the first, or one of the first, considerations that you think about when you’re writing for someone else?
+>
+> AJ: Oh absolutely. That’s the *first* thing that comes to my mind.
+>
+> Kristin: So what about a topic that’s not about police, like anything having to do with law enforcement, for example? Like for your meteorology class, or—
+>
+> AJ: Doesn’t matter. Because the first thing comes to my mind is that—I’m writing something, right? I’m gonna get judged automatically about what I’m writing about. Regardless. And there’s always gonna be somebody that don’t like what I say, but \[…\] I’m gonna to try to sound *proper* \[…\] regardless of if I don’t know if the teacher is white or black, whatever. I’m gonna try to sound proper because if I try to speak \[…\] using African-American Ebonics language, if I speak with slang and talk using slang words, then I’m gonna be viewed as *uneducated* or poor—poor choice of words, you know. People are not gonna try to validate my argument because the type of words that I’m using. Now, if I were to sound very *proper,* I’m still gonna get judged, but I may have a slim chance than if I were to use slang words to explain where I’m coming from.
+>
+> Kristin: Have you ever felt like you could write in ways that felt really authentic to you?
+>
+> AJ: No, I don’t think so. Not at all. I feel like it’s all sugar-coated and watered down. It’s like you’re beating around the bush. You’re at the *top* of the surface, but you’re not going *underneath* the surface. Because why even try if \[…\] Black people incapable of, aren’t capable of writing in a efficient and proper way.
+>
+> Kristin: Where do you get that message from?
+>
+> AJ: I just think it’s the *experiences* like, you know—I think it has to probably tie back to going to middle school and high school, being shamed in front of the whole class. I just feel like those experiences shape our way of thinking—when you go through an experience like that, it makes you think, like, damn, maybe I *am* not good enough to do this.
+>
+> Kristin: Would you be comfortable telling me about those experiences?
+>
+> AJ: Yeah. I had to write this essay for high school; it was called the Pettus Bridge Essay. Of course, it was about violence against Black people, and I fucking hated it. It was traumatizing learning about that in a white setting when you’re one of the only Black people in the class. And this teacher—it’s not the shit that he would *say* that would be racist, it was the *antagonizing* shit that he would *do* that made me believe he was racist. We would turn in our essays on Friday, and during class on Monday, he would call groups of people up, have them stand in a line, give them back their essays, and talk to each person for 30 to 45 seconds on what they can do to improve. And he got to the last three people—and what a coincidence that we’re all Black—and everybody was up and down in their seats, and no problems. And then like, the three Black people, it was like—I feel like I was standing in the courtroom in front of a fuckin judge, because we’re *all* standing in front of him, he’s all telling us how, “Oh, this isn’t good. Look how all the Black students didn’t do well on their assignments.” We all got like Cs and Ds, and we still talk about it to this day, \[the teacher said,\] “Oh, if you want a good grade, you’ll have to rewrite it over again in a different way—if you do it this way, improve here and there. And that shapes the way of you writing in the future, because now you thinking like, “Damn, I can’t really explain how I feel or what I think about this situation, because now I’m second-guessing every goddamn thing, thinking like, ‘I don’t know where to start. Does this sound good?’” And you know, *that’s* what makes writing so difficult. That shit right there. Experiences like that. Where you have someone that kinda shames you growing up, or someone shames you for your writing like that, it shapes you into a way of thinking that you’re not capable of being a good writer or not being a good, efficient, and proper writer, because everything you do, you feel like it’s not good enough.
+>
+> Kristin: Are there situations in school where you’ve been having to write and you felt like you *were* able to move past that writer’s block?
+>
+> AJ: It’s not something that you could just move past. I’m *still* not past it, cuz it’s like even with different teachers, I still have that in the back of my mind when it comes to writing. That’s not the first experience of me dealing with something like that one teacher, but just that one experience could impact you writing in your whole life because it’s just like—that was just too much for me, you know? That was *sophomore year in high school*. And to this day, I *still* have that same problem of second-guessing everything, and that’s \[…\] why I hate writing assignments so much. I mean, I’ll rather do a essay than do math. But it’s just like it takes so much longer to write because you’re second guessing everything. You write two pages? “Oh, that don’t sound—that don’t—I don’t think that’s right.” You know? You’re thinking you’re not good enough to write. \[. . .\] All it takes is one experience, is a white person to say—or, put you, like, make you feel like you’re *beneath* them, and then it just impacts your writing, and then it’ll fuck you up writing moving forward.
+>
+> Kristin: And you can’t—
+>
+> AJ: And you can’t get past it because that one experience is in your mind.
 
 # Where We Go from Here
 
 The goal of empowering writers by preparing them to write in contexts where they *will* be judged for deviations from the “standard” might seem like a good one---people trying to help others to succeed in life. But with code-switching, the fact that the “standard” was set by the people who have historically had the most resources remains unchallenged---and that, we believe, is a huge oversight. “For the master’s tools will never dismantle the master’s house,” wrote Audre Lorde in a book titled for that quote. “They may allow us to temporarily beat him at his own game, but they will never enable us to bring about genuine change.” In other words, if we continue to follow the status quo with our academic writing and the teaching of it, we’ll never change white language supremacy. Black women like Rachel Jeantel still won’t be believed or taken seriously because she talks (or writes) in a stigmatized dialect (or language, depending on how you categorize AAVE). So even though students in higher education have become more diverse, the standards and expectations have not changed to reflect that diversity---and white supremacy lives on.
 
-Looking back on all the reading we’ve done for college, the books and articles that have stayed with us most are written by Black, Indigenous, and People of Color who’ve written about brilliant, complex ideas---*with* *a voice*. The language they use reflects the *person* behind those words and ideas. Their radical academic writing pushes us to ask hard questions about language and power, questions that unsettle the paralyzing fear of failure that so many students *always* carry because they’ve been socialized to believe their language and thus their intelligence is inferior, as AJ’s story exemplifies. It is for these students and *all* students who believe their voice doesn’t belong in higher education or professional workplaces---a belief rooted in white supremacy---that we urge us all to ponder how our own voices show up in our academic writing---or how they’re silenced, and what we want to do with that knowledge.
+Looking back on all the reading we’ve done for college, the books and articles that have stayed with us most are written by Black, Indigenous, and People of Color who’ve written about brilliant, complex ideas---*with a voice*. The language they use reflects the *person* behind those words and ideas. Their radical academic writing pushes us to ask hard questions about language and power, questions that unsettle the paralyzing fear of failure that so many students *always* carry because they’ve been socialized to believe their language and thus their intelligence is inferior, as AJ’s story exemplifies. It is for these students and *all* students who believe their voice doesn’t belong in higher education or professional workplaces---a belief rooted in white supremacy---that we urge us all to ponder how our own voices show up in our academic writing---or how they’re silenced, and what we want to do with that knowledge.
 
 # Notes
 
 # Works Cited
 
-Alim, H. Samy, and Geneva Smitherman. *Articulate While Black: Barack Obama,* *Language, and Race in the U.S.* Oxford University Press, 2012.
+Alim, H. Samy, and Geneva Smitherman. *Articulate While Black: Barack Obama, Language, and Race in the U.S.* Oxford University Press, 2012.
 
 Alvarez, Sara P., et al. “Workin’ Languages: Who We Are Matters in Our Writing.” *Writing Spaces: Readings on Writing, Volume 4*, edited by Dana Lynn Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter. Parlor Press, 2021, pp. 1-17.
 
@@ -196,27 +167,27 @@ Anzaldua, Gloria. “How to Tame a Wild Tongue.” *Language Diversity and Acade
 
 Baker-Bell, April. *Linguistic Justice: Black Language, Literacy, Identity, and Pedagogy*. Routledge, 2020.
 
-Boroditsky, Lera. “How Language Shapes the Way We Think.” *TED: Ideas Worth* *Spreading,* May 2018, www.ted.com/talks/lera_boroditsky_how_language_ shapes_the_way_we_think. Accessed 29 July 2022.
+Boroditsky, Lera. “How Language Shapes the Way We Think.” *TED: Ideas Worth Spreading,* May 2018, www.ted.com/talks/lera_boroditsky_how_language_ shapes_the_way_we_think. Accessed 29 July 2022.
 
 ---. “Lost in Translation.” *Language Awareness: Readings for College Writers,* 12th ed., edited by Paul Eschholz, Alfred Rosa, and Virginia Clark, Bedford / St. Martin’s, 2016, pp. 141-46.
 
-DiAngelo, Robin. *White Fragility: Why It’s So Hard for White People to Talk About* *Racism*. Beacon Press, 2018.
+DiAngelo, Robin. *White Fragility: Why It’s So Hard for White People to Talk About Racism*. Beacon Press, 2018.
 
 Frye, Marilyn. “White Woman Feminist.” *Willful Virgin: Essays in Feminism,* The Crossing Press, 1992, feminist-reprise.org/library/race-and-class/white-woman-feminist/. Accessed 29 July 2022.
 
-Grayson, Mara Lee. “Writing toward Racial Literacy.” *Writing Spaces: Readings* *on Writing, Volume 4*, edited by Dana Lynn Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter. Parlor Press, 2021, pp. 166-183.
+Grayson, Mara Lee. “Writing toward Racial Literacy.” *Writing Spaces: Readings on Writing, Volume 4*, edited by Dana Lynn Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter. Parlor Press, 2021, pp. 166-183.
 
 Inoue, Asao B. *Above The Well: An Antiracist Literacy Argument From A Boy of Color*. The WAC Clearinghouse; Utah State University Press, 2021, doi: 10.37514/ PER-B.2021.1244.
 
----. *Antiracist Writing Assessment Ecologies: Teaching and Assessing Writing for a* *Socially Just Future*. Parlor Press, 2015.
+---. *Antiracist Writing Assessment Ecologies: Teaching and Assessing Writing for a Socially Just Future*. Parlor Press, 2015.
 
----. “Friday Plenary Address: Racism in Writing Programs and the CWPA.” *WPA:* *Writing Program Administration*, vol. 40, no. 1, 2016, pp. 134--54.
+---. “Friday Plenary Address: Racism in Writing Programs and the CWPA.” *WPA: Writing Program Administration*, vol. 40, no. 1, 2016, pp. 134--54.
 
 ---. “How Do We Language So People Stop Killing Each Other, or What Do We Do about White Language Supremacy?” *College Composition and Communication*, vol. 71, no. 2, Dec. 2019, pp. 352--69.
 
 Jordan, June. “Nobody Mean More to Me Than You and the Future Life of Willie Jordan.” *Harvard Educational Review*, vol. 58, no. 3, Aug. 1988, pp. 363--74.
 
-Kim, Dae-Joong, and Bobbi Olson. “Deconstructing Whiteliness in the Globalized Classroom.” *Performing Antiracist Pedagogy in Rhetoric, Writing, and* *Communication*, edited by Frankie Condon and Vershawn Ashanti Young, WAC Clearinghouse, 2017, pp. 123--58.
+Kim, Dae-Joong, and Bobbi Olson. “Deconstructing Whiteliness in the Globalized Classroom.” *Performing Antiracist Pedagogy in Rhetoric, Writing, and Communication*, edited by Frankie Condon and Vershawn Ashanti Young, WAC Clearinghouse, 2017, pp. 123--58.
 
 Lippi-Green, Rosina. *English with an Accent: Language, Ideology, and Discrimination in the United States,* 2nd ed. Routledge, 2012.
 
@@ -224,7 +195,7 @@ Lorde, Audre. *The Master’s Tools Will Never Dismantle the Master’s House.* 
 
 Morrison, Toni. “Nobel Lecture.” *The Nobel Prize in Literature,* Dec. 7 1993, www.nobelprize.org/prizes/literature/1993/morrison/lecture/. Accessed 29 July 2022.
 
-Pattanayak, Anjali. “There Is One Correct Way of Writing and Speaking.” *Bad* *Ideas about Writing,* edited by Cheryl E. Ball and Drew M. Loewe, West Virginia University, 2017, pp. 82-87.
+Pattanayak, Anjali. “There Is One Correct Way of Writing and Speaking.” *Bad Ideas about Writing,* edited by Cheryl E. Ball and Drew M. Loewe, West Virginia University, 2017, pp. 82-87.
 
 Richardson, Elaine. *PHD to Ph.D.: How Education Saved My Life*. Parlor Press, 2013.
 
@@ -232,7 +203,7 @@ Rickford, John R., and Sharese King. “Language and Linguistics on Trial: Heari
 
 Royster, Jacqueline Jones. “When the First Voice You Hear Is Not Your Own.” *College Composition and Communication*, vol. 47, no. 1, 1996, pp. 29--40.
 
-Sánchez-Martín, Cristina. “Beyond Language Difference in Writing: Investigating Complex and Equitable Language Practices.” *Writing Spaces: Readings on* *Writing, Volume 4*, edited by Dana Lynn Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter. Parlor Press, 2021, pp. 269-280.
+Sánchez-Martín, Cristina. “Beyond Language Difference in Writing: Investigating Complex and Equitable Language Practices.” *Writing Spaces: Readings on Writing, Volume 4*, edited by Dana Lynn Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter. Parlor Press, 2021, pp. 269-280.
 
 Smitherman, Geneva. *Word from the Mother: Language and African Americans.* Routledge, 2006.
 
@@ -278,19 +249,19 @@ The following questions would work well for writing in class or out of class and
 
 Following are a couple of activities or activity ideas that I (Kristin) have used to raise students’ awareness of standard language ideology and its implications for diversity, equity, and inclusion and of the central role of language to being human.
 
-# Standard Language Ideology in Memes and TikToks
+## Standard Language Ideology in Memes and TikToks
 
 Have students find memes or short videos (like TikToks) about language that demonstrate standard language ideology. One I often bring to class is a meme with a white man in a three-piece suit holding a top hat and saying, “When you say ‘I seen,’ I assume you won’t finish that sentence with ‘the inside of a book.’ I see. I saw. I have seen.” We discuss whose languaging the meme critiques (speakers of Black English) and what it communicates about the people associated with that languaging (Black Americans). We also discuss the significance of the image and what it communicates, and we discuss the sociocultural significance of memes in general, connecting back to the roles that educational institutions play in reproducing and/or resisting harmful stereotypes.
 
 After students find their own memes or short videos, ask students to write about each one, describing it and answering the following questions: 1) What does this meme/video communicate or imply about “correctness” in language use?, 2) How does this meme/video affect, reinforce, or challenge your own perceptions of people?, 3) What assumptions is the creator of this text making about communication, and how do those assumptions connect to your own?, 4) How might these assumptions and perceptions reinforce inequality? You can also have students analyze the rhetorical situation of the text and where they found it and reflect on the significance of various parts of this rhetorical situation (like when and where it’s published and how it circulates).
 
-# Languaging as “The Measure of Our Lives”
+## Languaging as “The Measure of Our Lives”
 
 Assign students to watch, listen to, and/or read Toni Morrison’s Nobel Lecture for the Nobel Prize in Literature in 1993, available as an audio file and transcript at NobelPrize.org. In this lecture, Toni Morrison speaks of language as a living being---a bird---held in the hands of some young people who visit a wise, old, blind Black woman to mock her for her blindness. The old woman considers this bird they bring---language---to be “partly [. . .] a system, partly [. . .] a living thing over which one has control, but mostly [. . .] agency---as an act with consequences.” In the story Morrison tells, the woman draws the young people’s attention away from the hands holding the bird, those with power over it, and to the bird itself---language---“the instrument through which that power is exercised.” Near the end of the lecture, Morrison says, “We die. That may be the meaning of life. But we do language. That may be the measure of our lives.” That agency, the verb-y-ness of language, and the extent to which we use it is our legacy.
 
 Morrison’s lecture is especially relevant to this chapter because in it, she identifies several threats to language-as-agency, or voice as we have used it in this chapter. For example, she directly critiques “the proud but calcified language of the academy” and “the commodity driven language of science” as “oppressive language,” which she says “does more than represent violence; it is violence; does more than represent the limits of knowledge; it limits knowledge.” And she explicitly connects “the policing languages of mastery” to discrimination, to “sexist language, racist language, theistic language.” Just as the story Morrison tells ends by calling attention to the young people’s agency---“[W]hat I do know is that [the bird] is in your hands. It is in your hands,” says the old blind woman---so Morrison concludes the lecture by imagining the woman’s response as a reflection on the agentive power of languaging together. Having read Morrison’s text and this chapter side-by-side, students could then develop a written or multimodal project where they create their own metaphor for their own voice and explain that metaphor along with its significance to them, especially in light of this chapter. I (Kristin) am purposefully leaving assignment possibilities vague here to encourage creative teacher responses that 1) make use of the wide-ranging analog and digital technologies available to students and 2) honor individual teachers’ knowledge of/comfort with assigning and responding to multimodal projects.
 
-# Language Structure and Style in Students’ Own Communities
+## Language Structure and Style in Students’ Own Communities
 
 If you’re using this chapter with advanced undergraduates and beyond, you might want to invite students to think even more deeply and critically about the relationships between language and identity (specifically, worldview). You could, for example, ask students to find texts in their communities and analyze the language in those texts, looking carefully at sentence structure, style, and so on. Two texts that work well to set up such more advanced assignments are Lera Boroditsky’s 2018 TED Talk, “How Language Shapes the Way We Think,” and June Jordan’s “Nobody Mean More to Me than You and the Future Life of Willie Jordan.”
 
@@ -298,6 +269,6 @@ Language isn’t just something we create, Boroditsky, a cognitive scientist, ar
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
 
-[^1]: Throughout this chapter, we’ve adopted Asao Inoue’s (2021) intentional spelling of “judgement” with an “e” to emphasize that there is always a *person* doing the judging, acting as judge.
+[^3]: Throughout this chapter, we’ve adopted Asao Inoue’s (2021) intentional spelling of “judgement” with an “e” to emphasize that there is always a *person* doing the judging, acting as judge.
 
 [^2]: Whenever you see […] (an ellipsis), we’ve cut out a word or words to keep focused on the parts we feel are most important to share.

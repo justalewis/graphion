@@ -4,10 +4,10 @@ author:
 - name: Angela M. Laflen
 abstract: Data stories are multimodal texts that combine data with words and images to tell a story to or make an argument for a particular audience.[^1] They are increasingly common in everyday life as technology has resulted in an information explosion. Data often do not make sense unless someone takes the time to explain them---to tell a story about them. Data stories help to turn raw data into information that readers can understand and use to make decisions. Data storytelling has become an essential strategy for managing data, and students need to cultivate their skills in reading and composing data stories so they can critically analyze the data stories they encounter and in order to use data ethically and effectively in their writing. This chapter offers strategies to help students read data stories critically and use data in composing their own multimodal texts. It demonstrates how to use these strategies by working through the process of analyzing and composing sample data stories.
 short-title: Strategies for Analyzing and Composing Data Stories
-short-authors: Laflen
+short-authors: Angela M. Laflen
 volume: 5
 year: 2023
-start-page: 174
+start-page: 189
 chapter-number: 12
 source-file: 12Laflen.pdf
 volume-title: Writing Spaces 5
@@ -27,13 +27,14 @@ images-of-text:
 - figure-p018-1.png
 - figure-p020-1.png
 - figure-p021-1.png
+start-page-locked: true
+teacher-start-page: 212
 ---
-
 # Introduction
 
 While scrolling through Instagram, the following post catches your attention:
 
-![A square social media graphic over a photograph of a flying saucer in a starry sky, reading in a typewriter face: In 2020, UFO Sightings Were Up 48% from 2018. Source: National UFO Reporting Center.](assets/figure-p002-1.png)\
+![A square social media graphic over a photograph of a flying saucer in a starry sky, reading in a typewriter face: In 2020, UFO Sightings Were Up 48% from 2018. Source: National UFO Reporting Center.](assets/figure-p002-1.png){width=315.0pt}\
 Figure 1. A sample Instagram post. Source: Angela Laflen.
 
 You wonder if the post is true since you know there is a lot of misinformation circulating on social media. Working your way through questions you use to assess whether information is credible, you consider who posted it (your generally reliable cousin), why she posted it (because she is fascinated by UFOs), and its original source (the National UFO Reporting Center, which sounds official). So far, the post seems credible, but what to make of the statistic itself? If you are like many readers, you may tend to either dismiss it out of hand (since everyone knows statistics can be made up) or accept that it’s accurate (since there’s nothing obviously off about it).
@@ -46,15 +47,15 @@ Whether or not you have heard the phrase “data stories” before, you have cer
 
 You may have even used data in your own writing by including a graph or table as evidence to support an argument in a research paper. In fact, writers have always turned to data for evidence, and data stories of all kinds have long helped make data comprehensible to members of the public, decision makers, and other audiences. Today, though, data stories have become more common because there are simply more data to work with. According to writing and digital studies scholar Brenta Blevins, “the omnipresence of computers in every aspect of human life means we’re recording and capturing ever-increasing amounts of data.” Indeed, according to a 2021 article published in *TechJury,* “the majority of the world’s data has been generated within the last two years alone” (Bulao).
 
-![A tall infographic headed Language Learning During the COVID-19 Pandemic, opening with speech bubbles reading Hola, Merhaba, Bonjour and Konnichiwa. A line chart shows new Duolingo users in the United States rising from no change on 2 and 9 March to about 100 percent above the end of February by 23 and 30 March. A Most Popular panel gives Spanish first, English second, French third. A map of the United States shades each state by its third most popular language, keyed English, French, German and Japanese. Source: the Duolingo blog.](assets/figure-p004-1.png)\
+![A tall infographic headed Language Learning During the COVID-19 Pandemic, opening with speech bubbles reading Hola, Merhaba, Bonjour and Konnichiwa. A line chart shows new Duolingo users in the United States rising from no change on 2 and 9 March to about 100 percent above the end of February by 23 and 30 March. A Most Popular panel gives Spanish first, English second, French third. A map of the United States shades each state by its third most popular language, keyed English, French, German and Japanese. Source: the Duolingo blog.](assets/figure-p004-1.png){width=172.6pt}\
 Figure 2. Infographic that charts the increase in language learning using the DuoLingo app during the COVID-19 pandemic. Source: Angela Laflen.
 
-![An online news article headed Which Plant Milk is the Most Sustainable? Three paragraphs explain that almond milk uses the most water at 371 litres per litre, that rice milk generates more CO2 at 1.2 kilograms, and that soy and oat need only 28 and 48 litres of water but more land. Below it a chart gives land use, CO2 emissions and water use for almond, rice, oat and soy milk, with a description panel beside it.](assets/figure-p005-1.png)\
+![An online news article headed Which Plant Milk is the Most Sustainable? Three paragraphs explain that almond milk uses the most water at 371 litres per litre, that rice milk generates more CO2 at 1.2 kilograms, and that soy and oat need only 28 and 48 litres of water but more land. Below it a chart gives land use, CO2 emissions and water use for almond, rice, oat and soy milk, with a description panel beside it.](assets/figure-p005-1.png){width=315.0pt}\
 Figure 3. Online news article that compares plant milks based on their CO2 emissions, land use, and water use. Source: Angela Laflen.
 
 Although not all of this information is numeric, a lot of it is, and most of it doesn’t make sense unless someone takes the time to explain it---to tell a story about it. Data stories help to turn raw data into information that readers can understand and use to make decisions. In fact, even the way news is reported reflects the increasing importance of data. Data journalism is a type of journalism in which reporters use large databases as sources to produce stories. As they tell complex stories through the use of infographics and data visualizations, data journalists practice data storytelling.
 
-Data storytellers rely on multiple modes of communication to make data comprehensible for readers, relying heavily on linguistic (words) and visual (images) modes of communication. The authors of *Writer/Designer:* *A Guide to Making Multimodal Projects* explain that the word multimodal
+Data storytellers rely on multiple modes of communication to make data comprehensible for readers, relying heavily on linguistic (words) and visual (images) modes of communication. The authors of *Writer/Designer: A Guide to Making Multimodal Projects* explain that the word multimodal
 
 > “is a mash-up of *multiple* and *mode*. A mode is a way of communicating, such as the words we’re using to explain our ideas in this paragraph or the images we use through this book to illustrate various concepts. Multimodal describes how we combine multiple different ways of communicating in everyday life” (Ball et al., 3).
 
@@ -76,7 +77,8 @@ This chapter focuses on how you can cultivate the skills of a reader and communi
 
 You can apply all of the critical reading strategies you already use to analyze other kinds of texts to data stories. For example, you can preview a data story to get a quick sense of its author, general design, and structure, or you can read a data story rhetorically to consider how the author’s purpose, audience, and other elements of the text’s context influence you as a reader. You can learn more about reading strategies in Mike Bunn’s essay “How to Read Like a Writer” found in volume 2 of *Writing Spaces.* In addition, to analyze data stories, consider 1) the data source, 2) data alteration, 3) data analysis, and 4) data presentation. Table 1 provides a checklist of questions you can ask during analysis. In this section, I will show you how to use these questions to analyze a sample data story.
 
-Table 1 Critical Questions for Data Stories
+Table 1\
+**Critical Questions for Data Stories**
 
 | 1 | Data Source | Who conducted the study that this data story is based on and why? |
 | --- | --- | --- |
@@ -85,47 +87,39 @@ Table 1 Critical Questions for Data Stories
 | 4 | Data Presentation | Who is the audience for this data story and what are they supposed to do with this information? How do the data, images, and design elements work together to draw the audience into feeling a particular way about the topic of the data story? |
 | 5 | Data Presentation | What story does this data story tell? What organizational pattern(s) did the writer use to tell that story? How would using a different organizational pattern change the argument? |
 
-![The same chart on its own: Which Type of Plant Milk is the Most Sustainable? Land use in square miles as triangles, almond 0.5, rice 0.3, oat 0.8, soy 0.7. CO2 in kilograms as circles, almond 0.7, rice 1.2, oat 0.9, soy 1.0. Water use in litres as bars, almond 371, rice 270, oat 48, soy 28. An illustrated milk carton with wheat, almonds and soy beans sits at the left.](assets/figure-p009-1.png)\
+![The same chart on its own: Which Type of Plant Milk is the Most Sustainable? Land use in square miles as triangles, almond 0.5, rice 0.3, oat 0.8, soy 0.7. CO2 in kilograms as circles, almond 0.7, rice 1.2, oat 0.9, soy 1.0. Water use in litres as bars, almond 371, rice 270, oat 48, soy 28. An illustrated milk carton with wheat, almonds and soy beans sits at the left.](assets/figure-p009-1.png){width=315.0pt}\
 Figure 4. An example of “data journalism,” which refers to short news articles designed for sharing online. This graph was written to be published alongside the news article in Figure 3, but texts like this can also circulate online via social media without their original articles.
 
-![A close-up of the chart's source line: Source: Poore and Nemecek in Science, via the New York Times.](assets/figure-p009-2.png)\
+![A close-up of the chart's source line: Source: Poore and Nemecek in Science, via the New York Times.](assets/figure-p009-2.png){width=236.9pt}\
 Figure 5. Closeup on source information from Fig. 4. Source: Angela Laflen.
 
-![A close-up of the chart's data without its title or legend: four triangles reading 0.5, 0.3, 0.8 and 0.7; four circles reading 0.7, 1.2, 0.9 and 1.0; and four bars reading 371, 270, 48 and 28, labelled almond, rice, oat and soy milk.](assets/figure-p010-1.png)\
+![A close-up of the chart's data without its title or legend: four triangles reading 0.5, 0.3, 0.8 and 0.7; four circles reading 0.7, 1.2, 0.9 and 1.0; and four bars reading 371, 270, 48 and 28, labelled almond, rice, oat and soy milk.](assets/figure-p010-1.png){width=315.0pt}\
 Figure 6. Closeup on bar graph in Fig. 4. that compares plant milks based on their CO2 emissions, land use, and water use. Source: Angela Laflen.
 
-# Data Source
+## Data Source
 
 In order to analyze this story, our first step is to check the data source. All credible data stories should cite their source(s) of information. This citation serves the same function as citing your sources in an academic research paper: crediting the source of information and allowing readers to find that source for themselves. Do note that data stories do not always use a formal documentation style like MLA to credit sources. Sometimes data stories are so succinct that there is not space for complete citation, and data stories designed to be read online often rely on embedded links to their sources as a way to identify them. Additionally, some of the programs used to create data stories do not support formatting features we have come to expect from word processing programs such as indenting or italicizing specific words. Nevertheless, data stories should provide enough information about their source(s) that readers can find the source(s) for themselves. Also, be sure to do an Internet search for any source that is credited in a data story to make sure it really exists because some deliberately falsified data stories make up fictional sources that sound credible. It goes without saying that falsifying data for use in a data story is unethical.
 
 In the case of Figure 4, the source is credited as Poore and Nemecek in *Science* via *New York Times*, but without any other information to help readers find the source such as article title or date (Figure 5). The online article that accompanies the data story includes a link to the *New York Times* article “Your Questions About Food and Climate Change, Answered,” which includes a link to a peer-reviewed research article published in *Science* titled “Reducing Food’s Environmental Impacts through Producers and Consumers.” Though it takes a little work to identify the source(s) used in Figure 4, they are the kinds of credible scholarly and news sources that students like yourself are often encouraged to use in making academic arguments.
 
-# Data Alteration
+## Data Alteration
 
-Checking the data alteration means asking how the data were manipulated from their raw form into the visualization that we see. Ideally, writers will share details about how the data alteration was performed. Figure 4 is based on data from one table in the *New York Times* article (Moskin et al.), which lists data on water use in liters, land use in meters, and CO emis-
+Checking the data alteration means asking how the data were manipulated from their raw form into the visualization that we see. Ideally, writers will share details about how the data alteration was performed. Figure 4 is based on data from one table in the *New York Times* article (Moskin et al.), which lists data on water use in liters, land use in meters, and CO emissions in kg and also includes data on cow’s milk in addition to 4 types of plant milk. Figure 4 makes the comparison of different types of plant milk easier to see by moving data from a table into a bar graph to compare CO emissions and by using bubbles and triangles to depict the relative sizes of water and land use (Figure 6).
 
-sions in kg and also includes data on cow’s milk in addition to 4 types of plant milk. Figure 4 makes the comparison of different types of plant milk easier to see by moving data from a table into a bar graph to compare CO
+By separating them out, readers can see that the milks compare differently depending on whether they are looking at CO emissions, land use, or water use. Figure 4 also omits cow’s milk, which helps the reader to directly compare plant milks to one another.
 
-emissions and by using bubbles and triangles to depict the relative sizes of water and land use (Figure 6).
+## Data Analysis
 
-By separating them out, readers can see that the milks compare differently depending on whether they are looking at CO emissions, land use,
+We should also ask how data were analyzed and consider the terms the writer used in the data story. Though several terms are used in Figure 4, “sustainable” is the most significant term to examine because it can be defined in multiple ways (Figure 7). Figure 4 implicitly defines sustainability in terms of CO emissions and water and land use, but no explicit definition is included. The data story could change drastically if sustainability were to be defined differently.
 
-or water use. Figure 4 also omits cow’s milk, which helps the reader to directly compare plant milks to one another.
-
-# Data Analysis
-
-We should also ask how data were analyzed and consider the terms the writer used in the data story. Though several terms are used in Figure 4, “sustainable” is the most significant term to examine because it can be defined in multiple ways (Figure 7). Figure 4 implicitly defines sustainability in terms of CO emissions and water and land use, but no explicit defini-
-
-tion is included. The data story could change drastically if sustainability were to be defined differently.
-
-![A close-up of the chart's title and subtitle: Which Type of Plant Milk is the Most Sustainable? Average amount of land and water used and CO2 produced per liter of different types of plant milk.](assets/figure-p012-1.png)\
+![A close-up of the chart's title and subtitle: Which Type of Plant Milk is the Most Sustainable? Average amount of land and water used and CO2 produced per liter of different types of plant milk.](assets/figure-p012-1.png){width=315.0pt}\
 Figure 7. Closeup on title in Fig. 4. Source: Angela Laflen.
 
-# Data Presentation
+## Data Presentation
 
 To check the data presentation, we ask how data, images, and other design elements work together to draw the audience into feeling and thinking a particular way about the topic of the data story. We also ask what the main story or argument is and how it is organized. The presentation of Figure 4 seems rather simple at first. When we look closer, though, we see that the presentation is designed to make reading easy, although the story’s title could be revised for clarity. Different shades of gray, black, and white are used to help distinguish elements of the data story from each other.
 
-![A close-up of the chart's left half and bars together: the legend for land use, CO2 emissions and water use, the illustrated milk carton with wheat, almonds and soy beans, and the four bars at 371, 270, 48 and 28.](assets/figure-p013-1.png)\
+![A close-up of the chart's left half and bars together: the legend for land use, CO2 emissions and water use, the illustrated milk carton with wheat, almonds and soy beans, and the four bars at 371, 270, 48 and 28.](assets/figure-p013-1.png){width=315.0pt}\
 Figure 8. Closeup of milk carton image and bar graph in Fig. 4. Source: Angela Laflen.
 
 Most obviously, Figure 4 includes a bar graph and bubbles and triangles to present data, which make the visual comparison of the plant milks easy for readers. The story also includes an image of a milk carton surrounded by the four types of plants included in the comparison of plant milks: rice, oats, soy, and almonds (Figure 8). This imagery helps the reader to visualize the types of milk being discussed in the data story. A large title at the top of the story asks “Which Type of Plant Milk is the Most Sustainable?,” a question the story ultimately does not answer since the data indicate that no single plant milk is most sustainable in terms of carbon emissions, water use, and land use. The title could be revised to highlight this fact.
@@ -134,7 +128,7 @@ Most obviously, Figure 4 includes a bar graph and bubbles and triangles to prese
 
 The process of composing data stories is similar to the process you would use to create any multimodal text; however, we have to take extra steps to ensure that we represent data in ethical and rhetorically effective ways. Figure 9 shows how we might visualize the data storytelling composing process.
 
-![A diagram of the data storytelling process. Two bands run across the top, real world problem-solving context and ethics, with an arrow down the left side showing both bear on everything below. Five stages run left to right: Problem, ask questions from data; Plan, identify potential sources of data; Data, collect or acquire data; Analysis, analyze and create explanations from data; Conclusions, evaluate the validity of explanations and formulate new questions. Brackets group the first three as pre-writing, the fourth as drafting and the fifth as revising.](assets/figure-p014-1.png)\
+![A diagram of the data storytelling process. Two bands run across the top, real world problem-solving context and ethics, with an arrow down the left side showing both bear on everything below. Five stages run left to right: Problem, ask questions from data; Plan, identify potential sources of data; Data, collect or acquire data; Analysis, analyze and create explanations from data; Conclusions, evaluate the validity of explanations and formulate new questions. Brackets group the first three as pre-writing, the fourth as drafting and the fifth as revising.](assets/figure-p014-1.png){width=315.0pt}\
 Figure 9. Data Storytelling Composing Process. Adapted from Wolff, Annika, et al. “Creating an Understanding of Data Literacy for a Data-Driven Society.” *The Journal of Community Informatics*, vol. 12, no. 3, 2016, p. 15. Source: Angela Laflen.
 
 As this map illustrates, real-world problem-solving contexts and ethics determine how a writer moves through the data storytelling composing process. We can think of them as defining the writer’s rhetorical situation when composing a data story. A rhetorical situation refers to the surrounding circumstances and contexts that shape a piece of writing (usually discussed in terms of audience, purpose, exigence, genre, and rhetor). Data stories, like all texts, are shaped by their rhetorical situation. The real-world problem-solving context includes the reason a writer creates a data story, the audience they are writing to, and how they will disseminate the story.
@@ -153,15 +147,15 @@ It is common to spend more time on prewriting for a data story than on drafting 
 
 3. Collecting data
 
-# Asking Questions from Data
+## Asking Questions from Data
 
 Asking questions from data means thinking about possible questions data might be able to answer about a topic (this does not mean you will be able to find data to answer all of the questions you can think up). In the case of my National Pizza Day post, there are a number of questions I could ask, including: how much pizza do Americans eat each day/month/year? What kind of pizza do Americans like best/least? How do preferences for pizza (types of crust, toppings, etc.) differ by state or region? How much do Americans spend on pizza each year and how does this compare to spending on other types of food? I usually begin a data story by brainstorming lots of possible questions before I start looking to see what data is available to work with. This way, I can adjust my story depending on what I find.
 
-# Choosing Data Sources
+## Choosing Data Sources
 
 After I identify questions I might be able to answer with data, I search for possible sources of data. I start my search by Googling “Americans’ pizza preferences,” which yields over a million results. However, given my rhetorical situation, I want to work with a large, national opinion poll, and I also want a source that allows me to see the raw data, which refers to the original data that was collected. There are many fewer options that meet these criteria. In fact, I quickly discovered that YouGov, a British international Internet-based market research and data analytics firm that specializes in market research through online methods, is the best source for my data story. YouGov has published data from a 2021 survey of Americans (over 6000 adults participated from different regions of the country). Since this survey only focused on pizza topping preferences, I can also narrow down the topic for my data story.
 
-# Collecting Data
+## Collecting Data
 
 The last prewriting step is collecting data. As you collect data, you have flexibility to further refine or change your topic based on the data you collect. It is important to develop a data story that supports the data you are working with rather than trying to make data fit a narrative you already have in mind, which can result in cherry-picking of data or other data distortions that undermine your credibility as a writer.
 
@@ -169,7 +163,7 @@ Collecting data from a source such as YouGov that makes the raw data from their 
 
 # Drafting and Revising
 
-# Analyzing Data
+## Analyzing Data
 
 You begin drafting your data story by analyzing the data you have collected. Analysis involves thinking about the terms you’ll use in your story and how you will represent data for readers. The terms you use can impact how well readers understand your data story and how accurate it is. For example, can you see the difference between saying that anchovies are Americans’ “most disliked” topping versus that they are the “least popular” topping in America? While the difference is subtle, saying something is “most disliked” has a more strongly negative meaning than saying it is “least popular” (which implies it has some degree of popularity). To determine which phrase to use in my data story, I need to know what the original survey asked because that language influenced how survey participants responded. In the case of the YouGov survey, 61% of respondents indicated that they dislike anchovies, so it is accurate to say they are the most disliked topping in the survey.
 
@@ -179,26 +173,26 @@ If you think a graph is needed to communicate data clearly, you should choose th
 
 For the National Pizza Day post, I want to show a comparison, and specifically a comparison among items (pizza toppings in this case). The flowchart suggests I should consider a graph such as a vertical bar chart, horizontal bar chart, variable width column chart, or embedded table with graphs. Given that I only have one variable to graph---preference for pizza toppings---the vertical bar chart or horizontal bar chart are my best options.
 
-![A flowchart for choosing a chart type, centred on the question what kind of story do you want to tell with your data. Four branches: to show a distribution, leading to bar histogram, line histogram or scatter plot; to show a comparison, leading to line and bar charts over time and to variable width column, table with embedded charts and horizontal bar charts among items; to show the composition of something, leading to stacked bar, stacked area, pie, tree map and waterfall charts; and to show a relationship, leading to a scatter plot or a bubble scatter plot. Each option carries a note on what it is good for.](assets/figure-p018-1.png)\
+![A flowchart for choosing a chart type, centred on the question what kind of story do you want to tell with your data. Four branches: to show a distribution, leading to bar histogram, line histogram or scatter plot; to show a comparison, leading to line and bar charts over time and to variable width column, table with embedded charts and horizontal bar charts among items; to show the composition of something, leading to stacked bar, stacked area, pie, tree map and waterfall charts; and to show a relationship, leading to a scatter plot or a bubble scatter plot. Each option carries a note on what it is good for.](assets/figure-p018-1.png){width=315.0pt}\
 Figure 10. Flowchart to determine graph type based on data storytelling purpose. Source: Angela Laflen.
 
-# Create Explanations from Data and Test These with Readers
+## Create Explanations from Data and Test These with Readers
 
 Though the simplest data stories may just present data in a clearly labeled graph, it is more common for data stories to make a larger argument about their topic using data as evidence to persuade readers that the argument is true. Writers create these larger arguments by combining words and images to help readers understand what is important or meaningful in the data they are working with. Since it takes time to compose multimodal texts that combine words and images effectively, we can borrow drafting strategies from the field of graphic design to help us work efficiently. Specifically, tools called thumbnails and mock-ups are useful to help writers plan the design of multimodal texts.
 
 Graphic designers use thumbnails, which are small, quick sketches of possible designs, to rough out their initial ideas about how they might combine words and images (Figure 11). I like to create several different thumbnails to see the pros and cons of my different ideas. Often, I end up combining elements from different thumbnails together in my final design.
 
-![Two hand-drawn thumbnails in pen on paper, each a rectangle divided into blocks standing for a layout. The left sketches a headline, a row of three panels, a wavy line of text and two lower panels; the right sketches a column of text beside a large image, then a bar chart and two ovals.](assets/figure-p019-1.jpg)\
+![Two hand-drawn thumbnails in pen on paper, each a rectangle divided into blocks standing for a layout. The left sketches a headline, a row of three panels, a wavy line of text and two lower panels; the right sketches a column of text beside a large image, then a bar chart and two ovals.](assets/figure-p019-1.jpg){width=315.0pt}\
 Figure 11. Two sample hand-drawn thumbnails for my pizza story. Source: Angela Laflen.
 
 After you decide on an approach for your design, you create a mock-up, which is a rough layout of a screen or page. Think of your mock-up as a “visual outline of a project” (Ball, et al. 189) that includes the layout, colors, images, fonts, and headers you plan to use for your project. Mock-ups may or may not also include the actual text you plan to use. Although you can create a mock-up by hand, I prefer to create mock-ups using the software program I plan to use for my data story. Several free online programs are available to create multimodal texts including Canva, Piktochart, and Visme, along with pro tools such as Adobe Illustrator. Although these programs can make the composition process easier, document or slide programs (e.g. Word, Google Docs, Pages, PowerPoint, Google Slides, Keynote) can also work.
 
-![A mock-up headed The United States of Pizza over a photograph of a pepperoni pizza with one slice lifted. A paragraph reports that pepperoni is the most popular topping in America, named by 64 percent of a YouGov survey, and that 61 percent would rather hold the anchovies. Below, a horizontal bar chart, What are Americans' Favorite Pizza Toppings?, ranks pepperoni, sausage, mushrooms, extra cheese, onions, bacon and peppers between about 40 and 65 percent.](assets/figure-p020-1.png)\
+![A mock-up headed The United States of Pizza over a photograph of a pepperoni pizza with one slice lifted. A paragraph reports that pepperoni is the most popular topping in America, named by 64 percent of a YouGov survey, and that 61 percent would rather hold the anchovies. Below, a horizontal bar chart, What are Americans' Favorite Pizza Toppings?, ranks pepperoni, sausage, mushrooms, extra cheese, onions, bacon and peppers between about 40 and 65 percent.](assets/figure-p020-1.png){width=315.0pt}\
 Figure 12. Mock-up of my National Pizza Day story. Source: Angela Laflen.
 
 I used Canva to create the mock-up of my National Pizza Day post (Figure 12). I decided to focus my story on how united Americans are in their preferences for pizza toppings. The implicit argument in this story is that there are still some questions on which Americans agree strongly regardless of region, gender, age, politics, or income level. Since pepperoni is Americans’ favorite topping across all these categories, I used a large image of a pepperoni pizza as the focal point for this story, and I wrote a title that communicates the argument of my story about national unity around pizza topping preferences. I drafted short text to present key results from the survey and included a bar graph to show more of the survey results. This mock-up helped me to see that the story has two distinct parts that aren’t clearly linked yet, and I used it to write down a list of changes I wanted to make moving forward. Figure 13 shows how my data story evolved from the mock-up. Though some elements remained the same, including my main argument, I spent time on the images and text to make the story more cohesive. A cohesive data story is one in which the relationship between the different components of the text---the words, the images, the data, and any other elements included---is clear and logical to the audience. For example, in my mock-up it is not clear how the image of a hand reaching for a piece of pizza logically relates to the title “The United States of Pizza.” Similarly, because I used different fonts for the two different parts of the story, there is no clear visual relationship between the parts. I made changes during revision to improve these elements. I included an image of a pepperoni pizza shaped like the United States to relate more clearly to the title. I also used two consistent fonts throughout the data story, one for headings and the other for the rest of the text. The consistent use of fonts creates visual unity between the two parts of the text.
 
-![The finished Facebook post. The United States of Pizza is set beside a map of the United States filled with a pepperoni pizza photograph, with a National Pizza Day 2/9 stamp at the top right. The bar chart below gives pepperoni 64 percent, sausage 56, mushrooms 54, extra cheese 52, onions 48, bacon 42 and peppers 42, each with a small icon. A note records that respondents could choose as many answers as they wanted, from a YouGov survey of 6,168 US adults published 4 February 2021.](assets/figure-p021-1.png)\
+![The finished Facebook post. The United States of Pizza is set beside a map of the United States filled with a pepperoni pizza photograph, with a National Pizza Day 2/9 stamp at the top right. The bar chart below gives pepperoni 64 percent, sausage 56, mushrooms 54, extra cheese 52, onions 48, bacon 42 and peppers 42, each with a small icon. A note records that respondents could choose as many answers as they wanted, from a YouGov survey of 6,168 US adults published 4 February 2021.](assets/figure-p021-1.png){width=315.0pt}\
 Figure 13. My National Pizza Day Facebook post. Source: Angela Laflen.
 
 The next step in my composing process is to test my story with readers. Based on this feedback, I might make additional revisions to the story. Like all texts, data stories are subject to an ongoing drafting and revision process, and I usually only finish working on a data story because I run into a deadline.
@@ -207,7 +201,9 @@ The next step in my composing process is to test my story with readers. Based on
 
 This chapter introduced you to data storytelling and to strategies that will help you get started as a reader and communicator of data stories. The main takeaway is that you can analyze data stories critically and use data ethically and effectively in your writing whether or not you consider yourself a “numbers person.” Although these strategies are just a starting point, regular practice reading and composing data stories will help you to improve your analysis and composition skills. I also encourage you to learn more about the process of designing your data story. I touched only briefly on design in this chapter, and I recommend the following for more information:
 
-> • Michael J. Klein and Kristi L. Shackelford’s *Writing Spaces* volume 2 chapter, “Beyond Black on White: Document Design and Formatting in the Writing Classroom” gives an overview of document design and how it impacts the way readers perceive a text. • Janae Cohn’s *Writing Spaces* volume 3 chapter, “Understanding Visual Rhetoric” focuses on the visual mode and would be useful as you choose visuals for your data story. • Melanie Gagich’s *Writing Spaces* volume 3 chapter, “An Introduction to and Strategies for Multimodal Composing” discusses five strategies for composing multimodal texts that should inform the drafting of your data story.
+- Michael J. Klein and Kristi L. Shackelford’s *Writing Spaces* volume 2 chapter, “Beyond Black on White: Document Design and Formatting in the Writing Classroom” gives an overview of document design and how it impacts the way readers perceive a text.
+- Janae Cohn’s *Writing Spaces* volume 3 chapter, “Understanding Visual Rhetoric” focuses on the visual mode and would be useful as you choose visuals for your data story.
+- Melanie Gagich’s *Writing Spaces* volume 3 chapter, “An Introduction to and Strategies for Multimodal Composing*”* discusses five strategies for composing multimodal texts that should inform the drafting of your data story.
 
 # Works Cited
 
@@ -219,7 +215,7 @@ Bulao, Jacqueline. “How Much Data Is Created Every Day in 2021?” *TechJury*.
 
 Bunn, Mike. “How to Read Like a Writer.” *Writing Spaces: Readings on Writings*, vol. 2, 2011, pp. 71-86, https://wac.colostate.edu/docs/books/writingspaces2/ bunn--how-to-read.pdf. Accessed 15 March 2022.
 
-Cairo, Alberto. *The Functional Art: An Introduction to Information Graphics and* *Visualization*. New Riders, 2013.
+Cairo, Alberto. *The Functional Art: An Introduction to Information Graphics and Visualization*. New Riders, 2013.
 
 Cohn, Janae. “Understanding Visual Rhetoric.” *Writing Spaces: Readings on Writings*, vol. 3, 2020, pp. 18-39, https://wac.colostate.edu/docs/books/writingspaces3/cohn.pdf. Accessed 18 June 2021.
 
@@ -227,7 +223,7 @@ Driscoll, Dana Lynn. “Introduction to Primary Research: Observations, Surveys,
 
 Gagich, Melanie. “An Introduction to and Strategies for Multimodal Composing.” *Writing Spaces: Readings on Writings*, vol. 3, 2020, pp. 65-85, https:// writingspaces.org/wp-content/uploads/2021/04/1gagich-introduction-strategies-multimodal-composing-1.pdf. Accessed 18 June 2021.
 
-Klein, Michael J. and Kristi L. Shackelford. “Beyond Black on White: Document Design and Formatting in the Writing Classroom.” *Writing Spaces: Readings* *on Writings*, vol. 2, 2011, pp. 333-349, https://wac.colostate.edu/docs/books/ writingspaces2/klein-and-shackelford--beyond-black-on-white.pdf. Accessed 20 June 2021.
+Klein, Michael J. and Kristi L. Shackelford. “Beyond Black on White: Document Design and Formatting in the Writing Classroom.” *Writing Spaces: Readings on Writings*, vol. 2, 2011, pp. 333-349, https://wac.colostate.edu/docs/books/ writingspaces2/klein-and-shackelford--beyond-black-on-white.pdf. Accessed 20 June 2021.
 
 Poore, Joseph and T. Nemecek. “Reducing Food’s Environmental Impacts through Producers and Consumers.” *Science*, vol. 360, no. 6392, 2018, pp. 987-92.
 
@@ -265,7 +261,7 @@ This chapter focuses on introducing strategies for reading and composing data st
 
 The following three activities help to scaffold the data storytelling composing process for students by helping them become familiar with data stories, giving them practice creating different types of graphs, and using free, online programs for composing multimodal texts.
 
-# Data Storytelling Scorecard
+## Data Storytelling Scorecard
 
 When I introduce data stories to my students, I like to give them several examples of data stories, from effective data stories to examples that have serious problems in the design or use of data. I put them in groups with a scorecard, below, and ask them to rank the stories on a scale from Great to Horrible. Directions:
 
@@ -273,15 +269,15 @@ When I introduce data stories to my students, I like to give them several exampl
 
 2. Discuss with your team: Is the story clear? Is it misleading? How could it be improved?
 
-3. Rate the data story and make a short note about why you gave the rating you did. After the groups have a chance to rank the data stories, we have a whole
+3. Rate the data story and make a short note about why you gave the rating you did.
 
-class discussion about how we ranked each data story. This is a good way to talk about what makes a story effective and how content and design work together in these texts.
+After the groups have a chance to rank the data stories, we have a whole class discussion about how we ranked each data story. This is a good way to talk about what makes a story effective and how content and design work together in these texts.
 
-# Graph Creation Practice
+## Graph Creation Practice
 
 To help students become more comfortable creating graphs, I use a class day to give them the opportunity to practice making different kinds of graphs. They do need access to computers on this day. I project a simple spreadsheet with population data on it at the front of the class and ask them to enter the data into their own Excel or Google Sheets spreadsheet. Then I show them how to create a variety of graphs including pie charts, horizontal bar charts, vertical bar charts, line charts, and scatterplots. After we work together for a few minutes, I ask them to continue trying out different graph types and to choose the one they think makes the population data easiest to see and understand. Once they choose the graph they think is most effective, I show them how to add and change labels on their graph, how to change the color palette, and how to save and download their graph. In the last section of the class, we share the different graphs students made and talk through their strengths and weaknesses for depicting the data.
 
-# Reverse Engineer a Data Story
+## Reverse Engineer a Data Story
 
 Having students reverse engineer a data story in class or as homework is useful in several ways. To reverse engineer the story, students have to recreate it using a software program designed for multimodal composing, such as Canva, Piktochart, or Adobe Illustrator (depending on what the students have access to and will use for their own projects). Students gain experience manipulating text and images using the program without having to worry about the content. They see how text and visuals work together in the story, and they also quickly see what the software program is capable of and what its limitations are. This helps them to plan their own projects more realistically and to appreciate the time involved in composing multimodal texts. The entire class can be asked to reverse engineer the same data story that is provided by the instructor, or students can choose to work with a data story they think is particularly effective.
 

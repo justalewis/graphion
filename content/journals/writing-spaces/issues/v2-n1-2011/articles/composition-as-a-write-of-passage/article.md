@@ -2,90 +2,68 @@
 title: Composition as a Write of Passage
 author:
 - name: Nathalie Singh-Corcoran
-abstract: '*Welcome to English 101, a course that is designed to introduce*'
 short-title: Composition as a Write of Passage
-short-authors: Singh-Corcoran
+short-authors: Nathalie Singh-Corcoran
 volume: 2
 year: 2011
-start-page: 21
+start-page: 24
 source-file: singh-corcoran--composition-as-a-write.pdf
 volume-title: Writing Spaces 2
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 2
+start-page-locked: true
 ---
+::: {.epigraph}
+*Welcome to English 101, a course that is designed to introduce you to college-level reading and writing. This intensive class emphasizes composing--the entire process---from invention to revising for focus, development, organization, active style, and voice.*
+:::
 
-*you to college-level reading and writing. This intensive class em-*
-
-*phasizes composing--the entire process---from invention to revis-*
-
-*ing for focus, development, organization, active style, and voice.*
-
-Most colleges and universities require first year composition (hereafter FYC).*
+Most colleges and universities require first year composition (hereafter FYC).[^licence]
 
 The overarching goal of FYC is to familiarize you with academic discourse (i.e. college level reading and writing) so that you can apply what you learn in future writing situations. While the goal is sound, you might be feeling a disconnect between the writing you are doing in FYC and the writing you believe you will do in your major and career. I remember feeling that same disconnect when I was a freshman at the University of Arizona. In my first few weeks of English 101, I was ambivalent about what I was learning. I wasn’t sure of the purpose of assignments like the personal narrative or the rhetorical analysis, because I believed I would never write those two papers again. If I were never going to have to write papers like that again, why did I have to do them in the first place?
 
-Now, almost twenty years later, I teach FYC courses at West Virginia University, and I direct the writing center. In the first few weeks
-
-of the semester, I see the same look of uncertainty on my students’ faces, and I hear students in other FYC courses voicing their frustrations in the writing center. They know that the writing that they do in FYC is very different from the writing that they will do (or are already doing) in biology, forestry, marketing, finance, or even writing careers. Many also believe that writing will not be a part of their academic or professional lives. Recently, I heard a young man at the writing center say, “I’ll be so glad when my [English 102] class is over because then, I won’t have to write anymore.” However, this person was mistaken; in reality, after he passes the FYC requirement, his writing life will not be over. Other courses will require written communication as will most professions.
+Now, almost twenty years later, I teach FYC courses at West Virginia University, and I direct the writing center. In the first few weeks of the semester, I see the same look of uncertainty on my students’ faces, and I hear students in other FYC courses voicing their frustrations in the writing center. They know that the writing that they do in FYC is very different from the writing that they will do (or are already doing) in biology, forestry, marketing, finance, or even writing careers. Many also believe that writing will not be a part of their academic or professional lives. Recently, I heard a young man at the writing center say, “I’ll be so glad when my [English 102] class is over because then, I won’t have to write anymore.” However, this person was mistaken; in reality, after he passes the FYC requirement, his writing life will not be over. Other courses will require written communication as will most professions.
 
 Given that you will continue writing in your academic and professional lives, the questions that you have about the relevance of FYC are valid. There is even some debate among compositionists (those who study and teach composition courses) about the relevancy of FYC. However, given the research on FYC, the syllabi and assignment sheets that I’ve gathered, studies from other disciplines I have read, the anecdotal evidence from students that I have collected, and my own experience as a former FYC student and a current FYC teacher, I can tell you the positive effects of the university writing requirement are far reaching.
 
 While the writing tasks in one’s chosen major or even in the world of work may not resemble FYC assignments, a thoughtfully crafted FYC course does prepare you for *college level reading and writing* and for the critical reading and writing that you will do every day in your career after college. As I reflect on my FYC experience, I believe that the things I learned as a student laid the groundwork for my future writing life. The individual essays---the personal narrative, the rhetorical analysis, the argumentative research paper, etc.---helped me understand
 
-• how I could use writing to think through my newly forming
-
-> ideas;
-
-• how a piece of writing always has an audience;
-
-• how to locate, evaluate, and incorporate sources;
-
-• and how important it is to get meaningful feedback so that I
-
-> could produce better writing *and* become a better writer.
+- how I could use writing to think through my newly forming ideas;
+- how a piece of writing always has an audience;
+- how to locate, evaluate, and incorporate sources;
+- and how important it is to get meaningful feedback so that I could produce better writing *and* become a better writer.
 
 It did, however, take me a long time to come to the conclusion that FYC had value beyond filling needed college credit.
 
 # Does Knowledge Transfer?
 
-*I used to be of the opinion that English 101 and 102 was a waste*
-
-*of time to students in the engineering discipline.*
+*I used to be of the opinion that English 101 and 102 was a waste of time to students in the engineering discipline.*
 
 > *---Godwin Erekaife*
 
 Godwin Erekaife, a chemical engineering student who graduated in May 2010, is not alone in his early beliefs about FYC. His opinion about the requirement stemmed from his uncertainty about its practical application and his desire to reserve credit hours for his chosen field: engineering. Godwin’s uncertainty is understandable. He wanted broad preparation for chemical engineering and to know how FYC would help him later on. His questions about FYC applicability speak to something called *knowledge transfer:* the degree to which we can use newly learned skills and abilities and apply them in other contexts. In short, Godwin didn’t believe that what he learned in FYC would positively impact his engineering coursework.
 
-Godwin’s initial thoughts resonate with others. In her recent study---“Understanding Transfer From FYC: Preliminary Results from a Longitudinal Study”---Elizabeth Wardle discovered that after fulfilling their FYC requirements, her students didn’t immediately see connections between FYC and other courses. Wardle also found that while they saw some value in what they learned---“new textual features (new ways of organizing material), how to manage large research projects (including use of peer review and planning, how to read and analyze research articles; and how to conduct serious, in-depth academic research” (72)---her students employed few of these new abilities in their first two years of college. In a similar study, “Disciplinarity and Transfer: Students’ Perceptions of Learning to Write,” Linda Bergmann and Janet Zepernick found that students at their schools saw FYC as a “distraction from the important work of professional socialization that occurs in the ‘content area’ courses” (138). In essence, their students, like Godwin (and maybe even like you), were eager to enter their fields of study and learn the discourses (ways of thinking, speaking, writing, interpreting, and generally making knowledge in a community) of those fields and would have preferred entering those discourse communities earlier rather than take FYC.
+Godwin’s initial thoughts resonate with others. In her recent study—“Understanding Transfer From FYC: Preliminary Results from a Longitudinal Study”—Elizabeth Wardle discovered that after fulfilling their FYC requirements, her students didn’t immediately see connections between FYC and other courses. Wardle also found that while they saw some value in what they learned*—*“new textual features (new ways of organizing material), how to manage large research projects (including use of peer review and planning, how to read and analyze research articles; and how to conduct serious, in-depth academic research” (72)—her students employed few of these new abilities in their first two years of college. In a similar study, “Disciplinarity and Transfer: Students’ Perceptions of Learning to Write,” Linda Bergmann and Janet Zepernick found that students at their schools saw FYC as a “distraction from the important work of professional socialization that occurs in the ‘content area’ courses” (138). In essence, their students, like Godwin (and maybe even like you), were eager to enter their fields of study and learn the discourses (ways of thinking, speaking, writing, interpreting, and generally making knowledge in a community) of those fields and would have preferred entering those discourse communities earlier rather than take FYC.
 
-However, both studies also suggest that FYC can be a powerful tool in helping us all learn new discourses. Wardle found that people developed a “meta-awareness about writing, language, and rhetorical strategies” (82) when they took FYC. It helped them “think about writing in the university” (82), how it works, why it works differently in different contexts, and how to use it. Similarly, Bergmann and Zepernick’s findings suggest that FYC is a requirement that can teach you “*how to* *learn to write*” (142). Bergmann and Zepernick provide a really useful metaphor to help you think through both the idea of *meta-awareness* and *learning how to learn to write.* They ask you to consider,
+However, both studies also suggest that FYC can be a powerful tool in helping us all learn new discourses. Wardle found that people developed a “meta-awareness about writing, language, and rhetorical strategies” (82) when they took FYC. It helped them “think about writing in the university” (82), how it works, why it works differently in different contexts, and how to use it. Similarly, Bergmann and Zepernick’s findings suggest that FYC is a requirement that can teach you “*how to learn to write*” (142). Bergmann and Zepernick provide a really useful metaphor to help you think through both the idea of *meta-awareness* and *learning how to learn to write.* They ask you to consider,
 
 > [The] specific skills athletes learn in one sport (such as how to dribble a basketball) may not be directly transferable to another sport (such as soccer), but what athletes are able to transfer from one sport to another is what they know about how to learn a new sport. Everything about getting one’s head into the game is transferable, as are training habits, onfield attitudes, and a generally competitive outlook on the whole procedure. 142
 
-If you think about the FYC requirement in terms of the above sports metaphor, then each discreet writing assignment does not transfer to other courses (just as dribbling a basketball down the court will not help us learn how to dribble a soccer ball downfield). You may write a personal narrative in a FYC course, but you will probably never write another one in any other course. Because of this reality, you might be tempted to think that the FYC requirement is, a waste of time. However, if you think about the course as a whole or the totality of our FYC writing experiences, you can begin to see how FYC is designed to help writers develop critical tools that they can apply to any writing situation (just like learning one sport can help us understand how to learn other sports).
+If you think about the FYC requirement in terms of the above sports metaphor, then each discreet writing assignment does not transfer to other courses (just as dribbling a basketball down the court will not help us learn how to dribble a soccer ball downfield). You may write a personal narrative in a FYC course, but you will probably never write another one in any other course. Because of this reality, you might be tempted to think that the FYC requirement is, a waste of time*.* However, if you think about the course as a whole or the totality of our FYC writing experiences, you can begin to see how FYC is designed to help writers develop critical tools that they can apply to any writing situation (just like learning one sport can help us understand how to learn other sports).
 
 # Learning How to Learn to Write: The Purpose and Goals of FYC
 
-*As I began to write reports of a more technical nature, I realized the*
-
-*skills I acquired in my 101 and 102 classes could only serve to my*
-
-*advantage in areas of research, organization, and even citations.*
+*As I began to write reports of a more technical nature, I realized the skills I acquired in my 101 and 102 classes could only serve to my advantage in areas of research, organization, and even citations.*
 
 > *---Godwin Erekaife*
 
-Godwin’s perspective changed from 101 and 102 as a waste of time to an experience that gave him an advantage because he developed a meta-awareness of writing. This awareness could not have occurred if his FYC course did not have well articulated goals that were applicable to wider writing situations, that is, applicable to writing assignments or projects outside of FYC. At West Virginia University, all FYC share common goals. These goals come from the *Council of Writing Program* *Administrator’s, Outcomes Statement for First Year Composition* (hereafter the “Outcomes Statement”)--a document that paints writing in a broad context. The authors of the “Outcomes Statement” wanted to identify the “knowledge and common skills” that characterized FYC (1). In addition, the authors wanted the statement to emphasize that FYC was a jumping off point for college writing, and that “learning to write is a lifelong process” (1). Many FYC programs at colleges and universities across the country share these same goals. According to the “Outcomes Statement” by the end of FYC, writers should have an awareness of
+Godwin’s perspective changed from 101 and 102 as a waste of time to an experience that gave him an advantage because he developed a meta-awareness of writing. This awareness could not have occurred if his FYC course did not have well articulated goals that were applicable to wider writing situations, that is, applicable to writing assignments or projects outside of FYC. At West Virginia University, all FYC share common goals. These goals come from the *Council of Writing Program Administrator’s, Outcomes Statement for First Year Composition* (hereafter the “Outcomes Statement”)--a document that paints writing in a broad context. The authors of the “Outcomes Statement” wanted to identify the “knowledge and common skills” that characterized FYC (1). In addition, the authors wanted the statement to emphasize that FYC was a jumping off point for college writing, and that “learning to write is a lifelong process” (1). Many FYC programs at colleges and universities across the country share these same goals. According to the “Outcomes Statement” by the end of FYC, writers should have an awareness of
 
-• Rhetorical Knowledge
-
-• Critical Thinking, Reading, and Writing
-
-• Process
-
-• Conventions
-
-• Composing in Electronic Environments
+- Rhetorical Knowledge
+- Critical Thinking, Reading, and Writing
+- Process
+- Conventions
+- Composing in Electronic Environments
 
 Each assignment---be it a rhetorical analysis, an argumentative research paper, an interview essay, a personal narrative, etc---is designed to get at the above goals. Below, I include a fairly standard assignment that I’ve used in my English 101 class. We can use it to turn a critical eye toward the course and examine how such an assignment touches on the WPA goals.
 
@@ -93,63 +71,34 @@ Each assignment---be it a rhetorical analysis, an argumentative research paper, 
 
 ## Overview of Essay
 
-We have read and analyzed essays pertaining to the university community (e.g. articles about the value of a university education, students as consumers, and the effects of binge drinking). We have examined these written texts in terms of their purposes, their audiences, their persuasive strategies, and their effectiveness. Your task for this first major essay is to find an article that addresses the issue you have chosen to focus on this semester, and analyze the strategies the author uses in order to argue/persuade and appeal to her/his audience. You will also need to speak to the effectiveness of the article: In your opinion do you think the article is a successful piece of persuasion? You will need to guide your readers (your peers and your professor) through your analysis so that they too recognize the persuasive strategies the writer has used.
+We have read and analyzed essays pertaining to the university community (e.g. articles about the value of a university education, students as consumers, and the effects of binge drinking). We have examined these written texts in terms of their purposes, their audiences, their persuasive strategies, and their effectiveness. Your task for this first major essay is to find an article that addresses the issue you have chosen to focus on this semester, and analyze the strategies the author uses in order to argue/persuade and appeal to her/his audience. You will also need to speak to the effectiveness of the article: In your opinion do you think the article is a successful piece of persuasion*?* You will need to guide your readers (your peers and your professor) through your analysis so that they too recognize the persuasive strategies the writer has used.
 
-• As you brainstorm for this essay, look back at your notes.
-
-> Recall the key questions from pp. 42--3 of *Everything’s an* *Argument* like, Who is the audience for this argument? How does the audience connect with its audience? What shape does the argument take? How are the arguments presented or arranged? What media does the argument use? Take a look at the full list of questions, and answer as many as you can. I’m not expecting that your paper address all of them, but use questions that are generative---that is, the questions that inspire fruitful, interesting, and complex responses.
-
-• Think about the conversations that we’ve had in class. We’ve
-
-> identified arguments of the heart, arguments based on character, on value, and on logic. Where do you see these arguments in the text you’ve chosen? Consider how they work in the text to inform, to move the audience to action, to think differently, to consider other perspectives, etc.
-
-• Remember, you are also creating an argument to persuade
-
-> your reader to accept your point of view. Pay attention to your own persuasive strategies.
+- As you brainstorm for this essay, look back at your notes. Recall the key questions from pp. 42--3 of *Everything’s an Argument* like, Who is the audience for this argument? How does the audience connect with its audience? What shape does the argument take? How are the arguments presented or arranged? What media does the argument use? Take a look at the full list of questions, and answer as many as you can. I’m not expecting that your paper address all of them, but use questions that are generative---that is, the questions that inspire fruitful, interesting, and complex responses.
+- Think about the conversations that we’ve had in class. We’ve identified arguments of the heart, arguments based on character, on value, and on logic. Where do you see these arguments in the text you’ve chosen? Consider how they work in the text to inform, to move the audience to action, to think differently, to consider other perspectives, etc.
+- Remember, you are also creating an argument to persuade your reader to accept your point of view. Pay attention to your own persuasive strategies.
 
 ## Assessment Criteria
 
 I will be assessing your papers based on the following:
 
-• How well you provide context for your readers (peers and pro-
-
-> fessors). We will not have read the article you are analyzing, so you will need to provide a vivid and descriptive summary.
-
-• How clearly and effectively you make your argument.
-
-> Remember, you too are creating an argument to persuade your reader to accept your point of view. Pay attention to your own rhetorical choices.
-
-• How thoughtfully you have analyzed the choices and strate-
-
-> gies the author uses to argue/persuade her or his audience.
-
-• How thoroughly you have provided your readers with relevant
-
-> and specific examples/details.
-
-• How cohesively and coherently your essay flows. Is it choppy
-
-> or repetitive?
-
-• How free your paper is of grammatical/punctuation/spelling
-
-> errors.
+- How well you provide context for your readers (peers and professors). We will not have read the article you are analyzing, so you will need to provide a vivid and descriptive summary.
+- How clearly and effectively you make your argument. Remember, you too are creating an argument to persuade your reader to accept your point of view. Pay attention to your own rhetorical choices.
+- How thoughtfully you have analyzed the choices and strategies the author uses to argue/persuade her or his audience.
+- How thoroughly you have provided your readers with relevant and specific examples/details.
+- How cohesively and coherently your essay flows. Is it choppy or repetitive?
+- How free your paper is of grammatical/punctuation/spelling errors.
 
 ## Requirements and Due Dates
 
-• Your paper should be between 5 and 6 pages (double-spaced
-
-> and typed, 12 pt. font)
-
-• You will need to include a works cited page using MLA format
-
-• See syllabus for rough and final draft due dates
+- Your paper should be between 5 and 6 pages (double-spaced and typed, 12 pt. font)
+- You will need to include a works cited page using MLA format
+- See syllabus for rough and final draft due dates
 
 My “Analyzing Arguments Assignment” makes both explicit and implicit nods to the “Outcomes Statement.” For example, the assignment asks writers to exercise their *rhetorical knowledge.* According to the “Outcomes Statement,” rhetorical knowledge consists of an awareness of purpose, audience, rhetorical situation (a concept that refers to: the speaker/writer, audience, the necessity to speak/write, the occasion for speaking/writing, what has already been said on the subject, and the general context for speaking/writing), and an understanding of genre conventions (what kind of text---written, verbal, visual---is appropriate for a given rhetorical situation).
 
 The underlined portion in the first paragraph identifies the purpose of the assignment and asks that writers be mindful of their own audiences (professor and peers) as they compose their essays:
 
-> Your task for this first major essay is to find an article that addresses the issue you have chosen to focus on this semester, and analyze the strategies the author uses in order to argue/persuade and appeal to her/his audience. You will also need to speak to the effectiveness of the article: In your opinion, do you think the article is a successful piece of persuasion? You will need to guide your readers (your peers and your professor) through your analysis so that they too recognize the persuasive strategies the writer has used.
+> Your task for this first major essay is to find an article that addresses the issue you have chosen to focus on this semester, and **analyze the strategies the author uses in order to argue/persuade and appeal to her/his audience**. You will also need to speak to the effectiveness of the article: **In your opinion, do you think the article is a successful piece of persuasion?** You will need to guide your readers (your peers and your professor) through your analysis so that they too recognize the persuasive strategies the writer has used.
 
 The assignment also asks writers to pay attention to an author’s rhetorical situation: who he/she is writing to, the degree to which he/she is attentive to audience needs and concerns, what compelled him/her to write, why is there a need to write, and what has already been written on the subject.
 
@@ -167,23 +116,7 @@ Even though I’ve identified the goals for FYC and discussed those goals in rel
 
 Because of his experience with assignments like the one I shared earlier, Godwin (and his co-authors) had the tools to identify how to write his ethanol plant plan. He understood the things he needed to pay attention to---purpose, audience, and process---in order to successfully write his plan. But Godwin’s experience is not unique.
 
-*In my Psychology 202 Research Methods class, our last major as-*
-
-*signment for the semester was a research proposal. We were asked*
-
-*to pick a topic of interest, develop a research question, and cre-*
-
-*ate a hypothetical experience . . . Developing a research question*
-
-*and the experiment required a lot of critical thinking. We had to*
-
-*do research on a broad topic . . . and then think of an original*
-
-*experiment based on the research. This meant we had to have an*
-
-*understanding of the way a successful experiment was done and*
-
-*be creative enough to do something no one else had thought of.*
+*In my Psychology 202 Research Methods class, our last major assignment for the semester was a research proposal. We were asked to pick a topic of interest, develop a research question, and create a hypothetical experience . . . Developing a research question and the experiment required a lot of critical thinking. We had to do research on a broad topic . . . and then think of an original experiment based on the research. This meant we had to have an understanding of the way a successful experiment was done and be creative enough to do something no one else had thought of.*
 
 > *---Amanda King*
 
@@ -195,9 +128,7 @@ Amanda obtained early experiences in critical thinking when she took FYC and com
 
 *When I first began my job, I had a hard time adapting the way*
 
-*I wrote to the tone of the business. I was used to writing 20 page*
-
-*papers for school.*
+*I wrote to the tone of the business. I was used to writing 20 page papers for school.*
 
 > *---Lauren O’Connor*
 
@@ -227,7 +158,7 @@ When you are a new first-year student, a senior poised for the job market, or ar
 
 # Works Cited
 
-Bean, John C. *Engaging Ideas: The Professor’s Guide to Integrating Writing,* *Critical Thinking, and Active Learning in the Classroom.* San Francisco: Josey Bass, 1996. Print.
+Bean, John C. *Engaging Ideas: The Professor’s Guide to Integrating Writing, Critical Thinking, and Active Learning in the Classroom.* San Francisco: Josey Bass, 1996. Print.
 
 Bergman, Linda S., and Janet Zepernick. “Disciplinarity and Transfer: Students’ Perceptions of Learning to Write.” *WPA: Writing Program Administration.* 31.1--2 (2007): 124--51. Print.
 
@@ -235,4 +166,4 @@ Council of Writing Program Administrators. “WPA Outcomes Statement for First-Y
 
 Erekaife, Godwin. Email Interview. 11 August 2009. King, Amanda. Email Interview. 11 August 2009. National Writing Project Staff. “Writing as a Ticket to Work . . . Or a Ticket Out.” *National Writing Project.* Web. 10 September 2009. O’Connor, Lauren. Email Interview. 11 August 2009. Wardle, Elizabeth. “Understanding Transfer from FYC: Preliminary Results of a Longitudinal Study.” *WPA: Writing Program Administration.* 31.1--2 (2007): 65--85. Print.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.

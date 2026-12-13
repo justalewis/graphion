@@ -3,10 +3,10 @@ title: 'Introduction to Primary Research: Observations, Surveys, and Interviews'
 author:
 - name: Dana Lynn Driscoll
 short-title: Introduction to Primary Research
-short-authors: Driscoll
+short-authors: Dana Lynn Driscoll
 volume: 2
 year: 2011
-start-page: 152
+start-page: 153
 images-of-text:
 - figure-p006-2.jpg
 - figure-p011-1.png
@@ -15,13 +15,11 @@ volume-title: Writing Spaces 2
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 10
+start-page-locked: true
 ---
-
 # Primary Research: Definitions and Overview
 
-How research is defined varies widely from field to field, and as you progress through your college career, your coursework will teach you much more about what it means to be a researcher within your field.* For example, engineers, who focus on applying scientific knowledge to develop designs, processes, and objects, conduct research using simulations, mathematical models, and a variety of tests to see how well their designs work. Sociologists conduct research using surveys, interviews, observations, and statistical analysis to better understand people, societies, and cultures. Graphic designers conduct research through locating images for reference for their artwork and engaging in background research on clients and companies to best serve their needs. Historians conduct research by examining archival materials---newspapers, journals, letters, and other surviving texts---and through conducting oral history interviews. Research is not limited to what has already been written or found at the library, also known as secondary
-
-research. Rather, individuals conducting research are *producing* the articles and reports found in a library database or in a book. Primary research, the focus of this essay, is research that is collected firsthand rather than found in a book, database, or journal.
+How research is defined varies widely from field to field, and as you progress through your college career, your coursework will teach you much more about what it means to be a researcher within your field.[^licence] For example, engineers, who focus on applying scientific knowledge to develop designs, processes, and objects, conduct research using simulations, mathematical models, and a variety of tests to see how well their designs work. Sociologists conduct research using surveys, interviews, observations, and statistical analysis to better understand people, societies, and cultures. Graphic designers conduct research through locating images for reference for their artwork and engaging in background research on clients and companies to best serve their needs. Historians conduct research by examining archival materials---newspapers, journals, letters, and other surviving texts---and through conducting oral history interviews. Research is not limited to what has already been written or found at the library, also known as secondary research. Rather, individuals conducting research are *producing* the articles and reports found in a library database or in a book. Primary research, the focus of this essay, is research that is collected firsthand rather than found in a book, database, or journal.
 
 Primary research is often based on principles of the scientific method, a theory of investigation first developed by John Stuart Mill in the nineteenth century in his book *Philosophy of the Scientific Method.* Although the application of the scientific method varies from field to field, the general principles of the scientific method allow researchers to learn more about the world and observable phenomena. Using the scientific method, researchers develop research questions or hypotheses and collect data on events, objects, or people that is measurable, observable, and replicable. The ultimate goal in conducting primary research is to learn about something new that can be confirmed by others and to eliminate our own biases in the process.
 
@@ -29,17 +27,9 @@ Primary research is often based on principles of the scientific method, a theory
 
 The essay begins by providing an overview of ethical considerations when conducting primary research, and then covers the stages that you will go through in your primary research: planning, collecting, analyzing, and writing. After the four stages comes an introduction to three common ways of conducting primary research in first year writing classes:
 
-• *Observations.* Observing and measuring the world around
-
-> you, including observations of people and other measurable events.
-
-• *Interviews.* Asking participants questions in a one-on-one or
-
-> small group setting.
-
-• *Surveys.* Asking participants about their opinions and behav-
-
-> iors through a short questionnaire.
+- *Observations.* Observing and measuring the world around you, including observations of people and other measurable events.
+- *Interviews.* Asking participants questions in a one-on-one or small group setting.
+- *Surveys.* Asking participants about their opinions and behaviors through a short questionnaire.
 
 In addition, we will be examining two student projects that used substantial portions of primary research:
 
@@ -49,19 +39,11 @@ Jared Schwab, an agricultural and biological engineering major at Purdue, was in
 
 # Ethics of Primary Research
 
-Both projects listed above included primary research on human participants; therefore, Derek and Jared both had to consider research ethics throughout their primary research process. As Earl Babbie writes in *The Practice of Social Research,* throughout the early and middle parts of the twentieth century researchers took advantage of participants and treated them unethically. During World War II, Nazi doctors performed heinous experiments on prisoners without their consent, while in the U.S., a number of medical and psychological experiments on caused patients undue mental and physical trauma and, in some cases, death. Because of these and other similar events, many nations have established ethical laws and guidelines for researchers who work with human participants. In the United States, the guidelines for the ethical treatment of human research participants are described in *The* *Belmont Report,* released in 1979. Today, universities have Institutional Review Boards (or IRBs) that oversee research. Students conducting research as part of a class may not need permission from the university’s IRB, although they still need to ensure that they follow ethical guidelines in research. The following provides a brief overview of ethical considerations:
+Both projects listed above included primary research on human participants; therefore, Derek and Jared both had to consider research ethics throughout their primary research process. As Earl Babbie writes in *The Practice of Social Research,* throughout the early and middle parts of the twentieth century researchers took advantage of participants and treated them unethically. During World War II, Nazi doctors performed heinous experiments on prisoners without their consent, while in the U.S., a number of medical and psychological experiments on caused patients undue mental and physical trauma and, in some cases, death. Because of these and other similar events, many nations have established ethical laws and guidelines for researchers who work with human participants. In the United States, the guidelines for the ethical treatment of human research participants are described in *The Belmont Report,* released in 1979. Today, universities have Institutional Review Boards (or IRBs) that oversee research. Students conducting research as part of a class may not need permission from the university’s IRB, although they still need to ensure that they follow ethical guidelines in research. The following provides a brief overview of ethical considerations:
 
-• *Voluntary participation. The Belmont Report* suggests that, in
-
-> most cases, you need to get permission from people before you involve them in any primary research you are conducting. If you are doing a survey or interview, your participants must first agree to fill out your survey or to be interviewed. Consent for observations can be more complicated, and is discussed later in the essay.
-
-• *Confidentiality and anonymity*. Your participants may reveal
-
-> embarrassing or potentially damaging information such as racist comments or unconventional behavior. In these cases, you should keep your participants’ identities anonymous when writing your results. An easy way to do this is to create a “pseudonym” (or false name) for them so that their identity is protected.
-
-• *Researcher bias*. There is little point in collecting data and
-
-> learning about something if you already think you know the answer! Bias might be present in the way you ask questions, the way you take notes, or the conclusions you draw from the data you collect.
+- *Voluntary participation*. *The Belmont Report* suggests that, in most cases, you need to get permission from people before you involve them in any primary research you are conducting. If you are doing a survey or interview, your participants must first agree to fill out your survey or to be interviewed. Consent for observations can be more complicated, and is discussed later in the essay.
+- *Confidentiality and anonymity*. Your participants may reveal embarrassing or potentially damaging information such as racist comments or unconventional behavior. In these cases, you should keep your participants’ identities anonymous when writing your results. An easy way to do this is to create a “pseudonym” (or false name) for them so that their identity is protected.
+- *Researcher bias*. There is little point in collecting data and learning about something if you already think you know the answer! Bias might be present in the way you ask questions, the way you take notes, or the conclusions you draw from the data you collect.
 
 The above are only three of many considerations when involving human participants in your primary research. For a complete understanding of ethical considerations please refer to *The Belmont Report.*
 
@@ -75,10 +57,10 @@ The primary research process is quite similar to the writing process, and you ca
 
 When you begin to conduct any kind of primary research, creating a timeline will help keep you on task. Because students conducting primary research usually focus on the collection of data itself, they often overlook the equally important areas of planning (invention), analyzing data, and writing. To help manage your time, you should create a research timeline, such as the sample timeline presented here.
 
-![The research process in three bracketed stages. The invention stage runs background library research, narrowing the topic and creating research questions, creating a research timeline, creating materials. The data collection stage runs choosing a location or participants, then collecting data. The drafting and revision stage runs organizing and transcribing data, analyzing data, drafting results, revision. At the centre an oval reads ethical considerations impact all stages, with arrows reaching out to all three.](assets/figure-p006-1.jpg)\
+![The research process in three bracketed stages. The invention stage runs background library research, narrowing the topic and creating research questions, creating a research timeline, creating materials. The data collection stage runs choosing a location or participants, then collecting data. The drafting and revision stage runs organizing and transcribing data, analyzing data, drafting results, revision. At the centre an oval reads ethical considerations impact all stages, with arrows reaching out to all three.](assets/figure-p006-1.jpg){width=301.0pt}\
 Fig. 1: The Research Process
 
-![A four-week timeline. Week one: background research on ABE, create research questions for interviews, email possible interviewees and set up interviews. Week two: set up interview times, interview an engineering professional and a student, transcribe the interviews. Week three: interview analysis, write a draft of the interview results with the background research. Week four: get feedback on the draft, revise it.](assets/figure-p006-2.jpg)\
+![A four-week timeline. Week one: background research on ABE, create research questions for interviews, email possible interviewees and set up interviews. Week two: set up interview times, interview an engineering professional and a student, transcribe the interviews. Week three: interview analysis, write a draft of the interview results with the background research. Week four: get feedback on the draft, revise it.](assets/figure-p006-2.jpg){width=297.0pt}\
 Fig. 2: A sample timeline for Jared’s research project.
 
 ## When Primary Research Is Useful or Appropriate
@@ -137,7 +119,7 @@ The first entry is biased and demonstrates judgment about the event. First, the 
 
 To avoid bias in your observations, you can use something called a “double-entry notebook.” This is a type of observation log that en-
 
-![A two-column table headed Observations and Thoughts. First row: a student sits in the dining hall eating pizza that drips oil and says this pizza is good; beside it, the thought that the student enjoys the high-calorie content. Second row: in fifteen minutes at a cash register, of twenty-two students paying for meals, fifteen took a candy or granola bar and three had fruit; beside it, the thought that fruit is less accessible than candy, being further back in the dining court, and a question whether that is why.](assets/figure-p011-1.png)\
+![A two-column table headed Observations and Thoughts. First row: a student sits in the dining hall eating pizza that drips oil and says this pizza is good; beside it, the thought that the student enjoys the high-calorie content. Second row: in fifteen minutes at a cash register, of twenty-two students paying for meals, fifteen took a candy or granola bar and three had fruit; beside it, the thought that fruit is less accessible than candy, being further back in the dining court, and a question whether that is why.](assets/figure-p011-1.png){width=291.6pt}\
 Figure 3: Two sample entries from a double-entry notebook.
 
 courages you to separate your observations (the facts) from your feelings and judgments about the facts.
@@ -236,15 +218,15 @@ When you are analyzing and presenting your findings, remember to work to elimina
 
 The following are suggestions for analyzing different types of data.
 
-## Observations
+# Observations
 
 If you’ve counted anything you were observing, you can simply add up what you counted and report the results. If you’ve collected descriptions using a double-entry notebook, you might work to write thick descriptions of what you observed into your writing. This could include descriptions of the scene, behaviors you observed, and your overall conclusions about events. Be sure that your readers are clear on what were your actual observations versus your thoughts or interpretations of those observations.
 
-## Interviews
+# Interviews
 
 If you’ve interviewed one or two people, then you can use your summary, paraphrasing, and quotation skills to help you accurately describe what was said in the interview. Just like in secondary research when working with sources, you should introduce your interviewees and choose clear and relevant quotes from the interviews to use in your writing. An easy way to find the important information in an interview is to print out your transcription and take a highlighter and mark the important parts that you might use in your paper. If you have conducted a large number of interviews, it will be helpful for you to create a spreadsheet of responses to each question and compare the responses, choosing representative answers for each area you want to describe.
 
-## Surveys
+# Surveys
 
 Surveys can contain quantitative (numerical) and qualitative (written answers/descriptions) data. Quantitative data can be analyzed using a spreadsheet program like Microsoft Excel to calculate the mean (average) answer or to calculate the percentage of people who responded in a certain way. You can display this information in a chart or a graph and also describe it in writing in your paper. If you have qualitative responses, you might choose to group them into categories and/or you may choose to quote several representative responses.
 
@@ -276,7 +258,7 @@ Here is a sample from Derek’s methods section:
 
 In a formal research paper, the results section is where you describe what you found. The results section can include charts, graphs, lists, direct quotes, and overviews of findings. Readers find it helpful if you are able to provide the information in different formats. For example, if you have any kind of numbers or percentages, you can talk about them in your written description and then present a graph or chart showing them visually. You should provide specific details as supporting evidence to back up your findings. These details can be in the form of direct quotations, numbers, or observations.
 
-![A bar chart headed Food Group Intakes Versus Recommendations Of Purdue Students. Servings run from zero to eight up the side; six food groups run along the foot: grains, vegetables, fruits, meat and protein, dairy, other. Three bars per group compare the average male, the average female and the USDA recommended minimum. Grains are the only group where both averages reach the minimum; vegetables, fruits and dairy all fall short of it.](assets/figure-p020-1.png)\
+![A bar chart headed Food Group Intakes Versus Recommendations Of Purdue Students. Servings run from zero to eight up the side; six food groups run along the foot: grains, vegetables, fruits, meat and protein, dairy, other. Three bars per group compare the average male, the average female and the USDA recommended minimum. Grains are the only group where both averages reach the minimum; vegetables, fruits and dairy all fall short of it.](assets/figure-p020-1.png){width=297.0pt}\
 Fig. 4: Graphic from Derek’s results section.
 
 Jared describes some of his interview results:
@@ -333,6 +315,6 @@ Mill, John Stuart. *John Stuart Mill’s Philosophy of Scientific Method.* Ernes
 
 Rubin, Herbert and Irene Rubin. *Qualitative Interviewing: The Art of Hearing Data.* 2nd ed. Thousand Oaks, CA: Sage Publications, 2004. Print.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.
-
 Babbie, Earl. *The Practice of Social Research.* 10th edition. Wadsworth Publishing, 2003. Print. Creswell, John. *Research Design: Qualitative, Quantitative, and Mixed Methods Approaches.* 3rd ed. Sage publications, 2008. Print. Rubin, Herbert and Irene Rubin. *Qualitative Interviewing: The Art of Hearing Data.* 2nd edition. Thousand Oaks, CA: Sage Publications, 2004. Print. Fink, Arlene. *How to Conduct Surveys: A Step-by-Step Guide.* 4th ed. Thousand Oaks, CA: Sage Publications, 2008. Print. Sanger, Jack. *Compleat Observer? A Field Research Guide to Observation.* New York: Routledge, 1996. Print. The National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. *The Belmont Report*. 18 April 1979. Web. <http://ohsr.od.nih.gov/guidelines/belmont.html>.
+
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.

@@ -2,19 +2,19 @@
 title: 'Let’s Party: Composing a Review of the Literature on a Technical Topic'
 author:
 - name: Daniel P. Richards
-abstract: 'If you’re reading this essay, then you most likely have a daunting task ahead of you: writing a literature review.[^1] Rest assured that you are not alone in your apprehension or lack of excitement at the prospect laid in front of you---most writers feel the same. Parties have never been thrown for a literature review. No champagne bottles have been uncorked in its name.'
 short-title: Let’s Party
-short-authors: Richards
+short-authors: Daniel P. Richards
 volume: 6
 year: 2024
-start-page: 92
+start-page: 87
 chapter-number: 5
 source-file: 5Richards.pdf
 volume-title: Technical Writing Spaces 6
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
-teacher-resources: separate
+start-page-locked: true
 ---
+If you’re reading this essay, then you most likely have a daunting task ahead of you: writing a literature review.[^1] Rest assured that you are not alone in your apprehension or lack of excitement at the prospect laid in front of you---most writers feel the same. Parties have never been thrown for a literature review. No champagne bottles have been uncorked in its name.
 
 It is likely that your experience in writing literature reviews to this point has been when composing that section of your research paper where all the secondary sources you found belong. You have located the requisite five sources for your teacher and now need to cite and summarize them. You dump them in the boring space of the document that exists after your clever introduction but before your savvy argument. That space might be more than boring; it might be treacherous, a place where all the MLA and APA errors live and where you feel right out of your league in being able to aptly summarize complex scholarship.
 
@@ -24,7 +24,11 @@ That is, the *form* can take many shapes: A literature review can be a threepage
 
 So, actually, you know what? Let’s throw literature reviews a party, after all. And let’s do so by way of an acrostic (a type of verse in which the first letters of each line form a word) of five functions of a literature review, which we’ll address in order, and which end with practical guidance. In terms of its functions, a literature review:
 
-> • Participates in a Conversation • Adjudicates Sources • Refines for the Target Audience • Transmutes into Trust • Yokes You to Others
+- **P**articipates in a Conversation
+- **A**djudicates Sources
+- **R**efines for the Target Audience
+- **T**ransmutes into Trust
+- **Y**okes You to Others
 
 Literature reviews deserve as much, given their bad rap, indeed their pivotal but thankless role in writing success. And it might make the prospect a little clearer and, dare I say, exciting.
 
@@ -48,7 +52,7 @@ To improve this function of your literature review, you’ll need then to conduc
 
 The reader has absolutely no obligation to do any research for you. You will, of course, have to draw the line somewhere---you can’t research everything *ever*. So, seeking the guidance of your professor or a subject-specific librarian would be wise to help scope the breadth of the project. The type of reviewing and researching you’ll be doing and the places you’ll look will depend on the piece of writing you’re working on. And each piece will have different places to start and different times to stop.
 
-# Practice
+## Practice
 
 Find everything you can on the topic, using resources around you like a librarian or professor to point you in the right direction. Create a spreadsheet---a running inventory of sorts---to archive your finds (Table 5.1).
 
@@ -62,7 +66,7 @@ Table 5.1. Source Spreadsheet for Literature Reviews
 
 # Adjudicates Sources
 
-Whew! That was a lot of sources. You have currently . . . let’s see . . . 5 . . . 10 . . . 17 sources! Great work. But your professor only asked for a few. Now what? Need you include all of them in your literature review? Short answer: No. *But I want the professor to know how much research I’ve* *done*, you retort. Understandable, but another key function of the literature review is adjudication---or, judging *which* sources are most relevant to include and *why*, essentially sifting through your list and transitioning from indiscriminate collection of sources to a more focused curation of the most credible and relevant sources for the constraints, genre, and purpose of your piece of writing. This takes time, experience, and deliberation---much like it would for any astute judge.
+Whew! That was a lot of sources. You have currently . . . let’s see . . . 5 *. . .* 10 *. . .* 17 sources! Great work. But your professor only asked for a few. Now what? Need you include all of them in your literature review? Short answer: No. *But I want the professor to know how much research I’ve done*, you retort. Understandable, but another key function of the literature review is adjudication—or, judging *which* sources are most relevant to include and *why*, essentially sifting through your list and transitioning from indiscriminate collection of sources to a more focused curation of the most credible and relevant sources for the constraints, genre, and purpose of your piece of writing. This takes time, experience, and deliberation—much like it would for any astute judge.
 
 The process of adjudication serves the function of scoping your topic. So, when I say that you curate your sources according to constraints, genre, and purpose this means that you narrow down what you’ll be including by thinking about how much space you have, who your audience is, what the expectations are for type of document, and what it is you are trying to accomplish. Sometimes literature reviews are one paragraph in a report, and sometimes they are 10 pages in a research paper. Sometimes the source is a journal article and sometimes it is a software application. Again, the form differs widely but the function of focusing and framing your topic remains across the board.
 
@@ -101,7 +105,7 @@ Table 5.3. Populated Source Spreadsheet for Literature Reviews, Including Both A
 | 4? | Like NOAA, the argument is the same. | This resembles a type of tool that I think the development team wants to create---but more attainable since they are also a nonprofit, like we are. |  |
 | . . . | . . . | . . . | . . . |
 
-# Practice
+## Practice
 
 You’ll need practice in “summarizing” technical sources. Consider adapting the table from the previous sections to highlight information that is more relevant to technical sources (e.g., swapped out DOI and reliability for functionality and user base). I’ve input the NOAA source as an example (Table 5.3).
 
@@ -138,13 +142,18 @@ There is a big difference, then, in writing a summary of the NOAA tool for a gro
 
 In this case, the web designers would want to know about target audiences and users as well as the visual aspects of the tool---essentially, how it would be used. Notions of audience, “personalization,” and “exploration” would be familiar concepts to web designers.
 
-# Practice
+## Practice
 
 But how do you get to know your audience so well? Sometimes it is useful to create an audience profile sheet. This sheet can be filled in based on what you and your team already know about the audience or by asking them directly. An audience profile sheet might ask the following questions:
 
-> • What are the job titles of the readers? • What are their backgrounds (majors in college, etc.)? • What are their areas of expertise (GIS, web development, research, etc.)? • What do they currently know about this topic? • What do they want to or need to know about this topic? • What are they expecting this piece of writing to look like?
+- What are the job titles of the readers?
+- What are their backgrounds (majors in college, etc.)?
+- What are their areas of expertise (GIS, web development, research, etc.)?
+- What do they currently know about this topic?
+- What do they want to or need to know about this topic?
+- What are they expecting this piece of writing to look like?
 
-Exhausted yet? Well, yes, writing effectively after conducting copious amounts of research isn’t for the faint of heart. But the next function should bring this party back to life! (Even if it does begin with an archaic word . . . )
+Exhausted yet? Well, yes, writing effectively after conducting copious amounts of research isn’t for the faint of heart. But the next function should bring this party back to life! (Even if it does begin with an archaic word *. . .* )
 
 # Transmutes Into Trust
 
@@ -154,11 +163,11 @@ This is why literature reviews are more than just the banal task that feels like
 
 Let’s say, for example, that you have an internship with your local city government in their office of elections. You notice that on their website they include flyers educating college students on how to register to vote. These flyers are poorly designed; you ask your director if you can take a shot at revising them knowing what you know about usability, accessibility, rhetoric, and document design. Your director agrees, but she’ll need first to see an informal proposal of why this work needs to be done before she can approve such a time-consuming project and take you away from other tasks. In essence, she needs to know that she can trust that what you’re doing is worthwhile.
 
-You begin work on the proposal, which has the fairly clear purpose of persuading your director that design is important in voter documentation materials. But *how* to communicate that purpose? You get the sense that your director is content with having the information on flyers, regardless of form or design. *The information is accurate after all, so why should we* *spend any time on revising them, on redesigning them*? All fair questions, to be sure.
+You begin work on the proposal, which has the fairly clear purpose of persuading your director that design is important in voter documentation materials. But *how* to communicate that purpose? You get the sense that your director is content with having the information on flyers, regardless of form or design. *The information is accurate after all, so why should we spend any time on revising them, on redesigning them*? All fair questions, to be sure.
 
 You begin to realize that the type of research your director will need to see is research on the positive impact on well-designed voter documentation materials---ranging from brochures, to flyers, to ballots. She knows accurate voter documentation materials are important, of course, but perhaps not that much about the importance of well-designed ones. More than that, she’ll need to trust that you know what you’re talking about. So, this is less about overwhelming your director with evidence after evidence but more about eliciting trust by establishing shared interest. And this can happen even within the context of a low-stakes informal proposal. You begin to cull the resources from your undergrad courses in writing and design, knowing that a well-researched proposal will give your director the faith and trust required to have you move forward with this project.
 
-# Practice
+## Practice
 
 One strategy is to reach out to someone that you yourself trust on the given topic and have them review what you’ve written. A brief peer review from an expert in that field will help ensure you are depicting the field or topic well.
 
@@ -182,7 +191,7 @@ Before we finish, you should know that there is a popular concept created by fam
 
 Certainly, my use of “P-A-R-T-Y” relies on Burke’s inspiration. The similarity of this description to mine in the first function, *participation*, wherein you argue about the social function of local coffee shops is obvious. The main difference I wanted to make is that in Burke’s construction, there is success. In ours, there is not.
 
-Imagine, though, if I did not cite Burke here? I’m sure even the professor who assigned you this chapter was thinking at some point, “Hmmm . . . odd how Dan doesn’t mention Burke’s parlor at all here even though he is borrowing heavily from it . . . Especially since his Ph.D. is literally in rhetoric.” And that’s just it. While not in the form of a literature review, my reference and acknowledgment of Burke saved face a little. It bolsters my *ethos* in the fields of rhetoric and technical writing, and also gives you, the reader, trust that I am at least giving guidance of some value, since I have yoked myself to one of the forbearers of modern rhetoric.
+Imagine, though, if I did not cite Burke here? I’m sure even the professor who assigned you this chapter was thinking at some point, “Hmmm *. . .* odd how Dan doesn’t mention Burke’s parlor at all here even though he is borrowing heavily from it *. . .* Especially since his Ph.D. is literally in rhetoric.” And that’s just it. While not in the form of a literature review, my reference and acknowledgment of Burke saved face a little. It bolsters my *ethos* in the fields of rhetoric and technical writing, and also gives you, the reader, trust that I am at least giving guidance of some value, since I have yoked myself to one of the forbearers of modern rhetoric.
 
 It might feel as though writing is a solitary activity because so much of it is done alone. But writing is always a social activity---writers are never alone (Ede). It may seem as though your argument about the value of a government policy, or your analysis of a text is your own. But the literature review portion of a document is the main connector of your work to others’. Without acknowledging the arguments that came before you, or the research conducted prior to your own, or how you have been influenced by---even indebted to---other ideas from other writers, your argument goes nowhere. Use this as a mindset while you are finding sources. Researching for sources is not a banal task but a basic guideline for participating in something bigger.
 
@@ -198,7 +207,7 @@ Norman, Donald A. *The Psychology of Everyday Things*. Basic Books, 1988. “Yok
 
 # Teacher Resources
 
-# Overview and Teaching Strategies
+## Overview and Teaching Strategies
 
 Instruction on composing literature reviews typically happens near the beginning of a writing project. As such, this chapter can be integrated into the early phases of student writing either as a theoretical framework to introduce students into the idea of a literature review or as a heuristic to get students started on gathering, curating, and annotating sources that are to be potentially relevant to their piece of writing---or both! There is a procedural element to this chapter that might allow for instructors to use it as a guide over the course of one or two weeks at the outset of an assignment, as students transition from finding sources to evaluating them to curating them.
 
@@ -206,7 +215,7 @@ Given my argument that literature reviews are an integral part of many genres, f
 
 The tables used in this chapter also might lend themselves well to collaborative work, where groups of students are tasked with finding and synthesizing their researched sources into a centralized document.
 
-# Discussion Questions
+## Discussion Questions
 
 Consider supplementing this chapter with the following questions:
 
@@ -218,4 +227,4 @@ Consider supplementing this chapter with the following questions:
 
 4. Composing an effective literature review requires handling a good deal of information. What are some ways you can manage your content and information in an efficient way?
 
-1 This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

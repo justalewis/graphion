@@ -5,21 +5,20 @@ author:
 - name: Tamara Gluck
 abstract: From school to the workplace, managing team projects isn’t always easy, but this chapter aims to prepare students for success.[^1] In this chapter, we guide students through different tools for working with others, maintaining project goals, and completing projects where technology is at the forefront. We provide information for students on what to expect from their instructors, as well as how to set boundaries with and get to know their team members. This is accomplished through rapport, understanding of access needs, and methods of communicating. We also introduce students to key organizational documents that will allow them to better structure their group work. To this end, we discuss the purpose and creation of a team contract and project schedule. Finally, we introduce various tools which can be used to compose collaboratively across various forms of media. After reading this essay, students will be elevated from novice to navigator of any group project!
 short-title: Navigating Your Collaborative Project
-short-authors: Cecil-Lemkin and Gluck
+short-authors: Ellen Cecil-Lemkin and Tamara Gluck
 volume: 5
 year: 2023
-start-page: 327
+start-page: 352
 chapter-number: 21
 source-file: 21Cecil-Lemkin-Gluck.pdf
 volume-title: Writing Spaces 5
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 370
 ---
-
-The notorious *group project*. As the bane of many college students’ experience, working with your peers to successfully complete an assignment or project is rarely an easy feat. It would not surprise us if starting a new collaborative project with team members you’ve never worked with before caused you to feel a little (or a lot!) anxious about what’s to come. Maybe you’re worried that you’ll have to take on the bulk of the work yourself. Or maybe you’re concerned that you won’t get along with your team members. These concerns are all perfectly normal, and
-
-some of your team members may share similar worries. However, collaborating with your peers can be a rewarding experience!
+The notorious *group project*. As the bane of many college students’ experience, working with your peers to successfully complete an assignment or project is rarely an easy feat. It would not surprise us if starting a new collaborative project with team members you’ve never worked with before caused you to feel a little (or a lot!) anxious about what’s to come. Maybe you’re worried that you’ll have to take on the bulk of the work yourself. Or maybe you’re concerned that you won’t get along with your team members. These concerns are all perfectly normal, and some of your team members may share similar worries. However, collaborating with your peers can be a rewarding experience!
 
 While it may seem like your instructor is assigning a group project just to torture you, there are actually many great reasons for these types of projects. You are probably aware that there’s an emphasis on collaboration in the workplace (Bruffee 647; Ede and Lunsford 60; Wolfe 5), and employers are looking for individuals who know how to work in a team. Beyond preparing you for the workforce, these projects have a lot of educational benefits as well. Scholars have found that when you work with a team there are more opportunities to learn and increase your understanding of concepts and materials (Bruffee 644; Wolfe 5), which in turn can promote better writing (Bruffee). Collaborative projects can also lead to developing a community with the people you work with, which can grow into friendships and partnerships for other classes (Brumberger 197; Hunzer 68).
 
@@ -29,39 +28,45 @@ Working with a team, however, doesn’t always come naturally. (If you’re one 
 
 It probably comes as no surprise that great collaboration takes strong communication skills. Team members must be willing to communicate with one another to share ideas, acknowledge when they need assistance, and provide support to everyone involved. Reaching a level of comfort when communicating as a team requires rapport---or close, interpersonal bonds that aid in understanding each other’s feelings and communicating clearly. Rapport can encourage accountability and provide you with the opportunity to enjoy the collaboration process by creating working relationships with your teammates (Murphy and Valdéz). Rapport doesn’t mean that you have to be friends with your team members. While it may seem like a great idea to form groups with your friends, it can complicate the collaborative process and damage friendships if the project doesn’t go as planned (Cecil 34-8). Instead, think of rapport as becoming colleagues with your team members---you need to have respect and appreciation for each other in a professional sense. So, remember, even if you are not or do not become great friends with your team members, you can still end up with a successful project as long as you share mutual respect.
 
-# Rapport Building
+## Rapport Building
 
 How do you build rapport with your team? The answer is pretty straight forward but often overlooked: spend time getting to know your teammates. Ideally, your instructor will coordinate teams well before you start a major collaborative project. This creates an opportunity for you to test the waters with each other, chat informally, and build rapport before the hard work begins. Even if this isn’t the case, there’s no time like the present to begin getting acquainted! As a starting point, ask each other basic getting-to-know-you questions to get a feel of your similarities and differences.
 
 Once you know your teammates better, you’ll also want to talk about cultural norms and access needs. Ideas of acceptable or unacceptable behaviors differ for people based on parts of the country, different parts of the world, particular gender identities, and involvement in different communities. What you might find rude could be perfectly polite to someone else. For example, you might think that showing up late to a meeting is entirely okay, while someone else could find your tardiness incredibly rude. Understanding these cultural norms ahead of time can help you avoid unnecessary tension. To jump start this discussion, consider:
 
-> • What are your assumptions about professional behavior in an educational setting? • What are your preferences when it comes to communication? For example, do you have particular times that you do or do not want to be reached at, methods of communication (phone call, text, email, etc.), and/or any particular style you prefer (blunt, direct, gentle, diplomatic, etc.)? • What, to you, does successful collaboration look like? Does it involve everyone getting a chance to share their ideas, having equal input on the project, and/or contributing the same amount of work? • Why are these values important to you?
+- What are your assumptions about professional behavior in an educational setting?
+- What are your preferences when it comes to communication? For example, do you have particular times that you do or do not want to be reached at, methods of communication (phone call, text, email, etc.), and/or any particular style you prefer (blunt, direct, gentle, diplomatic, etc.)?
+- What, to you, does successful collaboration look like? Does it involve everyone getting a chance to share their ideas, having equal input on the project, and/or contributing the same amount of work?
+- Why are these values important to you?
 
 After thinking through your team’s cultural values, you’ll want to consider everyone’s access needs. Having a discussion around access needs can open a lot of doors for everyone. Conversations around access will require you to think through what you need from your teammates in order to fully participate. For example, if you have trouble speaking up, you might need your teammates to directly ask you to respond when they introduce a new idea or want solutions. Or, if you’re hard of hearing, you may need your teammates to look directly at you or speak loudly when talking. As you continue working on your project, you may find that your access needs change or you find a new way of working which you feel would be more beneficial to yourself and the group. This is to be expected! While you may be uncomfortable speaking up at the beginning of a project, you may later find that you are much more comfortable voicing your opinion. Therefore, we think that it’s valuable to speak up about your changing access needs and to check in with your team about theirs. Having this open line of communication will help everyone contribute to the project. To begin a conversation around access needs, you might want to consider:
 
-> • Have you ever been a part of a group project that felt particularly inclusive to you as a learner and individual? What specifically about the group made it feel accessible or inclusive to you? • How do you learn best? Are there ways that your group members can support your learning? • Do you have any accommodations already in place that might be helpful for your teammates to be aware of? • What should your team members know about you in order for you to be successful?
+- Have you ever been a part of a group project that felt particularly inclusive to you as a learner and individual? What specifically about the group made it feel accessible or inclusive to you?
+- How do you learn best? Are there ways that your group members can support your learning?
+- Do you have any accommodations already in place that might be helpful for your teammates to be aware of?
+- What should your team members know about you in order for you to be successful?
 
 Furthermore, as part of your rapport building process, you’ll want to challenge any preconceived notions that you have about your teammates based on their gender, race, disability status, sexuality, religion, age, and class. For example, if one of your teammates is considerably older or younger than you, what are your assumptions about them? Then, consider how your assumptions will shape your rapport with this team member and ultimately your collaborative project. Assumptions based on someone’s identity markers could hurt your opportunities to learn from one another and work together successfully.
 
 Now that we’ve addressed the foundations of strong communication skills, we want to turn your attention to some tools to keep you in communication with your team. To help your team determine what tool you might want to use, we’ve put together a list of some common and easy to use technologies. However, these technologies are just starting points for you to consider, and there may be new and better technology available to you that could work just as well or better. We encourage you to experiment and find out what works best for you and your team.
 
-# Asynchronous Chat
+## Asynchronous Chat
 
 When working in a group, everyone likely has their own schedule and time set aside to work on the project; thus, coming up with multiple meeting times to fit everyone’s schedule isn’t the most realistic approach. Asynchronous chat tools are a great way to overcome this barrier and send information to the group so your teammates can access it on their own time. There are many different services which allow for the “group chat” model, all which have their own characteristics to meet your needs. For example, in an age where Android-users bring green text to group chats, GroupMe is a free texting app for groups regardless of phone operating system. Also, with desktop access for varied communication access points and ease of file sharing, GroupMe comes in handy as both a chat area and sharing of documents. In addition to GroupMe, WhatsApp and Google Hangouts are more common texting tools which may be more accessible to teammates who are international or are better acquainted with such tools, though the mechanics work very similarly, providing more opportunities for video and voice communications.
 
 Discord is one of many resources for asynchronous communication. This is a platform in which you can create a “server” and organize different channels which have their own topics. Though more work goes into setting up a server than simply starting a group chat, it is a valuable tool for more complex projects and larger groups who must collaborate across a greater number of tasks. In addition to providing individual text channels, Discord offers opportunities for more social aspects to further build rapport and to create areas for sending memes, coordinating social meet-ups, and other non-school related functions without clouding up the important task communications. While there are limits to the sizes of files which you can share, Discord in tandem with Google Drive is a powerful and useful combo!
 
-# Video Conferencing
+## Video Conferencing
 
 There are a variety of different programs out there which enable you to video conference with your team. When meeting in person is difficult, but face-to-face connection is something the group prefers, tools such as Zoom, Google Meet, and Microsoft Teams present a virtual stand-in for direct contact. Video conferencing can also be used as an informal way to get to know your group members and further build rapport. These tools should be used in place of asynchronous chat when making major decisions and brainstorming. When selecting a video conferencing program, considering what platform your group members are most familiar with and what capabilities the programs have is important to ensure comfort and accessibility. You’ll also want to take into account any licensing agreements your school may have with these programs, in case additional features are available to you for free. To find out more, you could ask your teacher or the information technology office at your school.
 
-# Project Tracking and Organization
+## Project Tracking and Organization
 
 Organizing and tracking the work each member needs to accomplish for the project can get tedious and tiring. Thankfully, there are many online tools that allow for organization of collaborative projects! These resources---such as Trello, Todoist, or Padlet---allow for the creation of different boards and tasks which help track the progress of the project. Trello is built to organize collaborative projects by creating boards to show you what needs to be completed, what’s being worked on, who’s assigned to each task, and when everything is due. Todoist offers a less complex interface where you can easily input your tasks, assign them to collaborators, and check them off when they’re completed. In both programs, multiple users can access and edit the boards to create to-do lists and track the progress of the project. You can input all the tasks created for your project schedule, set reminders for when they are due, and track how much you have left to work on. Padlet functions as a virtual post-it board, building spaces to post content, interact, comment, and create a personalized workspace. While some features for each of these programs are blocked by paywalls, the key features (which can help your team stay organized) are free. Overall, organizing collaborative projects by presenting goals, progress, roles, and due dates provides an effective way to stay accountable, on track, and efficient when working with others.
 
 # Accountability and Organizational Strategies
 
-Since you’re working with other people, communicating expectations and developing organizational strategies is crucial. These strategies are fundamental to the success of your project; without them, there’s a risk of having a turbulent or unsuccessful project. For these reasons, we’re introducing you to two important documents: the team contract and project schedule. To develop these documents, we drew heavily from *Team Writing,* a book by Joanna Wolfe---an expert on writing strategies for collaborative projects---with modifications based on our experience. These strategies can also be paired with or augmented by those that Lance Cummings, Rin Jackson, and Moriah Yancey share in “Technologies Of Trust: Creating Networks Of Goodwill For Collaboration.”
+Since you’re working with other people, communicating expectations and developing organizational strategies is crucial. These strategies are fundamental to the success of your project; without them, there’s a risk of having a turbulent or unsuccessful project. For these reasons, we’re introducing you to two important documents: the team contract and project schedule. To develop these documents, we drew heavily from *Team Writing,* a book by Joanna Wolfe—an expert on writing strategies for collaborative projects—with modifications based on our experience*.* These strategies can also be paired with or augmented by those that Lance Cummings, Rin Jackson, and Moriah Yancey share in “Technologies Of Trust: Creating Networks Of Goodwill For Collaboration.”
 
 # Team Contract
 
@@ -73,7 +78,9 @@ This first section focuses on what you’d like to learn or gain from this proje
 
 To get you started on this section, here are some questions your team can ask yourselves:
 
-> • What does quality work look like for this project? • What do you hope to accomplish as a team? • What do you hope to learn or gain from this experience?
+- What does quality work look like for this project?
+- What do you hope to accomplish as a team?
+- What do you hope to learn or gain from this experience?
 
 # Division of Labor
 
@@ -81,7 +88,9 @@ For this section, you should determine how you want to structure your team’s w
 
 To get you started on this section, here are some questions your team can ask yourselves:
 
-> • What skills and strengths do you have as individuals? • What are some areas that you’d like to improve upon over the course of this project? • Based on your previous answers, how would you like to divide the work up?
+- What skills and strengths do you have as individuals?
+- What are some areas that you’d like to improve upon over the course of this project?
+- Based on your previous answers, how would you like to divide the work up?
 
 # Commitments
 
@@ -89,7 +98,9 @@ This section will help you and your team be on the same page when it comes to yo
 
 To get you started on this section, here are some questions your team can ask yourselves:
 
-> • How much is everyone willing to contribute to the group? If someone does not want to contribute the same amount, how will that be reflected in the evaluation (if there is one for this project)? • What are some of the factors that might affect your performance or availability? How can the team assist you with navigating these responsibilities and your commitment to the group project? • What do you need from your teammates in order to contribute successfully to the project (e.g., due date reminders, clear expectations, and notes)?
+- How much is everyone willing to contribute to the group? If someone does not want to contribute the same amount, how will that be reflected in the evaluation (if there is one for this project)?
+- What are some of the factors that might affect your performance or availability? How can the team assist you with navigating these responsibilities and your commitment to the group project?
+- What do you need from your teammates in order to contribute successfully to the project (e.g., due date reminders, clear expectations, and notes)?
 
 # Conflict Resolution
 
@@ -97,9 +108,10 @@ This final section might be the most important of the team contract---it will he
 
 To get you started on this section, here are two questions your team can ask yourselves:
 
-> • What are some conflicts you’ve encountered in previous groups? How did you resolve them? Did you think this was a fair resolution? • What are some potential issues (e.g., missed deadline, unacceptable work, and lack of communication) that you are worried might arise during this project? How do you hope that your group will handle them?
+- What are some conflicts you’ve encountered in previous groups? How did you resolve them? Did you think this was a fair resolution?
+- What are some potential issues (e.g., missed deadline, unacceptable work, and lack of communication) that you are worried might arise during this project? How do you hope that your group will handle them?
 
-# Project Schedule
+## Project Schedule
 
 After you’ve finished creating your team contract and had the opportunity to brainstorm what you want to do for your project, the next step is creating a project schedule (see Appendix 2). The project schedule is a document that lists and assigns tasks necessary for completing the project. In other words, it breaks down all the work that needs to be completed into actionable steps or tasks and evenly distributes this work across team members. By completing this document, you will be able to meet deadlines, complete all the necessary work for your project, and ensure that everyone has a fair and even amount of work.
 
@@ -109,7 +121,9 @@ To ensure the distribution of work is even across team members, you’ll want to
 
 As you begin working on your project schedule, here are some questions you’ll want to consider:
 
-> • What are all the steps that your team will need to take in order to complete the assignment? How much work is each of these tasks? • What part of the assignment are you particularly excited for? How would you like to contribute to that component? • Are there recurring tasks that are not being accounted for in the project schedule (e.g., scheduling meetings, taking group notes, and reminding the team about deadlines)? How complex are each of these recurring tasks?
+- What are all the steps that your team will need to take in order to complete the assignment? How much work is each of these tasks?
+- What part of the assignment are you particularly excited for? How would you like to contribute to that component?
+- Are there recurring tasks that are not being accounted for in the project schedule (e.g., scheduling meetings, taking group notes, and reminding the team about deadlines)? How complex are each of these recurring tasks?
 
 With an established team contract and project schedule, you and your team are ready to move onto the real deal: producing your project! In the next section, we’ve provided some examples of technologies you can use to find the best fit for your team and assignment at hand.
 
@@ -117,7 +131,7 @@ With an established team contract and project schedule, you and your team are re
 
 In a world where online work is ever more prevalent and meeting up with team members to work on every detail is unrealistic, options to compose projects long-distance are made easier and more accessible through online means. While multimodal projects are still very relevant, the days of gluing pictures, graphic printouts, and other content to a tri-fold board are becoming less frequent---online and digital productions are vastly more common in academic use. Multimodal refers to multiple modes or methods of communication in a message. This term may be a new addition to your vocabulary, but it is a concept you’re already familiar with. Multimodal media ranges from fliers with relevant photos and text to videos or audio components for a project; essentially something that is more than just text-based. (If you’re interested in learning more about multimodal composing, we recommend checking out Melanie Gagich’s “An Introduction to and Strategies for Multimodal Composing.”) This section will discuss tools for creating digital multimodal media, presentation-based, or text-based products.
 
-# Multimodal Media Production
+## Multimodal Media Production
 
 For collaboration with a heavy multimodal component, sending the same file back-and-forth isn’t the most convenient. To help with this struggle, different multimodal media technologies exist for multiple users to work on one product, from fliers to video production. If you’re working on a static design, like a logo, flier, or social media post, Canva has a free platform for multiple users to access in content collaboration and design. With many premade templates to choose from, this technology helps alleviate a lot of pressure that can come from building a project from scratch. Similar to Canva, other tools such as Pixelied and VistaCreate have useful default templates instead of starting with a blank page. These tools allow for more than one person to have access to the project, but typically only one person can actively make edits at a time. Regardless, this is a great way to create crisp and professional materials for classes without needing major graphic design skills. All the tools have countless free-to-use designs and stock images, but there are paywalls for certain upgrades and access to more images and designs. However, a student email address can also unlock one free year of Canva Pro, which grants users access to content behind the paywall. (Many other online resources, such as GitHub, provide access to extended free trials or immense discounts to many multimodal software or programs when you use your student email address.)
 
@@ -131,7 +145,7 @@ Finally, if you and your team want to create a podcast, you might want to check 
 
 Stitching together everyone’s PowerPoint slides before the deadline or figuring out what other visual aides to use when presenting in a group is often stressful and difficult. Google Slides dominates the collaborative presentation space, ensuring each member has equal access to the entire project. This is beneficial in confirming that the design and content are consistent, allowing for more professional outcomes and easier group communication. Another common tool is Keynote; this works similarly to the other presentation tools, as they all allow for simultaneous collaboration and sharing with others. However, Keynote is specific to Apple users only, though there are ways to share the file so it is accessible to PC users, or provide file access through iCloud on Windows. Whatever program you choose to use, verify that your file type is accepted and accessible to your teammates as well as to your instructor.
 
-# Text-Based Production
+## Text-Based Production
 
 Typing sections of an essay into an email and having one team member piece everything together into an entire essay is not the most efficient or convenient way to write a group essay. You’ll have no idea what someone else wrote until (and if) they send it. Instead, consider using a text-based collaborative tool so your team can have equal access to writing and editing your document. The most intuitive example of a collaborative text-based tool is Google Docs. While there are other tools, this remains the most accessible and well-known means for text-based production without any paywall or steep learning curve, especially if you’ve had experience with Microsoft Word. Available for free and accessible on any computer or mobile device, Google Docs allows multiple people to edit and type into a document simultaneously. You can keep track of what everyone contributes to the document in several different ways, such as through utilizing the “suggesting mode” tool, tracing everyone’s contributions by examining the “version history” of the document, or having each team member pick a text color to type their part. This is also helpful when offering edits and suggestions to other users. The comments feature provides a way to add notes and communicate with your group about a specific section or sentence instead of holding an entire meeting to discuss each point.
 
@@ -143,67 +157,31 @@ Collaborative projects offer you the opportunity to expand your skill set, gener
 
 # Team Goals
 
-• Educate ourselves and others about how students’ social media rep-
-
-> utation affects school admittance and landing a job by referencing reliable and peer reviewed sources.
-
-• Learn new skills working in groups, creating a project scope includ-
-
-> ing team contracts, proposals, and schedules.
-
-• Complete all assignments and work by the given deadline.
-
-• Follow all guidelines for each component of the assignment. For
-
-> example, using correct font, spacing and following the word/page count wanted for each assignment. Also, gathering at least 10 sources for our annotated bibliography and using 8 of those sources in our actual paper.
+- Educate ourselves and others about how students’ social media reputation affects school admittance and landing a job by referencing reliable and peer reviewed sources.
+- Learn new skills working in groups, creating a project scope including team contracts, proposals, and schedules.
+- Complete all assignments and work by the given deadline.
+- Follow all guidelines for each component of the assignment. For example, using correct font, spacing and following the word/page count wanted for each assignment. Also, gathering at least 10 sources for our annotated bibliography and using 8 of those sources in our actual paper.
 
 # Division of Labor
 
-• Juan: Juan is going to be the project lead, meaning he is going to be
-
-> organizing the time schedules and reminding the other groupmates about deadlines. Also, if conflict arises he will take care of the situation by either making a decision himself or talking it out with the rest of the group. Juan will also be co-lead writer because of his interest in developing his writing ability.
-
-• Olivia: Olivia will be in charge of the research and note taking aspect
-
-> of the project. This means she will make sure that the sources that our group finds are both credible and follow the guidelines that are given in the prompt. Also, she will take notes during our group meetings and distribute these notes to the team members.
-
-• Lex: Lex will be the other co-lead writer to help Juan with the writing
-
-> portion of the project so that he can handle other responsibilities as well. Lex will also be the lead editor to make sure that the writing portion of the project has little to no mistakes. They will either discuss the writing with the other groupmates or other resources such as the writing center to make the writing quality as good as it can be.
+- Juan: Juan is going to be the project lead, meaning he is going to be organizing the time schedules and reminding the other groupmates about deadlines. Also, if conflict arises he will take care of the situation by either making a decision himself or talking it out with the rest of the group. Juan will also be co-lead writer because of his interest in developing his writing ability.
+- Olivia: Olivia will be in charge of the research and note taking aspect of the project. This means she will make sure that the sources that our group finds are both credible and follow the guidelines that are given in the prompt. Also, she will take notes during our group meetings and distribute these notes to the team members.
+- Lex: Lex will be the other co-lead writer to help Juan with the writing portion of the project so that he can handle other responsibilities as well. Lex will also be the lead editor to make sure that the writing portion of the project has little to no mistakes. They will either discuss the writing with the other groupmates or other resources such as the writing center to make the writing quality as good as it can be.
 
 # Commitments
 
-• Everyone in the group has their personal commitments and other ac-
-
-> tivities that they are a part of, but Juan, Olivia, and Lex are all willing to put in 100% effort into the project.
-
-• Although Lex is on the tennis team which is a pretty big commit-
-
-> ment, they are not worried about managing their time and giving their full effort into the project. They are, however, unable to meet in the mornings because of tennis practice.
-
-• Olivia has a part-time job at the campus bookstore, which will take
-
-> up some of her time, but she is confident that it will not get in the way of achieving success in this project. She is also worried that her writing skill will affect the group negatively, but plans on stepping her game up and asking for help when needed.
-
-• Juan is worried about other commitments, such as his fraternity, that
-
-> will affect his participation in the project, but is willing to stay up as late as needed in order to succeed in the project.
+- Everyone in the group has their personal commitments and other activities that they are a part of, but Juan, Olivia, and Lex are all willing to put in 100% effort into the project.
+- Although Lex is on the tennis team which is a pretty big commitment, they are not worried about managing their time and giving their full effort into the project. They are, however, unable to meet in the mornings because of tennis practice.
+- Olivia has a part-time job at the campus bookstore, which will take up some of her time, but she is confident that it will not get in the way of achieving success in this project. She is also worried that her writing skill will affect the group negatively, but plans on stepping her game up and asking for help when needed.
+- Juan is worried about other commitments, such as his fraternity, that will affect his participation in the project, but is willing to stay up as late as needed in order to succeed in the project.
 
 # Conflict Resolution
 
-• If a problem occurs, the whole group will sit down and discuss the
+- If a problem occurs, the whole group will sit down and discuss the problem until a compromise is reached. However, if the team experiences conflict that is not resolved with 30 minutes of respectful discussion, we will present both sides to their teacher and ask her to decide.
+- The team will establish a deadline schedule that each member will need to abide by. If a team member misses a deadline, the project manager will contact the group member through email and text message to see why the deadline was missed. If there is no good reason for why the deadline was missed, the team member will be penalized with a 5 point deduction on their individual grade. If there was a circumstance where there was an emergency, the project manager will discuss with the rest of the group and come to an agreement on whether or not to deduct points.
+- If a group member turns in work that does not follow guidelines, assignment criteria, contains many errors, and the quality of the assignment does not meet the expectations of the group, the project manager will contact that group member and give them a one day extension to fix all problems of the assignment. If the team member is having trouble with the assignment they should ask the teacher or the other groupmates to help in completing the assignment with acceptable quality.
 
-> problem until a compromise is reached. However, if the team experiences conflict that is not resolved with 30 minutes of respectful discussion, we will present both sides to their teacher and ask her to decide.
-
-• The team will establish a deadline schedule that each member will
-
-> need to abide by. If a team member misses a deadline, the project manager will contact the group member through email and text message to see why the deadline was missed. If there is no good reason for why the deadline was missed, the team member will be penalized with a 5 point deduction on their individual grade. If there was a circumstance where there was an emergency, the project manager will discuss with the rest of the group and come to an agreement on whether or not to deduct points.
-
-• If a group member turns in work that does not follow guidelines,
-
-> assignment criteria, contains many errors, and the quality of the assignment does not meet the expectations of the group, the project manager will contact that group member and give them a one day extension to fix all problems of the assignment. If the team member is having trouble with the assignment they should ask the teacher or the other groupmates to help in completing the assignment with acceptable quality.
-
-# Appendix 2: Project Schedule Example Works Cited
+# Appendix 2: Project Schedule Example
 
 | Deadline | Task | Assigned to | Complexity |
 | --- | --- | --- | --- |
@@ -234,6 +212,8 @@ Collaborative projects offer you the opportunity to expand your skill set, gener
 | 11/11 | Take note of their adjustments and make changes | Olivia | 1 |
 | 11/13 | Final Paper is Due! | Olivia, Juan, Lex |  |
 
+# Works Cited
+
 Bruffee, Kenneth. “Collaborative Learning and the ‘Conversation of Mankind.’” *College English*, vol. 46, no. 7, 1984, pp. 635--52.
 
 Brumberger, Eva R. “Collaborative Projects in a Technical Writing Class: A Cost/ Benefit Analysis.” *Teaching English in the Two-Year College*, vol. 27, no. 2, 1999, pp. 194--202.
@@ -244,9 +224,9 @@ Cummings, Lance, et al. “Technologies of Trust: Creating Networks of Goodwill 
 
 Gagich, Melanie. “An Introduction to and Strategies for Multimodal Composing.” *Writing Spaces: Readings on Writing*, vol. 3, Parlor Press, 2020, pp. 65--85, https://writingspaces.org/past-volumes/an-introduction-to-and-strat egies-for-multimodal-composing/.
 
-Hunzer, Kathleen M. “Connecting Writing Process with Personality: Creating Long-Lasting Trust Circles in Writing Classes.” *Collaborative Learning and* *Writing: Essays on Using Small Groups in Teaching English and Composition*, edited by Kathleen M. Hunzer, McFarland & Company, Inc, 2012, pp. 217--24.
+Hunzer, Kathleen M. “Connecting Writing Process with Personality: Creating Long-Lasting Trust Circles in Writing Classes.” *Collaborative Learning and Writing: Essays on Using Small Groups in Teaching English and Composition*, edited by Kathleen M. Hunzer, McFarland & Company, Inc, 2012, pp. 217--24.
 
-Lunsford, Andrea, and Lisa Ede. *Singular Texts/Plural Authors: Perspectives on* *Collaborative Writing*. Southern Illinois University Press, 1990.
+Lunsford, Andrea, and Lisa Ede. *Singular Texts/Plural Authors: Perspectives on Collaborative Writing*. Southern Illinois University Press, 1990.
 
 Murphy, Moira, and Cecilia Valdéz. “Ravaging Resistance: A Model for Building Rapport in a Collaborative Learning Classroom.” *Radical Pedagogy*, vol. 7, no. 1, 2005, https://radicalpedagogy.icaap.org/content/issue7_1/murphy-valdez. html.
 

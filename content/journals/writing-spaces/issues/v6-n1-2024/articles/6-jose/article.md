@@ -2,12 +2,11 @@
 title: 'Stronger Together: Collaborative Work in the Technical Writing Classroom'
 author:
 - name: Laurence José
-abstract: Group work is hard.[^1] It requires careful planning, negotiation, and trust. Most of us, as students and teachers, have been in a situation when we were assigned a collaborative project and thought how easier it would be to do it alone. Collaborative writing projects are no different. Before even considering questions related to work distribution and fairness, it is very tempting to think of writing as a solitary act that a group setting slows down and makes more difficult. What we often forget though is that collaboration can be an asset by giving us more ideas to draw from to generate and shape the content for the audience. It also gives us opportunities to participate in bigger projects that could not be completed by one person alone and it helps to emulate workplace writing experiences. Collaborative writing is indeed a key component of many professions and a core competency in technical writing. Learning how to do it well does not just make for higher quality class projects, it can also offer space for students to work with clients and, consequently, become a line on a résumé to transition into post-academic contexts.
 short-title: Stronger Together
-short-authors: José
+short-authors: Laurence José
 volume: 6
 year: 2024
-start-page: 111
+start-page: 103
 chapter-number: 6
 images-of-text:
 - figure-p014-1.jpg
@@ -15,13 +14,13 @@ source-file: 6Jose.pdf
 volume-title: Technical Writing Spaces 6
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+start-page-locked: true
 ---
+Group work is hard.[^1] It requires careful planning, negotiation, and trust. Most of us, as students and teachers, have been in a situation when we were assigned a collaborative project and thought how easier it would be to do it alone. Collaborative writing projects are no different. Before even considering questions related to work distribution and fairness, it is very tempting to think of writing as a solitary act that a group setting slows down and makes more difficult. What we often forget though is that collaboration can be an asset by giving us more ideas to draw from to generate and shape the content for the audience. It also gives us opportunities to participate in bigger projects that could not be completed by one person alone and it helps to emulate workplace writing experiences. Collaborative writing is indeed a key component of many professions and a core competency in technical writing. Learning how to do it well does not just make for higher quality class projects, it can also offer space for students to work with clients and, consequently, become a line on a résumé to transition into post-academic contexts.
 
 College classes often involve some level of collaborative work. Technical writing courses are no different. In fact, collaboration has long been identified as one of the key components of technical and professional writing courses (Allen and Benninghoff). Yet, many of us have experienced times of anxiety and even dread when we mark the days on the class calendar that precede the start of the group project. From communication issues to fear of unequal workload distribution or scheduling difficulties, let’s be honest, there are many reasons for being leery about group work.
 
-Because we tend to think of writing as a solitary act, collaborating on writing projects may seem even more complicated. How can one create
-
-and produce content as a team? How should the project be handled so that the final product is cohesive and reflects everyone’s input? How can one make sure one group member does not end up handling most of the workload? And, perhaps most importantly, how can one use collaboration to their advantage to make the end product better than a solo-executed project? These are all questions that this chapter addresses. Specifically, this chapter provides strategies not only for developing content as a group but also for making a collaborative writing project meaningful and, yes, even fun. Really, what is the point of collaboration if a project is easier to complete alone?
+Because we tend to think of writing as a solitary act, collaborating on writing projects may seem even more complicated. How can one create and produce content as a team? How should the project be handled so that the final product is cohesive and reflects everyone’s input? How can one make sure one group member does not end up handling most of the workload? And, perhaps most importantly, how can one use collaboration to their advantage to make the end product better than a solo-executed project? These are all questions that this chapter addresses. Specifically, this chapter provides strategies not only for developing content as a group but also for making a collaborative writing project meaningful and, yes, even fun. Really, what is the point of collaboration if a project is easier to complete alone?
 
 # What is there to gain?
 
@@ -35,7 +34,9 @@ Most writing performed in the workplace involves more than one person. As noted 
 
 Whether it is developing a report, a grant proposal, content for a website, or a series of instructions, professional writing generally involves input from different people at different stages of the process. Examples of such people can be:
 
-> • A subject matter expert (SME) whose expertise lies with a specific technical product or process and provides you with information for a technical report on a particular product or for instructions for a specific piece of software. • A team member with whom you collaborate on the research and development of a grant proposal. • Your boss for whom you are drafting an official email, letter, or any other document that will be sent within the company or go out to clients.
+- A subject matter expert (SME) whose expertise lies with a specific technical product or process and provides you with information for a technical report on a particular product or for instructions for a specific piece of software.
+- A team member with whom you collaborate on the research and development of a grant proposal.
+- Your boss for whom you are drafting an official email, letter, or any other document that will be sent within the company or go out to clients.
 
 The prevalence of collaborative writing in the workplace also explains why it is used frequently in the technical writing classroom.
 
@@ -81,7 +82,10 @@ Depending on the class and the specifics of the project, you may be able to sele
 
 Imagine a project for which a team creates a series of instructions for a specific online application. A skill-based approach to the team’s composition could involve questions such as:
 
-> • Who has experience with this specific app? • Who has previous instruction writing experience? • Who has information and document design experience? • Who is a strong writer and editor?
+- Who has experience with this specific app?
+- Who has previous instruction writing experience?
+- Who has information and document design experience?
+- Who is a strong writer and editor?
 
 While these questions must be discussed by the team at some point, they cannot be the only consideration. They should not even be the first questions asked during the planning phase. Indeed, even if a team is composed of members with all the appropriate technical skills, the team will not be effective if the members do not manage to work together as a cohesive group. Even if the end-product is completed and delivered, a project environment riddled with conflicts and tensions cannot be described as successful.
 
@@ -95,7 +99,11 @@ Because collaboration is a crucial aspect of today’s workplace, questions rela
 
 Following two years of studying over 180 teams and intense data collection, the project identified 5 key characteristics and drivers for team effectiveness. In order of importance, the characteristics are as follow (Duhigg; Re:Work):
 
-> • Psychological safety: this refers to how safe a teammate feels to take risks without being considered ignorant or incompetent (Edmonson). • Dependability: team effectiveness is also driven by members being able to rely and count on quality work from their teammates. • Structure and clarity: an effective team establishes a clear structure for the collaboration and sets clear goals for the project. • Meaning: in an effective team, each member finds a sense of purpose. • Impact: team effectiveness is also driven by members identifying the “impact” that the work makes (Grant). Another way of thinking about this is to say: team effectiveness is driven by members’ ability to identify the “so what” of the work.
+- Psychological safety: this refers to how safe a teammate feels to take risks without being considered ignorant or incompetent (Edmonson).
+- Dependability: team effectiveness is also driven by members being able to rely and count on quality work from their teammates.
+- Structure and clarity: an effective team establishes a clear structure for the collaboration and sets clear goals for the project.
+- Meaning: in an effective team, each member finds a sense of purpose.
+- Impact: team effectiveness is also driven by members identifying the “impact” that the work makes (Grant). Another way of thinking about this is to say: team effectiveness is driven by members’ ability to identify the “so what” of the work.
 
 One of the main and, perhaps surprising, findings of this study is that a team’s effectiveness depends greatly on how safe team members feel. That is, for group work to be effective, team members must know that the team is a safe space and that they will not be mocked or rejected for speaking up and sharing their ideas. In many ways, Project Aristotle gives us additional and measurable data that confirms not only our experiences with group projects but also writing studies research results and the importance of communication quality (Lam; Wolfe).
 
@@ -111,7 +119,12 @@ Setting expectations and creating a culture where everyone feels comfortable sha
 
 Scholar Joanna Wolfe describes the importance of these preliminary conversations and provides a list of questions teams should address before starting their work together. The general spirit of these questions is to help team members to establish common ground by having honest conversations about everyone’s goals and attitude toward the project. Here are some examples of questions based on Wolfe’s approach that you may consider:
 
-> • What do you want to learn and get from this project? • What level of effort are you willing to commit to this project? • How interested are you in this project? • What grade are you aiming for? • What are specific concerns you have right now? • What are your areas of expertise? What do you feel most comfortable doing?
+- What do you want to learn and get from this project?
+- What level of effort are you willing to commit to this project?
+- How interested are you in this project?
+- What grade are you aiming for?
+- What are specific concerns you have right now?
+- What are your areas of expertise? What do you feel most comfortable doing?
 
 Ideally, this conversation is held internally among team members, and not shared with your instructor.
 
@@ -121,17 +134,22 @@ Depending on how your instructor sets up the team, this step may be completed pr
 
 What follows are some roles you may want to consider for a writing project:
 
-> • The project manager (sets the schedule; centralizes the communication within the team and between the team and the supervisor/ instructor)
+- The project manager (sets the schedule; centralizes the communication within the team and between the team and the supervisor/ instructor)
 
 and, depending on the project,
 
-> • The researcher • The content developer/writer • The editor • The designer
+- The researcher
+- The content developer/writer
+- The editor
+- The designer
 
 While the roles concerning the technical skills can be more or less flexible (ex. the editor can also be a researcher during the first phase of the project), the project manager should remain the same throughout the project. Assigning roles will not only allow you to use the team members’ expertise to your advantage, but it will also make it easier to divide and distribute the work in a way that maximizes everyone’s skills.
 
 Dividing the work into different tasks with specific roles for each team member is the first step toward:
 
-> • Understanding the different components of the projects. Example: a technical report involves research; content development; design; editing. • Making the project more manageable since team members can focus on their own areas of expertise and rely on their team members’ contributions and expertise. • Keeping the project cohesive, with input from all team members throughout the process.
+- Understanding the different components of the projects. Example: a technical report involves research; content development; design; editing.
+- Making the project more manageable since team members can focus on their own areas of expertise and rely on their team members’ contributions and expertise.
+- Keeping the project cohesive, with input from all team members throughout the process.
 
 Such an approach is sometimes called “a layered approach” because it involves team members taking turns in working on the final deliverable, adding their expertise at different stages of the process (Wolfe 6--8). “Norming” is another way to think about this approach, since each component of the project gets reviewed and worked on by all team members at different stages of the process (Richard Johnson-Sheenan 61--62). This is also a good reminder that the writing is never just done by one person; everyone does it at some point during the project. Assigning roles based on the project’s goals and individual expertise keeps your work also more consistent with the realities of writing in the workplace.
 
@@ -139,7 +157,9 @@ Such an approach is sometimes called “a layered approach” because it involve
 
 Sometimes the biggest hurdle for a sound collaboration is to find the right tools. Fortunately, today’s technology offers many options to work together without having to share physical artifacts or having to be physically together all the time. Regardless of whether the project involves word-based writing, visual design, or web development content, here are a few key questions to consider before choosing a specific tool:
 
-> • What are the collaborative features? Many online word-processors or content management systems have sharing options that enable team members to work together online, whether it is by adding content, editing, or commenting. • How easy/difficult is it to archive everyone’s contributions? A feature “showing the document’s history” is interesting not only to document everyone’s contributions but it is also a nice safeguard against accidental deletion or changes during the editing process. Think of this feature as a way to save your work as well as to document your input throughout the process. Having evidence of the work that you did, even if some of it may not end up as is in the final version of the project, not only helps to feel a sense of accomplishment but it may also work as a motivating factor and deterrent against freeloading. • Does the tool guarantee that all team members have access to all the drafts? Saving drafts only locally is generally a bad idea. You want to make sure that your team sets up a shared folder where all the work related to the group project gets saved. Doing so will ensure that team members have equal access to all the drafts. Just like for the archive feature, this helps to give everyone a sense of ownership over the project by allowing members to intervene and comment as the project develops. Think of this element as the technical support for building and sustaining sound communication throughout the project.
+- What are the collaborative features? Many online word-processors or content management systems have sharing options that enable team members to work together online, whether it is by adding content, editing, or commenting.
+- How easy/difficult is it to archive everyone’s contributions? A feature “showing the document’s history” is interesting not only to document everyone’s contributions but it is also a nice safeguard against accidental deletion or changes during the editing process. Think of this feature as a way to save your work as well as to document your input throughout the process. Having evidence of the work that you did, even if some of it may not end up as is in the final version of the project, not only helps to feel a sense of accomplishment but it may also work as a motivating factor and deterrent against freeloading.
+- Does the tool guarantee that all team members have access to all the drafts? Saving drafts only locally is generally a bad idea. You want to make sure that your team sets up a shared folder where all the work related to the group project gets saved. Doing so will ensure that team members have equal access to all the drafts. Just like for the archive feature, this helps to give everyone a sense of ownership over the project by allowing members to intervene and comment as the project develops. Think of this element as the technical support for building and sustaining sound communication throughout the project.
 
 When you discuss tool options with your peers, remember that the tools will not only help you to accomplish the tasks required by the project, but they will also allow everyone to participate and stay connected. In other words, consider the tools as another element for establishing common ground, building trust, and keeping everyone involved.
 
@@ -147,13 +167,19 @@ When you discuss tool options with your peers, remember that the tools will not 
 
 While it may be tempting to say, “we will decide on meetings as we go and as the project develops,” it is paramount to establish a clear communication and meeting schedule at the onset of your project. Think of this as your communication framework for deploying your actual collaboration once you selected a tool (cf. earlier step 3). The goal is not to create more work but to facilitate your collaboration with regular check-ins. Here are a few elements to consider:
 
-> • What is the team’s preferred communication method? Is it email, phone, text messages, instant messaging, social media messaging apps, or face-to-face meetings? You may also use a combination of methods. For instance, a team could use instant messaging for staying connected and reaching out when needed while also scheduling weekly face-to-face check-ins. • How often will you check in with each other? Depending on the course and its modality, your instructor may give you time at the beginning of each class period to check in with your team. Regardless of whether or not you are given time in class, it is always a good idea to set your own check-in schedule. For example, for a month-long project, you probably want to have weekly check-ins. These check-ins may be time to share project updates, make sure everyone is (still) on the same page, and discuss next steps. They may also be time for seeking input from your peers on your contributions, asking questions, and solving eventual issues as a group (ex. The information you were supposed to gather is not available; your schedule changed, and you did not contribute as much as you had hoped this particular week). Check-ins not only streamline the work, but they also keep the stress level low since each team member will always know where the project is at.
+- What is the team’s preferred communication method? Is it email, phone, text messages, instant messaging, social media messaging apps, or face-to-face meetings? You may also use a combination of methods. For instance, a team could use instant messaging for staying connected and reaching out when needed while also scheduling weekly face-to-face check-ins.
+- How often will you check in with each other? Depending on the course and its modality, your instructor may give you time at the beginning of each class period to check in with your team. Regardless of whether or not you are given time in class, it is always a good idea to set your own check-in schedule. For example, for a month-long project, you probably want to have weekly check-ins. These check-ins may be time to share project updates, make sure everyone is (still) on the same page, and discuss next steps. They may also be time for seeking input from your peers on your contributions, asking questions, and solving eventual issues as a group (ex. The information you were supposed to gather is not available; your schedule changed, and you did not contribute as much as you had hoped this particular week). Check-ins not only streamline the work, but they also keep the stress level low since each team member will always know where the project is at.
 
 ## Step 5: Writing the Actual Group Contract/Charter
 
 This step is the outcome of steps 1--4. Think of this contract as the first collaborative content that your team will develop and share with your instructor. As such, it should reflect everyone’s input and vision. While the exact content may vary depending on the project, or how groups were formed, what follows are some basic elements that a contract should address:
 
-> • A summary of the team’s main goals and the individual goals of each team member. • A list of everyone’s areas of expertise and their role/position. • A description of your collaboration and communication methods. • A list of the tools/technology you will use for the different components of the project (including for communicating, scheduling meetings, etc.). • A project schedule with specific deadlines and outcomes for each component of the project. This also includes a schedule for reviewing each other’s contributions and revising. (Refer here to your discussion about your communication protocols from step 4). • Your teamwork policies. This should include a clear description of: the basic expectations; your approach to conflict resolutions and breach of contract (define together what this would be).
+- A summary of the team’s main goals and the individual goals of each team member.
+- A list of everyone’s areas of expertise and their role/position.
+- A description of your collaboration and communication methods.
+- A list of the tools/technology you will use for the different components of the project (including for communicating, scheduling meetings, etc.).
+- A project schedule with specific deadlines and outcomes for each component of the project. This also includes a schedule for reviewing each other’s contributions and revising. (Refer here to your discussion about your communication protocols from step 4).
+- Your teamwork policies. This should include a clear description of: the basic expectations; your approach to conflict resolutions and breach of contract (define together what this would be).
 
 Once you have a detailed team contract, you are ready to start the work. Look at your contract as a map for initiating, planning, and deploying your collaborative process.
 
@@ -175,22 +201,22 @@ Figure 6.1 shows an example of what a collaborative writing project that uses th
 
 The methods outlined earlier offer a framework to build sound collaborative practices. They are, however, not full proof shields against every issue. What follows are some potential issues and solutions to keep in mind.
 
-### Social Loafing/Freeloading
+## Social Loafing/Freeloading
 
 If you end up with a non-contributing member, start by addressing the issue during one of the check-in moments. Give the person a chance to explain the situation first. Incomplete or no work is not always a sign of a freeloader.
 
-![A project cycle drawn as a ring of six arrows, with speech bubbles at the corners reading let's get started, it takes shape, almost done and we did it. Each stage gives a what and a how. One, initiating: establishing common ground and setting goals and policies, in a live meeting. Two, planning: assigning roles and making a schedule, live. Three, developing content: drafting given the policies and work distribution, synchronous or asynchronous. Four, checking and norming: discussing and taking turns adding to the work, synchronous or asynchronous. Five, finalizing and delivering: reading through and checking as a team before delivery, synchronous or asynchronous. Six, reflecting: writing an individual reflection, worked alone.](assets/figure-p014-1.jpg)\
+![A project cycle drawn as a ring of six arrows, with speech bubbles at the corners reading let's get started, it takes shape, almost done and we did it. Each stage gives a what and a how. One, initiating: establishing common ground and setting goals and policies, in a live meeting. Two, planning: assigning roles and making a schedule, live. Three, developing content: drafting given the policies and work distribution, synchronous or asynchronous. Four, checking and norming: discussing and taking turns adding to the work, synchronous or asynchronous. Five, finalizing and delivering: reading through and checking as a team before delivery, synchronous or asynchronous. Six, reflecting: writing an individual reflection, worked alone.](assets/figure-p014-1.jpg){width=315.0pt}\
 Figure 6.1: The Collaborative Process Visualized
 
 Sometimes, a person does not contribute because their schedule or other unexpected factors get in the way. Sometimes they may also have difficulties finding the information for completing a task, or they do not fully understand what is expected from them. Having a conversation as a group will give you a chance to identify the source of the issue, provide support, and make necessary adjustments.
 
 What started as a problem can then become a chance to build cohesion and trust. This may be enough to make a struggling team member a productive member. If these adjustments do not resolve the issue, consult your contract, which should have specific information regarding what constitutes a breach of contract and what procedure to follow. This may mean issuing a warning (with potential point deductions) and/or contacting your instructor. It may be helpful to organize a team meeting with your instructor as a facilitator. Remember to keep the focus on the problematic behavior and its consequences for the project, rather than on a particular individual. Make the outcome of the conversation what is needed to benefit the group and the project.
 
-### Unresponsive Team Members
+## Unresponsive Team Members
 
 To deal with members who go radio silent, apply the same steps as you would for non-contributing members. That is, start by giving a chance to the person to reconnect. Use the team’s preferred communication method and keep in mind that their silence may be due to circumstances outside of their control. Someone may also withdraw because they are struggling with the work and need encouragement. If the silence persists, consult your contract (and schedule) and reach out to your instructor.
 
-### Conflict Between Team Members
+## Conflict Between Team Members
 
 Sometime disagreements or domineering personalities can create conflicts. If this happens, use your check-ins to have a conversation as a group. Give everyone a chance to speak without interruption and respect each other’s ideas. Remember that the goal is not to be individually right or wrong; the goal is to be successful as a team. That is, understand that succeeding as a team may mean negotiating and compromising. Your project may include a peer assessment as one of the deliverables to be submitted at the end of the project. Such documents are helpful too for reflecting on collaboration issues and drawing lessons. However, if they are used as replacements for punctual assessments and check-ins during the project, group cohesion may suffer, and problems encountered during the project may become a major source of resentment and stress. In other words, do not delay and try to address issues as they arise.
 
@@ -202,19 +228,19 @@ Although there is no magic recipe for a successful collaboration, there are howe
 
 # Works Cited
 
-Allen, Nancy, and Steven T. Benninghoff. “TPC Program Snapshots: Developing Curricula and Addressing Challenges.” *Technical Communication* *Quarterly*, vol. 13, no. 2, 2004, pp. 157--185, https://doi.org/10.1207/ s15427625tcq1302_3.
+Allen, Nancy, and Steven T. Benninghoff. “TPC Program Snapshots: Developing Curricula and Addressing Challenges.” *Technical Communication Quarterly*, vol. 13, no. 2, 2004, pp. 157--185, https://doi.org/10.1207/ s15427625tcq1302_3.
 
 Davidson, Cathy N., and Christina Katopodis. “8 Ways to Improve Group Work Online.” *Inside Higher Ed*, 28 Oct. 2020, https://tinyurl.com/bdxyv7fc.
 
 Duhigg, Charles. “What Google Learned From Its Quest to Build the Perfect Team.” *New York Times*, 25 Feb. 2016, https://www.nytimes.com/2016/02/28/ magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html.
 
-Duin, Ann Hill, et al. “The Rhetoric, Science, and Technology of 21st Century Collaboration.” *Effective Teaching of Technical Communication: Theory,* *Practice, and Application*, 2020, pp. 169--192, https://doi.org/10.37514/ tpc-b.2020.1121.2.09.
+Duin, Ann Hill, et al. “The Rhetoric, Science, and Technology of 21st Century Collaboration.” *Effective Teaching of Technical Communication: Theory, Practice, and Application*, 2020, pp. 169--192, https://doi.org/10.37514/ tpc-b.2020.1121.2.09.
 
 Edmondson, Amy. “Psychological Safety and Learning Behavior in Work Teams.” *Administrative Science Quarterly*, vol. 44, no. 2, 1999, pp. 350--383. *JSTOR*, www.jstor.org/stable/2666999.
 
-Grant, Adam M. “The significance of task significance: Job performance effects, relational mechanisms, and boundary conditions.” *The Journal of applied* *psychology*, vol. 93, no. 1, 2008, pp. 108--24.
+Grant, Adam M. “The significance of task significance: Job performance effects, relational mechanisms, and boundary conditions.” *The Journal of applied psychology*, vol. 93, no. 1, 2008, pp. 108--24.
 
-Hall, David, & Buzwell, Simone. “The problem of free-riding in group projects: Looking beyond social loafing as reason for non-contribution.” *Active Learning in* *Higher Education*, 14, 2012, 37--49, https://doi.org/10.1177/1469787412467123.
+Hall, David, & Buzwell, Simone. “The problem of free-riding in group projects: Looking beyond social loafing as reason for non-contribution.” *Active Learning in Higher Education*, 14, 2012, 37--49, https://doi.org/10.1177/1469787412467123.
 
 Johnson-Sheehan, Richard. *Technical Communication Today*. 6th edition, Pearson, 2018.
 
@@ -240,7 +266,8 @@ Woolever, Kristin R. *Writing for the Technical Professions.* Pearson/Longman, 2
 
 Student collaboration does not have to be limited to full-fledged group projects. It can also be implemented at different stages of an individual project in a writing course:
 
-> • During the invention process of an individual project: students can work in groups to brainstorm and pitch their individual ideas to each other. Exchanging and testing their ideas among each other will make the benefits of collaboration more tangible. • During the drafting and editing phase: creating peer review groups for students to assess each other’s drafts is another way of taking advantage of collaboration for improving a written piece.
+- During the invention process of an individual project: students can work in groups to brainstorm and pitch their individual ideas to each other. Exchanging and testing their ideas among each other will make the benefits of collaboration more tangible.
+- During the drafting and editing phase: creating peer review groups for students to assess each other’s drafts is another way of taking advantage of collaboration for improving a written piece.
 
 This essay can be taught to discuss and illustrate the benefits of collaboration for any stage of the writing process. By giving students ways to connect the WHY of collaboration to outside contexts and outlining specific strategies, the chapter can be used as a means to introduce a group project and/or to discuss at a more general level the value of peer learning in the writing classroom.
 
@@ -256,9 +283,9 @@ Here are some preliminary questions to introduce and contextualize collaboration
 
 3. What are the main benefits of collaboration? Why do you think group projects are assigned? What makes group projects particularly relevant in the technical writing classroom?
 
-4. How would you define effective collaboration? Such an introductory discussion encourages students to share their ex-
+4. How would you define effective collaboration?
 
-periences (bad or good) and makes collaboration not just a method but a topic and tangible learning outcome.
+Such an introductory discussion encourages students to share their experiences (bad or good) and makes collaboration not just a method but a topic and tangible learning outcome.
 
 This discussion can be supplemented with a short article on collaboration in the workplace and what makes teams effective (ex. The Google Aristotle Project). Doing so will help emphasize that sound collaboration does not just happen but needs to be taught and developed over time. Another activity that can be combined with this introductory discussion is asking students to do an online search on “collaborative skills” and describe what employers and recruiters say about it in their respective fields.
 
@@ -270,9 +297,9 @@ Questions pertaining to specific collaborative strategies could include:
 
 3. How can a group distribute the workload so that it is efficient and remains collaborative?
 
-4. What are some communication strategies a team can use to resolve conflicts? By inviting students to reflect on collaborative practices (including the
+4. What are some communication strategies a team can use to resolve conflicts?
 
-importance of communication), the chapter gives students ways to plan a project and shows them that there are specific strategies for making collaboration effective.
+By inviting students to reflect on collaborative practices (including the importance of communication), the chapter gives students ways to plan a project and shows them that there are specific strategies for making collaboration effective.
 
 ## Technology Activity/Discussion
 
@@ -288,12 +315,12 @@ This activity can work as a complement to an introductory discussion on collabor
 
 Scenario-based exercises can also be used as application of this essay. Here is an example: a group of students was assigned a project requiring them to develop instructions for an online application of their choice. After reading the project guidelines individually, they were given time to plan their collaboration. Consider the following exchange:
 
-> Student A. “It looks like we have a lot of leeway to choose the application we want to use. I have an idea that I can make work easily. I will start writing something and we can look at it during our next class. What do you think?”
+> **Student A.** “It looks like we have a lot of leeway to choose the application we want to use. I have an idea that I can make work easily. I will start writing something and we can look at it during our next class. What do you think?”
 
-> Student B: “This sounds good. I will look up images that we can use. I like doing that kind of stuff anyway.”
+> **Student B:** “This sounds good. I will look up images that we can use. I like doing that kind of stuff anyway.”
 
-> Student C: “Cool! Let me know when you have something for me to look at. I’m happy to edit. Just let me know how I can help.”
+> **Student C:** “Cool! Let me know when you have something for me to look at. I’m happy to edit. Just let me know how I can help.”
 
 How does this initial exchange work or does not work for planning the project? What are the pros and cons of such an approach? Discuss these questions with two or three peers and share the feedback you would give to this group with the rest of the class.
 
-1 This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

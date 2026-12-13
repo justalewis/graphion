@@ -2,12 +2,11 @@
 title: Drafting Technical Definitions and Descriptions
 author:
 - name: Quan Zhou
-abstract: Technical definitions and descriptions exist all around us.[^1] Many documents for work and for leisure come with terms, mechanisms, and processes that are unfamiliar to readers. Consumer products provide user documentation that defines technological terms; scientific articles describe mechanisms that form the natural world; government documents explain processes of voting procedures. Defining these terms and describing these mechanisms and processes are necessary for readers to understand information and solve problems.
 short-title: Drafting Technical Definitions and Descriptions
-short-authors: Zhou
+short-authors: Quan Zhou
 volume: 6
 year: 2024
-start-page: 59
+start-page: 61
 chapter-number: 4
 images-of-text:
 - figure-p007-1.jpg
@@ -17,7 +16,10 @@ source-file: 4Zhou.pdf
 volume-title: Technical Writing Spaces 6
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+start-page-locked: true
+teacher-start-page: 84
 ---
+Technical definitions and descriptions exist all around us.[^1] Many documents for work and for leisure come with terms, mechanisms, and processes that are unfamiliar to readers. Consumer products provide user documentation that defines technological terms; scientific articles describe mechanisms that form the natural world; government documents explain processes of voting procedures. Defining these terms and describing these mechanisms and processes are necessary for readers to understand information and solve problems.
 
 For many of you, the university is an exciting place with a life of its own. But it is also a complex structure with terms that are often new to the first-time college student. For example, you are typically required to take many kinds of courses that range from general education courses, core courses in your major, electives, and so forth. You must understand these terms and types of courses in order to plan your study accordingly. You will also meet an array of people --- professors, deans, advisors, etc. --- and you need to know what roles they each play in your college life. Technical definitions help you understand the environment around you and navigate your college experience.
 
@@ -41,7 +43,9 @@ While some concepts can be explained in one sentence, many warrant extended defi
 
 Whether you are an expert on the subject matter or possess some knowledge, it is wise to gather information about the terms you are defining. Definitions make a lasting impact in the perception of concepts and terms, thus must be authoritatively and effectively written. The following are some common ways you can go about gathering subject-matter information.
 
-> • Looking up a term in reference books: Many terms are defined in dictionaries, encyclopedias, and even popular sources. General reference books like the Webster’s Dictionary, the Oxford English Dictionary, and the Encyclopedia Britannica are good places to start. If you work in a specialized field, consider specialized references as they cover domain-specific terms more comprehensively. Oxford’s A Dictionary of Computer Science provides all-encompassing coverage of computing terms. WebMD.com covers thousands of health conditions and diseases. In addition, popular sources such as Wikipedia, wikiHow.com, and howstuffworks.com provide a large set of definitions, from everyday terms to uncommon ones. • Synthesizing information from documents: Some definitions require you to gather and synthesize information from references, journals, Web articles, and other documents. Documents offer deeper knowledge and more comprehensive explanations than simple dictionary definitions. And because documents can treat a term differently for different audiences, they demonstrate many aspects and varying details of a term. • Consulting with subject-matter experts: Many terms at work are best defined by subject-matter experts. These experts understand the context of a technical term and can offer a definition that best fits your goals. And if experts are not good at communicating their ideas, observe how they perform tasks and operate procedures. These first-hand experiences help you achieve greater accuracy and clarity.
+- Looking up a term in reference books: Many terms are defined in dictionaries, encyclopedias, and even popular sources. General reference books like the Webster’s Dictionary, the Oxford English Dictionary, and the Encyclopedia Britannica are good places to start. If you work in a specialized field, consider specialized references as they cover domain-specific terms more comprehensively. Oxford’s A Dictionary of Computer Science provides all-encompassing coverage of computing terms. WebMD.com covers thousands of health conditions and diseases. In addition, popular sources such as Wikipedia, wikiHow.com, and howstuffworks.com provide a large set of definitions, from everyday terms to uncommon ones.
+- Synthesizing information from documents: Some definitions require you to gather and synthesize information from references, journals, Web articles, and other documents. Documents offer deeper knowledge and more comprehensive explanations than simple dictionary definitions. And because documents can treat a term differently for different audiences, they demonstrate many aspects and varying details of a term.
+- Consulting with subject-matter experts: Many terms at work are best defined by subject-matter experts. These experts understand the context of a technical term and can offer a definition that best fits your goals. And if experts are not good at communicating their ideas, observe how they perform tasks and operate procedures. These first-hand experiences help you achieve greater accuracy and clarity.
 
 Whether it’s the help of reference books, pertinent documents, or subject-matter experts, the key to remember is that your technical definition must enable readers to use information effectively and safely. When in doubt, gather information on your terms and concepts.
 
@@ -49,7 +53,7 @@ Whether it’s the help of reference books, pertinent documents, or subject-matt
 
 There are generally two categories of technical definitions: sentence definitions and extended definitions. Sentence definitions are short, often one-sentence, descriptions of a technical term. They are often the most typical definition for the everyday reader. Extended definitions are longer, more in-depth explanations.
 
-### Sentence Definition
+## Sentence Definition
 
 A sentence definition is a brief and straightforward explanation of a term. It usually consists of the term being defined, the category it belongs to, and the characteristics that distinguish the term from other terms.
 
@@ -77,7 +81,7 @@ Let’s narrow down the category further.
 
 This version clearly categorizes a mortgage as a loan and then distinguishes mortgage loan from other loans.
 
-### Extended Definition
+## Extended Definition
 
 Unlike sentence definitions, extended definitions provide longer and more comprehensive explanations of a term. Here we discuss common strategies to extend a definition in various situations.
 
@@ -105,7 +109,7 @@ Consider the following definition of the exploded view drawing, a type of visual
 
 Good luck with that definition. It’s not that the writer did a poor job; however, defining this type of concept is best done with visuals. Figure 4.1 allows most readers to understand exploded view drawings immediately.
 
-![Two line drawings of the same set of game components side by side. At the left, fully assembled: three tiles on a base, one carrying a mound and two carrying cones. At the right, exploded: the same base and cones with nine thin tiles floating in a vertical stack above, each separated from the next, with a bracket marking the height of the stack.](assets/figure-p006-1.jpg)\
+![Two line drawings of the same set of game components side by side. At the left, fully assembled: three tiles on a base, one carrying a mound and two carrying cones. At the right, exploded: the same base and cones with nine thin tiles floating in a vertical stack above, each separated from the next, with a bracket marking the height of the stack.](assets/figure-p006-1.jpg){width=216.0pt}\
 Figure 4.1: An exploded view drawing (Source: United States Patent and Trademark Office)
 
 When using visuals, remember that you must consider copyright issues. You should not simply use images from the Web, social media, or other authors without getting permission.
@@ -116,7 +120,7 @@ Many complex terms can be defined by partitioning their components. Partition el
 
 This definition begins with a sentence definition of renewable energy and extends to the five forms (partitions) of renewable energy: Biomass, hydropower, geothermal, wind, and solar.
 
-![A web page headed What is renewable energy? It defines renewable energy as energy from sources that are naturally replenishing but flow-limited, virtually inexhaustible in duration but limited in the amount available per unit of time. A list of the major types follows: biomass, with wood and wood waste, municipal solid waste, landfill gas and biogas, ethanol and biodiesel nested under it, then hydropower, geothermal, wind and solar.](assets/figure-p007-1.jpg)\
+![A web page headed What is renewable energy? It defines renewable energy as energy from sources that are naturally replenishing but flow-limited, virtually inexhaustible in duration but limited in the amount available per unit of time. A list of the major types follows: biomass, with wood and wood waste, municipal solid waste, landfill gas and biogas, ethanol and biodiesel nested under it, then hydropower, geothermal, wind and solar.](assets/figure-p007-1.jpg){width=288.0pt}\
 Figure 4.2: Renewable energy definition using partitions (Source: U.S. Energy Information Administration)
 
 #### Extend by Comparison and Contrast
@@ -133,7 +137,7 @@ Consider the following definition of “keyboard”:
 
 > A computer keyboard is one of the primary input devices used with a computer. Similar to an electric typewriter, a keyboard is composed of buttons that create letters, numbers, and symbols, as well as perform other functions (“Keyboard”)
 
-![A table headed Laminate Floors Compared to Other Floor Coverings, with columns Different From Laminate and Similar to Laminate. Vinyl floor: vinyl is flexible, all vinyl and fully waterproof, and needs no acclimation, but is a close cousin, competitively priced, equally easy to install and similar in look. Solid hardwood: hardwood is solid and can be sanded repeatedly while laminate is thin and never can, but high-definition imaging makes some laminate a dead ringer at a distance. Engineered wood: it has a plywood base and a real wood veneer that laminate lacks, but both have a manufactured wood base and can look very similar. Natural stone: laminate contains no stone and is flexible and thin where stone is hard and solid, but higher-end laminate can look much like stone.](assets/figure-p008-1.jpg)\
+![A table headed Laminate Floors Compared to Other Floor Coverings, with columns Different From Laminate and Similar to Laminate. Vinyl floor: vinyl is flexible, all vinyl and fully waterproof, and needs no acclimation, but is a close cousin, competitively priced, equally easy to install and similar in look. Solid hardwood: hardwood is solid and can be sanded repeatedly while laminate is thin and never can, but high-definition imaging makes some laminate a dead ringer at a distance. Engineered wood: it has a plywood base and a real wood veneer that laminate lacks, but both have a manufactured wood base and can look very similar. Natural stone: laminate contains no stone and is flexible and thin where stone is hard and solid, but higher-end laminate can look much like stone.](assets/figure-p008-1.jpg){width=316.3pt}\
 Figure 4.3: A definition of laminate floor based on comparison (What Are Laminate Floors?)
 
 Here the writer thoughtfully uses the analogy of an electric typewriter for readers who are not computer savvy. Analogy is challenging. In this definition, for instance, the writer clearly assumes that more readers are familiar with electric typewriters than keyboards. This assumption might ring true these days. A few decades from now, it perhaps will not. Readers might not need a definition of a keyboard, nor might they be familiar with electric typewriters, except having seen one in museums. Appropriate analogy requires savvy understandings of the audience and context.
@@ -204,7 +208,8 @@ Furthermore, the context in which a technical description is needed determines h
 
 Technical descriptions often require substantial support of pertinent information. Gathering such information can be crucial as it gives you a thorough understanding of a mechanism or process. You can do so by synthesizing documents and gathering information with subject-matter experts.
 
-> • Synthesizing information from documents: Many documents and sources provide existing descriptions of the mechanism or process you are describing. If you are describing a common concept, such as how mortgages work, you can find plenty of publications and online resources. Publications such as the “for dummies” book series cover a wide range of topics. Websites like howstuffworks.com and wiki-How.com cover an even greater range of topics. If you are describing a specialized concept, such as how Mask Aligners work, consider technical and scientific magazines and specialized journals. • Consulting with subject-matter experts: No one is an expert on every mechanism or process. When writing technical descriptions, subject-matter experts are some of your best information sources. To know how something works, shadow subject-matter experts, observe how they work, and take detailed notes. Technical descriptions aren’t done in one shot. After you draft your description, you will need to check with subject-matter experts to revise it for technical accuracy.
+- Synthesizing information from documents: Many documents and sources provide existing descriptions of the mechanism or process you are describing. If you are describing a common concept, such as how mortgages work, you can find plenty of publications and online resources. Publications such as the “for dummies” book series cover a wide range of topics. Websites like howstuffworks.com and wiki-How.com cover an even greater range of topics. If you are describing a specialized concept, such as how Mask Aligners work, consider technical and scientific magazines and specialized journals.
+- Consulting with subject-matter experts: No one is an expert on every mechanism or process. When writing technical descriptions, subject-matter experts are some of your best information sources. To know how something works, shadow subject-matter experts, observe how they work, and take detailed notes. Technical descriptions aren’t done in one shot. After you draft your description, you will need to check with subject-matter experts to revise it for technical accuracy.
 
 You might think you already know everything about a technical mechanism or process. But describing it to others is a different feat. As you dive further into a topic, you might uncover blind spots, clear misunderstandings, or learn whole new knowledge. Be prepared and allow yourself enough time to gather helpful information.
 
@@ -216,7 +221,10 @@ In general, there are two types of technical descriptions: Mechanism description
 
 A mechanism or object description explains how a mechanism or an object functions. Mechanism descriptions can explain how a machine works, how a biological mechanism takes place, or how an engineering system operates. They are suitable for but not limited to the following topics:
 
-> • Scientific mechanisms: such as how human metabolism works. • Technical objects: such as how the sawmill works. • Technical and engineering mechanisms: such as how the microwave oven works. • Professional and business mechanisms: such as how compound interest works.
+- Scientific mechanisms: such as how human metabolism works.
+- Technical objects: such as how the sawmill works.
+- Technical and engineering mechanisms: such as how the microwave oven works.
+- Professional and business mechanisms: such as how compound interest works.
 
 Excellent mechanism descriptions enable readers to understand how an overall mechanism works and reduce unnecessary confusion.
 
@@ -224,7 +232,9 @@ Excellent mechanism descriptions enable readers to understand how an overall mec
 
 A process description explains how a process works or how to carry it out. Process descriptions can explain how a phenomenon occurs, how a product is manufactured, or how a task is accomplished step-by-step. They are suitable for but not limited to the following topics:
 
-> • Technical processes: such as software development processes. • Business processes: such as how to apply for paid leave. • Legal and political processes: such as how to register to vote.
+- Technical processes: such as software development processes.
+- Business processes: such as how to apply for paid leave.
+- Legal and political processes: such as how to register to vote.
 
 Excellent process descriptions help readers understand the scale, length, and complexity in a process and prepare for it informatively.
 
@@ -242,7 +252,7 @@ Conclude your description by summarizing the major aspects of the mechanism. Dep
 
 Table 4.1 is an example that describes how text-to-speech technology works. This mechanism description first provides a summary of the most important points. Then, the description begins by introducing and defining text-to-speech technology. It clearly reveals its focus on children and identifies parents as the intended audience. It then describes how text-tospeech technology works and how parents can adopt this technology for children. It concludes with a list of key takeaways. This description is entirely appropriate for the intended audience, with the right length, level of detail, and selection of topics.
 
-Table 4.1. A Mechanism Description (“*Text-To-Speech Technology: What It Is and* *How It Works”*)
+Table 4.1. A Mechanism Description (“*Text-To-Speech Technology: What It Is and How It Works”*)
 
 |  |  |
 | --- | --- |
@@ -282,14 +292,7 @@ Table 4.2. A Process Description (continued)
 
 |  |  |
 | --- | --- |
-| The bond formed is between the third carbon atom on the deoxyribose sugar of one nucleotide (henceforth known as the 3’) and the fifth carbon atom of another sugar on the next nucleotide (known as the 5’). N.B: 3′ is pronounced ‘three prime’ and 5′ is pronounced ‘five prime’. There are two strands running in opposite or antiparallel directions to each other. These are attached to each other throughout the length of the strand through the bases on each nucleotide. There are 4 different bases associated with DNA; Cytosine, Guanine, Adenine, and Thymine. In normal DNA strands, Cytosine binds to Guanine, and Adenine binds to Thymine. The two strands together form a double helix. Fig 1.0. The Structure of RNA and DNA (By Difference_DNA_RNA-DE[CC BY-SA 3.0], via Wikimedia Commons) Stages of DNA replication DNA replication can be thought of in three stages; Initiation, Elongation, Termination Initiation DNA synthesis is initiated at particular points within the DNA strand known as ‘origins’, which are specific coding regions. These origins are targeted by initiator proteins, which go on to recruit more proteins that help aid the replication process, forming a replication complex around the DNA origin. | Visuals are used to explain the complex DNA structure. The author lays out the linear process that consists of three stages. Using each stage name as a heading, the author provides details about the three stages. |
-
-![A labelled comparison of RNA and DNA. At the centre, RNA drawn as a single helix of sugar-phosphates and DNA as a double helix, with nucleobases and a base pair marked by arrows. Down the left, the four nucleobases of RNA with their chemical structures and letters: cytosine C, guanine G, adenine A, uracil U. Down the right, those of DNA: cytosine C, guanine G, adenine A, thymine T.](assets/figure-p019-1.jpg)\
-Fig 1.0. The Structure of RNA and DNA (By Differ-
-
-![A diagram of DNA replication at the fork. The parent helix is opened at the right by helicase with single-strand binding proteins and topoisomerase; the leading and lagging strands are drawn below and above, each marked 3 prime and 5 prime at its ends. Labels point to DNA polymerase alpha and delta, DNA ligase, RNA primer, DNA primase and an Okazaki fragment on the lagging strand.](assets/figure-p021-1.jpg)
-
-![Two cutaway drawings of a blood vessel. Panel A, normal red blood cells: round, dished cells flowing freely, with an inset cross-section showing normal haemoglobin. Panel B, abnormal sickled red blood cells: crescent-shaped cells, some clumped and blocking the flow, labelled sticky sickle cells, with an inset cross-section showing abnormal haemoglobin forming strands that cause the sickle shape.](assets/figure-p022-1.jpg)
+| The bond formed is between the third carbon atom on the deoxyribose sugar of one nucleotide (henceforth known as the 3’) and the fifth carbon atom of another sugar on the next nucleotide (known as the 5’). N.B: 3′ is pronounced ‘three prime’ and 5′ is pronounced ‘five prime’. There are two strands running in opposite or antiparallel directions to each other. These are attached to each other throughout the length of the strand through the bases on each nucleotide. There are 4 different bases associated with DNA; Cytosine, Guanine, Adenine, and Thymine. In normal DNA strands, Cytosine binds to Guanine, and Adenine binds to Thymine. The two strands together form a double helix. ![A labelled comparison of RNA and DNA. At the centre, RNA drawn as a single helix of sugar-phosphates and DNA as a double helix, with nucleobases and a base pair marked by arrows. Down the left, the four nucleobases of RNA with their chemical structures and letters: cytosine C, guanine G, adenine A, uracil U. Down the right, those of DNA: cytosine C, guanine G, adenine A, thymine T.](assets/figure-p019-1.jpg){width=192.0pt} Fig 1.0. The Structure of RNA and DNA (By Difference_DNA_RNA-DE[CC BY-SA 3.0], via Wikimedia Commons) Stages of DNA replication DNA replication can be thought of in three stages; Initiation, Elongation, Termination Initiation DNA synthesis is initiated at particular points within the DNA strand known as ‘origins’, which are specific coding regions. These origins are targeted by initiator proteins, which go on to recruit more proteins that help aid the replication process, forming a replication complex around the DNA origin. | Visuals are used to explain the complex DNA structure. The author lays out the linear process that consists of three stages. Using each stage name as a heading, the author provides details about the three stages. |
 
 Table 4.2. A Process Description (continued)
 
@@ -301,13 +304,13 @@ Table 4.2. A Process Descripti on (continued)
 
 |  |  |
 | --- | --- |
-| Termination The process of expanding the new DNA strands continues until there is either no more DNA template left to replicate (i.e. at the end of the chromosome), or two replication forks meet and subsequently terminate. The meeting of two replication forks is not regulated and happens randomly along the course of the chromosome. Once DNA synthesis has finished, it is important that the newly synthesised strands are bound and stabilized. With regards to the lagging strand, two enzymes are needed to achieve this; RNAase H removes the RNA primer that is at the beginning of each Okazaki fragment, and DNA Ligase joins fragments together to create one complete strand. Fig 2.0 -- Diagrammatic representation of DNA replication (By LadyofHats Mariana Ruiz [Public domain], via Wikimedia Commons) Clinical Relevance---Sickle Cell Anaemia Sickle Cell Anaemia is an autosomal recessive condition which is caused by a single base substitution, in which only one base is changed for another. In some cases this can result in a ‘silent mutation’ in which the overall gene is not affected, however in diseases such as Sickle Cell Anaemia it results in the strand coding for a different protein.) In this case an adenine base is swapped for a thymine base in one of the genes coding for haemoglobin; this results in glutamic acid being replaced by valine. When this is being transcribed into a polypeptide chain the properties it possesses are radically changed as glutamic acid is hydrophilic, whereas valine is hydrophobic. | Using each stage name as a heading, the author provides details about the three stages. Finally, the author discusses what clinical results occur when the DNA replication process goes wrong. |
+| Termination The process of expanding the new DNA strands continues until there is either no more DNA template left to replicate (i.e. at the end of the chromosome), or two replication forks meet and subsequently terminate. The meeting of two replication forks is not regulated and happens randomly along the course of the chromosome. Once DNA synthesis has finished, it is important that the newly synthesised strands are bound and stabilized. With regards to the lagging strand, two enzymes are needed to achieve this; RNAase H removes the RNA primer that is at the beginning of each Okazaki fragment, and DNA Ligase joins fragments together to create one complete strand. ![A diagram of DNA replication at the fork. The parent helix is opened at the right by helicase with single-strand binding proteins and topoisomerase; the leading and lagging strands are drawn below and above, each marked 3 prime and 5 prime at its ends. Labels point to DNA polymerase alpha and delta, DNA ligase, RNA primer, DNA primase and an Okazaki fragment on the lagging strand.](assets/figure-p021-1.jpg){width=194.1pt} Fig 2.0 -- Diagrammatic representation of DNA replication (By LadyofHats Mariana Ruiz [Public domain], via Wikimedia Commons) Clinical Relevance---Sickle Cell Anaemia Sickle Cell Anaemia is an autosomal recessive condition which is caused by a single base substitution, in which only one base is changed for another. In some cases this can result in a ‘silent mutation’ in which the overall gene is not affected, however in diseases such as Sickle Cell Anaemia it results in the strand coding for a different protein.) In this case an adenine base is swapped for a thymine base in one of the genes coding for haemoglobin; this results in glutamic acid being replaced by valine. When this is being transcribed into a polypeptide chain the properties it possesses are radically changed as glutamic acid is hydrophilic, whereas valine is hydrophobic. | Using each stage name as a heading, the author provides details about the three stages. Finally, the author discusses what clinical results occur when the DNA replication process goes wrong. |
 
 Table 4.2. A Process Description (continued)
 
 |  |  |
 | --- | --- |
-| This hydrophobic region results in haemoglobin having an abnormal structure that can cause blockages of capillaries leading to ischaemia and potentially necrosis of tissues and organs -- this is known as a vaso-occlusive crisis. These crises are typically managed with a variety of pain medication, including opioids and NSAIDs depending on the severity. Red blood cell transfusions may be required in emergencies, for example if the blockage occurs in the lungs. Fig 3.0 -- The difference in structure between normal red blood cells, and those affected by sickle cell disease. (By The National Heart, Lung, and Blood Institute (NHLBI) [Public domain], via Wikimedia Commons) |  |
+| This hydrophobic region results in haemoglobin having an abnormal structure that can cause blockages of capillaries leading to ischaemia and potentially necrosis of tissues and organs -- this is known as a vaso-occlusive crisis. These crises are typically managed with a variety of pain medication, including opioids and NSAIDs depending on the severity. Red blood cell transfusions may be required in emergencies, for example if the blockage occurs in the lungs. ![Two cutaway drawings of a blood vessel. Panel A, normal red blood cells: round, dished cells flowing freely, with an inset cross-section showing normal haemoglobin. Panel B, abnormal sickled red blood cells: crescent-shaped cells, some clumped and blocking the flow, labelled sticky sickle cells, with an inset cross-section showing abnormal haemoglobin forming strands that cause the sickle shape.](assets/figure-p022-1.jpg){width=190.0pt} Fig 3.0 -- The difference in structure between normal red blood cells, and those affected by sickle cell disease. (By The National Heart, Lung, and Blood Institute (NHLBI) [Public domain], via Wikimedia Commons) |  |
 
 # Conclusion
 
@@ -327,9 +330,9 @@ Computer Hope. *Emoji*. https://www.computerhope.com/jargon/e/emoji.htm. 3 Sep. 
 
 Dovey, George. “*DNA Replication.” TeachMe Physiology*, https://teachmephysiology.com/basics/cell-growth-death/dna-replication. 2 June 2020. Encyclopedia Britannica, *Britannica Global Edition*. Britannica, 2016. Lewis, Holden. “*Fixed-Rate Mortgages: What You Need to Know.” NerdWallet*, https:// www.nerdwallet.com/blog/mortgages/fixed-rate-mortgage-101. 2 June 2020. Merriam-Webster. *The Merriam-Webster Dictionary*. Merriam-Webster, 2019. Oxford UP. *Oxford English Dictionary*. Oxford UP, 2001. Taylor, Mia. “*What Is a Mortgage.” Bankrate.com*, https://www.bankrate.com/ mortgages/what-is-mortgage. 2 Mar. 2020.
 
-Understood Team. *“Text-To-Speech Technology: What It Is and How It Works.”* *Understood*, https://www.understood.org/en/school-learning/assistive-technology/assistive-technologies-basics/text-to-speech-technology-what-it-is-andhow-it-works. 14 Sep. 2023.
+Understood Team. *“Text-To-Speech Technology: What It Is and How It Works.” Understood*, https://www.understood.org/en/school-learning/assistive-technology/assistive-technologies-basics/text-to-speech-technology-what-it-is-andhow-it-works. 14 Sep. 2023.
 
-United States Patent and Trademark Office. *A Guide to Filing a Design Patent* *Application.* https://commons.wikimedia.org/wiki/File:Fully_assembled_ view_and_exploded_view.jpg. 2 Aug. 2020.
+United States Patent and Trademark Office. *A Guide to Filing a Design Patent Application.* https://commons.wikimedia.org/wiki/File:Fully_assembled_ view_and_exploded_view.jpg. 2 Aug. 2020.
 
 U.S. Energy Information Administration. *Renewable Energy Explained.* https:// www.eia.gov/energyexplained/renewable-sources. 2 Aug. 2020.
 
@@ -345,7 +348,10 @@ Instructors should follow the structure of this chapter by first providing learn
 
 When asking learners to draft technical definitions and descriptions, instructors can consider the following activities:
 
-> • Begin with an analysis of audience and context. Instructors can help learners approach technical definitions and descriptions not as still dictionary entries, but as rhetorical messages that are aimed at audiences and contexts. Guide learners to investigate the intended audience and goals and apply concepts and strategies from this chapter. • Gather subject-matter information. Instructors can help learners become skilled at gathering information from documents and consulting with subject-matter experts. • Draft the technical definition or description. Instructors can guide learners to select the appropriate type of definition or description and apply appropriate strategies that respond to the given audience and context. It is also helpful to ask learners to try different strategies and compare how each strategy works with the context. • Test with audiences. If conditions allow, it could be fruitful for learners to test their drafted technical definitions and descriptions with target audiences. This process often allows learners to discover issues that they can’t otherwise see and improve their ability to meet audience goals.
+- Begin with an analysis of audience and context. Instructors can help learners approach technical definitions and descriptions not as still dictionary entries, but as rhetorical messages that are aimed at audiences and contexts. Guide learners to investigate the intended audience and goals and apply concepts and strategies from this chapter.
+- Gather subject-matter information. Instructors can help learners become skilled at gathering information from documents and consulting with subject-matter experts.
+- Draft the technical definition or description. Instructors can guide learners to select the appropriate type of definition or description and apply appropriate strategies that respond to the given audience and context. It is also helpful to ask learners to try different strategies and compare how each strategy works with the context.
+- Test with audiences. If conditions allow, it could be fruitful for learners to test their drafted technical definitions and descriptions with target audiences. This process often allows learners to discover issues that they can’t otherwise see and improve their ability to meet audience goals.
 
 In summary, instructors can use this chapter to teach learners why technical definitions and descriptions matter, what they are, and how to create them. The key is to contextualize technical definitions and descriptions and link concepts from this chapter with specific contexts and audience goals.
 
@@ -365,8 +371,8 @@ To help learners understand technical definitions and descriptions, consider the
 
 6. What resources are available on the subject matter?
 
-7. What strategies are the most appropriate for defining a technical term or describing a technical mechanism or process? These questions can be used to analyze examples of excellent and poor-
+7. What strategies are the most appropriate for defining a technical term or describing a technical mechanism or process?
 
-ly written technical definitions and descriptions; they are particularly helpful when learners draft definitions and descriptions from scratch. The key is to help learners think about many factors that technical communicators must attend to when drafting technical definitions and descriptions and link these factors with the concepts and strategies from this chapter.
+These questions can be used to analyze examples of excellent and poorly written technical definitions and descriptions; they are particularly helpful when learners draft definitions and descriptions from scratch. The key is to help learners think about many factors that technical communicators must attend to when drafting technical definitions and descriptions and link these factors with the concepts and strategies from this chapter.
 
-1 This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

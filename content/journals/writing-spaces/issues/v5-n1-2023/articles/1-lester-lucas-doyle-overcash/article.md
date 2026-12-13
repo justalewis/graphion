@@ -7,7 +7,7 @@ author:
 - name: Alison Overcash
 abstract: 'Many college students write for one reason and one reason only: to complete a class assignment.[^1] But students who subscribe to this view of writing---writing as merely a means to an end, a tool to achieve a grade---are seriously limiting themselves. In this chapter, a writing teacher and three recently graduated writers argue that writing can be used as a tool to build personal agency, develop resilience, and achieve social goals. In doing so, we introduce you to a variety of concepts that you can use to construct your writerly identity. Ultimately, we ask you to reconsider the role of writing in your life, and invite you to take that first, radical step of calling yourself a “real” writer.'
 short-title: We Write Because We Care
-short-authors: Lester, Lucas, Doyle, and Overcash
+short-authors: Glenn Lester, Sydney Doyle, Taylor Lucas, and Alison Overcash
 volume: 5
 year: 2023
 start-page: 1
@@ -17,8 +17,9 @@ volume-title: Writing Spaces 5
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 14
 ---
-
 # Introduction: What Is Writing, Really? (by Glenn Lester)
 
 A few semesters back, I was working with a student in a writing class. The student, who I’ll call Ana, was searching for a topic for an upcoming research project. The topic had to be related in some way to writing, and Ana was struggling. Ana claimed they had *no* experience with writing. Literally none.
@@ -49,13 +50,13 @@ This chapter is divided into three sections, each written by a recently graduate
 
 2. Writing for *resilience* (writing is an expressive tool you can use for self-discovery)
 
-3. Writing for *social engagement* (writing is a way you can get things done in a particular time and place) Throughout the chapter, each author will explore one of these writ-
+3. Writing for *social engagement* (writing is a way you can get things done in a particular time and place)
 
-erly identities in more detail. As you’ll see, each of these critical concepts of writing aligns with the ideas and findings of writing researchers and scholars from the 1980s to today. We introduce some of these concepts and theories, not to bog you down with jargon, but to help you begin to understand and define who you are as a writer. In doing so, we want to suggest that *who you are as a writer* depends much more on *your own reasons for* *writing* than on any outside definition or standard.
+Throughout the chapter, each author will explore one of these writerly identities in more detail. As you’ll see, each of these critical concepts of writing aligns with the ideas and findings of writing researchers and scholars from the 1980s to today. We introduce some of these concepts and theories, not to bog you down with jargon, but to help you begin to understand and define who you are as a writer. In doing so, we want to suggest that *who you are as a writer* depends much more on *your own reasons for writing* than on any outside definition or standard.
 
 If you are a student who has already recognized the power of writing for building personal agency, resilience, and social engagement, then great! Come along as we explore ways to use writing for these purposes. But if you are skeptical of the value of writing outside of school---or if you just plain don’t like to write---then please trust us, and keep reading.
 
-# Personal Agency and Self-Expression (by Taylor Lucas)
+## Personal Agency and Self-Expression (by Taylor Lucas)
 
 It wasn’t until my first college writing course that the concept of a writer’s identity came into play. Like Ana, I wasn’t sure it was possible to think like a real writer and do “real” writing. In fact, the biggest lesson that introduced the concept of a writer’s identity---and why writing mattered---was when my English teacher required students to get approval of their thesis statements before they could begin working on writing analytical essays. After careful consideration of the essay prompts and drafting and redrafting a thesis statement, I would finally, hesitantly, approach her with my thesis statement. She’d read it, hand my paper back to me, and ask me a question that sticks with me to this day: “*So what?*”
 
@@ -75,7 +76,7 @@ In addition to learning about self-expression and strong communication, writing 
 
 You might be thinking, “There’s no way I’ll ever be as good of a writer as my peers,” but it’s important to realize that everyone’s writerly identity will look different. Comparison is a normal part of many fields, writing among them; when you catch yourself comparing your work to the work of your peers, remember to ask yourself, “*So what?*” What are you learning about yourself and the communities you engage through your work? What you’re likely to learn is that there’s no one way to be a good writer, and there’s no such thing as a perfect writer, either. Simply putting your best foot forward will be the best way to start your journey towards calling yourself a writer and developing your own personal agency. As you take this first step to calling yourself a writer, you’ll see personal growth not only in your writing style but also in your personal life. Perhaps your passions might flourish as you write about them, or maybe your ability to express yourself emotionally, creatively, and critically will expand as you learn to write consistently. As you build your personal agency and start to see your voice grow through all of the writing you do, you’ll learn that writing also teaches you resilience, both academically and personally. In our view, “*real* writers” ask themselves, “So what, for me?”
 
-# Building and Maintaining Resilience (by Sydney Doyle)
+## Building and Maintaining Resilience (by Sydney Doyle)
 
 Personal agency acts as a stepping stone towards understanding resilience and its role in personal and academic writing. What sparked my understanding of resilience in writing was a metaphor from one of my first college writing classes: *writing is a lot like training to run a marathon.* My professor went on: “Runners have to build stamina slowly to multiply their miles while minimizing their minutes---writing, and learning to write, involves the same kind of stamina.” Sounds simple enough, right? It did to me. All it would take to have me acing essays and finessing fiction would be to write as much and as I possibly could---easy! But I quickly realized that, much like training for a marathon, developing my writing skills didn’t mean simple repetition. Instead, I needed to develop resilience. After all, you’re not a prepared marathon runner if you spend all your time training on the treadmill at a single speed.
 
@@ -87,9 +88,9 @@ So, there are in fact concrete steps you can take as a writer yourself to build 
 
 2. *Work and Rework*. While I’m sure you’ll be taught lots of technical advice on what makes revision work well, from a resilience perspective, I like what Elbow presents when he advises us to “[eat] like an owl: take in everything and trust your innards to digest what’s useful and discard what’s not” (Elbow 264). Make sure to give yourself time to avert your eyes and mind from your first draft for at least a day before you come back to revise. Having some time away allows you to make some of the tougher choices you need to make during revision. For example, discovering the need to delete filler words or add supporting evidence doesn’t usually come unless you’ve taken this necessary break. Think of it like resting your writerly muscles so you can get up and train again tomorrow. Revision is your “innards,” and it takes a lot of resilience to learn to trust yourself enough to decide not only what your writerly innards are but also what this means for your sense of self.
 
-3. *Finish*. Finishing what you start helps you end on a note of confidence. In your final draft, Koch advises to “keep up the momentum, but festina lente [make haste slowly]” (190). Make your hard, final choices here. Do your best not to let your masterpiece become over-manicured, and keep the finish line in sight. If you take anything from this crash course on writing resilience, take
+3. *Finish*. Finishing what you start helps you end on a note of confidence. In your final draft, Koch advises to “keep up the momentum, but festina lente [make haste slowly]” (190). Make your hard, final choices here. Do your best not to let your masterpiece become over-manicured, and keep the finish line in sight.
 
-the idea that resilience is not something specific to your writerly abilities. Practicing resilience in one aspect of your life tends to flow outwards, making this something useful to you regardless of how you feel about writing. In fact, the experts agree again here. Recently, a group of scholars at the University of Michigan conducted a six-year study of how students wrote in college, ultimately concluding that “writing led students to various forms of personal and social development,” especially when students took an active role in navigating their own writerly identities (Gere 320). Writing breeds resilience, and resilience breeds writing.
+If you take anything from this crash course on writing resilience, take the idea that resilience is not something specific to your writerly abilities. Practicing resilience in one aspect of your life tends to flow outwards, making this something useful to you regardless of how you feel about writing. In fact, the experts agree again here. Recently, a group of scholars at the University of Michigan conducted a six-year study of how students wrote in college, ultimately concluding that “writing led students to various forms of personal and social development,” especially when students took an active role in navigating their own writerly identities (Gere 320). Writing breeds resilience, and resilience breeds writing.
 
 But, this leaves us to wonder: isn’t personal resilience a very different thing from resilience in the classroom or a social setting? What does developing writerly resilience have to do with your identity as a person outside of writing, or in your community? We see some possible answers to these questions in our next section, which discusses writing for social engagement.
 
@@ -147,7 +148,7 @@ And so, we offer this new definition of a writer:
 
 # Works Cited
 
-Allen, Sarah. “The Inspired Writer vs. The Real Writer.” *Writing Spaces: Readings* *on Writing, Volume 1*, edited by Charles Lowe and Pavel Zemlinsky, Parlor Press, 2010, pp. 34-44.
+Allen, Sarah. “The Inspired Writer vs. The Real Writer.” *Writing Spaces: Readings on Writing, Volume 1*, edited by Charles Lowe and Pavel Zemlinsky, Parlor Press, 2010, pp. 34-44.
 
 Alvarez, Sara P., Amy J. Wan, and Eunjeong Lee. “Workin’ Languages: Who We Are Matters.” In *Writing Spaces: Readings on Writing, Volume 4*, edited by Dana Lynn Driscoll, Megan Heise, Mary K. Stewart, and Matthew Vetter, Parlor Press, 2022, pp. 1-17.
 
@@ -155,13 +156,13 @@ Bayles, David, and Ted Orland. *Art & Fear: Observations On The Perils (and Rewa
 
 Berlin, James. “Rhetoric and Ideology in the Writing Class.” *College English*, vol. 50, no. 5, 1988, pp. 497-494. *JSTOR*, https://www.jstor.org/stable/377477.
 
-Bishop, Wendy, and David Starkey. “Therapy (and Therapeutic).” *Keywords in* *Creative Writing*. Utah State University Press, 2006, pp. 178-186. *JSTOR,* https://www.jstor.org/stable/j.ctt4cgr61.40.
+Bishop, Wendy, and David Starkey. “Therapy (and Therapeutic).” *Keywords in Creative Writing*. Utah State University Press, 2006, pp. 178-186. *JSTOR,* https://www.jstor.org/stable/j.ctt4cgr61.40.
 
 Elbow, Peter. “Being a Writer vs. Being an Academic: A Conflict in Goals.” *College Composition and Communication*, vol. 46, no. 1, 1995, pp. 72-83. *JSTOR*, https://www.jstor.org/stable/358871.
 
 Flower, Linda. “What is Community Literacy?” *Community Literacy and the Rhetoric of Public Engagement.* Southern Illinois University Press, 2008, pp. 9-43.
 
-Gere, Anne Ruggles, ed. *Developing Writers in Higher Education: A Longitudinal* *Study*. University of Michigan Press, 2019. *JSTOR*, http://www.jstor.org/stable/j.ctvdjrpt3.4.
+Gere, Anne Ruggles, ed. *Developing Writers in Higher Education: A Longitudinal Study*. University of Michigan Press, 2019. *JSTOR*, http://www.jstor.org/stable/j.ctvdjrpt3.4.
 
 Koch, Stephen. *Modern Library Writer’s Workshop: A Guide to the Craft of Fiction*. Random House, Inc., 2003.
 

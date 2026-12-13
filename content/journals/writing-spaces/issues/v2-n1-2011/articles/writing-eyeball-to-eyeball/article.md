@@ -3,20 +3,20 @@ title: 'Writing “Eyeball To Eyeball”: Building A Successful Collaboration'
 author:
 - name: Rebecca Ingalls
 short-title: Writing “Eyeball To Eyeball”
-short-authors: Ingalls
+short-authors: Rebecca Ingalls
 volume: 2
 year: 2011
-start-page: 120
+start-page: 122
 source-file: ingalls--writing-eyeball-to-eyeball.pdf
 volume-title: Writing Spaces 2
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 8
+start-page-locked: true
 ---
-
 # Introduction
 
-“Yesterday, all my troubles seemed so far away.”* The speaker in the song, “Yesterday,” laments his loneliness, but the mastermind behind one of the most successful and most covered songs in music history was actually a team of two individuals: Beatles members John Lennon and Paul McCartney. While they might have made it look easy, and while the rewards were huge, these collaborators worked diligently and systematically to create, share, and merge their ideas into what we know today as “Hey Jude” and “Eleanor Rigby.” In one of the later interviews that Lennon did with the mainstream press, he was asked to describe his collaborations with McCartney: “[McCartney] provided a lightness, an optimism, while I would always go for the sadness, the discords, the bluesy notes” (Sheff 136--37). Lennon referred to this process as writing “eyeball to eyeball”:
+“Yesterday, all my troubles seemed so far away.”[^licence] The speaker in the song, “Yesterday,” laments his loneliness, but the mastermind behind one of the most successful and most covered songs in music history was actually a team of two individuals: Beatles members John Lennon and Paul McCartney. While they might have made it look easy, and while the rewards were huge, these collaborators worked diligently and systematically to create, share, and merge their ideas into what we know today as “Hey Jude” and “Eleanor Rigby.” In one of the later interviews that Lennon did with the mainstream press, he was asked to describe his collaborations with McCartney: “[McCartney] provided a lightness, an optimism, while I would always go for the sadness, the discords, the bluesy notes” (Sheff 136--37). Lennon referred to this process as writing “eyeball to eyeball”:
 
 > Like in “I Want to Hold Your Hand,” I remember when we got the chord that made that song. We were in Jane Asher’s house, downstairs in the cellar playing on the piano at the same time. And we had, “Oh you-uu . . . got that something . . .” And Paul hits this chord and I turn to him and say, “That’s *it!*” I said, “Do that again!” In those days, we really used to absolutely write like that---both playing into each other’s nose. We spent hours and hours and hours . . . We wrote in the back of vans together. . . . The cooperation was functional as well as musical. (Sheff 137)
 
@@ -42,43 +42,25 @@ Take some time to think through some of the collaborative work you’ve done in 
 
 Now, spend some time thinking about how those collaborations were set up. Specifically,
 
-• What was the purpose of the collaboration?
-
-• How was the group selected?
-
-• How did you make creative and strategic decisions?
-
-• How did you divide labor?
-
-• If there were tensions, how did you resolve them?
-
-• How did you maintain quality and integrity?
-
-• In what ways did you offer praise to one another?
-
-• How did you decide when the project was complete?
+- What was the purpose of the collaboration?
+- How was the group selected?
+- How did you make creative and strategic decisions?
+- How did you divide labor?
+- If there were tensions, how did you resolve them?
+- How did you maintain quality and integrity?
+- In what ways did you offer praise to one another?
+- How did you decide when the project was complete?
 
 In my classroom, I often ask students at the beginning of a collaborative project to write about their experiences, and I have found that many of them measure the effectiveness of collaborative work according to those experiences. And why wouldn’t they? Experiences are powerful lenses, and they can help us to stay positive, as the one student who recalled, “Working in groups has worked well for me most of the time.” They can also make us more skeptical or even fearful of future collaborative experiences, as was the case with another student, who reflected, “I did my best to get out of them, and find a way to work alone. . . . Many times, it was one person pulling the weight of a whole group, and many times that was me.”
 
 Rather than just labeling a collaborative experience “good” or “bad,” however, we can study the answers to these questions above and think more critically about how and why collaboration succeeds or fails. We can also take a more specific look at our *own* actions and tendencies for working in a group. Go back to that memorable collaboration, or even to other forms of group work that you’ve experienced, and ask yourself:
 
-• What role did I play in that collaboration?
-
-• More broadly, what role(s) do I tend to take in collaborative
-
-> work? Why?
-
-• How do I measure motivation and expectations of my group
-
-> members?
-
-• How do I measure fairness in dividing tasks?
-
-• How do I measure success?
-
-• How do I find the words to speak up when I want to challenge
-
-> the group?
+- What role did I play in that collaboration?
+- More broadly, what role(s) do I tend to take in collaborative work? Why?
+- How do I measure motivation and expectations of my group members?
+- How do I measure fairness in dividing tasks?
+- How do I measure success?
+- How do I find the words to speak up when I want to challenge the group?
 
 By looking at how a collaborative project was structured, and by examining our personal behavior in a collaborative situation, we can think more critically about how we might keep or change our approaches in future contexts.
 
@@ -102,25 +84,11 @@ If you decide to work with your friends, it could be the best collaboration ever
 
 Once you’ve established your group, there is an important step to take before you dive into the work, and in many ways it acts as your first collaborative writing activity: the group contract. This contract serves as a kind of group constitution: it lays out the collective goals and ground rules that will adhere group members to a core ethos for productive, healthy, creative work. It also gives you a map of where to begin and how to proceed as you divide the labor of the project. In composing your contract, consider the following issues.
 
-• Understanding the project at hand. From the get-go, group
-
-> members should have a clear, shared understanding of what is expected from your teacher. Engage in a discussion in which you articulate to one another the goals of the project: what is the composition supposed to accomplish? What should it teach you as the authors? Discuss the parameters of the project: form, length, design, voice, research expectations, creative possibilities.
-
-• Communication practices. Spend a few minutes discussing
-
-> together what “good communication” looks like. This conversation may offer you a valuable opportunity to share some experiences and get to know one another better. Once you have outlined your standards for communication, establish ground rules for communication so that your group fosters sharp listening and makes space for a diversity of ideas and perspectives. Will you meet regularly in person, or will you rely on electronic means like email, chatting, a wiki, online collaborative software like Google Docs, or Facebook? If you use email, will you regularly include all group members on all emails to keep everyone in the loop? How will you vote on an idea? What if everyone agrees on a concept except one person? What if tensions arise? Will you deal with them one-on-one? In front of the whole group? Will you involve your teacher? When and why?
-
-• Meeting deadlines. Discuss your group members’ various
-
-> schedules, and establish a deadline for each component of the project. Decide together how you will ensure that group members adhere to deadlines, and how you will communicate with and support one another in achieving these deadlines.
-
-• Ethics. Discuss academic integrity and be sure that each
-
-> group member commits to ethical research and the critical evaluation of sources. Each member should commit to checking over the final product to be sure that sources are appropriately documented. Rely on open, clear communication throughout the process of research and documentation so that you achieve accuracy and a shared understanding of how the text was composed, fact-checked, and edited.
-
-• Standards. Discuss together what “quality” and “success”
-
-> mean to each of you: is it an A? Is it a project that takes risks? Is it consensus? Is it a collaborative process that is enjoyable? Is it the making of friends in a working group? How will you know when your product has reached your desired quality and is ready to be submitted?
+- **Understanding the project at hand.** From the get-go, group members should have a clear, shared understanding of what is expected from your teacher. Engage in a discussion in which you articulate to one another the goals of the project: what is the composition supposed to accomplish? What should it teach you as the authors? Discuss the parameters of the project: form, length, design, voice, research expectations, creative possibilities.
+- **Communication practices.** Spend a few minutes discussing together what “good communication” looks like. This conversation may offer you a valuable opportunity to share some experiences and get to know one another better. Once you have outlined your standards for communication, establish ground rules for communication so that your group fosters sharp listening and makes space for a diversity of ideas and perspectives. Will you meet regularly in person, or will you rely on electronic means like email, chatting, a wiki, online collaborative software like Google Docs, or Facebook*?* If you use email, will you regularly include all group members on all emails to keep everyone in the loop? How will you vote on an idea? What if everyone agrees on a concept except one person? What if tensions arise? Will you deal with them one-on-one? In front of the whole group? Will you involve your teacher? When and why?
+- **Meeting deadlines.** Discuss your group members’ various schedules, and establish a deadline for each component of the project. Decide together how you will ensure that group members adhere to deadlines, and how you will communicate with and support one another in achieving these deadlines.
+- **Ethics.** Discuss academic integrity and be sure that each group member commits to ethical research and the critical evaluation of sources. Each member should commit to checking over the final product to be sure that sources are appropriately documented. Rely on open, clear communication throughout the process of research and documentation so that you achieve accuracy and a shared understanding of how the text was composed, fact-checked, and edited.
+- **Standards.** Discuss together what “quality” and “success” mean to each of you: is it an A? Is it a project that takes risks? Is it consensus? Is it a collaborative process that is enjoyable? Is it the making of friends in a working group? How will you know when your product has reached your desired quality and is ready to be submitted?
 
 As you can see, this contract is not to be taken lightly: time and effort spent on a reliable contract are likely to save time and energy later. The contract acts as the spine of a group that is sensitive to differences of experience and opinion, and that aims to contribute to the intellectual growth of each of its members. While the contract should be unified by the time you’re done with it, allow space for group members to disagree about what is important---working with this disagreement will be good practice for you when it comes to composing the project itself. When it’s completed, be sure that each group member receives a copy of the contract. You should also give a copy to your teacher so that he/she has access in the event that you want your teacher to be involved in conflict resolution. Keep in mind, too, that the best contracts are used to define your responsibilities and enhance communication, not to hold over one another---your contract is a thoughtfully composed articulation of your goals, not a policing tool.
 
@@ -140,7 +108,7 @@ How do you begin? Let’s say your group has been asked to select a campus-wide 
 
 Much more than a pro-con list, the affinity diagram puts some multi-faceted wisdom into the decision-making by showing you the magnitude of your campus concerns (who is affected by the problem), the availability of sources to support your research, and the feasibility
 
-![An affinity diagram headed Campus Concerns. Four columns, one per concern, each a rounded box above the same four diamonds: who is affected, research sources, possible solutions, topic challenges.](assets/figure-p012-1.png)\
+![An affinity diagram headed Campus Concerns. Four columns, one per concern, each a rounded box above the same four diamonds: who is affected, research sources, possible solutions, topic challenges.](assets/figure-p012-1.png){width=312.2pt}\
 Fig. 1. Affinity diagram for deciding on a topic.
 
 of what needs to be done to remedy the problem. Filling in these categories above may help you to see more clearly what challenges may lie ahead for you if you decide to take on any one of these campus concerns. Thus, once you’ve enriched your diagram, you can begin to see together which topics have the most promise in terms of enjoyment, challenge, and sustainability. Moreover, as Green and Duerden found to be true for their students, don’t hesitate to give the diagram some time to “incubate” (4). That is, if class time is only an hour or so, get the diagram started, but check back in with group members later in the day, or even the next day. Talk to others, do some initial online research, let the ideas marinate so that you can best represent them in the diagram before you make a decision together about which topic you want to tackle.
@@ -165,27 +133,12 @@ So, what do you do? Dive into the argument? Maybe. In the middle of the conflict
 
 While you’ve worked hard to compose your group contract, it can be difficult to keep the elements of the contract in the forefront of your mind when you and your group members immerse yourselves in the project. Instead of moving the contract to the back burner, be sure to return to it once or twice throughout the project. In reflecting on collaborative work, one student in my class remarked, “People’s roles in the project, responsibilities, work done, that can all be adjusted, but when it is time to submit it you have no room to improvise.” The “adjustments” that this student refers to can happen when you and your group touch base with the goals you set from the beginning. You might also find that it’s useful to meet briefly as a group in a more informal setting, like a coffee shop, so that you can take a refreshing look at the status of the project so far. Specifically, you might examine the following aspects of your collaboration:
 
-• Revisit your goals. Is your composition heading in the right
-
-> direction?
-
-• Rate the overall effectiveness of communication. Call atten-
-
-> tion to any points of conflict and how you managed them.
-
-• Discuss the workload of tasks completed thus far. Has it been
-
-> fair?
-
-• Measure the quality of the work you think the group is doing
-
-> thus far.
-
-• Remind yourselves of past and future deadlines. Do they need
-
-> to be revised?
-
-• Raise any individual concerns you may have.
+- Revisit your goals. Is your composition heading in the right direction?
+- Rate the overall effectiveness of communication. Call attention to any points of conflict and how you managed them.
+- Discuss the workload of tasks completed thus far. Has it been fair?
+- Measure the quality of the work you think the group is doing thus far.
+- Remind yourselves of past and future deadlines. Do they need to be revised?
+- Raise any individual concerns you may have.
 
 If this extra step seems like more work, consider the possibility that as you push forward with the project, your goals may change and you may need to revise your contract. This step acts as a process of checks and balances that helps you to confirm your larger goal of creating a healthy, productive, enjoyable collaboration.
 
@@ -201,23 +154,12 @@ That’s it, right? On to the next thing? Not yet. Too often, we progress from p
 
 Less morbid than it sounds, the “post-mortem” is an activity that you are likely to see in the professional world, and it involves looking back on the processes used to design/write/build the project, and reflecting on your successes, failures, and personal perspectives on the process in general. For many professionals, it is an invaluable component in understanding what does and does not work as they think about future endeavors. With truly complicated endeavors like collaboration, a post-mortem can help to give you insight that you can only get once you’re on the other side of your project. Here are some guiding questions:
 
-• Was your project a success? If so, why? If not, why?
-
-• What were some of the most poignant lessons you learned
-
-> about yourself?
-
-• What surprised you about this collaboration?
-
-• What might you have done differently?
-
-• In what ways did this collaboration change or maintain your
-
-> perceptions of collaborative work?
-
-• How would you instruct someone else in the process of col-
-
-> laboration?
+- Was your project a success? If so, why? If not, why?
+- What were some of the most poignant lessons you learned about yourself?
+- What surprised you about this collaboration?
+- What might you have done differently?
+- In what ways did this collaboration change or maintain your perceptions of collaborative work?
+- How would you instruct someone else in the process of collaboration?
 
 Once you’ve done your own reflecting, take your observations back to your group, and discuss together what you’ve concluded about the process. Not only does this final step bring some healthy closure to the project, but it also opens up opportunities for resolution of lingering conflict, mutual recognition of your accomplishments, and, for those of you who’ve got an especially good thing going with your work, a conversation about possibly taking your project beyond the classroom.
 
@@ -227,39 +169,25 @@ Does it really make a difference to do all of this prep-work and strategizing an
 
 In my survey, I asked them,
 
-• How would you rate the importance of collaboration in the
-
-> university classroom?
-
-• What do you think are the most important ingredients for
-
-> successful collaboration?
-
-• Did this collaborative project change the way you viewed col-
-
-> laboration before?
-
-• How will you approach collaborative work in future academic
-
-> and professional endeavors?
-
-• How would you advise entering college students to approach
-
-> collaborative work?
+- How would you rate the importance of collaboration in the university classroom?
+- What do you think are the most important ingredients for successful collaboration?
+- Did this collaborative project change the way you viewed collaboration before?
+- How will you approach collaborative work in future academic and professional endeavors?
+- How would you advise entering college students to approach collaborative work?
 
 Despite even the most negative of experiences some students described before they began their group work, a majority of those who completed the survey rated collaboration as either “very important” or “extremely important.” What’s more, several of the students’ responses emphasized the goals behind collaboration, and many who were initially concerned about group work came to see collaboration more positively than they had before. Take a look at what some of my students wrote:
 
-> *At first I felt like learning to work with someone really didn’t* *matter. I was fine doing the work on my own. I learned in my* *project that it is indeed very important.*
+> *At first I felt like learning to work with someone really didn’t matter. I was fine doing the work on my own. I learned in my project that it is indeed very important.*
 
-> *I believe the collaborating in a university classroom is important* *because it prepares you for the difficulties that you will have to* *face with collaboration in the work field in the future. Having* *experienced many obstacles and difficulties while working with* *assigned partners and group members I know that learning to* *resolve these issues is a social skill that will be extremely helpful* *in the future.*
+> *I believe the collaborating in a university classroom is important because it prepares you for the difficulties that you will have to face with collaboration in the work field in the future. Having experienced many obstacles and difficulties while working with assigned partners and group members I know that learning to resolve these issues is a social skill that will be extremely helpful in the future.*
 
-> *Integral to the collaboration process is being able to understand* *one another, and have the patience to see what others are saying.*
+> *Integral to the collaboration process is being able to understand one another, and have the patience to see what others are saying.*
 
-> *I feel that the most important ingredients for successful collaboration are communication, as well as compensation. Group members must be sure to communicate amongst themselves---relay* *problems, conflicts, concerns, and comments amongst each other.* *Moreover, if a given group member is having trouble completing* *his/her part, then the remaining members must at least make an* *effort to help the troubled group member.* *I thought that the most important parts were an ability to listen* *to your peers and to also find a way to organize the group such* *that each person contributed to the discussion.*
+> *I feel that the most important ingredients for successful collaboration are communication, as well as compensation. Group members must be sure to communicate amongst themselves---relay problems, conflicts, concerns, and comments amongst each other. Moreover, if a given group member is having trouble completing his/her part, then the remaining members must at least make an effort to help the troubled group member. I thought that the most important parts were an ability to listen to your peers and to also find a way to organize the group such that each person contributed to the discussion.*
 
-> *One aspect that can make everything a lot easier is organization.* *When you are organized, you save time, and everyone is able to be* *on the same page. The [project] gave the opportunity for students* *to get organized and figure how the group is going to function.*
+> *One aspect that can make everything a lot easier is organization. When you are organized, you save time, and everyone is able to be on the same page. The [project] gave the opportunity for students to get organized and figure how the group is going to function.*
 
-> *I think when you collaborate on a project it is not always going* *to work perfectly with people who have the same ideas as you. In* *order to be successful you all need to be able to negotiate and work* *together for a common goal.*
+> *I think when you collaborate on a project it is not always going to work perfectly with people who have the same ideas as you. In order to be successful you all need to be able to negotiate and work together for a common goal.*
 
 Communication, structure, negotiation, organization, deadlines. These aspects stand out for these students as some of the most important elements of successful collaboration. While they may seem like common sense, you probably know by now how challenging it can be try to juggle all of these conceptual balls in the air when you don’t have a mindful structure to guide you. The invention, management, and reflection tools we’ve talked about in this chapter can help to form the backbone of a creative, communicative, and rewarding collaboration.
 
@@ -285,12 +213,12 @@ Bruffee, Kenneth. “Collaborative Learning and the ‘Conversation of Mankind.�
 
 Green, Meredith, and Sarah Duerden. “Collaboration, English Composition, and the Engineering Student: Constructing Knowledge in the Integrated Engineering Program.” *Proceedings of the 26th Annual Frontiers in Education* 1 (1996): 3--6. Web. 15 Sept. 2010.
 
-Howard, Rebecca Moore. “Collaborative Pedagogy.” *A Guide to Composition* *Pedagogies.* Ed. Gary Tate, Amy Rupiper, and Kurt Schick. New York: Oxford UP, 2001. Print.
+Howard, Rebecca Moore. “Collaborative Pedagogy.” *A Guide to Composition Pedagogies.* Ed. Gary Tate, Amy Rupiper, and Kurt Schick. New York: Oxford UP, 2001. Print.
 
 Ingalls, Rebecca. “Collaborative Work in the Composition Classroom.” Survey. 10 Aug. 2009. 31 Aug. 2009.
 
 Norman, Philip. *John Lennon: The Life.* New York: Harper Collins, 2008. Print.
 
-Sheff, David. *All We Are Saying: The Last Major Interview with John Lennon* *and Yoko Ono.* New York: St. Martin’s Press, 2000. Print.
+Sheff, David. *All We Are Saying: The Last Major Interview with John Lennon and Yoko Ono.* New York: St. Martin’s Press, 2000. Print.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.

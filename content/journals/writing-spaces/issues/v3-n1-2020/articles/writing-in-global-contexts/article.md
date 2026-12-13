@@ -4,33 +4,33 @@ author:
 - name: Kirk St.Amant
 abstract: The international spread of online access means we live in an increasingly interconnected world. This situation means our students will likely write for audiences in different parts of the globe. Writing for such diverse audiences means addressing different contexts affecting how individuals perceive texts. Writing students can benefit from approaches that help them understand the reading expectations of other cultures. This chapter introduces the *globalized rhetoric* approach of identifying the reading expectations of other cultures and overviews how students can use this method to analyze audience expectations among different cultures when composing for them.
 short-title: Writing in Global Contexts
-short-authors: St.Amant
+short-authors: Kirk St.Amant
 volume: 3
 year: 2020
-start-page: 129
+start-page: 147
 chapter-number: 10
 source-file: stamant.pdf
 volume-title: Writing Spaces 3
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 160
 ---
-
 # Introduction
 
-The international spread of online access means we live in an increasingly interconnected global environment.* These connections encompass almost every aspect of life, from business and economic developments to social and political discussions to entertainment and leisure activities. This means you might one day find yourself writing for audiences located in different nations or from other parts of the globe. Your audience will comprise individuals who will likely come from different cultures or groups
-
-with different values, beliefs, and expectations from yours. These cultural factors can affect how these individuals perceive and respond to the ideas you share with them through writing. The better you understand these dynamics, the more effectively you can compose texts that convey information to individuals from other cultures.
+The international spread of online access means we live in an increasingly interconnected global environment.[^licence] These connections encompass almost every aspect of life, from business and economic developments to social and political discussions to entertainment and leisure activities. This means you might one day find yourself writing for audiences located in different nations or from other parts of the globe. Your audience will comprise individuals who will likely come from different cultures or groups with different values, beliefs, and expectations from yours. These cultural factors can affect how these individuals perceive and respond to the ideas you share with them through writing. The better you understand these dynamics, the more effectively you can compose texts that convey information to individuals from other cultures.
 
 # Composing across Cultural Contexts
 
 This international environment changes the composition context. While you might have written for different audiences before, chances are they came from the same culture as you. This means you could draw from a common set of cultural understandings---from historical examples to discussions of fundamental social concepts---to compose texts for these readers. Different cultures, however, can have different perspectives on everything from what constitutes a valid topic for a composition to how one should introduce and discuss certain subjects in a text. The better you understand such factors, the more effectively you can compose texts for audiences located in different parts of the globe.
 
-Let’s be honest: composing for audiences from other cultures can feel daunting. It’s not an easy situation to address, and it takes time to develop the understanding needed to do it effectively. After all, cultures can have nuanced expectations of what constitutes an effective text. The *globalized* *rhetoric approach* can help you identify such factors and compose texts that better meet the expectations of audiences from other cultures.
+Let’s be honest: composing for audiences from other cultures can feel daunting. It’s not an easy situation to address, and it takes time to develop the understanding needed to do it effectively. After all, cultures can have nuanced expectations of what constitutes an effective text. The *globalized rhetoric approach* can help you identify such factors and compose texts that better meet the expectations of audiences from other cultures.
 
 Globalized rhetoric involves understanding:
 
-> • The culture of the audience for which you are writing • The genre you are writing in when sharing information with that cultural audience
+- The culture of the audience for which you are writing
+- The genre you are writing in when sharing information with that cultural audience
 
 In this essay, you’ll learn how to use globalized rhetoric to understand the ways cultural factors affect the expectations groups associate with an effective text. This approach focuses on *usability*. Specifically, it helps you create texts a cultural audience can use to achieve a particular objective---the reason for which they are reading that text.
 
@@ -38,11 +38,13 @@ In this essay, you’ll learn how to use globalized rhetoric to understand the w
 
 Globalized rhetoric focuses on three things:
 
-> • Rhetoric: How individuals organize information so an audience can use it • Audience: The people who use/read texts in order to perform a task • Genre: The formats into which documents are organized for effective use (St.Amant, “Globalizing” 50-51)
+- Rhetoric: How individuals organize information so an audience can use it
+- Audience: The people who use/read texts in order to perform a task
+- Genre: The formats into which documents are organized for effective use (St.Amant, “Globalizing” 50-51)
 
 By addressing these factors, you can create texts a particular cultural audience can use in the context of their culture. The process involves asking certain questions in a particular order. The resulting answers can help you compose texts that meet the reading preferences and usability expectations of different cultural audiences.
 
-# Question 1: Who is your audience/for what culture are you writing?
+## Question 1: Who is your audience/for what culture are you writing?
 
 All cultures have *rhetorical expectations*. The members of a culture generally expect messages to be structured in certain ways and contain particular information to be considered credible or worth using (Campbell 36-44; Driskill 26-33). These expectations are deep-seated and exist beyond the language a person speaks. Thus, they affect how members of a culture view a message (i.e. whether it is credible and usable), regardless of the language it is in (Ulijn 80-81). This is important, for you might be using a common language---your native tongue---to craft messages for other cultures. But, doing so can lead to the assumption that strategies you use to present information in your own culture can be used with other cultures. That would be incorrect.
 
@@ -50,7 +52,7 @@ Here’s the issue: cultures can have different perceptions of what constitutes 
 
 Answering this initial question is the first step in the globalized rhetoric process of writing another culture. Cultures can have different expectations of how to use texts---differences that can cause misuse and miscommunication if not addressed. Once you know the cultural audience, you can use the following questions to learn about its rhetorical/reading expectations.
 
-# Question 2: What genre will you use to share information with that cultural audience?
+## Question 2: What genre will you use to share information with that cultural audience?
 
 Audiences rarely read randomly. Rather, they often use certain kinds of texts to achieve a particular objective. When you write for an audience from another culture, you are trying to produce a particular kind of text for that audience to use to achieve an objective. This factor of usability---or how easily individuals can use an item to achieve an objective---is central to determining rhetorical expectations.
 
@@ -58,7 +60,7 @@ Audiences rarely read randomly. Rather, they often use certain kinds of texts to
 
 This genre-purpose relationship is key to usability, since differing cultural expectations of genres and the uses associated with them tend to create challenges. That is because cultures can associate different purposes with a genre (Campbell 36-44). Some cultures, for example, might associate instructional manuals with a product’s marketing materials and expect manuals to contain information about the product’s technical specifications in addition to instructions on how to use the product. Other cultures, however, could consider the purpose of an instruction manual only to present information on how to use a product. For these individuals, the addition of non-instructional technical information might seem unnecessary or distracting. So, writing for the genre needs of another culture involves understanding what those needs are because they are connected to how individuals plan to use the related text. To understand those needs, you must answer a series of related questions.
 
-# Question 3: Does the genre actually exist (and is it used) in the culture of my audience?
+## Question 3: Does the genre actually exist (and is it used) in the culture of my audience?
 
 It is tempting to think because your culture uses a particular genre for sharing information that it exists in other cultures. This is not always the case (St.Amant, “Globalizing” 55-56). In fact, other cultures might not have or use the same genres that your culture does. Some, for example, prefer verbal interactions over written documentation to share information on different business activities (Woolever 56-57). As a result, the assumption you might need to use this genre to share information could be inaccurate depending on the culture of your audience.
 
@@ -66,7 +68,7 @@ Additionally, just because a genre exists in a culture does not mean members of 
 
 These factors are important. If not known or considered, you could spend a great deal of time and effort creating texts in a genre your intended audience does not use. For this reason, writing for other cultures involves determining if the culture for which you are writing uses a particular genre. If not, you need to consider what other genres that culture might use to share certain information (e.g., using face-to-face discussions vs. written contracts to establish business agreements). Then, you can do a deeper review of genres to determine if you are using them effectively to share ideas. This situation leads to another key question.
 
-# Question 4: If the genre exists, what purpose does the related culture associate with it?
+## Question 4: If the genre exists, what purpose does the related culture associate with it?
 
 The same genre might exist in another culture. That factor, however, does not mean the other culture associates a similar purpose with that genre, uses it the same way to achieve the same objective, or expects to encounter the same sort of information in it.
 
@@ -76,7 +78,7 @@ Writers who do not understand such differences in use might fail to address the 
 
 Should you discover a cultural audience associates a different purpose and use with a genre, you need to ask certain follow-up questions (see questions 5-7 here).
 
-# Question 5: What kinds of information does a cultural
+## Question 5: What kinds of information does a cultural
 
 # audience expect to encounter in that genre?
 
@@ -86,7 +88,7 @@ Failure to address such expectations can affect perceived usability in two ways.
 
 Determining what information to include or omit is not easy. Expectations can vary from culture to culture. Also, the topics your native culture associates with achieving a particular objective in a genre (e.g., forging long-term relationships via a business letter) are not necessarily the same topics other cultures associate with achieving that same purpose in that genre (Campbell 36-44). For this reason, you cannot assume you know what information to exclude or include in a genre when writing for another culture. (This essay’s next major section---“Researching Culture and Genre Expectations”---provides strategies for identifying these genre-related factors.)
 
-# Question 6: In what order do you need to present information in a genre?
+## Question 6: In what order do you need to present information in a genre?
 
 Cultures can have different expectations of the order in which one needs to present information in a genre for the related text to be considered credible (Driskill 28-29). Such factors reflect how the audience plans to use that text to achieve an objective. This means knowing the topics a cultural audience expects to encounter in a genre is not enough. Writers also need to know the sequence in which to present that information to make it usable for that audience. Failure to do so can cause confusion as audiences might consider essential information missing, only to find it at a later point in a text. Alternately, audiences might find certain information appears earlier than expected in a text; as such, they might not know how to contextualize that information because it appears in a sequence they are unfamiliar with and don’t know how to use. In either case, such aspects affect the ability of the audience to use the text quickly and easily to achieve an objective.
 
@@ -94,7 +96,7 @@ These factors can include everything from the overall organization of a document
 
 These organizational differences can affect other aspects associated with the usability of a text. For example, where in a text should a table of contents appear? Is it in the front of the text before the introduction/body text, or is it at the end of the text, after all of the body text in the entry? That factor can affect how individuals perceive a text (that is, something is missing or is out of order) or how they use it (they cannot find information because they cannot locate the table of contents). Outlining the organization of a text prior to writing it thus becomes a matter of organizing information in the format in which members of the intended cultural audience expect to encounter it. Doing so should include accounting for the specifics (how are transitions among topics done?) and the generalities (what should be included in the introduction section?) of overall documents and genres.
 
-# Question 7: What visual elements should be included and how?
+## Question 7: What visual elements should be included and how?
 
 Visual elements are often expected in certain texts so readers can use them as needed or expected. In some cases, they provide examples of what something should look like (for example, the tools used to assemble an item). In others, they illustrate how to perform a process (such as drawings showing how to perform the actions described in a text). As with other genre aspects, the use of visuals in a text and the connections of visuals to usability can vary from culture to culture (Kostelnick, “Cultural” 182-184; Kostelnick, “Seeing” 31-33). Creating credible and usable texts for a cultural audience thus involves understanding and addressing expectations associated with the use and organization of visuals as well as with those of words.
 
@@ -106,15 +108,16 @@ The nuances in such situations can be complex. Failing to address them can under
 
 Understanding the rhetorical and the usability expectations of other cultures is not easy. Like any writing project, it requires you to do initial research on your intended audience. When doing so, you need to remember:
 
-> • Collecting information directly from your audience is key; you need to interact with members of your intended cultural audience to get the answers to the questions noted here. • Cultures are not uniform; every culture contains different groups that have their own reading and communication preferences. You should never think, “I need to write a letter for individuals from culture X.” Rather, be as specific as possible when researching your audience---e.g., “I need to write for 18- to 21-year-old college students studying at public universities in culture X.”
+- Collecting information directly from your audience is key; you need to interact with members of your intended cultural audience to get the answers to the questions noted here.
+- Cultures are not uniform; every culture contains different groups that have their own reading and communication preferences. You should never think, “I need to write a letter for individuals from culture X.” Rather, be as specific as possible when researching your audience---e.g., “I need to write for 18- to 21-year-old college students studying at public universities in culture X.”
 
 Once you’ve identified the specific audience, you’ll need to interact with members of that group to identify their expectations of genres, usability, and writing. Sometimes, you can do this via face-to-face conversations with individuals from that cultural audience. In other cases, you might need to use online communication technologies like Skype or Google Hangouts to interact with these individuals.
 
-# Writing Research Questions
+## Writing Research Questions
 
 Regardless of how you interact with individuals, the overall research process is the same. It involves asking the following questions to members of the intended cultural audience:
 
-> • Question 1: Do you use [kind of genre] in your culture? (Next, see table 1.)
+- Question 1: Do you use [kind of genre] in your culture? (Next, see table 1.)
 
 Table 1. Questions to ask and answers to consider when writing research questions.
 
@@ -136,23 +139,27 @@ These questions allow you to collect information on cultural expectations of rhe
 
 Two relatively effective methods for collecting answers to these questions are interviews and focus groups, but you can also use a mixture of these two approaches.
 
-# Interviews
+## Interviews
 
 Interviews involve meeting one-on-one with members of a culture, asking individuals the questions noted in the previous table, and collecting and comparing responses to identify commonalities in the answers received. But it can be tricky to determine how many individuals to interview. While more is better, realities of time, availability, and access to people from other cultures can create limitations. As a general practice, consider the “rule of threes”:
 
-> • Responses from 1 person = personal opinion • Common responses from 2 people = could be a coincidence • Common responses from 3 or more people = likely indicates a trend
+- Responses from 1 person = personal opinion
+- Common responses from 2 people = could be a coincidence
+- Common responses from 3 or more people = likely indicates a trend
 
 Based on this approach, if you can interview three or more individuals from the intended audience, you can begin to collect the information needed to identify cultural rhetorical expectations for a genre.
 
-# Focus Groups
+## Focus Groups
 
 Focus groups involve getting 3-5 people from your intended audience in one place and asking them to respond, as a group, to these questions. The idea is, group interaction can prompt participants to talk through and better reflect on and remember expectations for credible and usable communication in a genre. Unlike individual interviews, focus groups allow you to collect information from multiple individuals relatively quickly. Conversely, group interactions can lead to “groupthink,” where the members of the group shift toward a group norm vs. individual preferences when conveying information. Ideally, you would use two or more focus groups comprised of 3-5 different people each time and compare responses across groups to identify trends. Achieving this objective, however, is a matter of the access you have to members of the intended audience and the time individuals have to meet as a group.
 
-# Mixed Methods
+## Mixed Methods
 
 You might also consider using *both* interviews and focus groups to collect information from the members of an audience. In this case, you could compare:
 
-> • Interview responses from different people to look for trends • Focus group responses for each group and across groups to look for trends • Interview trends with focus group trends to see if there are commonalities across both
+- Interview responses from different people to look for trends
+- Focus group responses for each group and across groups to look for trends
+- Interview trends with focus group trends to see if there are commonalities across both
 
 Drawing from both approaches allows you to compare responses collected in different contexts. Such comparisons can help determine if consistencies in rhetorical and usability expectations exist across individual responses and group replies.
 
@@ -170,7 +177,7 @@ By gaining direct answers to key questions, you can learn what other cultural gr
 
 # Works Cited
 
-Berkenkotter, Carol, and Thomas N. Huckin. *Genre Knowledge in Disciplinary* *Communication: Cognition/Culture/Power*. Routledge, 1995.
+Berkenkotter, Carol, and Thomas N. Huckin. *Genre Knowledge in Disciplinary Communication: Cognition/Culture/Power*. Routledge, 1995.
 
 Campbell, Charles P. “Rhetorical Ethos: A Bridge Between High-Context and Low-Context Cultures?” Niemeier, et al., pp. 31-47.
 
@@ -186,13 +193,13 @@ Kostelnick, Charles. “Seeing Difference: Teaching Intercultural Communication 
 
 Niemeier, Susanne, et al., editors. *The Cultural Context in Business Communication,* John Benjamins Publishing Company, 1998.
 
-St.Amant, Kirk. “Globalizing Rhetoric: Using Rhetorical Concepts to Identify and Analyze Cultural Expectations Related to Genres.” *Hermes - Journal of* *Language and Communication Studies,* vol. 37, 2006, pp. 47-66.
+St.Amant, Kirk. “Globalizing Rhetoric: Using Rhetorical Concepts to Identify and Analyze Cultural Expectations Related to Genres.” *Hermes - Journal of Language and Communication Studies,* vol. 37, 2006, pp. 47-66.
 
 ---. “Reconsidering Social Media for Global Contexts.” *Intercom,* April 2015, pp. 16-18.
 
 Ulijn, Jan M. “Translating the Culture of Technical Documents: Some Experimental Evidence.” *International Dimensions of Technical Communication*, edited by Deborah C. Andrews, Society for Technical Communication, 1996, pp. 69-86.
 
-Woolever, Kristin R. “Doing Global Business in The Information Age: Rhetorical Contrasts in the Business and Technical Professions.” *Contrastive Rhetoric* *Revisited and Redefined,* edited by Clayann Gilliam Panetta, Routledge, 2001, pp. 47-64.
+Woolever, Kristin R. “Doing Global Business in The Information Age: Rhetorical Contrasts in the Business and Technical Professions.” *Contrastive Rhetoric Revisited and Redefined,* edited by Clayann Gilliam Panetta, Routledge, 2001, pp. 47-64.
 
 # Teacher Resources for Writing in Global Contexts: Composing Usable Texts for Audiences from Different Cultures by Kirk St.Amant
 
@@ -200,7 +207,10 @@ Woolever, Kristin R. “Doing Global Business in The Information Age: Rhetorical
 
 Aspects of culture and composition are often addressed at one of three points in a writing course:
 
-> • When discussing global contexts of writing • When discussing writing for specific cultural audiences within the student’s own nation • When discussing online composition practices and the international access they allow • This essay can be taught when examining any or all of these areas. By focusing on rhetoric and its use in relation to culture, the article provides students with a mechanism for examining cultural reading and writing expectations in a variety of cross-cultural contexts. When teaching this overall area, instructors need to make students aware that: genre expectations are connected to the cultures using them vs. ° inherent to genres; and ° cultures are not monolithic entities, but are comprised of diverse groups.
+- When discussing global contexts of writing
+- When discussing writing for specific cultural audiences within the student’s own nation
+- When discussing online composition practices and the international access they allow
+- This essay can be taught when examining any or all of these areas. By focusing on rhetoric and its use in relation to culture, the article provides students with a mechanism for examining cultural reading and writing expectations in a variety of cross-cultural contexts. When teaching this overall area, instructors need to make students aware that: genre expectations are connected to the cultures using them vs. ° inherent to genres; and ° cultures are not monolithic entities, but are comprised of diverse groups.
 
 To this end, students need to learn the core idea that one doesn’t write for culture X, but one writes for audience Y in culture X.
 
@@ -218,8 +228,8 @@ To help students explore the ideas discussed in these entries, consider having t
 
 4. This essay discusses a particular approach to researching audiences from other cultures in order to create more effective texts for them. Do you think you could use this research approach when composing texts for readers from other cultures? Why or why not?
 
-5. Could the approach---both the overarching questions and related research process---be applied to understand audiences within your own culture? If yes, how? If not, why not? Examining these items can help students better reflect upon and con-
+5. Could the approach---both the overarching questions and related research process---be applied to understand audiences within your own culture? If yes, how? If not, why not?
 
-sider how to apply the ideas presented in the essay within the context of their own writing processes.
+Examining these items can help students better reflect upon and consider how to apply the ideas presented in the essay within the context of their own writing processes.
 
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and are subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and are subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

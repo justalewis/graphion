@@ -2,26 +2,25 @@
 title: Why Visit Your Campus Writing Center?
 author:
 - name: Ben Rafoth
-abstract: There is something about the experience of speaking with someone one-on-one---the facial expressions, enunciations, gestures---that makes us feel alive and energized.* Who we talk with can matter more than the topic itself, but either way most people love a good conversation. Among strangers traveling through an airport or waiting in a doctor’s office, words seem to gather like stones in a pool. People gravitate to conversations so naturally that they make time and travel far to experience them. When time is short and travel impractical, people buy conversations by the minute.
 short-title: Why Visit Your Campus Writing Center?
-short-authors: Rafoth
+short-authors: Ben Rafoth
 volume: 1
 year: 2010
-start-page: 147
+start-page: 146
 source-file: rafoth--why-visit-your-campus-writing-center.pdf
 volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 10
+start-page-locked: true
 ---
+There is something about the experience of speaking with someone one-on-one---the facial expressions, enunciations, gestures---that makes us feel alive and energized.[^licence] Who we talk with can matter more than the topic itself, but either way most people love a good conversation. Among strangers traveling through an airport or waiting in a doctor’s office, words seem to gather like stones in a pool. People gravitate to conversations so naturally that they make time and travel far to experience them. When time is short and travel impractical, people buy conversations by the minute.
 
 Conversation is the key idea behind writing centers, and it’s the number one reason why it pays to visit your campus writing center. Writing is too hard to do alone, and writing center tutors can help. I asked several tutors from different writing centers to tell me how students benefit from the writing center, and I hope you will find what they said as convincing as I did.
 
 # Talking It Up
 
-Every day, tens of thousands of students across the U.S. and around the world walk into (or go online for) their campus writing center, many
-
-for the first time. They usually say something like, “I need someone to look at my paper.” They don’t literally mean they want someone to look at the paper and that’s all. They want someone to spend time with them, read the paper carefully, show appreciation, and say what they think about it. They also don’t merely want to hear what a tutor thinks about the paper. They want to ask questions, explain what they’ve written, and see how the tutor reacts. They want a conversation that revolves around questions such as:
+Every day, tens of thousands of students across the U.S. and around the world walk into (or go online for) their campus writing center, many for the first time. They usually say something like, “I need someone to look at my paper.” They don’t literally mean they want someone to look at the paper and that’s all. They want someone to spend time with them, read the paper carefully, show appreciation, and say what they think about it. They also don’t merely want to hear what a tutor thinks about the paper. They want to ask questions, explain what they’ve written, and see how the tutor reacts. They want a conversation that revolves around questions such as:
 
 > What do you think about my paper? Is it any good? What do you think my instructor and my classmates will think about it? Does it need to be improved? And how would I go about that?
 
@@ -45,25 +44,11 @@ Daniel Phillips tutors in the Writing Studio at the Fashion Institute of Technol
 
 How does it happen, this conversation that leads to better writing? There are many ways, but it starts with getting ideas out of your head, through your lips, and into someone else’s head. When you verbalize something you have been thinking, several things happen:
 
-• You hear what you just said and how it sounds, as if you were
-
-> hearing someone else say it.
-
-• The tutor hears what you said, and you have to respect their
-
-> need to make sense of it.
-
-• Once you speak, you become motivated to listen to what the
-
-> other person says---because you started it.
-
-• Once you both speak, there is momentum to keep going and
-
-> to influence what comes next, or not. You can sit back, or disengage. It’s up to you.
-
-• Both of you have fired neurons in your brains that change
-
-> what is in your heads.
+- You hear what you just said and how it sounds, as if you were hearing someone else say it.
+- The tutor hears what you said, and you have to respect their need to make sense of it.
+- Once you speak, you become motivated to listen to what the other person says---because you started it.
+- Once you both speak, there is momentum to keep going and to influence what comes next, or not. You can sit back, or disengage. It’s up to you.
+- Both of you have fired neurons in your brains that change what is in your heads.
 
 Each of these has consequences for thinking and writing. Erica Bazemore, a tutor at the University of Iowa, pinpoints some of the consequences when she says: “I have had numerous occasions when I couldn’t quite put into words what I wanted to say, and it only took a conversation with a professor or a colleague in my department to help me put on to paper what I have been grappling with in my head.” Founded in 1934 by a professor of Communications, Iowa’s Writing Center may be the first center in the nation. Working at a place with such a long and distinguished history of helping students to write, Erica understands the relationship between conversation and writing.
 
@@ -85,25 +70,21 @@ For many people, the hardest part is showing their writing to someone else.
 
 According to a popular website for health information, WebMD (http://www.webmd.com/anxiety-panic/guide/mental-health-socialanxiety-disorder), the most common situations in which people feel anxiety due to potentially negative judgments from others are:
 
-• Eating or drinking in front of others
-
-• Being the center of attention
-
-• Interacting with people, including dating or going to parties
-
-• Asking questions or giving reports in groups
-
-• Using public toilets
-
-• Talking on the telephone
-
-• Writing or working in front of others
+- Eating or drinking in front of others
+- Being the center of attention
+- Interacting with people, including dating or going to parties
+- Asking questions or giving reports in groups
+- Using public toilets
+- Talking on the telephone
+- Writing or working in front of others
 
 Most people are okay with toilets and telephones, but who hasn’t experienced writing anxiety? The important thing is to reduce the feeling of vulnerability. Here is the University of Iowa’s Erica Bazemore again:
 
 > The ability to share something as personal as a piece of writing can be a daunting task for some students, but getting into the habit of not only sharing writing, but having someone respond to it can help to make someone a more confident writer. In addition, face-to-face communication through writing and speaking can help people develop effective ways of self-expression and comfortable ways of communicating with each other. Our society is becoming increasingly less personal on the level of language and through our daily interactions, but writing centers have a built-in mechanism to counter this trend. The writing center is a place for taking the abstract and making it concrete. It is a place for collaboration, sharing, expression, and empowerment.
 
-For a few students, visiting a writing center feels like admitting they are not good enough to be in the course they’re taking. I spoke to one of the graduate student tutors in my writing center, Motasim Almwaja, an excellent writer from Jordan who is cautious about what he says and writes in front of his friends from the Middle East because he does not want to appear foolish. (He had to remind me that even in soccer, accepting defeat in his culture is not an option.) For him, strength vs. weakness is a matter of how you look at it. Motasim has worked very hard to perfect his English, constantly memorizing words and phrases and then using them when he speaks and writes. He points out that instead of admitting a weakness, going to the writing center shows strength and the resolve to work for what you want. the tutor is not going to laugh at your writing (unless you write comedy) or criticize your paper. They’ve seen it all and are not interested in judging you or your ideas. They will help you to discover something good about your writing that you can build on. They want to see you succeed because helping students to write is their job.
+For a few students, visiting a writing center feels like admitting they are not good enough to be in the course they’re taking. I spoke to one of the graduate student tutors in my writing center, Motasim Almwaja, an excellent writer from Jordan who is cautious about what he says and writes in front of his friends from the Middle East because he does not want to appear foolish. (He had to remind me that even in soccer, accepting defeat in his culture is not an option.) For him, strength vs. weakness is a matter of how you look at it. Motasim has worked very hard to perfect his English, constantly memorizing words and phrases and then using them when he speaks and writes. He points out that instead of admitting a weakness, going to the writing center shows strength and the resolve to work for what you want.
+
+When you share your writing with a tutor, you can be pretty sure the tutor is not going to laugh at your writing (unless you write comedy) or criticize your paper. They’ve seen it all and are not interested in judging you or your ideas. They will help you to discover something good about your writing that you can build on. They want to see you succeed because helping students to write is their job.
 
 # A Sense of Audience
 
@@ -119,24 +100,17 @@ I also heard from Marisa Martin, whose writing center shares its mission with he
 
 So why visit the writing center? If I had to boil down what I have tried to convey here, I would say students should visit the writing center because:
 
-• Writing isn’t easy and tutors can help. (It’s pretty basic.)
-
-• Tutors are able to discuss writing in a way that moves you for-
-
-> ward. They create idea-rich conversations.
-
-• Writing centers instill confidence that you are on the right
-
-> track, or help you get there if you’re not.
-
-• Writers need readers.
+- Writing isn’t easy and tutors can help. (It’s pretty basic.)
+- Tutors are able to discuss writing in a way that moves you forward. They create idea-rich conversations.
+- Writing centers instill confidence that you are on the right track, or help you get there if you’re not.
+- Writers need readers.
 
 I think these are sound reasons, but some readers may wonder why it has to be a writing center tutor and not a roommate or a gym buddy. Listen to Kelly Ruth Anderson, a tutor at the University of Iowa. I asked her the same question I asked the others, “Why do you believe students should visit the writing center?” For her answer, she posed a slightly different question: “Why do students visit the writing center?” She pointed out that what people should do and what they actually do are often quite different. I like her answer because it demonstrates one of the ways that tutors are trained to help writers: when given an assignment, they turn it to the writer’s advantage. Kelly told me:
 
-> Why *do* students visit the Writing Center? For all the wonderful talk about “becoming a better writer,” most of my tutees visit the WC---at least initially---out of a sense of real and tangible need. *My teacher* *said that I need better transitions. English isn’t my first* *language, and I need help with grammar. I need an* *“A”---how can I get an A on this paper?* And I’m not sure that I can blame students for acting out of these specific needs---we seem to be a pretty results-driven society, and many students overlook the role that writing can play in their future lives. (So why bother with some lofty, perhaps seemingly insurmountable, goal like “becoming a better writer”?) In other words, I can give students the “real” reason to visit the Writing Center---to become a better writer---but I’m not sure that answer will *actually get them to visit the writing Center.*
+> Why *do* students visit the Writing Center? For all the wonderful talk about “becoming a better writer,” most of my tutees visit the WC---at least initially---out of a sense of real and tangible need. *My teacher said that I need better transitions. English isn’t my first language, and I need help with grammar. I need an “A”---how can I get an A on this paper?* And I’m not sure that I can blame students for acting out of these specific needs---we seem to be a pretty results-driven society, and many students overlook the role that writing can play in their future lives. (So why bother with some lofty, perhaps seemingly insurmountable, goal like “becoming a better writer”?) In other words, I can give students the “real” reason to visit the Writing Center---to become a better writer---but I’m not sure that answer will *actually get them to visit the writing Center.*
 
 Kelly eventually answered the question I had asked, but first she said something she felt was just as important. This was a wise move, one that elevated her idea and made it memorable. Kelly knew what I had asked, but first she told me what I needed to hear. Writing center tutors do the same thing, and Kelly’s response is a reflection of this. Tutors and teachers know that everybody wants to receive good grades on their papers. But grades are the end product of what you do to earn them. If Kelly were your tutor and you didn’t know what to write in response to a question on an assignment, she could help you to see the question in a different light that would show you a different path to take. She cannot give you the A you want, but she can give you the idea you need.
 
 Learning to write is not a uniformly warm fuzzy experience, but it can lead to some of the best encounters you will have in school---with tutors in the writing center who are there just to help.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces. org/terms-of-use.

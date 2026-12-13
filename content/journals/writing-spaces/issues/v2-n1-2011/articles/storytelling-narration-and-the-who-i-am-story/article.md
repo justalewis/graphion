@@ -2,48 +2,48 @@
 title: Storytelling, Narration, and the “Who I Am” Story
 author:
 - name: Catherine Ramsdell
-abstract: '*Green Eggs and Ham was the story of my life. I wouldn’t eat a*'
 short-title: Storytelling, Narration, and the “Who I Am” Story
-short-authors: Ramsdell
+short-authors: Catherine Ramsdell
 volume: 2
 year: 2011
-start-page: 267
+start-page: 270
 source-file: ramsdell--storytelling-narration.pdf
 volume-title: Writing Spaces 2
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 17
+start-page-locked: true
 ---
 
-*thing when I was a kid, but Dr. Seuss inspired me to try cauli-*
+::: {.epigraph}
+*Green Eggs and Ham was the story of my life. I wouldn’t eat a thing when I was a kid, but Dr. Seuss inspired me to try cauliflower!*
 
-*flower!*
+*---Jim Carrey*
+:::
 
-> *---Jim Carrey*
-
+::: {.epigraph}
 *It’s all storytelling, you know. That’s what journalism is all about.*
 
-> *---Tom Brokaw*
+*---Tom Brokaw*
+:::
 
-*People have forgotten how to tell a story. Stories don’t have a*
+::: {.epigraph}
+*People have forgotten how to tell a story. Stories don’t have a middle or an end any more. They usually have a beginning that never stops beginning.*
 
-*middle or an end any more. They usually have a beginning that*
-
-*never stops beginning.*
-
-> *---Steven Spielberg*
+*---Steven Spielberg*
+:::
 
 # Introduction
 
-Are stories just a form of entertainment---like movies, television shows, books, and video games?* Or are they something more? This chapter takes the stance that stories are a fundamental and primary form of communication, and without them, we would lose an important way to teach our children, to train our employees, to sell our products, and to make information memorable to those of any age.
+Are stories just a form of entertainment---like movies, television shows, books, and video games?[^licence] Or are they something more? This chapter takes the stance that stories are a fundamental and primary form of communication, and without them, we would lose an important way to teach our children, to train our employees, to sell our products, and to make information memorable to those of any age.
 
-Consider a Jewish story Annette Simmons references in her book *The Story Factor: Inspiration, Influence, and Persuasion Through the Art* *of Storytelling:*
+Consider a Jewish story Annette Simmons references in her book *The Story Factor: Inspiration, Influence, and Persuasion Through the Art of Storytelling:*
 
 > Truth, naked and cold, had been turned away from every door in the village. Her nakedness frightened the people. When Parable found her she was huddled in a corner, shivering and hungry. Taking pity on her, Parable gathered her up and took her home. There, she dressed Truth in story, warmed her and sent her out again. Clothed in story, Truth knocked again at the doors and was readily welcomed into the villagers’ houses. They invited her to eat at their tables and warm herself by their fires. (27)
 
 Certainly stories can be a form of entertainment---a book to curl up with on a cold rainy afternoon, a movie to share with a best friend, a video game to conquer---but stories can also be much more and, as will be discussed at the end of the chapter, today stories can be found just about anywhere. Furthermore, because stories can be found anywhere from a movie theatre to a corporate boardroom, everyone should know how to tell a good story.
 
-In her book, *The Story Factor: Inspiration, Influence, and Persuasion* *Through the Art of Storytelling,* Simmons talks about seven different kinds of stories everyone should learn how to tell. One of them is the “Who I Am” story. Simply put, a Who I Am story shows something about its author, and this type of story fits into the genre of memoir or creative nonfiction. Here is an example from Simmons’ book:
+In her book, *The Story Factor: Inspiration, Influence, and Persuasion Through the Art of Storytelling,* Simmons talks about seven different kinds of stories everyone should learn how to tell. One of them is the “Who I Am” story. Simply put, a Who I Am story shows something about its author, and this type of story fits into the genre of memoir or creative nonfiction. Here is an example from Simmons’ book:
 
 > Skip looked into the sea of suspicious stockholders and wondered what might convince them to follow his leadership. He was 35, looked 13 and was third generation rich. He could tell they assumed he would be an unholy disaster as a leader. He decided to tell them a story. “My first job was drawing the electrical engineering plans for a boat building company. The drawings had to be perfect because if the wires were not accurately placed *before* the fiberglass form was poured, a mistake might cost a million dollars, easy. At 25, I already had two masters’ degrees. I had been on boats all my life and frankly, I found drawing these plans a bit . . . mindless. One morning I got a call *at home* from a $6/hour worker asking me ‘are you sure this is right?’ I was incensed. Of course I was *sure*---‘just pour the damn thing.’ When his supervisor called me an hour later and woke me up *again* and asked ‘are you sure this is right?’ I had even less patience. ‘I said I was sure an hour ago and I’m still sure.’ It was the phone call from the president of the company that finally got me out of bed and down to the site. If I had to hold these guys by the hand, so be it. I sought out the worker who had called me first. He sat looking at my plans with his head cocked to one side. With exaggerated patience I began to explain the drawing. But after a few words my voice got weaker and *my* head started to cock to the side as well. It seems that I had (being left-handed) transposed starboard and port so that the drawing was an exact mirror image of what it should have been. *Thank God* this $6/hour worker had caught my mistake before it was too late. The next day I found this box on my desk. The crew bought me a remedial pair of tennis shoes for future reference. Just in case I got mixed up again---a red left shoe for port, and a green right one for starboard. These shoes don’t just help me remember port and starboard. They help me remember to listen even when I think I know what’s going on.” As he held up the shoebox with one red and one green shoe, there were smiles and smirks. The stockholders relaxed a bit. If this young upstart had already learned this lesson about arrogance, then he might have learned a few things about running companies, too. (1--2)
 
@@ -63,7 +63,7 @@ In the forty-five years since Barthes penned this passage, nearly every book on 
 
 Whether authors quote Barthes directly or voice the same sentiment in their own words, one of the few things almost all authors, scholars, and critics can agree on is that narrative is part of humankind, it always has been, and it always will be.
 
-Of course, what Barthes and Herman call narration, many, myself included, call story. H. Porter Abbott notes in *The Cambridge Introduction to Narrative,* “Many speakers of English grow up using story to mean what we [Abbott and Barthes among others] are referring to here as a narrative” (16). Technically, however, there are some differences between the words “story” and “narrative.” In his book *The Classical* *Plot and Invention of Western Narrative,* N. J. Lowe talks about these differences using the terms *fabula* and *sjuzhe*t:
+Of course, what Barthes and Herman call narration, many, myself included, call story. H. Porter Abbott notes in *The Cambridge Introduction to Narrative,* “Many speakers of English grow up using story to mean what we [Abbott and Barthes among others] are referring to here as a narrative” (16). Technically, however, there are some differences between the words “story” and “narrative.” In his book *The Classical Plot and Invention of Western Narrative,* N. J. Lowe talks about these differences using the terms *fabula* and *sjuzhe*t:
 
 > This distinction is a cornerstone of modern narrative theory, even though there has been huge disagreement over the precise definition of the two terms and the boundary between them, and scarcely less over how to present them in English. *Fabula* (in English, usually ‘story’) is the series of events the work recounts, but imagined stripped of all the artifices of storytelling: a series of actual events in their natural order, in what merely happens to be a fictional world. In contrast, *sjuzhet* is the account of those same events that we actually get, reordered and reshaped in the process of telling to reach and affect the audience or reader in a particular and deliberate way. (5)
 
@@ -111,17 +111,12 @@ Once you have a characteristic in mind, keep brainstorming and think of one spec
 
 Once you have the topic, just start writing. Writing a story is not like baking a cake---there is no formula or recipe that guarantees a perfect story. But here are some steps to consider:
 
-1. Ask some questions about the event you are going to write about. When did this event take place? What are the starting and ending points? Where did this event take place? Who was there? Was there a conflict? A resolution?
-
-2. Write down everything you remember. Of course, there are numerous ways to write a first draft, but for a Who I Am story, simply writing down everything you remember about the event is a good place to start. Usually, it is better to have more writing than what you need. So start by writing everything down in chronological order. Do not worry about any rhetorical strategies or making it sound good. Think about the concept of *fabula* and just write down the entire series of events or actions.
-
-3. Go do something else. Once you have the entire story written down, set it aside. Go take a nap or play with your dog, and come back to the story later. Then reread it and see if you left anything out. Time permitting, go through this process of putting the story aside and then rereading it several times.
-
-4. Summarize the main point of the story in one or two sentences. Go through the story and eliminate everything that does not relate to this main point. Do not worry about length right now. Focus on quality and creating a unified story.
-
-5. Think about creating a dominant impression. Is the story sad, thoughtful, sarcastic, or humorous? If you have trouble deciding on a dominant impression, think about setting the story to music. What song would you pick---Mozart’s “Moonlight Sonata,” something by the Violent Femmes, a sultry jazz tune---and what emotion does this song conjure up?
-
-6. Keeping the main point and dominant impression in mind, add details and expand the most important parts of your story. Real time should now become narrative time. Add concrete details and imagery. Imagine the different senses to which the story could appeal. We are a very visual culture, but go beyond describing what things look like---consider incorporating smells or sounds. Think about the way something feels when touched. Also think about how these details can help draw a reader in. Consider this an example from a student’s Who I Am story:
+1.  **Ask some questions about the event you are going to write about.** When did this event take place? What are the starting and ending points? Where did this event take place? Who was there? Was there a conflict? A resolution?
+2.  **Write down everything you remember.** Of course, there are numerous ways to write a first draft, but for a Who I Am story, simply writing down everything you remember about the event is a good place to start. Usually, it is better to have more writing than what you need. So start by writing everything down in chronological order. Do not worry about any rhetorical strategies or making it sound good. Think about the concept of *fabula* and just write down the entire series of events or actions.
+3.  **Go do something else.** Once you have the entire story written down, set it aside. Go take a nap or play with your dog, and come back to the story later. Then reread it and see if you left anything out. Time permitting, go through this process of putting the story aside and then rereading it several times.
+4.  **Summarize the main point of the story in one or two sentences.** Go through the story and eliminate everything that does not relate to this main point. Do not worry about length right now. Focus on quality and creating a unified story.
+5.  **Think about creating a dominant impression.** Is the story sad, thoughtful, sarcastic, or humorous? If you have trouble deciding on a dominant impression, think about setting the story to music. What song would you pick—Mozart’s “Moonlight Sonata,” something by the Violent Femmes, a sultry jazz tune—and what emotion does this song conjure up?
+6.  **Keeping the main point and dominant impression in mind, add details and expand the most important parts of your story.** Real time should now become narrative time. Add concrete details and imagery. Imagine the different senses to which the story could appeal. We are a very visual culture, but go beyond describing what things look like—consider incorporating smells or sounds. Think about the way something feels when touched. Also think about how these details can help draw a reader in. Consider this an example from a student’s Who I Am story:
 
 > At the beginning of every school year, I am obligated to introduce myself to a new sea of adolescent hormones swimming with impulsiveness, curiosity, and unfiltered tourette-like verbal ejaculations. Sure, I could stand before the little urchins, and with trident in hand, I could dictate the rules of my class and cast off a long list of life experiences that made me the immortal that stands before them or I could let them place their expectations upon me creating an environment of perceived equality. Being a believer in a democratic classroom, I always opt for the latter.
 
@@ -129,87 +124,32 @@ Look at the way this student builds on the details: the words “sea,” “swim
 
 The author of this story is a student, but she is also a middle-school teacher. The main point of the story is to show who she is as a teacher. Everything in this paragraph relates to that main point. We do not know the color of her hair, whether she is wearing a shirt or a sweater, or if she is tall or short. After all, none of these things relate to the point of this story. Great detail and description and emotions are very important to the Who I Am story. But they need to be the right details, descriptions, and emotions, and they need to be used at the right time.
 
-8. Make certain the story shows and does not tell. The ultimate success of the Who I Am story depends on how well you show, not tell, who you are (i.e. use more indirect characterization than direct characterization). Have faith in your words and in the story you are telling. Trust that the story works and do not end the story with a statement like “clearly this event shows that I am a trustworthy person.” Let the story do its job. Consider two more paragraphs from our middle-school teacher’s story:
+8.  **Make certain the story shows and does not tell.** The ultimate success of the Who I Am story depends on how well you show, not tell, who you are (i.e. use more indirect characterization than direct characterization). Have faith in your words and in the story you are telling. Trust that the story works and do not end the story with a statement like “clearly this event shows that I am a trustworthy person.” Let the story do its job. Consider two more paragraphs from our middle-school teacher’s story:
 
-On the first day of class last year, I allowed students to take
-
-seats at their leisure. I sat on my desk and when everyone was
-
-settled, I quietly commanded their attention by placing a large
-
-black top hat upon my head. Conversations abruptly stopped
-
-as my curious audience took notice. ‘If I were to say that hats
-
-are a metaphor for the different roles we play in our lives, what
-
-do you think that means?’ I was met with blank stares. ‘What
-
-if I said that I play many roles every day? I am a teacher, a
-
-mother, a daughter, a coworker, and a friend. Are the expecta-
-
-tions for those different roles the same or different?’ A hand
-
-raises and a girl with pale skin, lively eyes and thick auburn
-
-hair answers, ‘Of course they’re different. I don’t act the same
-
-around my friends as I do in front of my parents!’ She has a
-
-smug ‘as if’ expression.
-
-> ‘You’re absolutely right,’ I acknowledge. ‘Now what if I were
-
-to ask you to define the expectations of my role as your teach-
-
-er?’ Eyebrows rise as the class considers this. ‘I’m going to pass
-
-out sticky notes and I want each of you to write down a word or
-
-phrase that describes what my job is as your teacher. When you
-
-are done, I want you to place your note on the strip of blue pa-
-
-per that runs up the wall in the back of the room. Each of you
-
-should place your note above the note of the person that went
-
-before you so that we create a column of sticky notes. Does
-
-everyone understand?’ A thin-faced, black boy with large eyes
-
-and bright teeth pipes up, “So we get to tell you how to do your
-
-job?’ I thoughtfully pause before answering, ‘Well . . . yah!’
+> On the first day of class last year, I allowed students to take seats at their leisure. I sat on my desk and when everyone was settled, I quietly commanded their attention by placing a large black top hat upon my head. Conversations abruptly stopped as my curious audience took notice. ‘If I were to say that hats are a metaphor for the different roles we play in our lives, what do you think that means?’ I was met with blank stares. ‘What if I said that I play many roles every day? I am a teacher, a mother, a daughter, a coworker, and a friend. Are the expectations for those different roles the same or different?’ A hand raises and a girl with pale skin, lively eyes and thick auburn hair answers, ‘Of course they’re different. I don’t act the same around my friends as I do in front of my parents!’ She has a smug ‘as if’ expression.
+>
+> ‘You’re absolutely right,’ I acknowledge. ‘Now what if I were to ask you to define the expectations of my role as your teacher?’ Eyebrows rise as the class considers this. ‘I’m going to pass out sticky notes and I want each of you to write down a word or phrase that describes what my job is as your teacher. When you are done, I want you to place your note on the strip of blue paper that runs up the wall in the back of the room. Each of you should place your note above the note of the person that went before you so that we create a column of sticky notes. Does everyone understand?’ A thin-faced, black boy with large eyes and bright teeth pipes up, “So we get to tell you how to do your job?’ I thoughtfully pause before answering, ‘Well . . . yah!’
 
 What do we learn about the author from reading this passage? What kind of teacher is she? We could describe her as creative, brave, caring, and dedicated. We could decide that she is not afraid to take some risks. We know that she loves her job. Does she directly state any of these things? No. But her story shows that she is all of these things.
 
-9. Look at the introduction of your story. Will it grab a reader’s attention? Think about sitting in a doctor’s office or waiting for your car to be repaired. You pick up a magazine and start to thumb through it. How long do you give an article to grab your attention before turning the page? Some people flip to the next page if the title of the article does not interest them; other more generous readers will read the first sentence or two before deciding to continue reading or to move on to the next page. Something in the opening paragraph, hopefully in the first sentence or two, should grab the reader and make him or her want to read on. Here is an example from another student’s Who I Am story:
+9.  **Look at the introduction of your story.** Will it grab a reader’s attention? Think about sitting in a doctor’s office or waiting for your car to be repaired. You pick up a magazine and start to thumb through it. How long do you give an article to grab your attention before turning the page? Some people flip to the next page if the title of the article does not interest them; other more generous readers will read the first sentence or two before deciding to continue reading or to move on to the next page. Something in the opening paragraph, hopefully in the first sentence or two, should grab the reader and make him or her want to read on. Here is an example from another student’s Who I Am story:
 
 > I thought by the time I was thirty I would know what I wanted to be when I grew up. But here I am on the eve of my thirty-first birthday, and I am still searching, searching for where I fit into the world, amidst all the titles I have been given such as Sydney’s Mom, Tripp’s Wife, and Janice’s Daughter. Then there are all the roles I play: maid, chef, bookkeeper, personal shopper, and teacher. Of course that’s just what I do and who I do it for. The real question remains, when you take all of that away, who am I?
 
-This is the first paragraph of the student’s Who I Am essay, and it does several things nicely. The conversational tone draws us in. We almost feel as if we are getting to peek inside the author’s head. “Tripp’s Wife,” “Janice’s Daughter,” “chef,” “personal shopper” are lovely specifics, and equally important, these are specifics to which most people can relate. Perhaps we are Bob’s son or Suzie’s boyfriend instead of a daughter or a wife, but we can still see the similarities between the author’s life and our own. And because of that, we want to know how she answers the question “who am I?” 10. Treat this story like any other paper. Have a solid organizational scheme (chronological often works well), keep one main idea per paragraph, use transitional phrasing, vary the sentence structure, and make sure the ideas flow into each other. Reflect on word choice and particularly verb choices. Just think, for example, of all the different synonyms for the word walk. A character could strut, saunter, stroll, sashay, or skip. She could mosey, meander, or march. Powerful verbs are a great way to add panache and detail to a story without making it wordy or slowing the pace.
+This is the first paragraph of the student’s Who I Am essay, and it does several things nicely. The conversational tone draws us in. We almost feel as if we are getting to peek inside the author’s head. “Tripp’s Wife,” “Janice’s Daughter,” “chef,” “personal shopper” are lovely specifics, and equally important, these are specifics to which most people can relate. Perhaps we are Bob’s son or Suzie’s boyfriend instead of a daughter or a wife, but we can still see the similarities between the author’s life and our own. And because of that, we want to know how she answers the question “who am I?” **10. Treat this story like any other paper.** Have a solid organizational scheme (chronological often works well), keep one main idea per paragraph, use transitional phrasing, vary the sentence structure, and make sure the ideas flow into each other. Reflect on word choice and particularly verb choices. Just think, for example, of all the different synonyms for the word walk. A character could strut, saunter, stroll, sashay, or skip. She could mosey, meander, or march. Powerful verbs are a great way to add panache and detail to a story without making it wordy or slowing the pace.
 
-11. Proofread, edit, and proofread again. Give the story to a friend and ask them to read it. Do not tell them what the paper is about or what you are trying to accomplish. Instead just ask them what they learned or what three words they would use to describe your story.
-
-12. And the last bit of advice---have fun. The best storytellers enjoy telling stories. When you are telling a story, pick a story that matters to you and a story that you really want to share. Let your love for that story come through, and let others see you through your story.
+11. **Proofread, edit, and proofread again.** Give the story to a friend and ask them to read it. Do not tell them what the paper is about or what you are trying to accomplish. Instead just ask them what they learned or what three words they would use to describe your story.
+12. **And the last bit of advice—have fun.** The best storytellers enjoy telling stories. When you are telling a story, pick a story that matters to you and a story that you really want to share. Let your love for that story come through, and let others see you through your story.
 
 # Looking Forward: Storytelling in the Professional World
 
 As mentioned in the introduction of this chapter, storytelling is not just for entertainment anymore. It’s not just a mindless academic exercise either; storytelling is quickly becoming a cornerstone of the nonprofit and corporate worlds. Storytelling can be a part of corporate training, public relations, politics, journalism, and of course, the two industries we are going to focus on: grantwriting and advertising.
 
-Cheryl Clarke’s book *Storytelling for Grantseekers: A Creative Guide* *to Nonprofit Fundraising* has been highly praised by both grantwriters and grant readers. For decades grants have been notoriously boring---both to write and to read. Clarke’s book is starting to change all that.
+Cheryl Clarke’s book *Storytelling for Grantseekers: A Creative Guide to Nonprofit Fundraising* has been highly praised by both grantwriters and grant readers. For decades grants have been notoriously boring---both to write and to read. Clarke’s book is starting to change all that.
 
 Clarke begins by noting the similarities between grantwriting and storytelling:
 
-Storytelling is a powerful art form. Stories entertain, educate,
-
-and enlighten. They have the ability to transport an audience to
-
-another location and teach them about issues and people they
-
-may know nothing about. The same is true of grantwriting. (xv)
+Storytelling is a powerful art form. Stories entertain, educate, and enlighten. They have the ability to transport an audience to another location and teach them about issues and people they may know nothing about. The same is true of grantwriting. (xv)
 
 Clarke continues by breaking down the different parts of the grantwriting process. She relates that often the grantwriting process starts with a letter of intent, a one to two page letter summarizing the request that is sent to the funding organization. If the funding organization thinks your request has merit, they will ask you (or your organization) to submit a full grant proposal. Clarke likens the letter of intent to a short story and the full grant proposal to a novel.
 
@@ -219,7 +159,7 @@ Like short stories and novels, grants should also have heroes, villains (or anta
 
 The antagonist is simply the need or problem. Hunger, global warming, abused animals, disease---any one of these could be the villain of the grant proposal. The nonprofit and the need become the characters in the story and supply the conflict and tension. Clarke suggests giving these characters a voice, stating “quotes are especially powerful because through them the proposal reviewer ‘hears’ directly from your agency’s clients in their own words” (81). These quotes become the dialogue in the story. Grant proposals often include other elements traditionally seen in novels, such as setting, back stories, and resolutions.
 
-Clarke clearly shows the advantages of using storytelling techniques in grantwriting, and many believe storytelling is an equally important part of advertising as a close examination of the “1984” Macintosh commercial will indicate. In 1984, Apple was in trouble. As Richard Maxwell and Robert Dickman note in their book *The Elements of Persuasion: Use Storytelling to Pitch Better, Sell Faster and Win* *More Business:*
+Clarke clearly shows the advantages of using storytelling techniques in grantwriting, and many believe storytelling is an equally important part of advertising as a close examination of the “1984” Macintosh commercial will indicate. In 1984, Apple was in trouble. As Richard Maxwell and Robert Dickman note in their book *The Elements of Persuasion: Use Storytelling to Pitch Better, Sell Faster and Win More Business:*
 
 > at that time the computer industry was in transition . . . Apple had been a major player when computers were seen as expensive toys for hobbyists or learning platforms for children. But when corporations began seriously going digital, they naturally turned to a name they had come to trust---IBM. IBM PC computers became ‘industry standard,’ with all the purchasing and advertising muscle that implied. (11)
 
@@ -236,7 +176,6 @@ Again, storytelling now appears in many forms of professional and workplace comm
 # Discussion
 
 1. Maxwell and Dickman believe that “a story is a fact, wrapped in an emotion that compels us to take an action that transforms our world.” How would you define the term story? What do you think are the most important elements of a good story? What examples help support your thoughts?
-
 2. How could stories and storytelling fit into your major field of study? What types of stories do you think professionals in your field might find useful?
 
 # Works Cited
@@ -249,7 +188,7 @@ Brokaw, Tom. “Tom Brokaw Quotes.” *BrainyQuote.* BrainyQuote. 2010. Web. 30 
 
 Carrey, Jim. “Jim Carrey Quotes.” *BrainyQuote.* BrainyQuote. 2010. Web. 30 Sept. 2010.
 
-Cheney, Theodore A. Rees. *Writing Creative Nonfiction: Fiction Techniques* *for Crafting Great Nonfiction.* Ten Speed Press: Berkeley, 2001. Print.
+Cheney, Theodore A. Rees. *Writing Creative Nonfiction: Fiction Techniques for Crafting Great Nonfiction.* Ten Speed Press: Berkeley, 2001. Print.
 
 Clarke, Cheryl. *Storytelling for Grantseekers.* John Wiley and Songs: San Francisco, 2009. Print.
 
@@ -259,10 +198,10 @@ Lowe, N.J. *The Classical Plot and the Invention of Western Narrative.* Cambridg
 
 Luc, Herman and Bart Vervaeck. *The Handbook of Narrative Analysis.* U of Nebraska P: Lincoln, 2005. Print.
 
-Maxwell, Richard and Robert Dickman. *The Elements of Persuasion: Using* *Storytelling to Pitch Better, Sell Faster, and Win More Business.* Collins: New York, 2007. Print.
+Maxwell, Richard and Robert Dickman. *The Elements of Persuasion: Using Storytelling to Pitch Better, Sell Faster, and Win More Business.* Collins: New York, 2007. Print.
 
-Simmons, Annette. *The Story Factor: Inspiration, Influence, and Persuasion* *Through the Art of Storytelling.* Basic Books: Cambridge, 2006. Print.
+Simmons, Annette. *The Story Factor: Inspiration, Influence, and Persuasion Through the Art of Storytelling.* Basic Books: Cambridge, 2006. Print.
 
 Spielberg, Steven. “Steven Spielberg Quotes.” *BrainyQuote.* BrainyQuote. 2010. Web. 30 Sept. 2010.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-ShareAlike 3.0 United States License and is subject to the Writing Spaces’ Terms of Use. To view a copy of this license, visit http:// creativecommons.org/licenses/by-nc-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces’ Terms of Use, visit http://writingspaces. org/terms-of-use.

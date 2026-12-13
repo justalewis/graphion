@@ -3,23 +3,22 @@ title: 'Find the Best Tools for the Job: Experimenting with Writing Workflows'
 author:
 - name: Derek Van Ittersum
 - name: Tim Lockridge
-abstract: This chapter introduces “writing workflows,” a concept that helps writers examine how tools shape writing processes.* It suggests that writing does not take place solely in the mind, with the tools merely transcribing that activity. Instead, it describes how any experience of writing is shaped by tools. Writing with a software application that supports you and your way of working, instead of opposing you, can make a big difference. Thus, if you want to enjoy writing more, to learn more from it, or to feel more supported in it, you might benefit from reflecting on your writing workflows and experimenting with a variety of tools (and ways of using those tools). Included in the chapter are several reflection prompts, as well as a larger activity asking you to annotate the chapter itself using different tools and practices and then to reflect on each workflow.
+abstract: This chapter introduces “writing workflows,” a concept that helps writers examine how tools shape writing processes.[^licence] It suggests that writing does not take place solely in the mind, with the tools merely transcribing that activity. Instead, it describes how any experience of writing is shaped by tools. Writing with a software application that supports you and your way of working, instead of opposing you, can make a big difference. Thus, if you want to enjoy writing more, to learn more from it, or to feel more supported in it, you might benefit from reflecting on your writing workflows and experimenting with a variety of tools (and ways of using those tools). Included in the chapter are several reflection prompts, as well as a larger activity asking you to annotate the chapter itself using different tools and practices and then to reflect on each workflow.
 short-title: Find the Best Tools for the Job
-short-authors: Ittersum and Lockridge
+short-authors: Derek Van Ittersum and Tim Lockridge
 volume: 4
 year: 2022
-start-page: 266
+start-page: 316
 chapter-number: 19
 source-file: ittersum.pdf
 volume-title: Writing Spaces 4
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 329
 ---
-
-Think back to the last time you held an object that fit perfectly in your hand. A broken-in baseball glove. The contoured handle of a chef’s knife. A game controller with smooth curving sides. How do you feel when you’re holding one of these? Maybe ready and excited to make a catch, cook a meal, or play a game. Or perhaps just quietly satisfied. As writing teachers, we think this collection of feelings is undervalued when it comes to writing. Although some writers find pleasure in a fancy pen or a special notebook, many people simply reach for the nearest available tools. By tools, we mean the objects you choose to write with: perhaps
-
-a pen and paper, or maybe a laptop and Google Docs or Microsoft Word. With this chapter, we’d like to suggest that the tools you use to write with matter, and your use of those tools can productively change your experience of writing.
+Think back to the last time you held an object that fit perfectly in your hand. A broken-in baseball glove. The contoured handle of a chef’s knife. A game controller with smooth curving sides. How do you feel when you’re holding one of these? Maybe ready and excited to make a catch, cook a meal, or play a game. Or perhaps just quietly satisfied. As writing teachers, we think this collection of feelings is undervalued when it comes to writing. Although some writers find pleasure in a fancy pen or a special notebook, many people simply reach for the nearest available tools. By tools, we mean the objects you choose to write with: perhaps a pen and paper, or maybe a laptop and Google Docs or Microsoft Word. With this chapter, we’d like to suggest that the tools you use to write with matter, and your use of those tools can productively change your experience of writing.
 
 To make that case, we want to introduce a new term for thinking about writing---the *writing workflow*. A writing workflow describes the tools and the process used for a writing task. For example, Derek wrote this paragraph on his laptop in an app called Drafts and then pasted the paragraph into a shared Google Doc. Tim printed this paragraph, revised and added sentences using an ink pen (an orange Uni-Ball Signo DX, to be precise), and then typed those revisions in the shared Google Doc. After using a chat app (Slack) to discuss the revisions with Tim, Derek saved the Google Doc as a Word file, edited the formatting, and submitted it to the editors for review. The tools, then, are the laptop, the Drafts app, Google Docs, paper, an orange ink pen, Slack, and Microsoft Word. The process describes how those tools were used to write this paragraph.
 
@@ -49,7 +48,7 @@ Of course, your friend may tell you about an incredible new writing app that hel
 
 Some critics might dismiss these different responses to tools as trivial differences in taste. Regardless of what tools people want to use, a critic might say, the larger activity is the same---people are still flinging themselves over a high bar or producing written documents. However, we find that this perspective ignores an important aspect of activity: our affective experience. Affect, the designer Don Norman says, is “the queasy, uneasy feeling you might experience, without knowing why” (11). Affect is sometimes described as the feeling you have before you identify it as a specific emotion (like happy, sad, angry). We would argue that people who don’t want to use springy fiberglass poles for vaulting do not enjoy the affective experience of springing. We also believe that affective responses to activities and tools matter. If someone is able to produce a written document using a set of tools and practices, but they have a sharply negative affective experience, then that affective reaction has either reduced the quality of that document or will do so eventually, as the writer finds the activity more and more unpleasant over time. If you find that writing with the tools everyone else uses or in the ways your previous teachers demanded has led to some negative affect, you may have resigned yourself to the idea that maybe you just don’t like writing. We hope that this chapter changes your mind and encourages you to experiment with other tools and practices that may lead to other affective reactions.
 
-# Short Activity: Describing Your Writing Tools
+## Short Activity: Describing Your Writing Tools
 
 Think of something you’ve recently written: a class assignment, a short story, a journal entry, or maybe a simple note to self. List and describe the tools you used when writing. Did you write in a Google Document? If so, what type of device did you write on? What did you name the file? How did you organize it? Was it a one-off note or do you hope to find it again? Or maybe you wrote on a piece of paper. If so, what kind of paper? Was it loose leaf, in a binder, or in a notebook? Did you use a pencil or pen?
 
@@ -75,7 +74,7 @@ One way to increase your sensitivity and develop this instinct is to deliberatel
 
 But friction---and its remedies---can extend beyond tools, and you don’t need computer expertise to find or resolve it. For example, Alex Borowitz, one of Tim’s former students, produced a short, stylistic video about writing in which a frustrated writer finds focus and inspiration in a campus garden (Borowitz). Many writers have shared a similar experience and have found commonplace solutions to environmental friction: taking a walk or folding laundry or making a cup of coffee. If you know how to search for friction, you can sometimes find that what initially seems like procrastination is actually a habitual response to the friction in your writing workflow. And smoothing out that friction might require you to recognize that your desk or room just isn’t conducive to writing, or that you don’t have a good system for working with a longer writing project that will go through multiple versions.
 
-# Short Activity: Finding Friction
+## Short Activity: Finding Friction
 
 First, divide a piece of paper or a digital document into three columns. Label the left column “Friction,” the middle column “Source,” and the right column “Change.”
 
@@ -87,7 +86,7 @@ Once you’ve identified a moment of friction and its source, imagine ways of re
 
 Finally, share your three-column document with a small group. What do you notice about the friction that others have identified? Do you share similar sources of friction? Do any of their changes align with yours?
 
-# Long Activity: Finding an Annotation Workflow
+## Long Activity: Finding an Annotation Workflow
 
 One way to better understand how your writing tools shape your workflows is to try different tools on a low stakes task. This activity asks you to use several approaches to annotation and then consider how the tools shaped your work (and how, in turn, your work might shape future uses of that tool).
 
@@ -99,15 +98,15 @@ But how do you make these choices, and why? Is convenience your primary concern?
 
 This activity asks you to consider those choices and to examine what happens when you work with a different set of tools.
 
-> Step 1: Annotate According to Your Teacher’s Instruction
+> *Step 1: Annotate According to Your Teacher’s Instruction*
 
 Re-read the first section of this chapter and annotate it as suggested by your instructor. Depending on you and your classmates dis/abilities, they might suggest using a print-out and highlighter, a digital annotation feature in Adobe Acrobat, or some other method that is accessible to all students. Either before you start reading, or while you’re reading, decide on a few types of markings or notes that will help you better remember *why* you’ve annotated something. For example, you could draw a star in the margin next to important paragraphs if you’re taking physical notes You could use a specific kind of highlighter in a digital app. You could write or type a question mark next to something you don’t understand. Keep a legend somewhere to help you remember the meaning of each type of marking or note.
 
-> Step 2: Annotate in a Separate Document
+> *Step 2: Annotate in a Separate Document*
 
 Re-read the second section of this chapter and continue to annotate using your teacher’s instructed method, but do so in a separate document (either physical or digital). Try to mark the same types of information that you did in Step 1 (for example, main points, interesting statements, points of confusion, keywords, etc.), but do so without writing directly in the chapter document. Try to develop a similar system---how can you annotate, take notes, and return to the sentence or paragraph you’re annotating?
 
-> Step 3: Now Try Your Own Method
+> *Step 3: Now Try Your Own Method*
 
 Now explore a completely new method, different from the one your instructor showed you. Depending on your own learning style and preference, you might use a different digital annotation tool, or a method for doing annotations on a printed page. Develop or expand your previous system for annotating, including ways of marking different types of passages.
 
@@ -115,7 +114,10 @@ Now explore a completely new method, different from the one your instructor show
 
 In a small group, share your process for the above steps and discuss the following questions.
 
-> • Which of the three steps worked best for you? Which seemed easiest? Which best matched your preferred style of working? Why? • How might you use your annotations to write a short paper? Which annotation method would be easiest to refer to? Why? What if you were writing a much longer paper? • Could you teach someone your process? How would you do so? • After seeing the annotation strategies used by your classmates, how might you change your process? What changes would you adopt? How might they help?
+- Which of the three steps worked best for you? Which seemed easiest? Which best matched your preferred style of working? Why?
+- How might you use your annotations to write a short paper? Which annotation method would be easiest to refer to? Why? What if you were writing a much longer paper?
+- Could you teach someone your process? How would you do so?
+- After seeing the annotation strategies used by your classmates, how might you change your process? What changes would you adopt? How might they help?
 
 # Conclusion
 
@@ -125,11 +127,13 @@ Writers can make the same mistakes with their workflows. They might adopt a new 
 
 But the inverse is also possible. Some writers find a process and tool that works well enough and stick with it for years. And perhaps this is the best possible configuration of tools and activity for them. But if they don’t occasionally ask questions of their tools and examine what else might be possible, they might miss new ways of working or new affective possibilities.
 
-A writing workflow, on the other hand, offers an alternative practice. It gives you a way to ask questions about your work, such as *Why am I* *highlighting? Why am I using this method of highlighting? Why am I highlighting particular passages instead of others? And how will this highlighting* *practice help me later?* By looking at your workflow, you can examine how you’re approaching the work of writing and ask how your tools are shaping that approach.
+A writing workflow, on the other hand, offers an alternative practice. It gives you a way to ask questions about your work, such as *Why am I highlighting? Why am I using this method of highlighting? Why am I highlighting particular passages instead of others? And how will this highlighting practice help me later?* By looking at your workflow, you can examine how you’re approaching the work of writing and ask how your tools are shaping that approach.
 
 To do so, start by thinking about mediation, affect, and friction. Ask:
 
-> • What tools am I using? Why am I using them? How do they encourage specific types of working or working in specific spaces? What might I gain by adding a new tool to my process or replacing another? • What parts of my process are bothersome? When do I enjoy writing the least? When do I feel friction? When am I most likely to step away from my writing? How might this be related to my tools or my process? • What parts of my process are most enjoyable? What tools do I like to use the most? Do I find myself tinkering? If so, when and why?
+- What tools am I using? Why am I using them? How do they encourage specific types of working or working in specific spaces? What might I gain by adding a new tool to my process or replacing another?
+- What parts of my process are bothersome? When do I enjoy writing the least? When do I feel friction? When am I most likely to step away from my writing? How might this be related to my tools or my process?
+- What parts of my process are most enjoyable? What tools do I like to use the most? Do I find myself tinkering? If so, when and why?
 
 Rather than describing some idealized workflow or “best practices” for tools or apps, we conclude this chapter by asking you to look at your writing activity in a new light. If your goals have been related to efficiency (such as getting the paper done as quickly as possible), consider that these goals may be covering over some negative affect---there’s something you don’t like about the process of writing, so you want to finish it as quickly as possible. Perhaps your experience has been like the champion pole vaulter: the tools you’re using spring you up high over the bar, but you just don’t like it. It might be that you would enjoy more the way a less flexible pole works, even if it doesn’t take you as high (or let you finish as quickly). And if you enjoy it more---or learn more from it, or develop new interests as a result---maybe taking more time isn’t such a problem! By better understanding affect, friction, and mediation, you can develop workflows that will help you see your writing activity in new and creative ways.
 
@@ -169,4 +173,4 @@ We have also found it helpful to have students annotate these maps. You might as
 
 4. In a writing application you use, pick a feature that you’ve not used or one that confuses you. Read the instructions or find a tutorial on the web that explains it or shows how it can be useful. Try the feature out and imagine a future scenario where you would use it.
 
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

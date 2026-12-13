@@ -3,12 +3,12 @@ title: How to Analyze Data in a Primary Research Study
 author:
 - name: Melody Denny
 - name: Lindsay Clark
-abstract: This chapter introduces students to the idea of working with primary research data grounded in qualitative inquiry, closed-and open-ended methods, and research ethics (Driscoll; Mackey and Gass; Morse; Scott and Garner).* We know this can seem intimidating to students, so we will walk them through the process of analyzing primary research, using information from public datasets including the Pew Research Center. Using sample data on teen social media use, we share our processes for analyzing sample data to demonstrate different approaches for analyzing primary research data (Charmaz; Creswell; Merriam and Tisdale; Saldaña). We also include links to additional public data sets, chapter discussion prompts, and sample activities for students to apply these strategies.
+abstract: This chapter introduces students to the idea of working with primary research data grounded in qualitative inquiry, closed-and open-ended methods, and research ethics (Driscoll; Mackey and Gass; Morse; Scott and Garner).[^licence] We know this can seem intimidating to students, so we will walk them through the process of analyzing primary research, using information from public datasets including the Pew Research Center. Using sample data on teen social media use, we share our processes for analyzing sample data to demonstrate different approaches for analyzing primary research data (Charmaz; Creswell; Merriam and Tisdale; Saldaña). We also include links to additional public data sets, chapter discussion prompts, and sample activities for students to apply these strategies.
 short-title: How to Analyze Data in a Primary Research Study
-short-authors: Denny and Clark
+short-authors: Melody Denny and Lindsay Clark
 volume: 4
 year: 2022
-start-page: 72
+start-page: 85
 chapter-number: 6
 source-file: denny.pdf
 volume-title: Writing Spaces 4
@@ -17,15 +17,14 @@ license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
 images-of-text:
 - figure-p005-1.png
-- figure-p022-1.png
+- figure-p022-1-print.png
 - figure-p023-1.png
+start-page-locked: true
+teacher-start-page: 102
 ---
-
 At this point in your education, you are familiar with what is known as secondary research or what many students think of as library research. Secondary research makes use of sources most often found in the library or, these days, online (books, journal articles, magazines, and many others). There’s another kind of research that you may or may not be familiar with: primary research. *The Purdue OWL* defines primary research as “any type of research you collect yourself” and lists examples as interviews, observations, and surveys (“What is Primary Research”).
 
-Primary research is typically divided into two main types---quantitative and qualitative research. These two methods (or a mix of these) are used by many fields of study, so providing a singular definition for these
-
-is a bit tricky. Sheard explains that “quantitative research...deals with data that are numerical or that can be converted into numbers. The basic methods used to investigate numerical data are called ‘statistics’” (429). Guest, et al. explain that qualitative research is “information that is difficult to obtain through more quantitatively-oriented methods of data collection” and is used more “to answer the *whys* and *hows* of human behavior, opinion, and experience” (1).
+Primary research is typically divided into two main types---quantitative and qualitative research. These two methods (or a mix of these) are used by many fields of study, so providing a singular definition for these is a bit tricky. Sheard explains that “quantitative research...deals with data that are numerical or that can be converted into numbers. The basic methods used to investigate numerical data are called ‘statistics’” (429). Guest, et al. explain that qualitative research is “information that is difficult to obtain through more quantitatively-oriented methods of data collection” and is used more “to answer the *whys* and *hows* of human behavior, opinion, and experience” (1).
 
 This chapter focuses on qualitative methods that explore peoples’ behaviors, interpretations, and opinions. Rather than being only a reader and reporter of research, primary research allows you to be creators of research. Primary research provides opportunities to collect information based on your specific research questions and generate new knowledge from those questions to share with others. Generally, primary research tends to follow these steps:
 
@@ -37,9 +36,9 @@ This chapter focuses on qualitative methods that explore peoples’ behaviors, i
 
 4. *Analyze data.* Once data is collected, it must then be analyzed. “Data analysis is the process of making sense out of the data… Basically, data analysis is the process used to answer your research question(s)” (Merriam and Tisdale 202). It’s worth noting that many researchers collect data and analyze at the same time, so while these may seem like different steps in the process, they actually overlap.
 
-5. *Report findings.* Once the researcher has spent time understanding and interpreting the data, they are then ready to write about their research, often called “findings.” You may also see this referred to as “results.” While the entire research process is discussed, this chapter focuses on
+5. *Report findings.* Once the researcher has spent time understanding and interpreting the data, they are then ready to write about their research, often called “findings.” You may also see this referred to as “results.”
 
-the analysis stage of the process (step 4). Depending on where you are in the research process, you may need to spend more time on step 1, 2, or 3 and review Driscoll’s “Introduction to Primary Research” (Volume 2 of *Writing Spaces*).
+While the entire research process is discussed, this chapter focuses on the analysis stage of the process (step 4). Depending on where you are in the research process, you may need to spend more time on step 1, 2, or 3 and review Driscoll’s “Introduction to Primary Research” (Volume 2 of *Writing Spaces*).
 
 Primary research can seem daunting, and some students might think that they can’t do primary research, that this type of research is for professionals and scholars, but that’s simply not true. It’s true that primary research data can be difficult to collect and even more difficult to analyze, but the findings are typically very revealing. This chapter and the examples included break down this research process and demonstrate how general curiosity can lead to exciting chances to learn and share information that is relevant and interesting. The goal of this chapter is to provide you with some information about data analysis and walk you through some activities to prepare you for your own data analysis. The next section discusses analyzing data from closed-ended methods and open-ended methods.
 
@@ -47,7 +46,7 @@ Primary research can seem daunting, and some students might think that they can�
 
 As stated above, this chapter doesn’t focus on methods, but before moving on to analysis, it’s important to clarify a few things related to methods as they are directly connected to analyzing data. As a quick reminder, a research method is how researchers collect their data such as surveys, interviews, or textual analysis. No matter which method used, researchers need to think about the types of questions to ask for answering their overall research question. Generally, there are two types of questions to consider: closed-ended and open-ended. The next section provides examples of the data you might receive from asking closed-ended and open-ended questions and options for analyzing and presenting that data.
 
-# Data from Closed-Ended Methods
+## Data from Closed-Ended Methods
 
 The data that is generated by closed-ended questions on methods such as surveys and polls is often easier to organize. Because the way respondents could answer those questions is limited to specific answers (Yes/No, numbered scales, multiple choice), the data can be analyzed by each question or by looking at the responses individually or as a whole. Though there are several approaches to analyzing the data that comes from closed-ended questions, this section will introduce you to a few different ways to make sense of this kind of data.
 
@@ -55,11 +54,11 @@ Closed-ended questions are those that have limited answers, like multiple choice
 
 If you were to ask the “Yes, No, Sometimes” question about YouTube to 20 of your closest friends, you may get responses like Yes = 18, No = 1, and Sometimes = 1. But, if you were to ask a more detailed question like “Which of the following social media platforms do you use?” and provide respondents with a check-all-that-apply option, like “Facebook, YouTube, Twitter, Instagram, Snapchat, Reddit, and Tumblr,” you would get a very different set of data. This data might look like Facebook = 17, YouTube = 18, Twitter = 12, Instagram = 20, Snapchat = 15, Reddit = 8, and Tumblr = 3. The big takeaway here is that how you ask the question determines the type of data you collect.
 
-# Analyzing Closed-Ended Data
+## Analyzing Closed-Ended Data
 
 Now that you have data, it’s time to think about analyzing and presenting that data. Luckily, the Pew Research Center conducted a similar study that can be used as an example. The Pew Research Center is a “nonpartisan fact tank that informs the public about the issues, attitudes and trends shaping the world. It conducts public opinion polling, demographic research, media content analysis and other empirical social science research” (“About Pew Research Center”). The information provided below comes from their public dataset “Teens, Social Media, and Technology, 2018” (Anderson and Jiang). This example is used to show how you might analyze this type of data once collected and what that data might look like. “Teens, Social Media, and Technology 2018” reported responses to questions related to which online platforms teens use and which they use most often. In figure 1 below, Pew researchers show the final product of their analysis of the data:
 
-![A Pew Research Center chart headed YouTube, Instagram and Snapchat are the most popular online platforms among teens. Two columns of bars give the percentage of US teens who say they use each platform and who use it most often: YouTube 85 and 32, Instagram 72 and 15, Snapchat 69 and 35, Facebook 51 and 10, Twitter 32 and 3, Tumblr 9 and under 1, Reddit 7 and 1, none of the above 3 and 3. A note explains that figures total more than 100 because multiple responses were allowed; the survey ran 7 March to 10 April 2018.](assets/figure-p005-1.png)\
+![A Pew Research Center chart headed YouTube, Instagram and Snapchat are the most popular online platforms among teens. Two columns of bars give the percentage of US teens who say they use each platform and who use it most often: YouTube 85 and 32, Instagram 72 and 15, Snapchat 69 and 35, Facebook 51 and 10, Twitter 32 and 3, Tumblr 9 and under 1, Reddit 7 and 1, none of the above 3 and 3. A note explains that figures total more than 100 because multiple responses were allowed; the survey ran 7 March to 10 April 2018.](assets/figure-p005-1.png){width=315.0pt}\
 Figure 1. Social Media Usage Statistics from Pew’s “Teens, Social Media, and Technology 2018” dataset. Figure shows popularity of social media platforms from most to least popular: YouTube, Instagram, Snapchat, Facebook, Twitter, Tumblr, Reddit. Used with permission from Pew Research Center.
 
 Pew analyzed their data and organized the findings by percentages to show what they discovered. They had 743 teens who responded to these questions, so presenting their findings in percentages helps readers better “see” the data overall (rather than saying YouTube = 631 and Instagram = 535). However, results can be represented in different ways. When the Pew researchers were deciding how to present their data, they could have reported the frequency, or the number of people who said they used You-Tube, Instagram, and Snapchat.
@@ -68,13 +67,13 @@ In the scenario of polling 20 of your closest friends, you, too, would need to d
 
 Looking again at the Pew data, researchers could use this data to generate further insights or questions about user preferences. For example, one could highlight the fact that 85% of respondents reported using YouTube the most, while only 7% reported using Reddit. Why is that? What conclusions might you be able to make based on these data? Does the data make you wonder if any additional questions might be explored? If you want to learn more about your respondents’ opinions or preference, you might need to ask open-ended questions.
 
-# Data from Open-Ended Methods
+## Data from Open-Ended Methods
 
 Whereas closed-ended questions limit how respondents might answer, open-ended questions do not limit respondents’ answers and allow them to answer more freely. An example of an open-ended question, to build off the question above, could be “Why do you use social media? Explain.” This type of question gives respondents more space to fully explain their responses. Open-ended questions can make the data varied because each respondent may answer differently. These questions, which can provide fruitful responses, can also mean unexpected responses or responses that don’t help to answer the overall research question, which can sometimes make data analysis challenging.
 
 In that same Pew Research Center data, respondents were likely limited in how they were able to answer by selecting social media platforms from a list. Pew also shares selected data (Appendix A), and based on these data, it can be assumed they also asked open-ended questions, something about the positive or negative effects of social media platforms. Because their research method included both closed-ended questions about which platforms teens use as well as open-ended questions that invited their thoughts about social media, Pew researchers were able to learn more about these participants’ thoughts and perceptions. To give us, the readers, a clearer idea of how they justified their presentation of the data, Pew offers 15 sample excerpts from those open-ended questions. They explain that these excerpts are what the researchers believe are representative of the larger data set. We explain below how we might analyze those excerpts.
 
-# Analyzing Open-Ended Data
+## Analyzing Open-Ended Data
 
 As Driscoll reminds us, ethical considerations impact all stages of the research process, and researchers should act ethically throughout the entire research process. You already know a little something about research ethics. For example, you know that ethical writers cite sources used in research papers by giving credit to the person who created that information. When creating primary sources, you have a few different ethical considerations for analyzing data, which will be discussed below.
 
@@ -94,37 +93,37 @@ Creswell suggests getting a general sense of the data to understand its overall 
 
 To better organize the data for further analysis, Melody marked each positive comment with a plus sign and each negative comment with a minus sign. Lindsay color-coded the comments (red for negative, indicated by boldface type below; green for positive, indicated by grey type below) and then organized them on the page by type. This approach is in line with Merriam and Tisdale’s explanation of coding: “assigning some sort of shorthand designation to various aspects of your data so that you can easily retrieve specific pieces of the data. The designations can be single words, letters, numbers, phrases, colors, or combinations of these” (199). While we took different approaches, as shown the two sections below, both allowed us to visually recognize the major sections of the data:
 
-# Lindsay’s Coding Round 1, which shows her color coding indicated by boldface type
+## Lindsay’s Coding Round 1, which shows her color coding indicated by boldface type
 
 > “[Social media] allows us to communicate freely and see what everyone else is doing. [It] gives us a voice that can reach many people.” (Boy, age 15)
 
-> “It makes it harder for people to socialize in real life, because they become accustomed to not interacting with people in person.” (Girl, age 15)
+> **“It makes it harder for people to socialize in real life, because they become accustomed to not interacting with people in person.” (Girl, age 15)**
 
-> “[Teens] would rather go scrolling on their phones instead of doing their homework, and it’s so easy to do so. It’s just a huge distraction.” (Boy, age 17)
+> **“[Teens] would rather go scrolling on their phones instead of doing their homework, and it’s so easy to do so. It’s just a huge distraction.” (Boy, age 17)**
 
 > “It enables people to connect with friends easily and be able to make new friends as well.” (Boy, age 15)
 
 > “I think social media have a positive effect because it lets you talk to family members far away.” (Girl, age 14)
 
-> “Because teens are killing people all because of the things they see on social media or because of the things that happened on social media.” (Girl, age 14)
+> **“Because teens are killing people all because of the things they see on social media or because of the things that happened on social media.” (Girl, age 14)**
 
 > “We can connect easier with people from different places and we are more likely to ask for help through social media which can save people.” (Girl, age 15)
 
-# Melody’s Coding Round 1, showing her use of plus and minus signs to classify the comments as positive or negative, respectively
+## Melody’s Coding Round 1, showing her use of plus and minus signs to classify the comments as positive or negative, respectively
 
-> + “[Social media] allows us to communicate freely and see what everyone else is doing. [It] gives us a voice that can reach many people.” (Boy, age 15)
+> \+ “[Social media] allows us to communicate freely and see what everyone else is doing. [It] gives us a voice that can reach many people.” (Boy, age 15)
 
-> - “It makes it harder for people to socialize in real life, because they become accustomed to not interacting with people in person.” (Girl, age 15)
+> \- “It makes it harder for people to socialize in real life, because they become accustomed to not interacting with people in person.” (Girl, age 15)
 
-> - “[Teens] would rather go scrolling on their phones instead of doing their homework, and it’s so easy to do so. It’s just a huge distraction.” (Boy, age 17)
+> \- “[Teens] would rather go scrolling on their phones instead of doing their homework, and it’s so easy to do so. It’s just a huge distraction.” (Boy, age 17)
 
-> + “It enables people to connect with friends easily and be able to make new friends as well.” (Boy, age 15)
+> \+ “It enables people to connect with friends easily and be able to make new friends as well.” (Boy, age 15)
 
-> + “I think social media have a positive effect because it lets you talk to family members far away.” (Girl, age 14)
+> \+ “I think social media have a positive effect because it lets you talk to family members far away.” (Girl, age 14)
 
-> - “Because teens are killing people all because of the things they see on social media or because of the things that happened on social media.” (Girl, age 14)
+> \- “Because teens are killing people all because of the things they see on social media or because of the things that happened on social media.” (Girl, age 14)
 
-> + “We can connect easier with people from different places and we are more likely to ask for help through social media which can save people.” (Girl, age 15)
+> \+ “We can connect easier with people from different places and we are more likely to ask for help through social media which can save people.” (Girl, age 15)
 
 # Step 3: Doing Detailed Coding Analysis of the Data
 
@@ -132,21 +131,23 @@ It’s important to mention that Creswell dedicates pages of description on codi
 
 In this way, we created the codes from what the data said, describing what we read in those excerpts. Notice in the section below that, even though we coded independently, we described these pieces of data in similar ways using bolded keywords:
 
-# Melody’s Coding Round 2, with key words added to summarize the meanings of the different quotes
+## Melody’s Coding Round 2, with key words added to summarize the meanings of the different quotes
 
-> - “Gives people a bigger audience to speak and teach hate and belittle each other.” (Boy, age 13) bullying
+> \- “Gives people a bigger audience to speak and teach hate and belittle each other.” (Boy, age 13) **bullying**
 
-> - “It provides a fake image of someone’s life. It sometimes makes me feel that their life is perfect when it is not.” (Girl, age 15) fake
+> \- “It provides a fake image of someone’s life. It sometimes makes me feel that their life is perfect when it is not.” (Girl, age 15) **fake**
 
-> + “Because a lot of things created or made can spread joy.” (Boy, age 17) reaching people
+> \+ “Because a lot of things created or made can spread joy.” (Boy, age 17) reaching people
 
-> + “I feel that social media can make people my age feel less lonely or alone. It creates a space where you can interact with people.” (Girl, age 15) connection
+> \+ “I feel that social media can make people my age feel less lonely or alone. It creates a space where you can interact with people.” (Girl, age 15) **connection**
 
-> + “[Social media] allows us to communicate freely and see what everyone else is doing. [It] gives us a voice that can reach many people.” (Boy, age 15) reaching people
+> \+ “[Social media] allows us to communicate freely and see what everyone else is doing. [It] gives us a voice that can reach many people.” (Boy, age 15) **reaching people**
 
-# Lindsay’s Coding Round 2, with key words added in capital letters to summarize the meanings of the quotations
+## Lindsay’s Coding Round 2, with key words added in capital letters to summarize the meanings of the quotations
 
-> “Gives people a bigger audience to speak and teach hate and belittle each other.” (Boy, age 13) OPPORTUNITIES TO COMMU-NICATE NEGATIVELY/MORE EASILY “It provides a fake image of someone’s life. It sometimes makes me feel that their life is perfect when it is not.” (Girl, age 15) FAKE, NOT REALITY
+> “Gives people a bigger audience to speak and teach hate and belittle each other.” (Boy, age 13) OPPORTUNITIES TO COMMUNICATE NEGATIVELY/MORE EASILY
+
+> “It provides a fake image of someone’s life. It sometimes makes me feel that their life is perfect when it is not.” (Girl, age 15) FAKE, NOT REALITY
 
 > “Because a lot of things created or made can spread joy.” (Boy, age 17) SPREAD JOY
 
@@ -162,7 +163,7 @@ Our individual coding happened in phases, as we developed keywords and descripti
 
 In our process, one excerpt comment was interpreted as negative by one of us and positive by the other. Together we discussed and confirmed which comments were positive or negative and identified themes that seemed to appear more than once, such as positive feelings towards the interactional element of social media use and the negative impact of social media use on social skills. When two coders compare their results, this allows for qualitative validity, which means “the researcher checks for the accuracy of the findings” (Creswell 190). This could also be referred to as intercoder reliability (Lavrakas). For intercoder reliability, researchers sometimes calculate how often they agree in a percentage. Like many other aspects of primary research, there is no consensus on how best to establish or calculate intercoder reliability, but generally speaking, it’s a good idea to have someone else check your work and ensure you are ethically analyzing and reporting your data.
 
-# Interpreting Coded Data
+## Interpreting Coded Data
 
 Once we agreed on the common categories and themes in this dataset, we worked together on the final analysis phase of interpreting the data, asking “what does it mean?” Data interpretation includes “trying to give sense to the data by creatively producing insights about it” (Gibson and Brown 6). Though we acknowledge that this sample of only 15 excerpts is small, and it might be difficult to make claims about teens and social media from just this data, we can share a few insights we had as part of this practice activity.
 
@@ -182,15 +183,19 @@ This chapter has introduced you to ethically analyzing data within the primary r
 
 “About Pew Research Center.” *Pew Research Center*, 2020. www.pewresearch.org/ about/. Accessed 28 Dec 2020.
 
-Anderson, Monica, and Jingjing Jiang. “Teens, Social Media & Technology 2018.” *Pew Research Center,* May 2018, www.pewresearch.org/internet/2018/05/31/ teens-social-media-technology-2018/. The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research, *Office for Human Research Protections,* www.hhs. gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/ index.html. 18 Apr. 1979.
+Anderson, Monica, and Jingjing Jiang. “Teens, Social Media & Technology 2018.” *Pew Research Center,* May 2018, www.pewresearch.org/internet/2018/05/31/ teens-social-media-technology-2018/.
+
+The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research, *Office for Human Research Protections,* www.hhs. gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/ index.html. 18 Apr. 1979.
 
 Charmaz, Kathy. “Grounded Theory.” *Approaches to Qualitative Research: A Reader on Theory and Practice*, edited by Sharlene Nagy Hesse-Biber and Patricia Leavy, Oxford UP, 2004, pp. 496-521.
 
 *Corpus of Contemporary American English (COCA)*. (n.d.). Retrieved April 11, 2021, from https://www.english-corpora.org/coca/
 
-Creswell, John W. *Research Design: Qualitative, Quantitative, and Mixed Methods* *Approaches*, 3rd edition, Sage, 2009.
+Creswell, John W. *Research Design: Qualitative, Quantitative, and Mixed Methods Approaches*, 3rd edition, Sage, 2009.
 
-*Data.gov*. (2020). Retrieved April 11, 2021, from https://www.data.gov/ Driscoll, Dana Lynn. “Introduction to Primary Research: Observations, Surveys, and Interviews.” *Writing Spaces: Readings on Writing,* Volume 2, Parlor Press, 2011, pp. 153-174.
+*Data.gov*. (2020). Retrieved April 11, 2021, from https://www.data.gov/
+
+Driscoll, Dana Lynn. “Introduction to Primary Research: Observations, Surveys, and Interviews.” *Writing Spaces: Readings on Writing,* Volume 2, Parlor Press, 2011, pp. 153-174.
 
 *Explore Census Data*. (n.d.). United States Census Bureau. Retrieved April 11, 2021, from https://data.census.gov/cedsci/
 
@@ -200,25 +205,31 @@ Gibson, William J., and Andrew Brown. *Working with Qualitative Data*. London, S
 
 Guest, Greg, et al. *Collecting Qualitative Data: A Field Manual for Applied Research.* Sage, 2013.
 
-*HealthData.gov*. (n.d.). Retrieved April 11, 2021, from https://healthdata.gov/ Lavrakas, Paul J. *Encyclopedia of Survey Research Methods.* Sage, 2008. Mackey, Allison, and Sue M. Gass. *Second Language Research: Methodology and* *Design.* Lawrence Erlbaum Associates, 2005.
+*HealthData.gov*. (n.d.). Retrieved April 11, 2021, from https://healthdata.gov/
 
-Merriam, Sharan B., and Elizabeth J. Tisdell. *Qualitative Research: A Guide to* *Design and Implementation*, John Wiley & Sons, Incorporated, 2015. Pro-Quest Ebook Central, https://ebookcentral.proquest.com/lib/unco/detail. action?docID=2089475.
+Lavrakas, Paul J. *Encyclopedia of Survey Research Methods.* Sage, 2008.
 
-*Michigan Corpus of Academic Spoken English*. (n.d.). Retrieved April 11, 2021, from https://quod.lib.umich.edu/cgi/c/corpus/corpus?c=micase;page=simple Morse, Janice. M. “‘Cherry Picking’: Writing from Thin Data.” *Qualitative* *Health Research,* vol. 20, no. 1, 2009, p. 3.
+Mackey, Allison, and Sue M. Gass. *Second Language Research: Methodology and Design.* Lawrence Erlbaum Associates, 2005.
+
+Merriam, Sharan B., and Elizabeth J. Tisdell. *Qualitative Research: A Guide to Design and Implementation*, John Wiley & Sons, Incorporated, 2015. ProQuest Ebook Central, https://ebookcentral.proquest.com/lib/unco/detail. action?docID=2089475.
+
+*Michigan Corpus of Academic Spoken English*. (n.d.). Retrieved April 11, 2021, from https://quod.lib.umich.edu/cgi/c/corpus/corpus?c=micase;page=simple
+
+Morse, Janice. M. “‘Cherry Picking’: Writing from Thin Data.” *Qualitative Health Research,* vol. 20, no. 1, 2009, p. 3.
 
 *Pew Research Center*. (2021). Retrieved April 11, 2021, from https://www.pewresearch.org/
 
 Saldaña, Johnny. *The Coding Manual for Qualitative Researchers*, 2nd edition, Sage, 2013.
 
-Scott, Greg, and Roberta Garner. *Doing Qualitative Research: Designs, Methods,* *and Techniques*, 1st edition, Pearson, 2012.
+Scott, Greg, and Roberta Garner. *Doing Qualitative Research: Designs, Methods, and Techniques*, 1^st^ edition, Pearson, 2012.
 
-Sheard, Judithe. “Quantitative Data Analysis.” *Research Methods Information,* *Systems, and Contexts,* edited by Kirsty Williamson and Graeme Johanson, Elsevier, 2018, pp. 429-452.
+Sheard, Judithe. “Quantitative Data Analysis.” *Research Methods Information, Systems, and Contexts,* edited by Kirsty Williamson and Graeme Johanson, Elsevier, 2018, pp. 429-452.
 
 *Teens and Social Media*, Google Trends, trends.google.com/trends/explore?date=all&q=teens%20and%20social%20media. Accessed 15 Jul. 2020.
 
-“What is Primary Research and How Do I Get Started?” *The Writing Lab and* *OWL at Purdue and Purdue U*, 2020. owl.purdue.edu/owl. Accessed 21 Dec. 2020.
+“What is Primary Research and How Do I Get Started?” *The Writing Lab and OWL at Purdue and Purdue U*, 2020. owl.purdue.edu/owl. Accessed 21 Dec. 2020.
 
-Zhao, Alice. “How Text Messages Change from Dating to Marriage.” *Huffington* *Post*, 21 Oct. 2014, www.huffpost.com.
+Zhao, Alice. “How Text Messages Change from Dating to Marriage.” *Huffington Post*, 21 Oct. 2014, www.huffpost.com.
 
 # Appendix A
 
@@ -240,7 +251,9 @@ Zhao, Alice. “How Text Messages Change from Dating to Marriage.” *Huffington
 
 “It enables people to connect with friends easily and be able to make new friends as well.” (Boy, age 15)
 
-“I think social media have a positive effect because it lets you talk to family members far away.” (Girl, age 14) “Because teens are killing people all because of the things they see on social media or because of the things that happened on social media.” (Girl, age 14)
+“I think social media have a positive effect because it lets you talk to family members far away.” (Girl, age 14)
+
+“Because teens are killing people all because of the things they see on social media or because of the things that happened on social media.” (Girl, age 14)
 
 “We can connect easier with people from different places and we are more likely to ask for help through social media which can save people.” (Girl, age 15)
 
@@ -260,19 +273,30 @@ From our experiences, students usually have limited experience with primary rese
 
 In this chapter, we bring students real examples of primary data and lead them through analysis by showing examples. Any of these exercises and the activities below may be easily supplemented with additional outside data. One way that teachers can bring in outside data is through the use of public datasets.
 
-# Public Data Sets
+## Public Data Sets
 
 There are many public data sets that teachers can use to acquaint their students with analyzing data. Be aware that some of these datasets are for experienced researchers and provide the data in CSV files or include metadata, all of which is probably too advanced for most of our students. But if you are comfortable converting this data, it could be valuable for a data analysis activity.
 
-> • In the chapter, we pulled from Pew Research, and their website contains many free and downloadable data sets (Pew Research Center). • The site Data.gov provides searchable datasets, but you can also explore their data by clicking on “data” and seeing what kinds of reports they offer. • The U.S. Census Bureau offers some datasets as well (Explore Census Data): Much of this data is presented in reports, but teachers could pull information from reports and have students analyze the data and compare their results to those in the report, much like we did with the Pew Research data in the chapter. • Similarly, HealthData.gov offers research-based reports packed with data for students to analyze. • In one of the activities below, we used Google Trends to look at searches over a period of time. There are some interesting data and visuals provided on the homepage to help students get started. • If you’re looking for something a bit more academic, the Michigan Corpus of Academic Spoken English is a great database of transcripts from academic interactions and situations. • Similarly, the Corpus of Contemporary American English allows users to search for words or word strings to see their frequency and in which genre and when these occur.
+- In the chapter, we pulled from Pew Research, and their website contains many free and downloadable data sets (Pew Research Center).
+- The site Data.gov provides searchable datasets, but you can also explore their data by clicking on “data” and seeing what kinds of reports they offer.
+- The U.S. Census Bureau offers some datasets as well (Explore Census Data): Much of this data is presented in reports, but teachers could pull information from reports and have students analyze the data and compare their results to those in the report, much like we did with the Pew Research data in the chapter.
+- Similarly, HealthData.gov offers research-based reports packed with data for students to analyze.
+- In one of the activities below, we used Google Trends to look at searches over a period of time. There are some interesting data and visuals provided on the homepage to help students get started.
+- If you’re looking for something a bit more academic, the Michigan Corpus of Academic Spoken English is a great database of transcripts from academic interactions and situations.
+- Similarly, the Corpus of Contemporary American English allows users to search for words or word strings to see their frequency and in which genre and when these occur.
 
 Before moving on to student activities, we’d like to offer one additional suggestion for teachers to consider.
 
-# Class Google Form
+## Class Google Form
 
 One thing that Melody does at the beginning of almost all of her research-based writing courses is ask students to complete a Google Form at the beginning of the semester. Sometimes, these forms are about their experiences with research. Other times, they revolve around a class topic (recently, she’s been interested in Generation Z or iGeneration and has asked students questions related to that). Then, when it’s time to start thinking about primary research, she uses that Google Form to help students understand more about the primary research process. Here are some ways that teachers can employ the data gathered from Google Form given to students.
 
-> • Ask students to look at the questions asked on the survey and deduce the overall research question. • Ask students to look at the types of questions asked (open- and closed-ended) and consider why they were constructed that way. • Ask students to evaluate the wording of the questions asked. • Ask students to examine the results of a few (or more) or the questions on the survey. This can be done in groups with each group looking at 1-3 questions, depending on the size of your Google Form. • Ask students to think about how they might present that data in visual form. Yes, Google provides some visuals, but you can give them the raw data and see what they come up with. • Ask students to come up with 1-3 major takeaways based on all the data.
+- Ask students to look at the questions asked on the survey and deduce the overall research question.
+- Ask students to look at the types of questions asked (open- and closed-ended) and consider why they were constructed that way.
+- Ask students to evaluate the wording of the questions asked.
+- Ask students to examine the results of a few (or more) or the questions on the survey. This can be done in groups with each group looking at 1-3 questions, depending on the size of your Google Form.
+- Ask students to think about how they might present that data in visual form. Yes, Google provides some visuals, but you can give them the raw data and see what they come up with.
+- Ask students to come up with 1-3 major takeaways based on all the data.
 
 This exercise allows students to work with real data and data that’s directly related to them and their classmates. It’s also completely within ethical boundaries because it’s data collected in the classroom, for educational purposes, and it stays within the classroom.
 
@@ -288,20 +312,20 @@ Below we offer some guiding questions to help move students through the chapter 
 
 4. Google Trends (figure 2 below) also allows researchers to look at web search data over time, by continent and related inquiries. On this site, we searched “teens and social media” and found another piece of data that shows interest over time. What does this graphic tell you? What other questions arise while looking at this data?
 
-![A Google Trends line graph of interest over time from January 2004 to April 2019. The line is low and spiky through 2004 to 2009, rises unevenly from about 2012, and runs high and jagged between roughly 60 and 100 from late 2014 to the end.](assets/figure-p021-1.png)\
+![A Google Trends line graph of interest over time from January 2004 to April 2019. The line is low and spiky through 2004 to 2009, rises unevenly from about 2012, and runs high and jagged between roughly 60 and 100 from late 2014 to the end.](assets/figure-p021-1.png){width=315.0pt}\
 Figure 2. Google Trends for “Teens and Social Media.” A line graph from Google Trends, showing how teen social media use has increased over time. Screenshot by authors.
 
 5. When analyzing data from open-ended questions, which step seems most challenging to you? Explain.
 
 # Activities
 
-# Activity #1: TurnItIn and Infographics
+## Activity #1: TurnItIn and Infographics
 
 Infographics can be a great way to help you see and understand data, while also giving you a way to think about presenting your own data. Multiple infographics are available on TurnItIn, downloadable for free, that provide information about plagiarism.
 
 Figure 3, titled “The Plagiarism Spectrum,” provides you with the “severity” and “frequency” based on survey findings of nearly 900 high school and college instructors from around the world. TurnItIn encourages educators to print this infographic and hang in their classroom:
 
-![A TurnItIn infographic ranking ten kinds of plagiarism by severity, each with an icon, a definition and a frequency bar scored out of ten. Clone, submitting someone else's work word for word, 9.5. CTRL-C, significant portions from one source unaltered, 8.9. CTRL-F, find and replace of key words, 3.9. Remix, paraphrased material from several sources, 5.6. Recycle, reusing one's own previous work uncited, 5.5. Hybrid, cited and copied passages combined, 0.5. Mosaic, copied material made to fit, 9.1. 404 Error, citing non-existent or inaccurate sources, 0.6. RSS Feed, proper citation but no original work, 2.8. Re-Post, proper citation but relying too closely on the original wording, 4.4. Based on a survey of nearly 900 educators.](assets/figure-p022-1.png)\
+![A TurnItIn infographic ranking ten kinds of plagiarism by severity, each with an icon, a definition and a frequency bar scored out of ten. Clone, submitting someone else's work word for word, 9.5. CTRL-C, significant portions from one source unaltered, 8.9. CTRL-F, find and replace of key words, 3.9. Remix, paraphrased material from several sources, 5.6. Recycle, reusing one's own previous work uncited, 5.5. Hybrid, cited and copied passages combined, 0.5. Mosaic, copied material made to fit, 9.1. 404 Error, citing non-existent or inaccurate sources, 0.6. RSS Feed, proper citation but no original work, 2.8. Re-Post, proper citation but relying too closely on the original wording, 4.4. Based on a survey of nearly 900 educators.](assets/figure-p022-1-print.png){width=236.3pt}\
 Figure 3. Plagiarism Spectrum. Infographic from TurnItIn illustrates the rates of student plagiarism, categorized by type of offense. Used with permission.
 
 This infographic provides some great data analysis examples: specific categories with definitions (and visual representation of their categories), frequency counts with bar graphs, and color gradient bars to show higher vs. lower numbers.
@@ -310,29 +334,29 @@ This infographic provides some great data analysis examples: specific categories
 
 2. How do you think they analyzed the data based on this visual?
 
-# Activity #2: How Text Messages Change from Dating to Marriage
+## Activity #2: How Text Messages Change from Dating to Marriage
 
 In Alice Zhao’s *Huffington Post* piece, she analyzes text messages that she collected during her relationship with her boyfriend, turned fiancé, turned husband to answer the question of how text messages (or communication) change over the course of a relationship. While Zhao offers some insight into her data, she also provides readers with some really cool graphics that you can use to practice your analysis skills.
 
 These first graphics are word clouds. In figure 4, Zhao put her textual data into a program that creates these images based on the most frequently occurring words. Word clouds are another option for analyzing your data. If you have a lot of textual data and want to know what participants said the most, placing your data into a word cloud program is an easy way to “see” the data in a new way. This is usually one of the first steps of analysis, and additional analysis is almost always needed.
 
-![Four word clouds comparing a couple's text messages, labelled Me in 2008, Him in 2008, Me in 2014 and Him in 2014, the commoner words set larger. Hey, good, call, home and see dominate the 2008 clouds; home, ok, just, now and yeah dominate the 2014 ones.](assets/figure-p023-1.png)\
+![Four word clouds comparing a couple's text messages, labelled Me in 2008, Him in 2008, Me in 2014 and Him in 2014, the commoner words set larger. Hey, good, call, home and see dominate the 2008 clouds; home, ok, just, now and yeah dominate the 2014 ones.](assets/figure-p023-1.png){width=315.0pt}\
 Figure 4. Zhao’s Word Cloud Sampling of Zhao’s word clouds from analyzing text messages with her boyfriend; the larger the word, the more frequently that word appeared in the text. “Hey,” “home,” and “Ok” appear as frequently used words. Used with permission.
 
 1. What do you notice about the texts from 2008 to 2014?
 
-2. What do you notice between her texts (me) and his texts (him)? Zhao also provided this graphic (figure 5), a comparative look at what
+2. What do you notice between her texts (me) and his texts (him)?
 
-she saw as the most frequently occurring words from the word clouds. This could be another step in your data analysis procedure: zooming in on a few key aspects and digging a bit deeper.
+Zhao also provided this graphic (figure 5), a comparative look at what she saw as the most frequently occurring words from the word clouds. This could be another step in your data analysis procedure: zooming in on a few key aspects and digging a bit deeper.
 
-![A bar chart headed The Content of Our Text Messages While Dating versus Married, with occurrence percentage up the side. Six words compared: hey, each other's name, love and home all fall sharply from dating to married, home is about level, dinner rises a little, and ok rises steeply to become the commonest.](assets/figure-p024-1.png)\
+![A bar chart headed The Content of Our Text Messages While Dating versus Married, with occurrence percentage up the side. Six words compared: hey, each other's name, love and home all fall sharply from dating to married, home is about level, dinner rises a little, and ok rises steeply to become the commonest.](assets/figure-p024-1.png){width=315.0pt}\
 Figure 5. Zhao’s Bar Graph of Frequently Occurring Words. Zhao’s bar graph from her word clouds to show the most frequently occurring words they used when dating versus when married. Used with permission.
 
-1. What do you make of this data? Why might the word “hey” occur more frequently in the dating time frame and the word “ok” occur more frequently in the married time frame? As part of her research, Zhao also looked at the time of day text mes-
+1. What do you make of this data? Why might the word “hey” occur more frequently in the dating time frame and the word “ok” occur more frequently in the married time frame?
 
-sages were sent, shown below in figure 6:
+As part of her research, Zhao also looked at the time of day text messages were sent, shown below in figure 6:
 
-![A plot chart headed The Time of Day We Send Text Messages, with three rows for the month after their first date, their engagement and their wedding. Blocks mark the hours used: the first-date row is busy around midnight to 3 am and again from mid afternoon to midnight; the later two rows start around 6 am and fill the working day and evening.](assets/figure-p024-2.png)\
+![A plot chart headed The Time of Day We Send Text Messages, with three rows for the month after their first date, their engagement and their wedding. Blocks mark the hours used: the first-date row is busy around midnight to 3 am and again from mid afternoon to midnight; the later two rows start around 6 am and fill the working day and evening.](assets/figure-p024-2.png){width=315.0pt}\
 Figure 6. Zhao’s Plot Graph of Time of Day. Zhao created a plot graph to show what time of day they texted most frequently, over the time period from dating to marriage. Used with permission.
 
 Here, Zhao looked at messages sent a month after their first date, a month after their engagement, and a month after their wedding.
@@ -341,4 +365,4 @@ Here, Zhao looked at messages sent a month after their first date, a month after
 
 2. Also make note of this graphic. It’s a great way to look at the data another way. If your data may be time sensitive, this type of graphic may help you better analyze and understand your data.
 
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

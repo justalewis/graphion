@@ -2,12 +2,11 @@
 title: Designing Multimodal Technical Instructions for Cross-Cultural Resonance Using a Culturally Inclusive Approach
 author:
 - name: Audrey G. Bennett
-abstract: “The Increasingly Diverse United States of America” (https://tinyurl. com/5n7rk443) maps the evolving racial and ethnic diversity of regions nationwide (Keating and Karklis).[^1] It provides compelling visual evidence that the nation is diversifying rapidly and will likely continue to do so moving forward.[^2] What does this mean today for designers of technical instructions? It means that your readers are more diverse in cultural backgrounds and experiences than a decade ago and will likely continue to diversify moving forward. As access to digital media and shipped products continue to increase around the world, readers of technical instructions are becoming more global as well.
-short-title: Designing Multimodal Technical Instructions for
-short-authors: Bennett
+short-title: Designing Multimodal Technical Instructions for Cross-Cultural Resonance
+short-authors: Audrey G. Bennett
 volume: 6
 year: 2024
-start-page: 295
+start-page: 289
 chapter-number: 15
 source-file: 15Bennett.pdf
 volume-title: Technical Writing Spaces 6
@@ -18,26 +17,16 @@ images-of-text:
 - figure-p002-1.jpg
 - figure-p013-3.jpg
 - figure-p013-5.jpg
+start-page-locked: true
+teacher-start-page: 303
 ---
 
-Now, we are amid an age of heightened awareness and cognizance of cross-cultural presence (e.g., consider the recent emergence of the Black Lives Matter movement) and the related rising advocacy and clarion calls for diversity, equity, access, inclusion, and justice. Within the current age of decolonization (i.e., the dismantling of a culture’s domination over others), readers, the people served through our technical instructions, are culturally diverse human beings who need and want information that speaks their culture-based languages or can be accessed in a tech-mediated way that translates information into their respective languages. An example of
+“The Increasingly Diverse United States of America” (https://tinyurl. com/5n7rk443) maps the evolving racial and ethnic diversity of regions nationwide (Keating and Karklis).[^1] It provides compelling visual evidence that the nation is diversifying rapidly and will likely continue to do so moving forward.[^2] What does this mean today for designers of technical instructions? It means that your readers are more diverse in cultural backgrounds and experiences than a decade ago and will likely continue to diversify moving forward. As access to digital media and shipped products continue to increase around the world, readers of technical instructions are becoming more global as well.
 
-how this cultural phenomenon is manifesting can be found in the pidgin translation of BBC’s news captured as a screenshot in Figure 15.1. As a result of these cross-cultural influences on the reading of information today, technical instructions must enable cross-cultural resonance, that is, an ability to communicate effectively with people of many different cultures.
+Now, we are amid an age of heightened awareness and cognizance of cross-cultural presence (e.g., consider the recent emergence of the Black Lives Matter movement) and the related rising advocacy and clarion calls for diversity, equity, access, inclusion, and justice. Within the current age of decolonization (i.e., the dismantling of a culture’s domination over others), readers, the people served through our technical instructions, are culturally diverse human beings who need and want information that speaks their culture-based languages or can be accessed in a tech-mediated way that translates information into their respective languages. An example of how this cultural phenomenon is manifesting can be found in the pidgin translation of BBC’s news captured as a screenshot in Figure 15.1. As a result of these cross-cultural influences on the reading of information today, technical instructions must enable cross-cultural resonance, that is, an ability to communicate effectively with people of many different cultures.
 
-![The BBC News Pidgin site on its Most popular tab, headed De one we dem de read well well, listing seven numbered headlines in Nigerian Pidgin on a woman who gave birth to ten babies, the new Nigerian passport process, reaction to Prophet TB Joshua's death, Mark Zuckerberg on the Buhari Twitter ban, and a Ghanaian presidential visit. A banner across the foot reads We don update our Privacy and Cookies Policy, saying important changes have been made and explaining what they mean for you and your personal information, with buttons OK and Find out wetin don change.](assets/figure-p002-1.jpg)\
+![The BBC News Pidgin site on its Most popular tab, headed De one we dem de read well well, listing seven numbered headlines in Nigerian Pidgin on a woman who gave birth to ten babies, the new Nigerian passport process, reaction to Prophet TB Joshua's death, Mark Zuckerberg on the Buhari Twitter ban, and a Ghanaian presidential visit. A banner across the foot reads We don update our Privacy and Cookies Policy, saying important changes have been made and explaining what they mean for you and your personal information, with buttons OK and Find out wetin don change.](assets/figure-p002-1.jpg){width=315.0pt}\
 Figure 15.1 Pidgin Translation of BBC News’ Most Popular Articles and its Privacy and Cookies Policy Update on Wednesday, June 9, 2021. Image Courtesy Audrey G. Bennett
-
-![An eight-pointed star quilt block on a pale ground, each point built from rows of small diamonds that shade from dark at the centre through mid greys to light at the tips, with a small eight-pointed star at the very centre and four dark diamonds set at the corners.](assets/figure-p012-1.jpg)
-
-![Two panels. At the left, a plain eight-pointed white star on black, drawn from eight narrow diamonds meeting at a point. At the right, three stacked Scratch-style programming blocks reading repeat 8, stamp, edge flip.](assets/figure-p013-1.jpg)
-
-![A still from a video: a woman in a patterned dress stands on a dark mat in a corridor, looking down at something in her hands. A play button overlays the centre and a progress bar runs along the foot.](assets/figure-p013-2.jpg)
-
-![The CSDT website on a page headed Anishinaabe Quilts, with a sidebar listing Background, Gee's Bend, Appalachian, Lakota, Anishinaabe, Four Directions and AfroFuturism. The text begins by saying the Anishinaabe are Indigenous peoples including the Odawa and others, and goes on to a circle divided into four quarters.](assets/figure-p013-3.jpg)
-
-![A still from a video filling the frame with woven kente cloth: a grid of dark blocks alternating with blocks of narrow pale stripes, the strips sewn edge to edge. A play button overlays the centre.](assets/figure-p013-4.jpg)
-
-![A CSDT lesson page split in two. At the left, step 1, Setting up Your Script, with the instruction to create the first part of an Anishinaabe quilt script, a More info link, and an embedded video paused at 55 seconds reading let's set up the program. At the right, a quilting tutorial workspace showing a stack of Scratch-style blocks: when clicked, repeat 40, go to x y, point at angle, rotate by degrees, switch to costume, set colour effect to, reflect across y axis, set size to 100 percent, clear, make a block, and out, stamp, back, radius 150. A bar above reads you completed 0 out of 7 lessons.](assets/figure-p013-5.jpg)
 
 # When Cultural Dissonance Deters Access to Meaning
 
@@ -122,19 +111,21 @@ Table 15.1 Plan for Communicating Instructions Multimodally with Interactive Aes
 |  |  | Sound technology translates a text (e.g., a word in a given language is translated into the reader’s language) or image (e.g., alt-text enables people who cannot see to have access to the stories that images tell.) or aesthetic treatment (e.g., the meaning of colors, icons, symbols, etc. are translated) |
 | Cultural | Image, sound, text, non-verbal communication, position or place | Culturally-specific representations of heritage algorithms that resonate with the culture of the reader |
 
-Table 15.2 Sample Implementation of the Plan in Table 15.1 across multiple Modes for Cross-cultural Resonance. Notes: (V=Visual, L=Linguistic, S=Spatial, G=Gestural, A=Aural, C=Cultural). Please access the alt text for each image to view a description of what is being communicated.
+Table 15.2 Sample Implementation of the Plan in Table 15.1 across multiple Modes for Cross-cultural Resonance.
 
 | Aesthetic form realized | V | L | S | G | A | C |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | X |  |  |  |  | X |
+| ------------------------------------------------ | --------- | --------- | --------- | --------- | --------- | --------- |
+| ![An eight-pointed star quilt block on a pale ground, each point built from rows of small diamonds that shade from dark at the centre through mid greys to light at the tips, with a small eight-pointed star at the very centre and four dark diamonds set at the corners.](assets/figure-p012-1.jpg){width=144.0pt} | X |  |  |  |  | X |
 
 | Aesthetic form realized | V | L | S | G | A | C |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | X |  | X |  |  | X |
-|  | X | X | X | X | X | X |
-|  | X |  |  | X | X | X |
-|  | X | X |  | X | X | X |
-|  | X |  |  | X | X |  |
+| ------------------------------------------------ | --------- | --------- | --------- | --------- | --------- | --------- |
+| ![Two panels. At the left, a plain eight-pointed white star on black, drawn from eight narrow diamonds meeting at a point. At the right, three stacked Scratch-style programming blocks reading repeat 8, stamp, edge flip.](assets/figure-p013-1.jpg){width=144.0pt} | X |  | X |  |  | X |
+| ![A still from a video: a woman in a patterned dress stands on a dark mat in a corridor, looking down at something in her hands. A play button overlays the centre and a progress bar runs along the foot.](assets/figure-p013-2.jpg){width=144.0pt} | X | X | X | X | X | X |
+| ![The CSDT website on a page headed Anishinaabe Quilts, with a sidebar listing Background, Gee's Bend, Appalachian, Lakota, Anishinaabe, Four Directions and AfroFuturism. The text begins by saying the Anishinaabe are Indigenous peoples including the Odawa and others, and goes on to a circle divided into four quarters.](assets/figure-p013-3.jpg){width=144.0pt} | X |  |  | X | X | X |
+| ![A still from a video filling the frame with woven kente cloth: a grid of dark blocks alternating with blocks of narrow pale stripes, the strips sewn edge to edge. A play button overlays the centre.](assets/figure-p013-4.jpg){width=144.0pt} | X | X |  | X | X | X |
+| ![A CSDT lesson page split in two. At the left, step 1, Setting up Your Script, with the instruction to create the first part of an Anishinaabe quilt script, a More info link, and an embedded video paused at 55 seconds reading let's set up the program. At the right, a quilting tutorial workspace showing a stack of Scratch-style blocks: when clicked, repeat 40, go to x y, point at angle, rotate by degrees, switch to costume, set colour effect to, reflect across y axis, set size to 100 percent, clear, make a block, and out, stamp, back, radius 150. A bar above reads you completed 0 out of 7 lessons.](assets/figure-p013-5.jpg){width=144.0pt} | X |  |  | X | X |  |
+
+Notes: (V=Visual, L=Linguistic, S=Spatial, G=Gestural, A=Aural, C=Cultural). Please access the alt text for each image to view a description of what is being communicated.
 
 Implementation of the plan is where the designer applies their creative ideas. For instance, Table 15.2 shows the ways that my research team decided to implement the plan to teach BIPOC students about algorithms.
 
@@ -146,7 +137,7 @@ Today, indeed, a cross-cultural challenge presents itself when we sit down to wr
 
 Benjamin, Ruha. *Race After Technology: Abolitionist Tools for the New Jim Code*. Polity Press, 2020.
 
-Bennett, Audrey. “Follow the Golden Ratio from Africa to the Bauhaus for a Cross-Cultural Aesthetic for Images.” *Critical Interventions*, vol. 6, no. 1, 2012, pp. 11-23. -. “The African Roots of Swiss Design.” *The Conversation*, 22 Mar. 2021, https://theconversation.com/the-african-roots-of-swiss-design-154892. -. “Interactive Aesthetics.” *Design Issues*, vol. 18, no. 3, 2002, pp. 62--69. -. 2002. “Dynamic Interactive Aesthetics.” *Journal of Design Research,* vol. 2, no. 2, 2002, pp. 91-104. -. “Creatively Designing Socially Intelligent Robots.” *International Conference* *on Systems, Man and Cybernetics. e-Systems and e-Man for Cybernetics in* *Cyberspace: October 7-10, 2001*, IEEE, 2001. -. “Ethnocomputational Creativity in STEAM Education: A Cultural Framework for Generative Justice.” *Teknocultura, Journal of Digital Culture and* *Social Movements* vol. 13, no. 2, 2016, pp. 587-612.
+Bennett, Audrey. “Follow the Golden Ratio from Africa to the Bauhaus for a Cross-Cultural Aesthetic for Images.” *Critical Interventions*, vol. 6, no. 1, 2012, pp. 11-23. -. “The African Roots of Swiss Design.” *The Conversation*, 22 Mar. 2021, https://theconversation.com/the-african-roots-of-swiss-design-154892. -. “Interactive Aesthetics.” *Design Issues*, vol. 18, no. 3, 2002, pp. 62--69. -. 2002. “Dynamic Interactive Aesthetics.” *Journal of Design Research,* vol. 2, no. 2, 2002, pp. 91-104. -. “Creatively Designing Socially Intelligent Robots.” *International Conference on Systems, Man and Cybernetics. e-Systems and e-Man for Cybernetics in Cyberspace: October 7-10, 2001*, IEEE, 2001. -. “Ethnocomputational Creativity in STEAM Education: A Cultural Framework for Generative Justice.” *Teknocultura, Journal of Digital Culture and Social Movements* vol. 13, no. 2, 2016, pp. 587-612.
 
 Gagich, Melanie. “Writing Spaces.” *An Introduction to and Strategies for Multimodal Composing | Writing Spaces*, 1 Apr. 2020, https://writingspaces.org/ node/1712.
 
@@ -156,7 +147,7 @@ Knight, Aimée. “Reclaiming Experience: The Aesthetic and Multimodal Compositi
 
 Kostelnick, Charles. “The Art of Visual Design: The Rhetoric of Aesthetics in Technical Communication.” *Technical Communication*, vol. 67, no. 4, 2020, pp. 6-27.
 
-Kress, Gunther. *Multimodality: A Social Semiotic Approach to Contemporary* *Communication.* Routledge, 2010.
+Kress, Gunther. *Multimodality: A Social Semiotic Approach to Contemporary Communication.* Routledge, 2010.
 
 Maude, Aylmer. *Tolstoy on Art*. Small, Maynard & Company, 1972. Scruton, Roger. *Beauty: A Very Short Introduction*. Oxford UP, 2011.
 
@@ -164,7 +155,7 @@ Maude, Aylmer. *Tolstoy on Art*. Small, Maynard & Company, 1972. Scruton, Roger.
 
 # Overview and Teaching Strategies
 
-> *Thus is revealed the total existence of writing: a text is made* *of multiple writings, drawn from many cultures and entering* *into mutual relations of dialogue, parody, contestation, but there* *is one place where this multiplicity is focused and that place is* *the reader, not as was hitherto said, the author. We are now* *beginning to let ourselves be fooled no longer by the arrogant* *antiphrastical recriminations of good society in favor of the very* *thing it sets aside, ignores, smothers, or destroys; we know that to* *give writing its future, it is necessary to overthrow the myth: the* *birth of the reader must be at the cost of the death of the author.*
+> *Thus is revealed the total existence of writing: a text is made of multiple writings, drawn from many cultures and entering into mutual relations of dialogue, parody, contestation, but there is one place where this multiplicity is focused and that place is the reader, not as was hitherto said, the author. We are now beginning to let ourselves be fooled no longer by the arrogant antiphrastical recriminations of good society in favor of the very thing it sets aside, ignores, smothers, or destroys; we know that to give writing its future, it is necessary to overthrow the myth: the birth of the reader must be at the cost of the death of the author.*
 
 > --Roland Barthes, The Death of the Author, p. 148
 
@@ -178,7 +169,8 @@ The culturally inclusive approach introduced in this chapter can be used to desi
 
 Using the following table as a guide, independently or in small groups discuss and plan how you would go about communicating instructions for an existing technology multimodally with interactive aesthetics to yield cross-cultural resonance. To inform your development of the plan:
 
-> • Conduct secondary research to learn about the target community of readers. • Conduct primary research to learn about how the target community of readers engage with the chosen technology.
+- Conduct secondary research to learn about the target community of readers.
+- Conduct primary research to learn about how the target community of readers engage with the chosen technology.
 
 Implement the plan you created previously by developing technical instructions that use interactive aesthetics to yield cross-cultural resonance (see Table 1). Then, use Table 2 to document the aesthetic forms realized that reflect your choices in Table 1.
 
@@ -198,8 +190,19 @@ Table 1
 |  |  | Sound technology translates a text (e.g., a word in a given language is translated into the reader’s language) or image (e.g., alt-text enables people who cannot see to have access to the stories that images tell.) or aesthetic treatment (e.g., the meaning of colors, icons, symbols, etc. are translated) |
 | Cultural | Image, sound, text, non-verbal communication, position or place | Culturally-specific representations of information that resonate with the culture of the reader |
 
-Table 2 Aesthetic form realized V L S G A C
+Table 2
+
+| Aesthetic form realized | V | L | S | G | A | C |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
 
 To evaluate your technical instructions, conduct primary research to learn about how the target community of readers engage with them and use the knowledge gained to iterate the technical instructions.
 
-1 This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use. 2 This work was supported in part by a National Science Foundation STEM+C grant #DRL-1640014. Many thanks to Principal Investigator Dr. Ron Eglash who leads the Culturally-Situated Design Tools research project.
+[^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+
+[^2]: This work was supported in part by a National Science Foundation STEM+C grant #DRL-1640014. Many thanks to Principal Investigator Dr. Ron Eglash who leads the Culturally-Situated Design Tools research project.

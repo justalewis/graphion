@@ -4,19 +4,20 @@ author:
 - name: Quentin Vieregge
 abstract: This essay defines the word exigency and explains its value as a way of gaining and holding a reader’s interest. Exigency is defined as not simply explaining why a topic matters generally, but why it should matter specifically at this time and place and for one’s intended readership. Four different strategies for invoking exigency are given with specific examples from student writing, journalistic writing, and trade books to clarify each strategy. Special attention is given to remind students of their rhetorical context, the interests of their readership, their readers’ predispositions towards the subject matter and thesis (sympathetic, neutral, or antagonistic), and the possibility of connecting their thesis with larger issues, concerns, or values shared by the writer and his or her readers. The chapter closes with a discussion of how rhetorical uses of exigency differ depending on the genre.
 short-title: Exigency
-short-authors: Vieregge
+short-authors: Quentin Vieregge
 volume: 3
 year: 2020
-start-page: 156
+start-page: 175
 chapter-number: 12
 source-file: vieregge.pdf
 volume-title: Writing Spaces 3
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+start-page-locked: true
+teacher-start-page: 187
 ---
-
-Imagine someone browsing the aisles of a bookstore for something interesting to read.* This customer has an interest, let’s say, for British rock, and, more broadly, popular music of the 1960s. After a few minutes, she finds a whole row of books, with titles about the Rolling Stones, the Beatles, and the British Invasion, but she only wants to buy one. She’ll have to choose among them, deciding which book grabs her interest and which deserve to be tossed aside.
+Imagine someone browsing the aisles of a bookstore for something interesting to read.[^licence] This customer has an interest, let’s say, for British rock, and, more broadly, popular music of the 1960s. After a few minutes, she finds a whole row of books, with titles about the Rolling Stones, the Beatles, and the British Invasion, but she only wants to buy one. She’ll have to choose among them, deciding which book grabs her interest and which deserve to be tossed aside.
 
 To make her decision, she’ll ask a question that every reader ponders when opening a book, deciphering a poem, or reading a magazine article:
 
@@ -40,7 +41,9 @@ To demonstrate that your paper has exigency, you first need to determine why you
 
 In the preceding assignment, you would need to begin thinking about how you, as a writer, could relate to your readers in order to take hold of their attention. That means asking some of the following questions:
 
-> • What type of persona do I have as a writer? What is it that I care about? • What type of persona do my readers have? What do they value or find especially interesting? What common assumptions do they have, and do I share any of them? Do I believe any of their assumptions are false? What agenda do they have? What motivates them? • What pressing, essential, or surprising issue may I, as a writer, share with my readers?
+- What type of persona do I have as a writer? What is it that I care about?
+- What type of persona do my readers have? What do they value or find especially interesting? What common assumptions do they have, and do I share any of them? Do I believe any of their assumptions are false? What agenda do they have? What motivates them?
+- What pressing, essential, or surprising issue may I, as a writer, share with my readers?
 
 If we were to take the preceding prompt as an example, then you would be tasked with defining a campus dilemma and creating a workable solution that meets the needs of everyone involved---or at least as much as possible. You’re writing to someone who could presumably solve the problem, if only she knew how. However, you still need to define a pressing issue and show how it demands your reader’s attention. Let’s say you decided to write instead about the lack of healthy food choices on campus (this student example is hypothetical; the other examples of student writing in this chapter are authentic). Your preliminary thesis sentence may look something like this: “The office of the dean of students should work with the Food Services Department to provide students with more healthy alternatives to the numerous fast food restaurants established on campus.” That thesis sentence is clear enough, and a sympathetic reader might even already agree with you in principle: “Sure, I’m in favor of options; who isn’t, especially if they’re healthy.” But simply because your readers agree with your thesis doesn’t guarantee that they will be persuaded that something actually has to be done to effect change or even that they should read the rest of the argument. They might think, “But this is not a pressing issue, and furthermore, it’s not my problem. It should be a long-term goal, so I’ll wait to take a closer look at this proposal.”
 
@@ -71,7 +74,7 @@ Let’s see how this approach might work in a student paper. The following paper
 
 > The dispute over media convergence and its effects on journalistic quality, motives, and localism has been the main focus of media professionals since the Federal Communications Commission (FCC) reformed its regulations on cross-media ownership in 2003. Since 1975, newspapers have been barred from purchasing television stations in the same market, in order to prevent news monopolies. Now, with the opportunity to deliver news across many platforms in a single market, management has shifted their focus from news content to audience reach, causing many to wonder if and when a compromise to the media’s main objective as “public watchdog” will be shifted to meet the goals of improving their company’s bottom line. “The questions that this transformation raises are simple enough….what should be done to shape this new landscape, to help assure that the essential elements of independent, original, and credible news reporting are preserved?” (Downie, Jr. & Schudson). Without the cooperation of the government, educational institutions, and media companies, it is almost certain that American journalism will continue to lose its focus, resulting in a three-ring media circus.
 
-This passage does an excellent job of placing the paper’s topic within a larger academic conversation. The introduction connects the writer’s thesis to an ongoing debate about the “dispute over media convergence and its effects on journalistic quality, motives, and localism.” Words like “dispute” emphasize the ongoing debate that scholars have about how Americans can reliably get their news. She does an excellent job of fitting herself within an existing debate with phrases like “has been the main focus of media professionals” and “causing many to wonder.” These references to other writers clarify the relevance of the student-writer’s argument by showing how her paper responds to problems or questions others have identified. It’s like saying, “I’ve noticed you are very concerned about X; I have a thought about that subject too.” If she only included those somewhat vague references to other writers, then the introduction would be weak, but the quotation from Downie, Jr. and Schudson introduces a specific pressing question that others feel must be answered. This specific question raises the urgency of her thesis. The thesis statement is no longer the student-writer’s idle thoughts about a random topic; it’s a specific response to an urgent question. In this way, using the “gap in the research strategy” provides writers with a purpose for writing and readers with an answer to, “So what?”
+This passage does an excellent job of placing the paper’s topic within a larger academic conversation. The introduction connects the writer’s thesis to an ongoing debate about the “dispute over media convergence and its effects on journalistic quality, motives, and localism.” Words like “dispute” emphasize the ongoing debate that scholars have about how Americans can reliably get their news. She does an excellent job of fitting herself within an existing debate with phrases like “has been the main focus of media professionals” and “causing many to wonder.” These references to other writers clarify the relevance of the student-writer’s argument by showing how her paper responds to problems or questions others have identified. It’s like saying, “I’ve noticed you are very concerned about X; I have a thought about that subject too.” If she only included those somewhat vague references to other writers, then the introduction would be weak, but the quotation from Downie, Jr. and Schudson introduces a specific pressing question that others feel must be answered. This specific question raises the urgency of her thesis. The thesis statement is no longer the student-writer’s idle thoughts about a random topic; it’s a specific response to an urgent question**.** In this way, using the “gap in the research strategy” provides writers with a purpose for writing and readers with an answer to, “So what?”
 
 # Exigency Through Reframing the Subject Matter
 
@@ -91,11 +94,13 @@ Bloomberg catches hold of his readers’ attention by reframing the issue in at 
 
 Sometimes writers try to surprise their readers with a bold claim, a counterintuitive idea, or a reconsidered foundational premise. Consider the following titles of bestselling books:
 
-> • *The World is Flat: A Brief History of The Twenty-First Century*, by Thomas L. Friedman • *Everything Bad is Good for You: How Today’s Popular Culture is Actually Making Us Smarter*, by Steven Johnson • *The Wisdom of the Crowds: Why the Many are Smarter Than the* *Few and How Collective Wisdom Shapes Business, Economics, Societies and Nations*, by James Surowiecki
+- *The World is Flat: A Brief History of The Twenty-First Century*, by Thomas L. Friedman
+- *Everything Bad is Good for You: How Today’s Popular Culture is Actually Making Us Smarter*, by Steven Johnson
+- *The Wisdom of the Crowds: Why the Many are Smarter Than the Few and How Collective Wisdom Shapes Business, Economics, Societies and Nations*, by James Surowiecki
 
 Each of these books tries to revolutionize the way that we think about their topics. The titles are crafted to provoke a confused but intrigued response: “What does the author mean by that?” “Is there something I don’t know?” Bold claims can usually command attention, but only if the importance of the idea and its degree of innovation are properly established. Even if there is a radically new way of looking at something, it may appear quotidian. If you can appear to be turning the world on its head, unveiling an unseen world, or persuading people that up is in fact down, then you will have your readers’ undivided attention.
 
-# Radical Reinterpretation in Student Writing
+## Radical Reinterpretation in Student Writing
 
 In the following exegesis of Wendy Cope’s poem “Lonely Hearts,” the student-writer proffers a counterintuitive analysis of the tone of the poem. On the surface, the villanelle appears to have a light mood that speaks of unfulfilled relationships, but a darker tone surprisingly lies underneath this initial interpretation:
 
@@ -103,11 +108,15 @@ In the following exegesis of Wendy Cope’s poem “Lonely Hearts,” the studen
 
 Can you spot how the student’s introduction creates a surprise? There is a slow shift in her language from a theme of loneliness expressed with a jovial tone to one of “shared loneliness” (a term that is counterintuitive, itself) expressed with sobriety. The second half of the paragraph contains the thesis, but it’s the first half that makes the thesis worth investigating. It invites readers to reconsider a poem that they have merely glossed over. It’s like Alice going through the rabbit hole.
 
-# Genre and Exigency: Finding the Right Fit
+## Genre and Exigency: Finding the Right Fit
 
 Each genre has its own conventions and might easily fit with one of these strategies more than others. The word genre refers to a set of rhetorical expectations that accompany a recurring type of writing, whether it be practical or artistic. For instance, in business writing, there are rhetorical expectations that are associated with positive newsletters and a separate set of expectations for business letters that give people negative news. There are rhetorical expectations for emails, text-messages, news articles, poetry, drama, and even movie trailers, to name a few genres. Genre conventions are not hard and fast rules, but they do provide guidance. For instance, I would advise matching the genres below with the strategies to their right. Keep in mind these are merely suggestions. Any of the four strategies described above could work for any of the genres below, if creatively applied.
 
-> • Job Application Materials: Definitely “exigency through the audience’s agenda or concerns” applies here. It’s at the heart of any résumé or job letter. What you can do for the company is the only thing a potential employer cares about. • Literary Analysis: “Finding a gap in the research” is the most common strategy, but reframing the issue or creating a counterintuitive idea are wonderful approaches as well. • Business Proposal: “Exigency through the audience’s agenda or concerns” is the most appropriate. • Term Paper (where the topic has been discussed in class): With an ongoing discussion to references made in class, you could use any of the final three strategies. • Term Paper (where the topic has been written about exhaustively or where the positions people take are predictable): This is the most difficult type of paper to write about (i.e. abortion, gun control, legalization of marijuana). Use the reframing technique or the counterintuitive technique to create a fresh perspective.
+- Job Application Materials: Definitely “exigency through the audience’s agenda or concerns” applies here. It’s at the heart of any résumé or job letter. What you can do for the company is the only thing a potential employer cares about.
+- Literary Analysis: “Finding a gap in the research” is the most common strategy, but reframing the issue or creating a counterintuitive idea are wonderful approaches as well.
+- Business Proposal: “Exigency through the audience’s agenda or concerns” is the most appropriate.
+- Term Paper (where the topic has been discussed in class): With an ongoing discussion to references made in class, you could use any of the final three strategies.
+- Term Paper (where the topic has been written about exhaustively or where the positions people take are predictable): This is the most difficult type of paper to write about (i.e. abortion, gun control, legalization of marijuana). Use the reframing technique or the counterintuitive technique to create a fresh perspective.
 
 These strategies are oftentimes used simultaneously, and you may have noticed that there is some overlap between them. Though they may be nebulous categorizations, they provide a useful tool for providing a sense of urgency to your writing. I have personally found that when I think about exigency, it helps add passion to my writing, and it gives me a voice as a writer. Without exigency, I’m an aimless soul drifting in the dark night without a sail or a strong wind. But exigency brings with it a definition of who I am in the text (my persona), who my readers are (their personas), and the common bonds that connect use together. If you use these techniques it will help to animate your writing and motivate your readers to keep reading and carefully consider your argument.
 
@@ -125,9 +134,9 @@ Fisher, Max. “Is the Cordoba House Good for America?” *The Atlantic*, 3 Aug.
 
 Friedman, Thomas L. *The World is Flat: A Brief History of the Twenty-First Century*. Farrar, Straus and Giroux, 2005.
 
-Johnson, Steven. *Everything Bad is Good For You: How Today’s Popular Culture is* *Actually Making Us Smarter*. Riverhead Books, 2005.
+Johnson, Steven. *Everything Bad is Good For You: How Today’s Popular Culture is Actually Making Us Smarter*. Riverhead Books, 2005.
 
-Surowiecki, James. *The Wisdom of the Crowds: Why the Many are Smarter Than* *the Few and How Collective Wisdom Shapes Business, Economics, Societies and* *Nations*. Doubleday, 2004.
+Surowiecki, James. *The Wisdom of the Crowds: Why the Many are Smarter Than the Few and How Collective Wisdom Shapes Business, Economics, Societies and Nations*. Doubleday, 2004.
 
 # Teacher Resources for Exigency: What Makes My Message Indispensable to My Reader by Quentin Vieregge
 
@@ -151,4 +160,4 @@ As my chapter asserts, asking students to think in terms of author and reader pe
 
 5. What genres can you think of that are not mentioned in this article? In what ways do authors typically use exigency in those genres?
 
-\* This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and are subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and are subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

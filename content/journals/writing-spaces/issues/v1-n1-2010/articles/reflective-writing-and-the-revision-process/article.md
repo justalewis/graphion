@@ -2,24 +2,23 @@
 title: 'Reflective Writing and the Revision Process: What Were You Thinking?'
 author:
 - name: Sandra L. Giles
-abstract: “Reflection” and “reflective writing” are umbrella terms that refer to any activity that asks you to think about your own thinking.* As composition scholars Kathleen Blake Yancey and Jane Bowman Smith explain, reflection records a “student’s process of thinking about what she or he is doing while in the process of that doing” (170). In a writing class, you may be asked to think about your writing processes in general or in relation to a particular essay, to think about your intentions regarding rhetorical elements such as audience and purpose, or to think about your choices regarding development strategies such as comparison-contrast, exemplification, or definition. You may be asked to describe your decisions regarding language features such as word choice, sentence rhythm, and so on. You may be asked to evaluate or assess your piece of writing or your development as a writer in general. Your instructor may also ask you to perform these kinds of activities at various points in your process of working on a project, or at the end of the semester.
 short-title: Reflective Writing and the Revision Process
-short-authors: Giles
+short-authors: Sandra L. Giles
 volume: 1
 year: 2010
-start-page: 190
+start-page: 191
 source-file: giles--reflective-writing-and-the-revision-process.pdf
 volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivs 3.0 United States License (CC BY-NC-ND 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-nd/3.0/us/
 chapter-number: 13
+start-page-locked: true
 ---
+“Reflection” and “reflective writing” are umbrella terms that refer to any activity that asks you to think about your own thinking.[^licence] As composition scholars Kathleen Blake Yancey and Jane Bowman Smith explain, reflection records a “student’s process of thinking about what she or he is doing while in the process of that doing” (170). In a writing class, you may be asked to think about your writing processes in general or in relation to a particular essay, to think about your intentions regarding rhetorical elements such as audience and purpose, or to think about your choices regarding development strategies such as comparison-contrast, exemplification, or definition. You may be asked to describe your decisions regarding language features such as word choice, sentence rhythm, and so on. You may be asked to evaluate or assess your piece of writing or your development as a writer in general. Your instructor may also ask you to perform these kinds of activities at various points in your process of working on a project, or at the end of the semester.
 
 # A Writer’s Experience
 
-The first time I had to perform reflective writing myself was in the summer of 2002. And it did feel like a performance, at first. I was a
-
-doctoral student in Wendy Bishop’s Life Writing class at Florida State University, and it was the first class I had ever taken where we English majors actually practiced what we preached; which is to say, we actually put ourselves through the various elements of process writing. Bishop led us through invention exercises, revision exercises, language activities, and yes, reflective writings. For each essay, we had to write what she called a “process note” in which we explained our processes of working on the essay, as well as our thought processes in developing the ideas. We also discussed what we might want to do with (or to) the essay in the future, beyond the class. At the end of the semester, we composed a self-evaluative cover letter for our portfolio in which we discussed each of our essays from the semester and recorded our learning and insights about writing and about the genre of nonfiction.
+The first time I had to perform reflective writing myself was in the summer of 2002. And it did feel like a performance, at first. I was a doctoral student in Wendy Bishop’s Life Writing class at Florida State University, and it was the first class I had ever taken where we English majors actually practiced what we preached; which is to say, we actually put ourselves through the various elements of process writing. Bishop led us through invention exercises, revision exercises, language activities, and yes, reflective writings. For each essay, we had to write what she called a “process note” in which we explained our processes of working on the essay, as well as our thought processes in developing the ideas. We also discussed what we might want to do with (or to) the essay in the future, beyond the class. At the end of the semester, we composed a self-evaluative cover letter for our portfolio in which we discussed each of our essays from the semester and recorded our learning and insights about writing and about the genre of nonfiction.
 
 My first process note for the class was a misguided attempt at goodstudent-gives-the-teacher-what-she-wants. Our assignment had been to attend an event in town and write about it. I had seen an email announcement about a medium visiting from England who would perform a “reading” at the Unity Church in town. So I went and took notes. And wrote two consecutive drafts. After peer workshop, a third. And then I had to write the process note, the likes of which I had never done before. It felt awkward, senseless. Worse than writing a scholarship application or some other mundane writing task. Like a waste of time, and like it wasn’t real writing at all. But it was required.
 
@@ -33,21 +32,14 @@ After Bishop’s class, I became a convert. I began studying reflection, officia
 
 Over recent years, I’ve developed my own version of the Letter to the Reader, based on O’Neill’s workshop and Bishop’s class assignments. For each essay, during a revising workshop, my students first draft their letters to the reader and then later, polish them to be turned in with the final draft. Letters are composed based on the following instructions:
 
-This will be a sort of cover letter for your essay. It should
+This will be a sort of cover letter for your essay. It should be on a separate sheet of paper, typed, stapled to the top of the final draft. Date the letter and address it to “Dear
 
-be on a separate sheet of paper, typed, stapled to the top
+Reader.” Then do the following in nicely developed, fat paragraphs:
 
-of the final draft. Date the letter and address it to “Dear
-
-Reader.” Then do the following in nicely developed, fat
-
-paragraphs:
-
-> 1. Tell the reader what you intend for the essay to do for its readers. Describe its purpose(s) and the effect(s) you want it to have on the readers. Say who you think the readers are.
-
-> • Describe your process of working on the essay. How did you narrow the assigned topic? What kind of planning did you do? What steps did you go through, what changes did you make along the way, what decisions did you face, and how did you make the decisions? • How did comments from your peers, in peer workshop, help you? How did any class activities on style, editing, etc., help you?
-
-> 2. Remember to sign the letter. After you’ve drafted it, think about whether your letter and essay match up. Does the essay really do what your letter promises? If not, then use the draft of your letter as a revising tool to make a few more adjustments to your essay. Then, when the essay is polished and ready to hand in, polish the letter as well and hand them in together.
+1. Tell the reader what you intend for the essay to do for its readers. Describe its purpose(s) and the effect(s) you want it to have on the readers. Say who you think the readers are.
+    - Describe your process of working on the essay. How did you narrow the assigned topic? What kind of planning did you do? What steps did you go through, what changes did you make along the way, what decisions did you face, and how did you make the decisions?
+    - How did comments from your peers, in peer workshop, help you? How did any class activities on style, editing, etc., help you?
+    2. Remember to sign the letter. After you’ve drafted it, think about whether your letter and essay match up. Does the essay really do what your letter promises? If not, then use the draft of your letter as a revising tool to make a few more adjustments to your essay. Then, when the essay is polished and ready to hand in, polish the letter as well and hand them in together.
 
 Following is a sample letter that shows how the act of answering these prompts can help you uncover issues in your essays that need to be addressed in further revision. This letter is a mock-up based on problems I’ve seen over the years. We discuss it thoroughly in my writing classes:
 
@@ -129,12 +121,12 @@ O’Neill, Peggy. “Reflection and Portfolio Workshop.” Humanities Division. 
 
 Smith, Jane Bowman. “‘Know Your Knowledge’: Journals and Self-Assessment.” Smith and Yancey 125--38.
 
-Smith, Jane Bowman, and Kathleen Blake Yancey, eds. *Self-Assessment and* *Development in Writing: A Collaborative Inquiry.* Cresskill, NJ: Hampton, 2000. Print.
+Smith, Jane Bowman, and Kathleen Blake Yancey, eds. *Self-Assessment and Development in Writing: A Collaborative Inquiry.* Cresskill, NJ: Hampton, 2000. Print.
 
 Sommers, Jeffrey. “Behind the Paper: Using the Student-Teacher Memo.” *College Composition and Communication* 39.1 (1988): 77--80. Print.
 
----. “Enlisting the Writer’s Participation in The Evaluation Process.” *Journal* *of Teaching Writing* 4.1 (1985): 95--103. Print.
+---. “Enlisting the Writer’s Participation in The Evaluation Process.” *Journal of Teaching Writing* 4.1 (1985): 95--103. Print.
 
 Winegardner, Mark. Personal interview. 3 February 2003. Yancey, Kathleen Blake, and Jane Bowman Smith. “Reflections on Self-Assessment.” Smith and Yancey 169--76.
 
-\* This work is licensed under the Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
+[^licence]: This work is licensed under the Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 United States License and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.

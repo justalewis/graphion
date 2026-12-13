@@ -4,34 +4,31 @@ author:
 - name: Kefaya Diab
 abstract: Students in writing courses often circulate inaccessible and hard-to-read digital documents to their teachers and peers, thus disabling the readers.[^1] This essay is inspired by my experience with my students and the activities I design to help them notice the importance of composing readable and accessible digital texts. The essay draws on feminist and critical disability studies that perceive environments and social norms as disabling rather than the body as disabled from within. Therefore, the essay holds the author accountable for designing texts that enable the reader. The essay focuses on the context of student authors and their readers within the class community. The focus serves as a starting point to taking what students learn in class to their targeted audiences in the world. The essay brings examples of digital texts that disable the reader and works some out to show examples that enable the readers. The essay also includes exercises for individual homework and in-class group activities.
 short-title: Enabling the Reader
-short-authors: Diab
+short-authors: Kefaya Diab
 volume: 5
 year: 2023
-start-page: 113
+start-page: 121
 chapter-number: 8
 reading-order:
   descents: 29
   worst: 349
   placed: 613
   unplaced: 21
-images-of-text:
-- figure-p005-1.png
 teacher-resources: separate
 source-file: 8Diab.pdf
 volume-title: Writing Spaces 5
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+start-page-locked: true
+teacher-start-page: 137
 ---
-
 # Introduction
 
-In many rhetorical histories and traditions, rhetoric and composition serve as tools to enact active citizenship and civic engagement. That means a rhetor, speaker, or writer can utilize rhetoric and composition to act as a good citizen and contribute to positive change in the world. As educated citizens and students of rhetoric and writing, you have the responsibility and capacity to contribute to making the world around you a better place to live. However, I wish to warn you that writing and rhetoric
-
-could also be tools to contribute to an adverse change in the world. For instance, intentionally or unintentionally writing to a targeted audience can disable them.
+In many rhetorical histories and traditions, rhetoric and composition serve as tools to enact active citizenship and civic engagement. That means a rhetor, speaker, or writer can utilize rhetoric and composition to act as a good citizen and contribute to positive change in the world. As educated citizens and students of rhetoric and writing, you have the responsibility and capacity to contribute to making the world around you a better place to live. However, I wish to warn you that writing and rhetoric could also be tools to contribute to an adverse change in the world. For instance, intentionally or unintentionally writing to a targeted audience can disable them.
 
 Have you ever thought that when you write for targeted readers, you might be disabling them? Perhaps the question makes you uncomfortable as it implies violence committed against the readers. But what does it mean to disable the reader?
 
-Unlike what some might think, I am not implying breaking the reader’s arm or leg and leaving them[^1] with a disability. Rather, I am talking about writing practices that might disable the reader’s access to the author’s texts. By access, I mean what the accessibility and usability scholar, Janice Redish, describes as enabling the reader to: “Find what they need,” “Understand what they find,” and “Use what they understand appropriately” (163). According to Redish then, accessibility includes three levels of:
+Unlike what some might think, I am not implying breaking the reader’s arm or leg and leaving them[^3] with a disability. Rather, I am talking about writing practices that might disable the reader’s access to the author’s texts. By access, I mean what the accessibility and usability scholar, Janice Redish, describes as enabling the reader to: “Find what they need,” “Understand what they find,” and “Use what they understand appropriately” (163). According to Redish then, accessibility includes three levels of:
 
 1. reading the text,
 
@@ -63,37 +60,29 @@ To think of examples of how documents might disable the reader, let’s look at 
 
 As Redish indicates, for the text to be accessible, readers should be able to read the text, which is the first level that an author needs to grant to their readers. What follows are two examples that show how the author could enable or disable the readability of their texts.
 
-# Enabling the Reader by Font Type and Size
+## Enabling the Reader by Font Type and Size
 
 It might be obvious that some font types and sizes could hinder readability and accessibility to the reader. A font that is too small or too decorative will likely make readability harder for the targeted audience. Take, for example, the following textual examples (table 1, which contains figures 1-6). Which text in each row is easier to read?
 
-Table 1 Examples that Demonstrate how Font Type and Size Contribute to Enhancing or Hindering the Readability and Accessibility of Texts from my own Perspective as a Reader. The first column shows the number of each example. The second column shows font types and sizes that make it difficult for me to read and understand the text. The third column shows font types and sizes that enhance the readability of texts to me.
+Table 1\
+Examples that Demonstrate how Font Type and Size Contribute to Enhancing or Hindering the Readability and Accessibility of Texts from my own Perspective as a Reader. The first column shows the number of each example. The second column shows font types and sizes that make it difficult for me to read and understand the text. The third column shows font types and sizes that enhance the readability of texts to me.
 
 | Ex. # | Textual Option #1 | Textual Option # 2 |
 | --- | --- | --- |
 | 1 | What do you think? Figure 1: The question “What do you think?” written in font type Brush Script Std size 14 | What do you think? Figure 2: The question “What do you think?” written in font type Times New Roman size 14 |
 | 2 | What do you think? Figure 3: The question “What do you think?” written in font type Times New Roman size 10 | What do you think? Figure 4: The question “What do you think?” written in font type Times New Roman size 14 |
-| 3 | Figure 5: The question “What do you think?” written in font type Baguet Script size 12 | What do you think? Figure 6: The question “What do you think?” written in font type Comic Sans MS size 12 |
-
-![The question What do you think? set in a plain sans-serif face.](assets/figure-p005-1.png)\
-Figure 1: The question “What Figure 2: The question “What do
-
-Figure 3: The question “What Figure 4: The question “What do
-
-Figure 6: The question “What do
-
-Figure 5: The question “What
+| 3 | What do you think? Figure 5: The question “What do you think?” written in font type Baguet Script size 12 | What do you think? Figure 6: The question “What do you think?” written in font type Comic Sans MS size 12 |
 
 Notice that the examples in table 1 are given from my own perspective as a reader with particular capabilities. The font type and size might enable or disable me, but I don’t represent all variations of readers. For instance, readers with Dyslexia find it hard to distinguish letters and words from each other in written texts, which impacts the time required for reading and comprehending written words (Rello and Baeza-Yates). According to Rello and Baeza-Yates, font types in written texts are critical for readers with Dyslexia. See figure 7 for reading comprehension time required by readers with Dyslexia for 12 font types.
 
-![A box plot from Rello and Baeza-Yates comparing reading time in seconds across twelve typefaces: Arial, OpenDyslexic, CMU, Courier, OpenDyslexic Italic, Helvetica, Verdana, Times, Times Italic, Myriad, Garamond and Arial Italic. Medians sit between about 20 and 30 seconds, with OpenDyslexic lowest and the italic faces among the highest and most spread.](assets/figure-p006-1.png)\
+![A box plot from Rello and Baeza-Yates comparing reading time in seconds across twelve typefaces: Arial, OpenDyslexic, CMU, Courier, OpenDyslexic Italic, Helvetica, Verdana, Times, Times Italic, Myriad, Garamond and Arial Italic. Medians sit between about 20 and 30 seconds, with OpenDyslexic lowest and the italic faces among the highest and most spread.](assets/figure-p006-1.png){width=315.0pt}\
 Figure 7. A figure created by Rello and Baeza-Yates shows how 12 font types impact the time required for reading and comprehending texts by readers with Dyslexia. The X axis shows the font types of Arial, OpenDys, CMU, Courier, OpenDys It., Helvetica, Verdana, Times, Times It., Myriad, Garamond, and Arial It, arranged by the readability time, where Arial has the shortest readability time and Arial It. Has the longest readability time. The Y axis shows the time in seconds required to read each font including the median, mean, and standard deviation of the readability time. Thus, the font types with the least time needed for reading, point to better readability. See “Good Fonts for Dyslexia” for more comprehensive study results. (The figure was reproduced for this chapter with the permission of the authors.)
 
 Figure 7 shows the time required to read 12 different fonts by readers diagnosed with Dyslexia. As Rello and Baeza-Yates’ study shows, font types such as Arial, OpenDys, and CMU are more readable to readers with Dyslexia than font types of Myriad, Garamond, and Arial Italic, for instance. For us as good authors and citizens, such results mean that we need to consider readers with Dyslexia when composing any text. If we focus on what looks “professional” or “nice” to us, we risk disabling particular readers, such as ones with Dyslexia, from reading and comprehending our texts.
 
-Exercise 1: Conduct research about font types and sizes that facilitate readability to readers with different conditions and capabilities. What would be the implications of your findings on your choice of font size and type selection as a writer?
+**Exercise 1:** Conduct research about font types and sizes that facilitate readability to readers with different conditions and capabilities. What would be the implications of your findings on your choice of font size and type selection as a writer?
 
-# Enabling the Reader by Email Subject Lines
+## Enabling the Reader by Email Subject Lines
 
 Like font type and size, subject lines play a role in facilitating the process of reading the email text to grant the reader the first level of accessibility, as indicated by Redish. The purpose of a subject line for an email is to give the reader an idea about the content of the email. Considering that emails often require a response from the reader, a subject line could facilitate or hinder the author’s access to a particular email when one has tenths of emails to respond to.
 
@@ -105,17 +94,19 @@ Let’s now imagine that for some reason, in the future you needed to find a par
 
 The second level of readability and accessibility per Redish’s definition is comprehending a text, which includes getting the idea of the text and being able to remember it. In what follows, I include an example of how an author could disable or enable the reader to comprehend a text.
 
-# Disabling the Readers by Long Paragraph Blocks
+## Disabling the Readers by Long Paragraph Blocks
 
 Have you ever noticed that textbook texts can be organized under headers, sub-headers, short paragraphs, and lists, making it easier for you to comprehend them? Contrary to that, a text presented as a whole block of many ideas mixing together, making it hard to comprehend and remember. Take, for example, the following writing assignment that I composed for my students:
 
-# An Assignment Example
+## An Assignment Example
 
 Whether in an educational, social, or work context, authors often need feedback from their peers, teachers, family members, or supervisors to enhance their texts. A genre through which the author could ask for feedback is an author’s memo. When explaining the rhetorical situation of a text to the reviewers and indicating the aspects of feedback needed, an author enables the reviewers to comprehend the text and respond to it by providing helpful feedback. To help the reviewers (peers and teachers) to provide you with specific and helpful feedback for your revision, you need to compose an author’s memo as follows: Provide the rhetorical situation of your essay (exigency, readers, purpose) to help the reader, understand where you’re headed with your essay (5 points). Provide details of the revisions that you implemented so far on the latest draft of the essay (5 points). Provide details about the revisions you intend to do in the future. Provide a prioritized list concerning the feedback you wish to receive from your readers (5 points). Read your classmates’ memos and comment and respond to 2 of them using tactful rhetoric by the end of the day of 1/23/2020 (2.5 points for each response, 5 points total). Use a template of a memo---as we learned earlier in the semester---that facilitates readability and accessibility. Use a black font color of size 14 (2 points). Use a font type that facilitates readability (2 points). Make sure to have page numbers at the top or the bottom of the page (2 points). Use headers and sub-headers as designated in MS Word (2 points). Run the accessibility checker feature of MS Word on the memo, and fix anything that’s not accessible according to the accessibility checker. Save the memo as a pdf file named “First & Last Name-Personal Author’s Memo” and submit it here. (2 points).
 
-# The Revised Assignment Example
+## The Revised Assignment Example
 
-Now, notice how I revised the design of the assignment text with readability and accessibility in mind. Which do you find easier to comprehend and remember? Is it the original assignment or the revised one? Introduction
+Now, notice how I revised the design of the assignment text with readability and accessibility in mind. Which do you find easier to comprehend and remember? Is it the original assignment or the revised one?
+
+Introduction
 
 Whether in an educational, social, or work context, authors often need feedback from their peers, teachers, family members, or supervisors to enhance their texts. A genre through which the author could ask for feedback is an author’s memo. When explaining the rhetorical situation of a text to the reviewers and indicating the aspects of feedback needed, and author enables the reviewers to comprehend the text and respond to it by providing helpful feedback.
 
@@ -123,33 +114,33 @@ Content Requirements (60-90 minutes)
 
 To help the reviewers (peers and teachers) to provide you with specific and helpful feedback for your revision, you need to compose an author’s memo as follows:
 
-1. Provide the rhetorical situation of your essay (exigency, readers, purpose) to help the reader understand where you’re headed with your essay. (5 points)
+1. Provide the rhetorical situation of your essay (exigency, readers, purpose) to help the reader understand where you’re headed with your essay. **(5 points)**
 
-2. Provide details of the revisions you implemented so far on the latest draft of the essay. (5 points)
+2. Provide details of the revisions you implemented so far on the latest draft of the essay. **(5 points)**
 
-3. Provide details about the revisions that you intend to do in the future. Provide a prioritized list concerning the feedback you wish to receive from your readers. (5 points)
+3. Provide details about the revisions that you intend to do in the future. Provide a prioritized list concerning the feedback you wish to receive from your readers. **(5 points)**
 
-4. Read your classmates’ memos and comment and respond to 2 of them using tactful rhetoric by the end of the day of 1/23/2020. (2.5 points for each response, 5 points total)
+4. Read your classmates’ memos and comment and respond to 2 of them using tactful rhetoric by the end of the day of 1/23/2020. **(2.5 points for each response, 5 points total)**
 
 Readability and Accessibility Requirements (14 points)
 
 Use a template of a memo---as we learned earlier in the semester---that facilitates readability and accessibility.
 
-1. Use a black font color of size 14. (2 points)
+1. Use a black font color of size 14. **(2 points)**
 
-2. Use a font type that facilitates readability (2 points)
+2. Use a font type that facilitates readability **(2 points)**
 
-3. Make sure to have page numbers at the top or the bottom of the page. (2 points)
+3. Make sure to have page numbers at the top or the bottom of the page. **(2 points)**
 
-4. Use headers and sub-headers as designated in MS Word. (2 points)
+4. Use headers and sub-headers as designated in MS Word. **(2 points)**
 
 5. Run the accessibility checker feature of MS Word on the memo, and fix anything that’s not accessible according to the accessibility checker.
 
-6. Save the memo as a pdf file named “First & Last Name-Personal Author’s Memo” and submit it here. (2 points) Do you notice how I revised the text so that it is divided into sections
+6. Save the memo as a pdf file named “First & Last Name-Personal Author’s Memo” and submit it here. **(2 points)**
 
-under headers, sub headers, and lists? Do you recognize how I used bold font type to purposefully emphasize particular parts of the text? Although it is initially important that student readers read the assignment word for word, the new revision makes it easier for them to comprehend the text, remember it, and relocate a particular part that they might need at a certain moment.
+Do you notice how I revised the text so that it is divided into sections under headers, sub headers, and lists? Do you recognize how I used bold font type to purposefully emphasize particular parts of the text? Although it is initially important that student readers read the assignment word for word, the new revision makes it easier for them to comprehend the text, remember it, and relocate a particular part that they might need at a certain moment.
 
-Exercise 2: Go back to a past text that you composed and revise it into sections using headers, sub-headers, and lists as designated on MS Word. If you don’t know how to use headers, sub-headers, and lists in MS Word, consult search engines and YouTube to find many tutorials about that.
+**Exercise 2:** Go back to a past text that you composed and revise it into sections using headers, sub-headers, and lists as designated on MS Word. If you don’t know how to use headers, sub-headers, and lists in MS Word, consult search engines and YouTube to find many tutorials about that.
 
 # Enabling the Reader to Use the Text Appropriately
 
@@ -161,159 +152,99 @@ When an author writes for a particular reader, the author usually has a purpose 
 
 Let’s see how an author, Priya Samoni[^2] responded to the requirement of an author’s memo that she submitted with her essay’s draft.
 
-# Personal Essay Draft #2: Studying in a Foreign Land | Author’s Memo
+## Personal Essay Draft #2: Studying in a Foreign Land | Author’s Memo
 
-To: Reviewers (Nina, Tory, and Dr. Diab)
+::: {.callout}
+Notice how the student author provided a full comprehensive title of the memo that included the assignment type, draft #, and title of the essay.
+:::
 
-From: Priya Samoni
+> **To**: Reviewers (Nina, Tory, and Dr. Diab)
 
-Dear Nina, Tory, and Dr. Diab,
+> **From**: Priya Samoni
 
-I’d appreciate your feedback on my essay draft#2. In this memo, I
+::: {.callout}
+The genre of a memo requires a clear designation of both the writer and readers.
+:::
 
-explain the rhetorical situation of my essay so far, the revisions I’ve
+> Dear Nina, Tory, and Dr. Diab,
+>
+> I’d appreciate your feedback on my essay draft#2. In this memo, I explain the rhetorical situation of my essay so far, the revisions I’ve implemented on the previous draft, and the feedback I wish to receive from you at this point.
 
-implemented on the previous draft, and the feedback I wish to receive
+::: {.callout}
+This tactful introduction helps the readers know what to expect in the rest of the memo and how the memo will be organized. Thus, the author helps the reviewers read and comprehend the essay, which comprises the first and second level of accessibility as indicated by Redish.
+:::
 
-from you at this point.
+> **Rhetorical Situation (Exigence, Targeted Audience, and Purpose) of the Essay**
 
-Rhetorical Situation (Exigence, Targeted Audience, and Purpose)
+::: {.callout}
+Knowing where the author is aiming with their essay helps the reviewers use the text appropriately to provide feedback that would help the reader to achieve their goal.
+:::
 
-of the Essay
+> The issue that I attempt to respond to is the struggle I went through as an international student and non-native English speaker pursuing my bachelor’s degree in psychology in the US.
+>
+> As readers of this essay, I target students and teachers in undergraduate education in the US who might unintentionally contribute to the struggle of international students in the US.
 
-The issue that I attempt to respond to is the struggle I went through as
+::: {.callout}
+The author divided the parts of the rhetorical situation (exigency, readers, and purpose) into three separate paragraphs which helps the reader locate each easily, thus read, comprehend, and use the text appropriately.
 
-an international student and non-native English speaker pursuing my
+Another thing that the author could have done is including these in a bulleted point list or under subheadings.
+:::
 
-bachelor’s degree in psychology in the US.
+> I hope that after reading my essay, the targeted audience would think of their own actions or lack of action that might contribute to foreign students’ struggles and amend their behaviors toward foreign students accordingly to help foreign students succeed.
+>
+> **Implemented Revisions**
+>
+> After I received feedback from my peers on the first draft, I cut parts from the essay that made it unfocused, such as the part about my travel from my country to the U.S., and the extended details about my high school in my own country. The cut parts happened in paragraphs 1, 2, 6, 7 in draft #1.
 
-As readers of this essay, I
+::: {.callout}
+The author indicates what they done specifically, which helps the reviewers locate the differences between draft #1 and draft#2.
 
-target students and teachers
+They also explain why they’ve done their revisions, which helps the reviewers provide feedback that takes in consideration the author’s purpose.
 
-in undergraduate education
+By explaining where the revisions happened, the author helps the reviewers locate the revised parts.
+:::
 
-in the US who might un-
+> Responding to the feedback that I received, I elaborated on my struggle understanding basic aspects in the process of registering for my classes and communicating with my mentors. These details set the stage for the idea that even the smallest things contribute to international students’ stressful education experiences. You can see these revisions highlighted in blue color in paragraphs 2, 3, 4.
+>
+> On my own, I read the essay out loudly, shortened many sentences, and made revisions on word level in some places. I highlighted these in light blue.
+>
+> **Specific Revisions to Implement in the Future**
+>
+> I already spent 6 hours revising draft#1 into draft#2. However, I still feel that my story doesn’t flow well as I feel I jump from one topic to another in some places without having enough transition. See, for instance, the topic that ends in paragraph 5 and the one which starts in paragraph 6.
 
-intentionally contribute to
+::: {.callout}
+Often authors know what needs to be revised but because of time constraint they can’t do all the desired revisions at once. By acknowledging what the author already is aware of, the reviewers can focus on giving feedback about something else that the author needs help with. In that case, the author’s text enables the reviewers to use the text appropriately.
+:::
 
-the struggle of international
+> I plan to think of ways to reorganize my essay’s parts to flow more cohesively.
+>
+> **Prioritized Feedback**
+>
+> What I would appreciate your help with at this time are:
 
-students in the US.
-
-I hope that after reading my
-
-essay, the targeted audience
-
-would think of their own
-
-actions or lack of action that might contribute to foreign students’
-
-struggles and amend their behaviors toward foreign students accord-
-
-ingly to help foreign students succeed.
-
-Implemented Revisions
-
-After I received feedback
-
-from my peers on the first
-
-draft, I cut parts from the
-
-essay that made it unfo-
-
-cused, such as the part
-
-about my travel from my
-
-country to the U.S., and
-
-the extended details about
-
-my high school in my own
-
-country. The cut parts
-
-happened in paragraphs 1,
-
-2, 6, 7 in draft #1.
-
-Responding to the feedback that I received, I elaborated on my strug-
-
-gle understanding basic aspects in the process of registering for my
-
-classes and communicating with my mentors. These details set the
-
-stage for the idea that even the smallest things contribute to interna-
-
-tional students’ stressful education experiences. You can see these revi-
-
-sions highlighted in blue color in paragraphs 2, 3, 4.
-
-On my own, I read the essay out loudly, shortened many sentences,
-
-and made revisions on word level in some places. I highlighted these
-
-in light blue.
-
-Specific Revisions to Implement in the Future
-
-I already spent 6 hours
-
-revising draft#1 into
-
-draft#2. However, I
-
-still feel that my story
-
-doesn’t flow well as I
-
-feel I jump from one
-
-topic to another in some
-
-places without having
-
-enough transition. See,
-
-for instance, the topic
-
-that ends in paragraph 5 and the one which starts in paragraph 6.
-
-I plan to think of ways to reorganize my essay’s parts to flow more
-
-cohesively.
-
-Prioritized Feedback
-
-What I would appreciate your help with at this time are:
+::: {.callout}
+The author specifically helps the reviewers understand what the author needs help with.
+:::
 
 > 1. How to make better connections between the various incidents that I show in my essay so that they don’t sound like a list of incidents but rather a cohesive essay.
-
 > 2. I am struggling with the conclusion and am not sure what to do there. It seems to me that repeating the main points in my essay might be boring. How could I highlight the main purpose of my essay without saying, “this is the purpose of my essay”?
+> 3. Any other suggestions you might have would be great because I am sure I couldn’t capture all the weaknesses in my essay.
+>
+> Thank you in advance for your help. I am looking forward to receiving and discussing your feedback next week.
 
-> 3. Any other suggestions you
-
-> might have would be great
-
-> because I am sure I couldn’t
-
-> capture all the weaknesses in my essay.
-
-Thank you in advance for your help. I am looking forward to receiving
-
-and discussing your feedback next week.
+::: {.callout}
+The author allows the reviewers to provide feedback from their perspective and in that way the author would receive a comprehensive feedback that covers both the author and reviewers’ purposes.
+:::
 
 Do you notice how the memo text and design help the reviewers read and comprehend the memo? Do you notice how the memo’s specificity helps the readers read and understand the essay and helps them provide meaningful feedback to the author? Notice how the student in this example responded to the teacher’s expectations. The student used a readable and accessible template and responded to the memo assignment requirements by sorting out the contents under subheadings and list, when necessary, for instance.
 
-Exercise 3: If you composed any author’s memos in the past, check out at least one of them. Does it comply with the readability and accessibility guidelines that are indicated in this article? If not, what could you do to enhance the readability and accessibility of your memo? If you have never submitted an author’s memo with a draft before, try to do so next time you submit a draft, and ask the reviewers whether the memo helped them provide you with meaningful feedback.
+**Exercise 3:** If you composed any author’s memos in the past, check out at least one of them. Does it comply with the readability and accessibility guidelines that are indicated in this article? If not, what could you do to enhance the readability and accessibility of your memo? If you have never submitted an author’s memo with a draft before, try to do so next time you submit a draft, and ask the reviewers whether the memo helped them provide you with meaningful feedback.
 
 # Accessibility Checkers
 
 The previous examples of enabling and disabling texts aim to give you a place to start from. Once you compose a text, it is a good idea to check it against the readability and accessibility guidelines provided in some software. For instance, Moodle, Canvas, M.S. Word, and Acrobat Reader software all have built-in accessibility checkers that give you details about what needs to be enhanced to make your texts more accessible. However, you should be careful not to fully rely on these checkers as they can miss some necessary aspects of readability and accessibility.
 
-Exercise 4: Search the internet for tutorials about accessibility checkers in M.S. Word and Acrobat Reader. Follow the instructions in the tutorials to check the readability and accessibility of M.S. Word or PDF documents on your computer. Follow the instructions to enhance the readability and accessibility of the checked text(s). Share what you learn from the process with your teacher and classmates.
+**Exercise 4:** Search the internet for tutorials about accessibility checkers in M.S. Word and Acrobat Reader. Follow the instructions in the tutorials to check the readability and accessibility of M.S. Word or PDF documents on your computer. Follow the instructions to enhance the readability and accessibility of the checked text(s). Share what you learn from the process with your teacher and classmates.
 
 # Language Transparency and Readability and Accessibility as Work in Progress
 
@@ -333,15 +264,19 @@ Garland-Thomson, Rosemarie. “Integrating Disability, Transforming Feminist The
 
 Redish, Janice C. Ginny. “What is Information Design?” *Technical Communication*, vol. 47, no. 2, 2000, pp. 163-166.
 
-Rello, Luz, and Ricardo Baeza-Yates. “Good Fonts for Dyslexia.” *Proceedings of* *the 15th International ACM SIGACCESS Conference on Computers and Accessibility*, 21-23 October 2013, Bellevue, WA. doi: https://doi.org/10.1145/ 2513383.2513447
+Rello, Luz, and Ricardo Baeza-Yates. “Good Fonts for Dyslexia.” *Proceedings of the 15th International ACM SIGACCESS Conference on Computers and Accessibility*, 21-23 October 2013, Bellevue, WA. doi: https://doi.org/10.1145/ 2513383.2513447
 
-# Teacher Resources for “Enabling the Reader” Overview and Teaching Strategies
+# Teacher Resources for “Enabling the Reader”
+
+# Overview and Teaching Strategies
 
 This chapter draws on feminist disability studies that perceive disability as a defect in the surrounding environment of disabled bodies rather than the bodies themselves. Within that framework, student authors are invited to recognize themselves as contributors to environments that could disable the readers at times. This chapter can be used as a foundation to maintain readability and accessibility in students’ produced documents as social justice action throughout the semester. Thus, it might be more beneficial to introduce readability and accessibility and assign the chapter to students at the very beginning of the semester. The chapter can be assigned for reading as a whole or in parts, depending on the teacher’s agenda and course scope. Exercises and discussion questions are embedded inside the text for accessibility reasons.
 
 The chapter draws on the information design theory forwarded by Janice Redish, “What Is Information Design?”, to identify three levels of readability and accessibility of texts. The three levels are:
 
-> • Reading the text • Comprehending it • Using it appropriately
+- Reading the text
+- Comprehending it
+- Using it appropriately
 
 Thus, the examples in the chapter reiterate the three levels of readability and accessibility to help students internalize Redish’s definition of readability and accessibility.
 
@@ -349,7 +284,7 @@ Thus, the examples in the chapter reiterate the three levels of readability and 
 
 Purposefully, exercises were suggested to students in-text to relate to a particular example of text that disables/enables the reader. These exercises can be assigned to students as homework that they do individually or as group work to do in class. In what follows, I provide five more activities that aim to engage students in research around readability and accessibility in and outside the classroom. You might introduce these activities as actions that respond to Jay Dolmage’s invitation for an ongoing performance of action toward composing readable and accessible texts.
 
-# Interviews Concerning Emails’ Readability and Accessibility
+## Interviews Concerning Emails’ Readability and Accessibility
 
 This activity starts and ends in the classroom, but the research component occurs outside the classroom.
 
@@ -361,7 +296,7 @@ This activity starts and ends in the classroom, but the research component occur
 
 4. Ask students how their research findings might influence their future composition of emails.
 
-# Professional Document Analysis
+## Professional Document Analysis
 
 This activity aims to analyze professional documents with an eye on readability and accessibility.
 
@@ -371,19 +306,22 @@ This activity aims to analyze professional documents with an eye on readability 
 
 3. Ask the groups to share their findings with the whole class. Help students create class guidelines for readability and accessibility that they’d commit to in their document design.
 
-# Conducting Internet Research about Accessibility Checkers
+## Conducting Internet Research about Accessibility Checkers
 
 This activity introduces students to accessibility checkers that are embedded in various software such as MS Word, Acrobat Reader, and Learning Management Systems.
 
-> • Ask students to search the internet for tutorials about accessibility checkers in M.S. Word, Acrobat Reader, and the Learning Management System that they use in your school. • Require students to follow the instructions in the tutorials to check the readability and accessibility of M.S. Word or PDF documents on their computers. • Ask students to follow the instructions to enhance the readability and accessibility of the checked text(s). • Ask students to share what they learn from the process with their class community.
+- Ask students to search the internet for tutorials about accessibility checkers in M.S. Word, Acrobat Reader, and the Learning Management System that they use in your school.
+- Require students to follow the instructions in the tutorials to check the readability and accessibility of M.S. Word or PDF documents on their computers.
+- Ask students to follow the instructions to enhance the readability and accessibility of the checked text(s).
+- Ask students to share what they learn from the process with their class community.
 
-# Font Types, Colors, and Sizes as Rhetorical Choices
+## Font Types, Colors, and Sizes as Rhetorical Choices
 
 1. Ask students to conduct research about font types, colors, and sizes that facilitate readability to readers with different conditions and capabilities, such as Dyslexia and color-blind readers.
 
 2. Encourage students to think of the implications of their findings on their rhetorical choices of font size, type, and color as writers.
 
-# Naming Files Meaningfully
+## Naming Files Meaningfully
 
 1. Introduce file names as a pointer to file contents that function similarly to email subject lines and document titles.
 
@@ -397,72 +335,6 @@ This activity introduces students to accessibility checkers that are embedded in
 
 [^1]: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0) and is subject to the Writing Spaces Terms of Use. To view a copy of this license, visit http://creativecommons. org/licenses/by-nc-nd/4.0/, email info@creativecommons.org, or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA. To view the Writing Spaces Terms of Use, visit http://writingspaces.org/terms-of-use.
 
-Notice how the student author provided a full comprehensive title of the memo that included the assignment type, draft #, and title of the essay.
-
-The genre of a memo requires a clear designation of both the writer and readers.
-
-This tactful introduction helps the readers know what to expect in the rest of the memo and how the memo will be organized. Thus, the author helps the reviewers read and comprehend the essay, which comprises the first and second level of accessibility as indicated by Redish.
-
-Knowing where the author is aiming with their essay helps the reviewers use the text appropriately to provide feedback that would help the reader to achieve their goal.
-
-The author divided the parts of the rhe-
-
-torical situation (exigency, readers, and
-
-purpose) into three separate paragraphs
-
-which helps the reader locate each easily,
-
-thus read, comprehend, and use the text
-
-appropriately.
-
-Another thing that the author could have done is including these in a bulleted point
-
-list or under subheadings.
-
-The author indicates what they done specifically, which helps the reviewers locate the
-
-differences between draft #1 and draft#2.
-
-They also explain why they’ve done their
-
-revisions, which helps the reviewers provide
-
-feedback that takes in consideration the au-
-
-thor’s purpose.
-
-By explaining where the revisions happened,
-
-the author helps the reviewers locate the re-
-
-vised parts.
-
-Often authors know what needs to be revised but because of time constraint they
-
-can’t do all the desired revisions at once. By
-
-acknowledging what the author already is
-
-aware of, the reviewers can focus on giving
-
-feedback about something else that the author needs help with. In that case, the au-
-
-thor’s text enables the reviewers to use the
-
-text appropriately.
-
-The author specifically helps the reviewers understand what the author needs help with.
-
-The author allows the reviewers to provide feedback from their per-
-
-spective and in that way the author
-
-would receive a comprehensive
-
-feedback that covers both the author and reviewers’ purposes.
-
-[^1]: I use the pronouns “them”, “they”, and “theirs” intentionally when speaking of individual humans to disrupt the gender binary and account for humans who don’t abide by that binary in defining themselves.
+[^3]: I use the pronouns “them”, “they”, and “theirs” intentionally when speaking of individual humans to disrupt the gender binary and account for humans who don’t abide by that binary in defining themselves.
 
 [^2]: I made up the example and student’s name to show an example of an author’s memo that facilitates the readers’ access to both the memo and essay draft.
