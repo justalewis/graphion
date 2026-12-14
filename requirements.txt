@@ -17,6 +17,10 @@ pypdfium2>=4.30
 # (pdf_ingest.py). MIT over pdfminer.six; PyMuPDF reports more but is AGPL,
 # which this deployment cannot take on.
 pdfplumber>=0.11
+# pikepdf: writes the in-place PDF/UA fixes in pdf_remediate.py, where a
+# content stream must come back byte for byte wherever nothing changed.
+# MPL-2.0 over qpdf (Apache-2.0), so it does not carry PyMuPDF's AGPL.
+pikepdf>=9.0
 bibtexparser>=1.4
 html5validator>=0.4
 werkzeug>=3.0
