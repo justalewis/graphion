@@ -62,13 +62,19 @@ story adopted into the tree breaks into paragraphs.
 
 Such a file can still be replaced. A chapter file InDesign exported
 untagged is usually the same pages as part of a full-book file it exported
-tagged, and the config can say so (`cut_from:` and `pages:`). The cut keeps
-the structure elements drawn on those pages, trimmed to the parts drawn
-there, with their ParentTree entries, IDs, named destinations and page
-labels, and drops whatever would point back into the rest of the book. It
-stands in for the original only if it reads the same, word for word. On the
-pilot, contributors.pdf was exported untagged and is pages 213-215 of the
-full book.
+tagged. The config can name that file for one chapter (`cut_from:`, with
+`pages:` or without), or for the whole book (`cut_untagged_from:`, which
+covers every file with no structure). Without `pages:` the pages are found
+by reading: the one run of the book's pages that reads as the chapter does,
+page for page, passing over only blank pages the book carries between them.
+The cut comes from the book after this pass's repairs, so a contributors
+story InDesign left out of the tree is in it. The cut keeps the structure
+elements drawn on those pages, trimmed to the parts drawn there, with their
+ParentTree entries, IDs, named destinations and page labels, and drops
+whatever would point back into the rest of the book. It stands in for the
+original only if it reads the same, word for word. On the pilot,
+contributors.pdf was exported untagged and is pages 213-215 of the full
+book.
 
 PDF/UA-1 is claimed only when verapdf agrees. The claim is part of what
 verapdf checks (ISO 14289-1 clause 5), so the file is written with it,
@@ -87,10 +93,13 @@ the licensing reason `requirements.txt` gives.
 from __future__ import annotations
 
 import argparse
+import atexit
 import collections
+import functools
 import hashlib
 import json
 import re
+import shutil
 import sys
 import tempfile
 import urllib.parse
@@ -1394,7 +1403,7 @@ def _adopt_stories(pdf, tree, rolemap, pages, ptree: ParentTree,
                  if _resolve(tag, rolemap) != "/Figure"]
         if not prose:
             continue
-        words = text.by_mcid(prose[:12])[0]
+        words = " ".join(text.by_mcid([k])[0] for k in prose[:12])
         first, last = prose[0][0] + 1, prose[-1][0] + 1
         span = f"p.{first}" if first == last else f"pp.{first}-{last}"
         report.needs_person.append(
@@ -1758,8 +1767,8 @@ def remediate(src: Path, dst: Path, config: dict, claim: bool = True) -> Report:
             "The file has no structure tree, or one with nothing in it. "
             "Tagging it is a matter of reading the page, which this pass "
             "does not do: re-export it tagged, or cut the same pages from "
-            "a tagged full-book file (`cut_from:` and `pages:` in the "
-            "config).")
+            "a tagged full-book file (`cut_untagged_from:`, or `cut_from:` "
+            "for this file, in the config).")
         report.needs_person.append(report.skipped)
         pdf.close()
         return report
@@ -2294,9 +2303,12 @@ def cut(src: Path, dst: Path, pages: List[int]) -> List[str]:
         tree = root.get("/StructTreeRoot")
         if not isinstance(tree, Dictionary):
             raise ValueError(f"{src.name} is not tagged")
-        if "/AcroForm" in root:
+        form = root.get("/AcroForm")
+        if isinstance(form, Dictionary) and len(form.get("/Fields") or []):
             raise ValueError(f"{src.name} has form fields, which a cut "
                              "does not carry")
+        if "/AcroForm" in root:
+            del root["/AcroForm"]       # Acrobat leaves one with no fields
         keep = set(pages)
         kept = {pdf.pages[i].obj.objgen for i in pages}
         gone = {pdf.pages[i].obj.objgen for i in range(total) if i not in keep}
@@ -2422,14 +2434,103 @@ def cut(src: Path, dst: Path, pages: List[int]) -> List[str]:
     return notes
 
 
-def _words(path: Path) -> List[str]:
+@functools.lru_cache(maxsize=8)
+def _page_words_cached(path: str, size: int, mtime: float) -> Tuple[Tuple[str, ...], ...]:
     import pdfplumber
 
-    with pdfplumber.open(str(path)) as doc:
-        out: List[str] = []
-        for page in doc.pages:
-            out.extend((page.dedupe_chars().extract_text() or "").split())
-        return out
+    with pdfplumber.open(path) as doc:
+        return tuple(tuple((page.dedupe_chars().extract_text() or "").split())
+                     for page in doc.pages)
+
+
+def _page_words(path: Path) -> Tuple[Tuple[str, ...], ...]:
+    """Each page's words, read once per file and run (a full book is
+    searched for every chapter cut from it)."""
+    st = Path(path).stat()
+    return _page_words_cached(str(path), st.st_size, st.st_mtime)
+
+
+def _words(path: Path) -> List[str]:
+    return [w for page in _page_words(path) for w in page]
+
+
+def find_pages(src: Path, origin: Path) -> List[int]:
+    """The pages of `origin` (0-based, in order) that read as `src` does,
+    page for page and word for word.
+
+    A chapter file is a run of the full book's pages, sometimes without a
+    blank page the book carries between them, so a blank page in the book
+    may be passed over and nothing else may. The match has to be the only
+    one: a file that reads the same in two places is not found."""
+    want = _page_words(src)
+    have = _page_words(origin)
+    first = next((i for i, w in enumerate(want) if w), None)
+    if first is None:
+        raise ValueError(f"{src.name} has no text to find")
+
+    def align(k: int) -> Optional[List[int]]:
+        j = k - first
+        if j < 0 or any(have[j + i] != want[i] for i in range(first)):
+            return None
+        pages = list(range(j, k + 1))
+        j = k + 1
+        for i in range(first + 1, len(want)):
+            while j < len(have) and have[j] != want[i] and not have[j]:
+                j += 1
+            if j >= len(have) or have[j] != want[i]:
+                return None
+            pages.append(j)
+            j += 1
+        return pages
+
+    found = [m for m in (align(k) for k, w in enumerate(have)
+                         if w == want[first]) if m]
+    if not found:
+        near = max(range(len(have)), key=lambda k: _overlap(have[k], want[first]),
+                   default=None)
+        hint = ""
+        if near is not None and _overlap(have[near], want[first]) > 0.5:
+            hint = (f"; its first page reads most like p.{near + 1}"
+                    + _where_they_part(want, have, first, near))
+        raise ValueError(f"no run of pages in {origin.name} reads as "
+                         f"{src.name} does{hint}")
+    if len(found) > 1:
+        raise ValueError(f"{src.name} reads the same as more than one run "
+                         f"of {origin.name} ({', '.join(_spec_text(f) for f in found)})")
+    return found[0]
+
+
+def _where_they_part(want, have, first: int, j: int) -> str:
+    """Where a chapter file stops reading as the book does, read on from
+    the book page its first page most resembles: usually a correction made
+    in one and not the other."""
+    for i in range(first, len(want)):
+        while j < len(have) and not have[j] and have[j] != want[i]:
+            j += 1
+        if j >= len(have):
+            return f", and the book ends before its p.{i + 1}"
+        if have[j] != want[i]:
+            return (f", and its p.{i + 1} parts from the book's p.{j + 1} at "
+                    + _first_difference(list(want[i]), list(have[j])))
+        j += 1
+    return ""
+
+
+def _overlap(a: Tuple[str, ...], b: Tuple[str, ...]) -> float:
+    if not a or not b:
+        return 0.0
+    common = sum((collections.Counter(a) & collections.Counter(b)).values())
+    return common / max(len(a), len(b))
+
+
+def _has_structure(path: Path) -> bool:
+    try:
+        with pikepdf.open(str(path)) as pdf:
+            tree = pdf.Root.get("/StructTreeRoot")
+            return tree is not None and any(
+                str(e.S) != "/Document" for e, _p in _walk(tree))
+    except pikepdf.PdfError:
+        return False
 
 
 def _first_difference(a: List[str], b: List[str]) -> str:
@@ -2440,30 +2541,109 @@ def _first_difference(a: List[str], b: List[str]) -> str:
     return f"one runs {abs(len(a) - len(b))} words longer"
 
 
+# Tagged files a cut comes from, after this module's repairs, by
+# (path, size, mtime): repaired once a run however many files are cut.
+_REPAIRED: Dict[Tuple[str, int, float], Tuple[Path, Report]] = {}
+
+# The page a note is about, as notes name it: "Page 3:", "p.3", "pp.3-5",
+# "Table on page 3", "Figure on page 3".
+_NOTE_PAGES = re.compile(
+    r"^(?:(?:Table|Figure) on page |Page |pp?\.)(\d+)(?:-(\d+))?")
+
+
+def _origin_key(path: Path) -> Tuple[str, int, float]:
+    st = path.stat()
+    return (str(path.resolve()), st.st_size, st.st_mtime)
+
+
+def note_repaired(origin: Path, report: Report) -> None:
+    """Record the fixed copy of `origin` this run wrote, so cuts come from
+    it rather than repairing `origin` again."""
+    if report.output:
+        _REPAIRED.setdefault(_origin_key(origin), (Path(report.output), report))
+
+
+def _notes_on(report: Report, pages: List[int], own: List[str]) -> List[str]:
+    """The notes a repair of the book left about these pages (0-based),
+    less any the cut's own pass made again. A story adopted into the book's
+    tree is one: its paragraph breaks still want checking in the chapter."""
+    def bare(note: str) -> str:
+        return _NOTE_PAGES.sub("", note)
+
+    seen = {bare(n) for n in own}
+    wanted = {i + 1 for i in pages}
+    out = []
+    for note in report.needs_person:
+        m = _NOTE_PAGES.match(note)
+        if not m or bare(note) in seen:
+            continue
+        lo = int(m.group(1))
+        hi = int(m.group(2) or lo)
+        if any(lo <= n <= hi for n in wanted):
+            out.append(note)
+    return out
+
+
+def _repaired_origin(origin: Path, config: dict) -> Tuple[Path, Report]:
+    """The tagged file to cut from, with this module's structure repairs
+    made: a story InDesign marked up but left out of the tree is in it, its
+    links are tagged, and so on. A cut from the file as exported would
+    carry those faults into every chapter, or find nothing tagged on a
+    contributors page whose story was never in the tree."""
+    key = _origin_key(origin)
+    if key not in _REPAIRED:
+        tmp = Path(tempfile.mkdtemp(prefix="pdf_remediate_"))
+        atexit.register(shutil.rmtree, tmp, ignore_errors=True)
+        report = remediate(origin, tmp / origin.name, config, claim=False)
+        if not report.output:
+            raise ValueError(f"{origin.name} could not be repaired first: "
+                             f"{report.skipped}")
+        _REPAIRED[key] = (Path(report.output), report)
+    return _REPAIRED[key]
+
+
 def fix_file(src: Path, dst: Path, config: dict, claim: bool = True) -> Report:
-    """`remediate()`, or, where the config gives the file `cut_from:` and
-    `pages:`, `remediate()` on those pages of the tagged file instead.
+    """`remediate()`, or `remediate()` on the same pages cut from a tagged
+    file, where the config says to.
+
+    Per file, `cut_from:` names the tagged file and `pages:` the pages; with
+    no `pages:`, they are found by reading (`find_pages`). For a whole book,
+    `cut_untagged_from:` names the tagged full-book file, and every file
+    with no structure is cut from it, its pages found the same way.
 
     The cut has to read the same as the file it replaces, word for word,
     because it is about to stand in for a file people have cited."""
     entry = (config.get("files") or {}).get(src.name) or {}
-    if not entry.get("cut_from"):
+    origin_name = entry.get("cut_from")
+    book_wide = config.get("cut_untagged_from")
+    if (not origin_name and book_wide and src.name != str(book_wide)
+            and not _has_structure(src)):
+        origin_name = book_wide
+    if not origin_name:
         return remediate(src, dst, config, claim)
-    origin = src.parent / str(entry["cut_from"])
+    origin = src.parent / str(origin_name)
 
     def refuse(why: str) -> Report:
         report = Report(path=str(src), skipped=why)
         report.needs_person.append(why)
         return report
 
+    searched = entry.get("pages") is None
     try:
-        pages = page_spec(entry.get("pages"))
+        if searched:
+            pages = find_pages(src, origin)
+        else:
+            pages = page_spec(entry.get("pages"))
+    except (OSError, pikepdf.PdfError) as err:
+        return refuse(f"Could not read {origin.name}: {err}")
     except ValueError as err:
-        return refuse(f"`pages:` for {src.name}: {err}")
+        return refuse(f"`pages:` for {src.name}: {err}" if not searched
+                      else f"Could not find {src.name} in {origin.name}: {err}")
     with tempfile.TemporaryDirectory() as tmp:
         piece = Path(tmp) / src.name
         try:
-            notes = cut(origin, piece, pages)
+            repaired, book_report = _repaired_origin(origin, config)
+            notes = cut(repaired, piece, pages)
         except (OSError, ValueError, RuntimeError, pikepdf.PdfError) as err:
             return refuse(f"Could not cut {_spec_text(pages)} from "
                           f"{origin.name}: {err}")
@@ -2475,10 +2655,14 @@ def fix_file(src: Path, dst: Path, config: dict, claim: bool = True) -> Report:
                 f"{_first_difference(theirs, ours)}). Check `pages:`.")
         report = remediate(piece, dst, config, claim)
     report.path = str(src)
+    how = ", found by reading" if searched else ""
     report.changes = {
-        f"tagged pages cut from {origin.name} ({_spec_text(pages)})":
+        f"tagged pages cut from {origin.name} ({_spec_text(pages)}{how})":
             len(pages), **report.changes}
     report.needs_person.extend(notes)
+    report.needs_person.extend(
+        f"In {origin.name}, which this file was cut from: {note}"
+        for note in _notes_on(book_report, pages, report.needs_person))
     return report
 
 
@@ -2584,6 +2768,12 @@ def main() -> int:
     if not args.out:
         parser.error("--out is required")
     config = load_config(args.config)
+    # A file others are cut from goes first, so its fixed copy is the one
+    # they are cut from.
+    origins = {str(config.get("cut_untagged_from") or "")} | {
+        str(e.get("cut_from")) for e in (config.get("files") or {}).values()
+        if isinstance(e, dict) and e.get("cut_from")}
+    files.sort(key=lambda f: f.name not in origins)
     reports = []
     for src in files:
         dst = args.out / src.name
@@ -2592,6 +2782,8 @@ def main() -> int:
                   file=sys.stderr)
             return 2
         report = fix_file(src, dst, config, claim=not args.no_validate)
+        if src.name in origins:
+            note_repaired(src, report)
         if report.output and not args.no_validate:
             validate(report)
         _print_report(report)

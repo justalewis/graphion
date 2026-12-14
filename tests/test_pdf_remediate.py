@@ -526,6 +526,21 @@ def test_a_cut_keeps_the_pages_structure_and_nothing_else(tmp_path):
                      "its target"]
 
 
+def test_a_cut_drops_a_form_with_no_fields_and_refuses_one_with_fields(tmp_path):
+    src = build_book(tmp_path / "book.pdf")
+    with pikepdf.open(src, allow_overwriting_input=True) as pdf:
+        pdf.Root.AcroForm = Dictionary(Fields=Array(), DA=pikepdf.String("/Helv 0 Tf"))
+        pdf.save(src)
+    pdf_remediate.cut(src, tmp_path / "piece.pdf", [1, 2])
+    with pikepdf.open(tmp_path / "piece.pdf") as pdf:
+        assert "/AcroForm" not in pdf.Root
+    with pikepdf.open(src, allow_overwriting_input=True) as pdf:
+        pdf.Root.AcroForm.Fields.append(pdf.make_indirect(Dictionary(FT=Name.Tx)))
+        pdf.save(src)
+    with pytest.raises(ValueError, match="form fields"):
+        pdf_remediate.cut(src, tmp_path / "piece2.pdf", [1, 2])
+
+
 def test_a_cut_refuses_pages_that_are_not_there_or_not_tagged(tmp_path):
     src = build_book(tmp_path / "book.pdf")
     with pytest.raises(ValueError):
@@ -579,6 +594,72 @@ def test_a_cut_that_does_not_read_the_same_is_refused(tmp_path):
     report = pdf_remediate.fix_file(src, dst, config, claim=False)
     assert "do not read the same" in report.skipped
     assert not dst.exists()
+
+
+def _plain(path: Path, *pages: str) -> Path:
+    """An untagged file, one line of text per page ("" for a blank page)."""
+    pdf = pikepdf.new()
+    font = _font(pdf)
+    for words in pages:
+        body = (b"BT /F1 12 Tf 72 700 Td (%s) Tj ET" % words.encode()
+                if words else b"")
+        page = pdf.add_blank_page(page_size=(612, 792))
+        page.obj.Contents = pdf.make_stream(body)
+        page.obj.Resources = Dictionary(Font=Dictionary(F1=font))
+    pdf.save(path)
+    return path
+
+
+def test_pages_are_found_by_reading_and_a_blank_page_may_be_passed_over(tmp_path):
+    book = _plain(tmp_path / "book.pdf", "Title", "Ada wrote", "",
+                  "Bo wrote", "Index")
+    piece = _plain(tmp_path / "piece.pdf", "Ada wrote", "Bo wrote")
+    # the cut leaves the blank page out, as the chapter file did
+    assert pdf_remediate.find_pages(piece, book) == [1, 3]
+    # a blank page the chapter carries has to be in the book too
+    lead = _plain(tmp_path / "lead.pdf", "", "Ada wrote")
+    with pytest.raises(ValueError, match="no run of pages"):
+        pdf_remediate.find_pages(lead, book)
+
+
+def test_pages_that_read_the_same_in_two_places_are_not_found(tmp_path):
+    book = _plain(tmp_path / "book.pdf", "Notes", "Ada", "Notes", "Ada")
+    piece = _plain(tmp_path / "piece.pdf", "Notes", "Ada")
+    with pytest.raises(ValueError, match="more than one run"):
+        pdf_remediate.find_pages(piece, book)
+    other = _plain(tmp_path / "other.pdf", "Notes", "Bo")
+    with pytest.raises(ValueError, match="reads most like p.1") as err:
+        pdf_remediate.find_pages(other, book)
+    assert "its p.2 parts from the book's p.2 at word 1" in str(err.value)
+
+
+def test_cut_from_without_pages_finds_them(tmp_path):
+    book = build_book(tmp_path / "book.pdf")
+    src = _untagged_copy(book, tmp_path / "contributors.pdf")
+    config = {"files": {"contributors.pdf": {"cut_from": "book.pdf"}}}
+    report = pdf_remediate.fix_file(src, tmp_path / "out" / "contributors.pdf",
+                                    config, claim=False)
+    assert not report.skipped
+    assert list(report.changes)[0] == (
+        "tagged pages cut from book.pdf (pp. 2–3, found by reading)")
+
+
+def test_a_book_cuts_every_untagged_file_from_its_full_file(tmp_path):
+    book = build_book(tmp_path / "book.pdf")
+    untagged = _untagged_copy(book, tmp_path / "contributors.pdf")
+    tagged = build(tmp_path / "chapter.pdf")
+    config = {"language": "en-US", "cut_untagged_from": "book.pdf"}
+    out = tmp_path / "out"
+    report = pdf_remediate.fix_file(untagged, out / "contributors.pdf",
+                                    config, claim=False)
+    assert list(report.changes)[0].startswith("tagged pages cut from book.pdf")
+    for src in (tagged, book):
+        report = pdf_remediate.fix_file(src, out / src.name, config, claim=False)
+        assert not any(k.startswith("tagged pages cut")
+                       for k in report.changes)
+    stray = _plain(tmp_path / "flyer.pdf", "Not in the book")
+    report = pdf_remediate.fix_file(stray, out / "flyer.pdf", config, claim=False)
+    assert report.skipped.startswith("Could not find flyer.pdf in book.pdf")
 
 
 # --- structure repairs found across the WAC Clearinghouse run ---------------
@@ -1137,3 +1218,39 @@ def test_text_in_a_sequence_with_no_mcid_is_reported_as_untagged(tmp_path):
     _dst, report = fix(tmp_path, doc)
     notes = [n for n in report.needs_person if "outside any tag" in n]
     assert notes == [notes[0]] and notes[0].startswith("Page 1: 1 run(s)")
+
+
+def test_a_cut_comes_from_the_book_after_its_stories_are_adopted(tmp_path):
+    lines = [text_line(i, 72, 700 - 14 * i, f"Ada Lovelace wrote notes {i}.")
+             for i in range(3)]
+    doc = Doc(text_line(0, 72, 700, "Chapter One", tag="H1"), b"".join(lines))
+    doc.el("/H1", 0)
+    book = doc.save(tmp_path / "book.pdf")      # page 2's story is in no element
+    with pytest.raises(ValueError, match="is tagged"):
+        pdf_remediate.cut(book, tmp_path / "raw.pdf", [1])
+    src = _plain(tmp_path / "contributors.pdf",
+                 " ".join(f"Ada Lovelace wrote notes {i}." for i in range(3)))
+    config = {"language": "en-US", "cut_untagged_from": "book.pdf"}
+    report = pdf_remediate.fix_file(src, tmp_path / "out" / src.name, config,
+                                    claim=False)
+    assert not report.skipped, report.skipped
+    assert list(report.changes)[0] == (
+        "tagged pages cut from book.pdf (p. 2, found by reading)")
+    with pikepdf.open(report.output) as pdf:
+        roles = [str(e.S) for e, _p in pdf_remediate._walk(pdf.Root.StructTreeRoot)]
+        assert "/P" in roles
+    assert [n for n in report.needs_person if "no structure element" in n] == [
+        n for n in report.needs_person if n.startswith(
+            "In book.pdf, which this file was cut from: p.2: text that was")]
+    assert any("no structure element" in n for n in report.needs_person)
+
+
+def test_book_notes_on_other_pages_stay_with_the_book():
+    book = pdf_remediate.Report(path="book.pdf", needs_person=[
+        "pp.4-6: text that was in no structure element now is, ...",
+        "Table on page 9: 2 empty cell(s) put back ...",
+        "Figure on page 5 has no alt text (image ab12).",
+        "Tag Foo (3 element(s)) maps to no standard type."])
+    own = ["Figure on page 2 has no alt text (image ab12)."]
+    assert pdf_remediate._notes_on(book, [5, 6], own) == [
+        "pp.4-6: text that was in no structure element now is, ..."]
