@@ -1,0 +1,938 @@
+"""A book's IDML made into Markdown and an EPUB (`idml_book.py`).
+
+Each test builds the IDML it needs on the fly: a zip of the few parts the
+reader looks at, in the shape InDesign writes them, with the house
+template's style names. The PDFs that give the page starts and the figures
+are built with pikepdf the same way. Pandoc runs only in the tests marked
+for it; they build the Markdown and the EPUB from one small book and check
+what a reader relies on: every printed page in the page list, in order, and
+the print source named in the package.
+"""
+from __future__ import annotations
+
+import os
+import random
+import re
+import shutil
+import subprocess
+import sys
+import zipfile
+from pathlib import Path
+from xml.sax.saxutils import escape, quoteattr
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+import idml_book as ib  # noqa: E402
+
+needs_pandoc = pytest.mark.skipif(shutil.which(ib.PANDOC) is None,
+                                  reason="Pandoc is not on PATH")
+
+PKG = "http://ns.adobe.com/AdobeInDesign/idml/1.0/packaging"
+HEAD = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+
+# --------------------------------------------------------------------------
+# Building an IDML
+# --------------------------------------------------------------------------
+
+# The house template's paragraph styles, with the settings the reader uses.
+PSTYLES = {
+    "Headings:Section Title": {"FontStyle": "Bold"},
+    "Headings:Chapter Title": {"FontStyle": "Bold"},
+    "Headings:Heading A": {"FontStyle": "Bold"},
+    "Headings:Heading B": {"FontStyle": "Bold Italic"},
+    "Body Text:Body Text": {},
+    "Body Text:Abstract": {"FontStyle": "Italic"},
+    "Body Text:Numbered List - First": {
+        "BulletsAndNumberingListType": "NumberedList",
+        "NumberingExpression": "^1.^t", "NumberingFormat": "a, b, c, d..."},
+    "Body Text:Numbered List - Interior": {
+        "BasedOn": "Body Text:Numbered List - First"},
+    "Body Text:Numbered List - Last": {
+        "BasedOn": "Body Text:Numbered List - First"},
+}
+
+
+class X(str):
+    """Raw XML, as opposed to text to be set."""
+
+
+def pid(name: str) -> str:
+    return "ParagraphStyle/" + name.replace(":", "%3a")
+
+
+def styles_xml(extra: dict = None) -> str:
+    styles = {"$ID/NormalParagraphStyle": {"FontStyle": "Regular"}, **PSTYLES,
+              **(extra or {})}
+    out = []
+    for name, attrs in styles.items():
+        attrs = dict(attrs)
+        based = attrs.pop("BasedOn", None if name.startswith("$ID") else "$ID/NormalParagraphStyle")
+        fmt = attrs.pop("NumberingFormat", None)
+        props = f'<BasedOn type="object">{pid(based)}</BasedOn>' if based else ""
+        if fmt:
+            props += f'<NumberingFormat type="string">{escape(fmt)}</NumberingFormat>'
+        a = "".join(f" {k}={quoteattr(v)}" for k, v in attrs.items())
+        out.append(f"<ParagraphStyle Self={quoteattr(pid(name))} Name={quoteattr(name)}{a}>"
+                   f"<Properties>{props}</Properties></ParagraphStyle>")
+    chars = ('<CharacterStyle Self="CharacterStyle/$ID/[No character style]" '
+             'Name="$ID/[No character style]"/>')
+    return (f'{HEAD}<idPkg:Styles xmlns:idPkg="{PKG}">'
+            f"<RootCharacterStyleGroup>{chars}</RootCharacterStyleGroup>"
+            f"<RootParagraphStyleGroup>{''.join(out)}</RootParagraphStyleGroup>"
+            f"</idPkg:Styles>")
+
+
+def C(text: str = "", inner: str = "", **attrs) -> X:
+    """A character range: text, then whatever XML sits in it."""
+    a = "".join(f" {k}={quoteattr(v)}" for k, v in attrs.items())
+    content = f"<Content>{escape(text)}</Content>" if text else ""
+    return X(f'<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]"'
+             f"{a}>{content}{inner}</CharacterStyleRange>")
+
+
+def P(style: str, *parts, br: bool = True, **attrs) -> X:
+    """A paragraph in `style`; plain strings are set as text."""
+    a = "".join(f" {k}={quoteattr(v)}" for k, v in attrs.items())
+    body = "".join(p if isinstance(p, X) else C(p) for p in parts)
+    return X(f"<ParagraphStyleRange AppliedParagraphStyle={quoteattr(pid(style))}{a}>"
+             f"{body}{'<Br/>' if br else ''}</ParagraphStyleRange>")
+
+
+def footnote(text: str) -> X:
+    """A footnote the way InDesign writes one: its number a processing
+    instruction, then a tab, then the note."""
+    return C(inner=f"<Footnote>{P('Body Text:Footnote Text', C(inner='<Content><?ACE 4?></Content>'), C(chr(9) + text), br=False)}</Footnote>")
+
+
+def link(source: str, text: str) -> X:
+    return C(inner=f'<HyperlinkTextSource Self="{source}" Name="{source}">'
+                   f"<Content>{escape(text)}</Content></HyperlinkTextSource>")
+
+
+def picture(name: str, alt: str = "", ai: bool = False, artifact: bool = False,
+            self_id: str = "r1") -> X:
+    uri = "file:C:/Books/Links/" + name.replace(" ", "%20")
+    oe = (f'<ObjectExportOption AltTextSourceType="{"SourceCustom" if alt else "SourceXMLStructure"}" '
+          f"CustomAltText={quoteattr(alt)} AIGeneratedAltText=\"{str(ai).lower()}\" "
+          f'ApplyTagType="{"TagArtifact" if artifact else "TagFromStructure"}"/>')
+    return C(inner=f'<Rectangle Self="{self_id}"><Image Self="i{self_id}">'
+                   f'<Link Self="l{self_id}" LinkResourceURI="{uri}"/></Image>{oe}</Rectangle>')
+
+
+def build_idml(path: Path, stories: list, spreads: list = None, links: dict = None,
+               styles: dict = None) -> Path:
+    """`stories` is (id, xml) pairs. Each spread lists the stories its
+    frames hold, in frame order; by default one spread holds them all in
+    the order given. `links` maps a text source to its URL."""
+    spreads = spreads if spreads is not None else [[sid for sid, _ in stories]]
+    design = [f'{HEAD}<Document xmlns:idPkg="{PKG}" DOMVersion="20.0">']
+    design += [f'<idPkg:Spread src="Spreads/Spread_s{k}.xml"/>' for k in range(len(spreads))]
+    for n, (source, url) in enumerate((links or {}).items()):
+        design.append(f'<HyperlinkURLDestination Self="HyperlinkURLDestination/d{n}" '
+                      f"DestinationURL={quoteattr(url)}/>")
+        design.append(f'<Hyperlink Self="h{n}" Source="{source}"><Properties>'
+                      f'<Destination type="object">HyperlinkURLDestination/d{n}</Destination>'
+                      f"</Properties></Hyperlink>")
+    design.append("</Document>")
+    with zipfile.ZipFile(path, "w") as z:
+        z.writestr("mimetype", "application/vnd.adobe.indesign-idml-package")
+        z.writestr("designmap.xml", "".join(design))
+        z.writestr("Resources/Styles.xml", styles_xml(styles))
+        for k, ids in enumerate(spreads):
+            frames = "".join(f'<TextFrame Self="tf{k}{sid}" ParentStory="{sid}"/>' for sid in ids)
+            z.writestr(f"Spreads/Spread_s{k}.xml",
+                       f'{HEAD}<idPkg:Spread xmlns:idPkg="{PKG}"><Spread Self="s{k}">'
+                       f"{frames}</Spread></idPkg:Spread>")
+        for sid, xml in stories:
+            z.writestr(f"Stories/Story_{sid}.xml",
+                       f'{HEAD}<idPkg:Story xmlns:idPkg="{PKG}" DOMVersion="20.0">'
+                       f'<Story Self="{sid}">{xml}</Story></idPkg:Story>')
+    return path
+
+
+DOI_1 = "10.37514/PER-B.2026.3071.2.01"
+SITE = "https://example.org/site"
+
+
+def book_stories() -> list:
+    """A small book in the house template: the front matter, a part with one
+    chapter in it, and the contributors after it."""
+    body = "".join([
+        P("Headings:Section Title", "Part One. Openings"),
+        P("Headings:Chapter Title", "Chapter 1. Starting Out"),
+        P("Body Text:Author Name", "Ana Author"),
+        P("Body Text:Author Affiliation", "Example State University"),
+        P("Body Text:Abstract", "This chapter asks what moves."),
+        P("Body Text:Abstract", "Keywords: transfer, frameworks"),
+        P("Headings:Heading A", "Background"),
+        P("Body Text:Body Text", "We read ", C("Writing Across Contexts", FontStyle="Italic"),
+          " closely", footnote("1 On March 4, 2026, we met."), " and visit ",
+          link("hts1", "the site"), ", ",
+          C(inner='<Change ChangeType="DeletedText"><Content>struck </Content></Change>'),
+          C(inner='<Change ChangeType="InsertedText"><Content>kept</Content></Change>'),
+          ".", C(inner='<TextFrame Self="side" ParentStory="usidebar"/>')),
+        P("Body Text:Numbered List - First", "First thing"),
+        P("Body Text:Numbered List - Interior", "Second thing"),
+        P("Body Text:Numbered List - Last", "Third thing"),
+        P("Body Text:Figure", picture("Figure 1-1.tif", alt="A map of the campus.")),
+        P("Body Text:Figure Caption", "Figure 1.1. The campus."),
+        P("Body Text:Text Message Name", "Student"),
+        P("Body Text:Text Message Left", "Can I have an extension?"),
+        P("Body Text:Text Message Right First", "Sure. When"),
+        P("Body Text:Text Message Right", "do you need it?"),
+        P("Body Text:Mystery", "An odd paragraph."),
+        P("Headings:Chapter Title", "Contributors"),
+        P("Body Text:Body Text", "Ana Author teaches."),
+    ])
+    return [
+        ("ucover", P("Front Matter:Book Title", "Radical Things")),
+        ("useries", P("Front Matter:Series Title", "Perspectives on Writing")
+         + P("Front Matter:Series Editor", "Series Editor: Pat Example")),
+        ("utitle", P("Front Matter:Page 3 Press Info", "Radical Things")
+         + P("Front Matter:Page 3 Press Info", "The WAC Clearinghouse")),
+        ("ucopy", P("Front Matter:Copyright Page",
+                    "© 2026 by Ana Author. This book is licensed under CC BY-NC-ND 4.0.")
+         + P("Front Matter:Copyright Page",
+             "ISBN 978-1-64215-307-1 (PDF) | 978-1-64215-308-8 (ePub)")
+         + P("Front Matter:Copyright Page", "DOI 10.37514/PER-B.2026.3071")),
+        ("utoc", P("TOC:TOC Title", "Contents") + P("TOC:TOC Chapter", "Chapter 1\t1")),
+        ("umaster", P("Master Pages:Running Head", "Radical Things")),
+        ("udoi", P("Body Text:DOI", f"DOI: https://doi.org/{DOI_1}")),
+        ("ubody", body),
+    ]
+
+
+@pytest.fixture
+def book_idml(tmp_path) -> Path:
+    stories = book_stories() + [("uorphan", P("Body Text:Body Text", "On no page."))]
+    spreads = [[sid for sid, _ in stories if sid != "uorphan"]]
+    return build_idml(tmp_path / "book.idml", stories, spreads, links={"hts1": SITE})
+
+
+# --------------------------------------------------------------------------
+# Reading the Pandoc AST
+# --------------------------------------------------------------------------
+
+
+def walk(node):
+    if isinstance(node, dict):
+        yield node
+        yield from walk(node.get("c"))
+    elif isinstance(node, list):
+        for n in node:
+            yield from walk(n)
+
+
+def of_type(node, t: str) -> list:
+    return [n for n in walk(node) if n.get("t") == t]
+
+
+def divs(node, cls: str) -> list:
+    return [d for d in of_type(node, "Div") if cls in d["c"][0][1]]
+
+
+def words(node) -> str:
+    """The text in a piece of AST, as a screen reader would meet it."""
+    if isinstance(node, list):
+        return "".join(words(n) for n in node)
+    if isinstance(node, dict):
+        t = node.get("t")
+        if t == "Str":
+            return node["c"]
+        if t in ("Space", "SoftBreak"):
+            return " "
+        if t == "LineBreak":
+            return "\n"
+        if t in ("RawInline", "Note"):
+            return ""
+        return words(node.get("c"))
+    return ""
+
+
+def page_labels(node) -> list:
+    return [re.search(r'aria-label="([^"]*)"', r["c"][1]).group(1)
+            for r in of_type(node, "RawInline")]
+
+
+BOLD = (False, True) + (False,) * 5
+ITALIC = (True,) + (False,) * 6
+BOLD_ITALIC = (True, True) + (False,) * 5
+
+
+def para(style: str, *items, base=ib.PLAIN, numbering=None) -> ib.Para:
+    """A paragraph as the reader makes one: text set in the style's own look
+    unless a Run says otherwise."""
+    items = [ib.Run(x, base) if isinstance(x, str) else x for x in items]
+    return ib.Para(style, ib.ROLES.get(style, ""), base, items, "u1", numbering or {})
+
+
+def convert(paras: list, figures: dict = None):
+    book = ib.Book({}, [], paras, [])
+    return ib.Converter(book, figures or {}).blocks(paras), book.report
+
+
+# --------------------------------------------------------------------------
+# Styles
+# --------------------------------------------------------------------------
+
+
+def test_style_name_decodes_the_group_separator():
+    assert ib.style_name("ParagraphStyle/Body Text%3aBody Text") == "Body Text:Body Text"
+    assert ib.style_name("ParagraphStyle/$ID/NormalParagraphStyle") == "$ID/NormalParagraphStyle"
+    assert ib.style_name(None) == ""
+
+
+@pytest.mark.parametrize("settings,look", [
+    ({}, ib.PLAIN),
+    ({"FontStyle": "Italic"}, ITALIC),
+    ({"FontStyle": "Semibold Italic"}, BOLD_ITALIC),
+    ({"FontStyle": "Black"}, BOLD),
+    ({"Capitalization": "SmallCaps"}, (False, False, True) + (False,) * 4),
+    ({"Position": "OTSuperscript"}, (False,) * 3 + (True,) + (False,) * 3),
+    ({"Underline": "true", "StrikeThru": "true"}, (False,) * 5 + (True, True)),
+])
+def test_look(settings, look):
+    assert ib._look(settings) == look
+
+
+def test_a_style_inherits_through_based_on(tmp_path):
+    import xml.etree.ElementTree as ET
+    root = ET.fromstring(styles_xml({
+        "Body Text:Child": {"BasedOn": "Body Text:Abstract", "Underline": "true"},
+        "Body Text:Loop A": {"BasedOn": "Body Text:Loop B", "Underline": "true"},
+        "Body Text:Loop B": {"BasedOn": "Body Text:Loop A"},
+    }))
+    resolve = ib._resolver({el.get("Self"): el for el in root.iter("ParagraphStyle")})
+    child = resolve(pid("Body Text:Child"))
+    assert child["FontStyle"] == "Italic" and child["Underline"] == "true"
+    # The list format is a property, not an attribute, and still inherited.
+    assert resolve(pid("Body Text:Numbered List - Last"))["NumberingFormat"] == "a, b, c, d..."
+    # A loop in the chain ends rather than recursing forever.
+    assert resolve(pid("Body Text:Loop A")) == {"Underline": "true"}
+    assert resolve("ParagraphStyle/Nowhere") == {}
+
+
+# --------------------------------------------------------------------------
+# Reading the package
+# --------------------------------------------------------------------------
+
+
+def test_read_book_sorts_the_stories(book_idml):
+    book = ib.read_book(book_idml)
+    assert book.meta["title_full"] == "Radical Things"
+    assert book.meta["title_page"] == ["Radical Things", "The WAC Clearinghouse"]
+    assert [p.text() for p in book.front][:2] == ["Perspectives on Writing",
+                                                 "Series Editor: Pat Example"]
+    assert len(book.front) == 5
+    texts = [p.text() for p in book.body]
+    # The contents, the running heads and a story set on no page are left out.
+    assert "Contents" not in texts and "Radical Things" not in texts
+    assert "On no page." not in texts
+    assert texts[:5] == ["Part One. Openings", "Chapter 1. Starting Out", "Ana Author",
+                         "Example State University", f"DOI: https://doi.org/{DOI_1}"]
+
+
+def test_copyright_facts(book_idml):
+    meta = ib.read_book(book_idml).meta
+    assert meta["isbns"] == {"PDF": "978-1-64215-307-1", "ePub": "978-1-64215-308-8"}
+    assert meta["doi"] == "10.37514/PER-B.2026.3071"
+    assert meta["year"] == "2026"
+    assert meta["rights"].startswith("© 2026 by Ana Author.")
+
+
+def test_the_doi_goes_under_the_chapter_authors_and_is_reported(book_idml):
+    book = ib.read_book(book_idml)
+    doi = book.body[4]
+    assert doi.role == "doi"
+    assert any(f"DOI {DOI_1} given to “Chapter 1. Starting Out”" in r for r in book.report)
+    # The contributors are back matter and get none, and the counts agree.
+    assert not any("DOI lines for" in r for r in book.report)
+
+
+def test_a_doi_count_that_does_not_match_is_reported(tmp_path):
+    stories = [("ua", P("Body Text:DOI", "DOI: https://doi.org/10.1/a")),
+               ("ub", P("Body Text:DOI", "DOI: https://doi.org/10.1/b")),
+               ("uc", P("Headings:Chapter Title", "Chapter 1. Only")
+                + P("Body Text:Body Text", "Text."))]
+    book = ib.read_book(build_idml(tmp_path / "b.idml", stories))
+    assert "2 DOI lines for 1 chapters: check the pairing above." in book.report
+    assert [p.role for p in book.body] == ["chapter", "doi", "p"]
+
+
+def test_runs_notes_links_and_tracked_changes(book_idml):
+    book = ib.read_book(book_idml)
+    p = next(p for p in book.body if p.text().startswith("We read"))
+    assert p.text() == "We read Writing Across Contexts closely and visit the site, kept."
+    runs = [x for x in p.items if isinstance(x, ib.Run)]
+    assert next(r for r in runs if r.text == "Writing Across Contexts").look == ITALIC
+    assert [r.href for r in runs if r.text == "the site"] == [SITE]
+    notes = [x for x in p.items if isinstance(x, ib.Note)]
+    assert len(notes) == 1
+    # The note's number is InDesign's, so only the tab before the text is left.
+    assert notes[0].paras[0].text() == "\t1 On March 4, 2026, we met."
+
+
+def test_lists_keep_their_numbering_format(book_idml):
+    book = ib.read_book(book_idml)
+    first = next(p for p in book.body if p.text() == "First thing")
+    assert first.numbering["NumberingFormat"] == "a, b, c, d..."
+    assert ib._list_attrs(first) == [1, {"t": "LowerAlpha"}, {"t": "Period"}]
+
+
+def test_pictures_carry_their_link_name_and_alt(book_idml):
+    book = ib.read_book(book_idml)
+    fig = next(p for p in book.body if p.role == "figure")
+    pic = fig.items[0]
+    assert isinstance(pic, ib.Picture)
+    assert (pic.link, pic.alt, pic.ai, pic.artifact) == (
+        "Figure 1-1.tif", "A map of the campus.", False, False)
+
+
+def test_what_is_left_out_is_reported(book_idml):
+    report = ib.read_book(book_idml).report
+    assert any("anchored text frame in story ubody (story usidebar)" in r for r in report)
+    assert "Paragraph style “Body Text:Mystery” (1) has no role; set as body text." in report
+
+
+def test_stories_follow_the_spreads(tmp_path):
+    stories = [("ua", P("Body Text:Body Text", "Alpha.")),
+               ("ub", P("Body Text:Body Text", "Beta.")),
+               ("uc", P("Body Text:Body Text", "Gamma."))]
+    # Beta is on the first spread; Alpha threads across both and takes the
+    # place of its first frame.
+    path = build_idml(tmp_path / "b.idml", stories, spreads=[["ub", "ua"], ["uc", "ua"]])
+    assert [p.text() for p in ib.read_book(path).body] == ["Beta.", "Alpha.", "Gamma."]
+
+
+def test_a_table_stops_the_reader(tmp_path):
+    stories = [("ua", P("Body Text:Body Text", C(inner='<Table Self="t1"/>')))]
+    with pytest.raises(NotImplementedError, match="tables are not read yet"):
+        ib.read_book(build_idml(tmp_path / "b.idml", stories))
+
+
+# --------------------------------------------------------------------------
+# Page starts
+# --------------------------------------------------------------------------
+
+
+def _pdf(path: Path, pages: list, labels=None) -> Path:
+    """`pages` is content-stream bodies, one per page, drawn in Helvetica."""
+    pikepdf = pytest.importorskip("pikepdf")
+    from pikepdf import Array, Dictionary, Name
+
+    pdf = pikepdf.new()
+    font = pdf.make_indirect(Dictionary(Type=Name.Font, Subtype=Name.Type1,
+                                        BaseFont=Name.Helvetica,
+                                        Encoding=Name.WinAnsiEncoding))
+    for content in pages:
+        page = pikepdf.Page(Dictionary(
+            Type=Name.Page, MediaBox=Array([0, 0, 612, 792]),
+            Resources=Dictionary(Font=Dictionary(F1=font)),
+            Contents=pdf.make_stream(content.encode("latin-1"))))
+        pdf.pages.append(page)
+    if labels is not None:
+        pdf.Root.PageLabels = Dictionary(Nums=Array(labels))
+    pdf.save(path)
+    return path
+
+
+def _line(text: str, y: int, artifact: bool = False) -> str:
+    text = text.replace("(", r"\(").replace(")", r"\)")
+    draw = f"BT /F1 11 Tf 72 {y} Td ({text}) Tj ET"
+    return f"/Artifact BMC {draw} EMC\n" if artifact else f"/P <</MCID 0>> BDC {draw} EMC\n"
+
+
+def test_page_labels(tmp_path):
+    from pikepdf import Dictionary, Name, String
+    import pikepdf
+
+    path = _pdf(tmp_path / "l.pdf", [""] * 7, labels=[
+        0, Dictionary(S=Name.r), 3, Dictionary(S=Name.D),
+        5, Dictionary(S=Name.D, P=String("A-"), St=7)])
+    with pikepdf.open(path) as pdf:
+        assert ib._page_labels(pdf) == ["i", "ii", "iii", "1", "2", "A-7", "A-8"]
+    path = _pdf(tmp_path / "n.pdf", [""] * 3)
+    with pikepdf.open(path) as pdf:
+        assert ib._page_labels(pdf) == ["1", "2", "3"]
+
+
+@pytest.mark.parametrize("n,roman", [(1, "i"), (4, "iv"), (9, "ix"), (14, "xiv"),
+                                     (40, "xl"), (1994, "mcmxciv")])
+def test_roman(n, roman):
+    assert ib._roman(n) == roman
+
+
+def test_page_starts_read_the_page_and_not_its_furniture(tmp_path):
+    from pikepdf import Dictionary, Name
+
+    pages = [
+        _line("Radical Things", 750, artifact=True)
+        + _line("The first page of the book begins here and goes on.", 700)
+        + _line("1", 40, artifact=True),
+        _line("DOI: https://doi.org/10.1234/abc.1", 720)
+        + _line("Chapter 2. The Next One", 690),
+        _line("Radical Things", 700),
+        "",
+    ]
+    path = _pdf(tmp_path / "p.pdf", pages, labels=[0, Dictionary(S=Name.D)])
+    starts = ib.page_starts(path, title="Radical Things")
+    assert [s.label for s in starts] == ["1", "2", "3", "4"]
+    assert starts[0].probe == ib._alnum("The first page of the book begins here and goes on.")[:48]
+    # The DOI goes and the title under it stays whole.
+    assert starts[1].probe.startswith("chapter2thenextone")
+    # A page that opens with the book's title is a title page.
+    assert starts[2].blank and starts[3].blank
+
+
+def test_find_start():
+    text = ib._alnum("Introduction. First item text continues for a while longer still.")
+    probe = ib._alnum("First item text continues for a while longer still.")
+    assert ib._find_start(text, probe, 0, len(text)) == text.index("firstitem")
+    # The page prints the list's letter, which the IDML numbers itself.
+    assert ib._find_start(text, "a" + probe, 0, len(text)) == text.index("firstitem")
+    # A note's number printed at the head of the page.
+    assert ib._find_start(text, "3" + probe, 0, len(text)) == text.index("firstitem")
+    assert ib._find_start(text, ib._alnum("Not in this book at all, anywhere."), 0, len(text)) == -1
+    # Nor before where the search starts.
+    assert ib._find_start(text, probe, text.index("item"), len(text)) == -1
+
+
+def _start(label: str, text: str) -> ib.PageStart:
+    probe = ib._alnum(text)[:48]
+    return ib.PageStart(label, probe, not probe)
+
+
+def test_place_pages():
+    paras = [para("Body Text:Body Text", "The opening words of the book run on here."),
+             para("Body Text:Body Text", "Then a sentence whose continuation turns the page."),
+             para("Body Text:Body Text", "A last paragraph of the book.")]
+    pages = [_start("Cover", ""),
+             _start("1", "The opening words of the book"),
+             _start("2", ""),
+             _start("3", "ation turns the page. A last"),
+             _start("4", "Words that are nowhere in the text at all"),
+             _start("5", "A last paragraph of the book."),
+             _start("6", "")]
+    missed = ib.place_pages(paras, pages)
+    assert missed == ["4", "6 (after the last page found)"]
+    assert page_labels(convert(paras)[0]) == ["1", "2", "3", "4", "5"]
+    assert [type(x).__name__ for x in paras[0].items] == ["Marker", "Run"]
+    # A page that turns inside a word is marked at the next word, so the
+    # marker never splits one.
+    second = paras[1].items
+    assert [x.text if isinstance(x, ib.Run) else x.label for x in second] == [
+        "Then a sentence whose continuation ", "2", "3", "turns the page."]
+    # A blank or missing page goes with the next page that is found.
+    assert [x.label for x in paras[2].items if isinstance(x, ib.Marker)] == ["4", "5"]
+
+
+def test_place_pages_passes_over_notes():
+    note = ib.Note([para("Body Text:Footnote Text", "Then text that begins the same way.")])
+    paras = [para("Body Text:Body Text", "Text before.", note, " Then text that begins the same way.")]
+    ib.place_pages(paras, [_start("1", "Then text that begins the same way.")])
+    items = paras[0].items
+    assert isinstance(items[1], ib.Note)
+    assert [x.label for x in items if isinstance(x, ib.Marker)] == ["1"]
+    assert items.index(next(x for x in items if isinstance(x, ib.Marker))) > 1
+
+
+# --------------------------------------------------------------------------
+# Inline text
+# --------------------------------------------------------------------------
+
+
+def test_emphasis_is_what_differs_from_the_paragraph():
+    # A roman word in an italic paragraph is the emphasised one.
+    inl = ib._styled("Moby-Dick", ib.PLAIN, ITALIC)
+    assert inl == [{"t": "Emph", "c": [{"t": "Str", "c": "Moby-Dick"}]}]
+    assert ib._styled("plain", ITALIC, ITALIC) == [{"t": "Str", "c": "plain"}]
+    # Bold in a bold style is the style's.
+    assert ib._styled("word", BOLD, BOLD) == [{"t": "Str", "c": "word"}]
+    sup = ib._styled("2", (False,) * 3 + (True,) + (False,) * 3, ib.PLAIN)
+    assert sup == [{"t": "Superscript", "c": [{"t": "Str", "c": "2"}]}]
+    assert ib._styled(" two\u2028lines ", ib.PLAIN, ib.PLAIN) == [
+        {"t": "Space"}, {"t": "Str", "c": "two"}, {"t": "LineBreak"},
+        {"t": "Str", "c": "lines"}, {"t": "Space"}]
+
+
+def test_runs_that_look_alike_are_one_word_and_links_wrap_theirs():
+    conv = ib.Converter(ib.Book({}, [], [], []), {})
+    items = [ib.Run("trans"), ib.Run("fer, see "), ib.Run("the ", href=SITE),
+             ib.Run("site", ITALIC, SITE), ib.Run(". "), ib.Marker("12"), ib.Run(" More.  ")]
+    inl = ib._Inlines(conv, ib.PLAIN)(items)
+    assert inl[0] == {"t": "Str", "c": "transfer,"}
+    links = of_type(inl, "Link")
+    assert len(links) == 1 and links[0]["c"][2] == [SITE, ""]
+    assert words(links[0]) == "the site"
+    assert page_labels(inl) == ["12"]
+    assert " ".join(words(inl).split()) == "transfer, see the site. More."
+    assert inl[-1]["t"] == "Str"
+
+
+def test_trim():
+    S, SP, LB = {"t": "Str", "c": "a"}, {"t": "Space"}, {"t": "LineBreak"}
+    assert ib._trim([SP, S, SP, SP, LB, SP, S, SP, LB]) == [S, LB, S]
+
+
+def test_marker_html():
+    assert ib._marker_html("xii") == ('<span id="page-xii" role="doc-pagebreak" '
+                                      'epub:type="pagebreak" aria-label="xii"></span>')
+    odd = ib._marker_html('A "1"')
+    assert 'id="page-A-1-"' in odd and 'aria-label="A &quot;1&quot;"' in odd
+
+
+@pytest.mark.parametrize("numbering,attrs", [
+    ({}, [1, "Decimal", "Period"]),
+    ({"NumberingFormat": "A, B, C, D..."}, [1, "UpperAlpha", "Period"]),
+    ({"NumberingFormat": "i, ii, iii, iv...", "NumberingExpression": "(^1)^t"},
+     [1, "LowerRoman", "TwoParens"]),
+    ({"NumberingExpression": "^1)^t", "NumberingContinue": "false", "NumberingStartAt": "4"},
+     [4, "Decimal", "OneParen"]),
+    # A start that is not a restart is the list carrying on: Pandoc starts at 1.
+    ({"NumberingStartAt": "4"}, [1, "Decimal", "Period"]),
+])
+def test_list_attrs(numbering, attrs):
+    p = para("Body Text:Numbered List - First", "x", numbering=numbering)
+    start, style, delim = ib._list_attrs(p)
+    assert [start, style["t"], delim["t"]] == attrs
+
+
+# --------------------------------------------------------------------------
+# Blocks
+# --------------------------------------------------------------------------
+
+
+def test_outline_levels():
+    paras = [para("Headings:Section Title", "Part One", base=BOLD),
+             para("Headings:Chapter Title", "Chapter 1", base=BOLD),
+             para("Headings:Heading A", "A head", base=BOLD),
+             para("Headings:Heading B", "B head", base=BOLD_ITALIC),
+             para("Headings:Chapter Title", "Chapter 2", base=BOLD),
+             para("Headings:Chapter Title", "Contributors", base=BOLD),
+             para("Headings:Heading A", "Ana Author", base=BOLD)]
+    blocks, _ = convert(paras)
+    heads = [(b["c"][0], words(b["c"][2]), b["c"][1][1]) for b in blocks]
+    assert heads == [(1, "Part One", ["part"]), (2, "Chapter 1", ["chapter"]),
+                     (3, "A head", []), (4, "B head", []), (2, "Chapter 2", ["chapter"]),
+                     (1, "Contributors", ["chapter"]), (2, "Ana Author", [])]
+    # The style's own bold and italic are not markup in the outline.
+    assert not of_type(blocks, "Strong") and not of_type(blocks, "Emph")
+
+
+def test_a_heading_keeps_only_a_change_of_slant():
+    p = para("Headings:Chapter Title", ib.Run("On Reading the Novel ", BOLD),
+             ib.Run("Moby-Dick", BOLD_ITALIC), base=BOLD)
+    head = convert([p])[0][0]
+    assert not of_type(head, "Strong")
+    assert [words(e) for e in of_type(head, "Emph")] == ["Moby-Dick"]
+    assert words(head["c"][2]) == "On Reading the Novel Moby-Dick"
+
+
+def test_a_page_that_starts_on_a_heading_is_marked_after_it():
+    p = para("Headings:Chapter Title", ib.Marker("7"), "Chapter\u2028 3.  The   Title", base=BOLD)
+    blocks, _ = convert([p])
+    assert blocks[0]["t"] == "Header" and not of_type(blocks[0], "RawInline")
+    assert words(blocks[0]["c"][2]) == "Chapter 3. The Title"
+    assert blocks[1]["t"] == "Para" and page_labels(blocks[1]) == ["7"]
+
+
+def test_authors_abstract_and_keywords():
+    paras = [para("Body Text:Author Name", "Ana Author"),
+             para("Body Text:Author Affiliation", "Example State University"),
+             para("Body Text:Author Name", "Bo Writer"),
+             para("Body Text:Author Affiliation - Interior", "Another College"),
+             para("Body Text:Abstract", "We ask ", ib.Run("what", ib.PLAIN), " moves here.",
+                  base=ITALIC),
+             para("Body Text:Abstract", "Keywords: transfer", base=ITALIC)]
+    blocks, _ = convert(paras)
+    authors = divs(blocks, "chapter-authors")[0]
+    assert [words(p) for p in authors["c"][1]] == ["Ana Author\nExample State University",
+                                                   "Bo Writer\nAnother College"]
+    abstract = divs(blocks, "abstract")[0]
+    assert abstract["c"][0][2] == [["role", "doc-abstract"]]
+    # The roman word in the italic abstract is the emphasised one.
+    assert [words(e) for e in of_type(abstract, "Emph")] == ["what"]
+    keywords = divs(blocks, "keywords")[0]
+    assert keywords["c"][0][2] == [] and words(keywords) == "Keywords: transfer"
+
+
+def test_grouped_blocks():
+    paras = [para("Body Text:Block Quote - First", "One."),
+             para("Body Text:Block Quote - Internal", "Two."),
+             para("Body Text:Block Quote - Last", "Three."),
+             para("Body Text:Block Quote - Single Paragraph", "Alone."),
+             para("Body Text:Bulleted List - First", "Dot one"),
+             para("Body Text:Bulleted List - Last", "Dot two"),
+             para("Body Text:Reference/Works Cited List", "Author, A. (2020)."),
+             para("Works Cited List", "Writer, B. (2021)."),
+             para("Body Text:Epigraph Text", "A saying."),
+             para("Body Text:Epigraph Source", "Somebody"),
+             para("Body Text:Syllabus First", "Week 1"),
+             para("Body Text:Syllabus", "Week 2")]
+    blocks, _ = convert(paras)
+    assert [b["t"] for b in blocks] == ["BlockQuote", "BlockQuote", "BulletList", "Div",
+                                        "Div", "Div"]
+    assert [len(b["c"]) for b in blocks[:2]] == [3, 1]
+    assert len(blocks[2]["c"]) == 2
+    assert len(divs(blocks, "references")[0]["c"][1]) == 2
+    epigraph = divs(blocks, "epigraph")[0]
+    assert words(divs(epigraph, "epigraph-source")) == "Somebody"
+    assert len(divs(blocks, "syllabus")[0]["c"][1]) == 2
+
+
+def test_text_messages():
+    paras = [para("Body Text:Text Message Name", ib.Marker("29"), "Student"),
+             para("Body Text:Text Message Left", "Can I have an extension?"),
+             para("Body Text:Text Message Right First", "Sure. When"),
+             para("Body Text:Text Message Right", "do you need it?"),
+             para("Body Text:Text Message Left", "Friday?")]
+    blocks, report = convert(paras)
+    exchange = divs(blocks, "text-messages")[0]
+    msgs = exchange["c"][1]
+    assert [m["c"][0][1] for m in msgs] == [["message", "received"], ["message", "sent"],
+                                            ["message", "received"]]
+    # Heard as "Student: Can I…" and "Me: Sure…"; the colon and the label
+    # are hidden on screen, where the bubbles' sides say it.
+    assert [words(m) for m in msgs] == ["Student: Can I have an extension?",
+                                        "Me: Sure. When do you need it?",
+                                        "Student: Friday?"]
+    hidden = [words(s) for s in of_type(exchange, "Span") if "visually-hidden" in s["c"][0][1]]
+    assert hidden == [":", "Me:", ":"]
+    # The page that starts on the sender's name is marked in the message.
+    assert page_labels(msgs[0]) == ["29"]
+    assert any("reads “Me:” to a screen reader" in r for r in report)
+
+
+def test_a_typed_note_number_is_dropped_and_reported():
+    note = ib.Note([para("Body Text:Footnote Text", "\t7 On March 4, 2026, we met.")])
+    blocks, report = convert([para("Body Text:Body Text", "Text.", note)])
+    body = of_type(blocks, "Note")[0]["c"]
+    assert words(body) == "On March 4, 2026, we met."
+    assert any("Dropped the number “7”" in r for r in report)
+    note = ib.Note([para("Body Text:Footnote Text", "\tSee page 7 for more.")])
+    blocks, report = convert([para("Body Text:Body Text", "Text.", note)])
+    assert words(of_type(blocks, "Note")[0]["c"]) == "See page 7 for more." and not report
+
+
+def test_figure():
+    pic = ib.Picture("Figure 2-1.tif", "A map of the campus.", False, False, "r1")
+    paras = [para("Body Text:Figure", ib.Marker("40"), pic),
+             para("Body Text:Figure Caption", "Figure 2.1. The ", ib.Run("campus", ITALIC), ".")]
+    blocks, report = convert(paras, {"Figure 2-1.tif": "assets/figure-2-1.jpg"})
+    assert page_labels(blocks[0]) == ["40"]
+    image = of_type(blocks, "Image")[0]
+    (fid, _, kv), caption, (src, _) = image["c"]
+    assert (fid, kv, src) == ("figure-2-1", [["fig-alt", "A map of the campus."]],
+                              "assets/figure-2-1.jpg")
+    assert words(caption) == "Figure 2.1. The campus."
+    assert len(blocks) == 2 and not report
+
+
+def test_figure_problems_are_reported():
+    paras = [para("Body Text:Figure", ib.Picture("Figure 3-1.tif", "", False, False, "r1")),
+             para("Body Text:Figure", ib.Picture("Figure 3-2.tif", "A chart.", True, False, "r2")),
+             para("Body Text:Body Text", "Text", ib.Picture("logo.ai", "", False, True, "r3"),
+                  ib.Picture("stray.png", "", False, False, "r4"))]
+    blocks, report = convert(paras, {"Figure 3-2.tif": "assets/figure-3-2.png"})
+    images = of_type(blocks, "Image")
+    assert images[0]["c"][2][0] == "assets/missing.png" and images[0]["c"][0][2] == []
+    assert report == [
+        "No image file for Figure 3-1.tif.",
+        "Figure 3-1.tif has no alt text.",
+        "Figure 3-2.tif's alt text was generated by InDesign: check it.",
+        "A picture (stray.png) in a Body Text:Body Text paragraph was left out.",
+    ]
+
+
+def test_front_matter_gets_a_hidden_heading(book_idml):
+    book = ib.read_book(book_idml)
+    ast = ib.to_ast(book, {}, [1, 23, 1])
+    head = ast["blocks"][0]
+    assert head["t"] == "Header" and head["c"][0] == 1
+    assert head["c"][1][1] == ["front-matter-heading", "visually-hidden"]
+    assert words(head["c"][2]) == ib.FRONT_HEADING
+    front = ast["blocks"][1]
+    assert front["c"][0][1] == ["front-matter"]
+    assert [d["c"][0][1][0] for d in front["c"][1]] == [
+        "series-title", "series-editor", "copyright", "copyright", "copyright"]
+
+
+def test_front_matter_yaml_types_a_subtitle():
+    book = ib.Book({}, [], [], [])
+    import yaml
+    fm = yaml.safe_load(ib._front_matter_yaml(book, {"title": "T", "subtitle": "S"}).strip("-\n"))
+    assert fm["title"] == [{"type": "main", "text": "T"}, {"type": "subtitle", "text": "S"}]
+    assert "subtitle" not in fm
+    fm = yaml.safe_load(ib._front_matter_yaml(book, {"title": "T"}).strip("-\n"))
+    assert fm["title"] == "T"
+
+
+# --------------------------------------------------------------------------
+# Figures from the PDF
+# --------------------------------------------------------------------------
+
+
+def _figure_pdf(path: Path, figures: list) -> Path:
+    """One page per figure: its image, then its caption under it.
+    `figures` is (caption, width, height, RGB bytes or None)."""
+    pikepdf = pytest.importorskip("pikepdf")
+    from pikepdf import Array, Dictionary, Name
+
+    pdf = pikepdf.new()
+    font = pdf.make_indirect(Dictionary(Type=Name.Font, Subtype=Name.Type1,
+                                        BaseFont=Name.Helvetica,
+                                        Encoding=Name.WinAnsiEncoding))
+    for caption, w, h, data in figures:
+        xobjects = Dictionary()
+        content = ""
+        if data is not None:
+            image = pdf.make_stream(data)
+            image.Type, image.Subtype = Name.XObject, Name.Image
+            image.Width, image.Height = w, h
+            image.ColorSpace, image.BitsPerComponent = Name.DeviceRGB, 8
+            xobjects.Im0 = image
+            content += "q 200 0 0 200 72 450 cm /Im0 Do Q\n"
+        content += _line("As the next figure shows, Figure 9.9 is not a caption.", 700)
+        content += _line(caption, 420)
+        pdf.pages.append(pikepdf.Page(Dictionary(
+            Type=Name.Page, MediaBox=Array([0, 0, 612, 792]),
+            Resources=Dictionary(Font=Dictionary(F1=font), XObject=xobjects),
+            Contents=pdf.make_stream(content.encode("latin-1")))))
+    pdf.save(path)
+    return path
+
+
+def _figure_idml(path: Path, captions: list) -> Path:
+    xml = "".join(
+        P("Body Text:Figure", picture(f"Figure 1-{k}.tif", alt=f"Figure {k}.", self_id=f"r{k}"))
+        + P("Body Text:Figure Caption", cap)
+        for k, cap in enumerate(captions, 1))
+    return build_idml(path, [("ua", xml)])
+
+
+def test_figures_from_pdf(tmp_path):
+    pytest.importorskip("PIL")
+    from PIL import Image
+
+    flat = bytes([200, 30, 30]) * 32 + bytes([30, 30, 200]) * 32       # 8 x 8, two colours
+    rng = random.Random(0)
+    noise = bytes(rng.randrange(256) for _ in range(80 * 80 * 3))       # a photograph
+    caps = ["Figure 1.1. Two colours.", "Figure 1.2: Noise."]
+    pdf = _figure_pdf(tmp_path / "f.pdf", [(caps[0], 8, 8, flat), (caps[1], 80, 80, noise)])
+    idml = _figure_idml(tmp_path / "f.idml", caps)
+    out = tmp_path / "assets"
+    result = ib.figures_from_pdf(pdf, idml, out)
+    # Flat drawings keep their edges as PNG; photographs go to JPEG.
+    assert result == {"Figure 1-1.tif": "assets/figure-1-1.png",
+                      "Figure 1-2.tif": "assets/figure-1-2.jpg"}
+    with Image.open(out / "figure-1-1.png") as im:
+        assert im.mode == "RGB" and im.size == (8, 8)
+        assert im.getpixel((0, 0)) == (200, 30, 30) and im.getpixel((7, 7)) == (30, 30, 200)
+    with Image.open(out / "figure-1-2.jpg") as im:
+        assert im.size == (80, 80)
+
+
+def test_a_figure_with_no_image_on_its_page_is_an_error(tmp_path):
+    pytest.importorskip("PIL")
+    caps = ["Figure 1.1. Two colours.", "Figure 1.2. Missing."]
+    pdf = _figure_pdf(tmp_path / "f.pdf", [(caps[0], 1, 1, bytes(3)), (caps[1], 0, 0, None)])
+    idml = _figure_idml(tmp_path / "f.idml", caps)
+    with pytest.raises(ValueError, match=r"No image on the page that prints Figure 1\.2 "
+                                         r"\(Figure 1-2\.tif\)"):
+        ib.figures_from_pdf(pdf, idml, tmp_path / "assets")
+
+
+# --------------------------------------------------------------------------
+# Markdown and EPUB, through Pandoc
+# --------------------------------------------------------------------------
+
+PAGES = [_start("Cover", ""),
+         _start("i", "Perspectives on Writing Series Editor"),
+         _start("ii", "© 2026 by Ana Author. This book"),
+         _start("iii", ""),
+         _start("1", "Part One. Openings Chapter 1. Starting Out"),
+         _start("2", "Background We read Writing Across Contexts"),
+         _start("3", "Student Can I have an extension?"),
+         _start("4", "Contributors Ana Author teaches.")]
+
+META = {"title": "Radical Things", "subtitle": "A Test Book", "lang": "en-US",
+        "creator": [{"role": "edt", "text": "Ana Author"}],
+        "identifier": [{"scheme": "ISBN-13", "text": "978-1-64215-308-8"}],
+        "page-source": "urn:isbn:9781642153071"}
+
+
+@pytest.fixture
+def book_dir(tmp_path, book_idml, monkeypatch) -> Path:
+    from PIL import Image
+
+    monkeypatch.setattr(ib, "page_starts", lambda pdf, title="": PAGES)
+    out = tmp_path / "out"
+    (out / "assets").mkdir(parents=True)
+    Image.new("RGB", (8, 8), (30, 90, 160)).save(out / "assets" / "figure-1-1.png")
+    report = ib.to_markdown(book_idml, out, META, {"Figure 1-1.tif": "assets/figure-1-1.png"},
+                            pdf=tmp_path / "book.pdf")
+    assert "Pages not found in the text, so marked at the next page that was: " not in " ".join(report)
+    return out
+
+
+@needs_pandoc
+def test_to_markdown(book_dir):
+    md = (book_dir / "book.md").read_text(encoding="utf-8")
+    assert md.startswith("---\ntitle:\n- type: main\n  text: Radical Things\n- type: subtitle\n")
+    assert re.findall(r'aria-label="([^"]+)"', md) == ["i", "ii", "iii", "1", "2", "3", "4"]
+    assert '{#figure-1-1 fig-alt="A map of the campus."}' in md
+    assert "(assets/figure-1-1.png)" in md
+    assert f"[the site]({SITE})" in md
+    assert "struck" not in md
+    facts = (book_dir / "idml-facts.yaml").read_text(encoding="utf-8")
+    assert "978-1-64215-307-1" in facts
+
+
+@needs_pandoc
+def test_a_page_marker_lost_on_the_way_is_an_error(tmp_path, book_idml, monkeypatch):
+    monkeypatch.setattr(ib, "page_starts", lambda pdf, title="": PAGES)
+    real = ib.to_ast
+
+    def drop_pages(book, figures, api):
+        ast = real(book, figures, api)
+        ast["blocks"] = [b for b in ast["blocks"] if not of_type(b, "RawInline")]
+        return ast
+    monkeypatch.setattr(ib, "to_ast", drop_pages)
+    with pytest.raises(ValueError, match="Page markers lost on the way to Markdown"):
+        ib.to_markdown(book_idml, tmp_path / "out", META, {}, pdf=tmp_path / "book.pdf")
+
+
+@needs_pandoc
+def test_build_epub(book_dir, tmp_path):
+    css = tmp_path / "book.css"
+    css.write_text(".visually-hidden { position: absolute; }\n", encoding="utf-8")
+    epub = tmp_path / "book.epub"
+    ib.build_epub(book_dir, epub, css)
+    with zipfile.ZipFile(epub) as z:
+        first = z.infolist()[0]
+        assert first.filename == "mimetype" and first.compress_type == zipfile.ZIP_STORED
+        names = z.namelist()
+        opf = z.read(next(n for n in names if n.endswith(".opf"))).decode("utf-8")
+        nav = z.read(next(n for n in names if n.endswith("nav.xhtml"))).decode("utf-8")
+        pages = {n: z.read(n).decode("utf-8") for n in names if n.endswith(".xhtml")}
+    page_list = re.search(r'<nav epub:type="page-list".*?</nav>', nav, re.S).group(0)
+    entries = re.findall(r'<a href="([^"#]+)#(page-[^"]+)">([^<]+)</a>', page_list)
+    assert [label for _, _, label in entries] == ["i", "ii", "iii", "1", "2", "3", "4"]
+    for href, pid_, _ in entries:
+        target = next(n for n in pages if n.endswith(href))
+        assert f'id="{pid_}"' in pages[target]
+    assert '<dc:source id="print-source">urn:isbn:9781642153071</dc:source>' in opf
+    assert '<meta property="pageBreakSource">urn:isbn:9781642153071</meta>' in opf
+    assert '<meta property="schema:accessibilityFeature">printPageNumbers</meta>' in opf
+    assert '<meta property="schema:accessibilityFeature">pageNavigation</meta>' in opf
+    assert "Page numbers follow the print and PDF editions." in opf
+    assert "A Test Book" in opf and ">subtitle<" in opf
+    assert 'alt="A map of the campus."' in "".join(pages.values())
+
+    epubcheck = os.environ.get("EPUBCHECK_PATH")
+    if epubcheck and Path(epubcheck).exists() and shutil.which("java"):
+        res = subprocess.run(["java", "-jar", epubcheck, str(epub)], capture_output=True,
+                             text=True, encoding="utf-8", errors="replace")
+        assert res.returncode == 0, res.stdout + res.stderr
