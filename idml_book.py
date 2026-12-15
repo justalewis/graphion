@@ -14,20 +14,32 @@ Three steps, each one a function and a subcommand:
     md       IDML -> `book.md`, Pandoc Markdown in Graphion's dialect, with
              a page-break marker wherever a printed page starts (`to_markdown`)
     epub     `book.md` -> EPUB 3 through Pandoc with Graphion's figure and
-             accessibility filters, then the page list, the print source and
-             the accessibility metadata written into the package (`build_epub`)
+             accessibility filters and the tables restored, then the page
+             list, the print source and the accessibility metadata written
+             into the package (`build_epub`)
 
 `book.md` is the canonical source the way `article.md` is for an article:
 the EPUB is always built from it, so an edit made there is an edit to the
 book, and a rebuilt EPUB never drifts from the file somebody corrected.
 
 Paragraph styles are read by name through `ROLES`, which holds the house
-template's names (142 of the series' books share them). A style the table
-does not name is set as body text and reported, never dropped.
+template's names (142 of the series' books share them), and then by the
+name without its group (`LEAF_ROLES`), since the series file the same
+styles under "Body:", "Body Text:" or "Body Text List:". A style neither
+names is set as body text and reported, never dropped.
+
+Tables become Pandoc grid tables, which keep spanned cells and cells of
+several paragraphs. What a grid table cannot say rides on the `table` div
+around it, and `epub_tables` gives it back before the EPUB is written: the
+print's column widths, a header column, and rows that head the rows under
+them (marked `table-section`). Header rows are InDesign's, corrected from
+the Table Header style where the two disagree, and every correction is
+reported (`Converter.table`).
 """
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import html
 import io
 import json
@@ -38,6 +50,7 @@ import subprocess
 import sys
 import tempfile
 import unicodedata
+import urllib.parse
 import zipfile
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
@@ -91,6 +104,23 @@ ROLES = {
     "Body Text:Syllabus": "syllabus",
     "Body Text:Footnote Text": "note",
 }
+
+# The series' templates share these names but file them in different groups
+# ("Body:" in ATD, "Body Text:" in IE, "Body Text List:" in Practices and
+# TPC), so a style the table does not name is read by its name alone.
+LEAF_ROLES = {name.rsplit(":", 1)[-1]: role for name, role in ROLES.items()}
+LEAF_ROLES.update({
+    "Table Title": "table-title",
+    "Table Header": "table-head",
+    "Table Text": "p",
+    "Table Text - Bulleted": "ul",
+    "Table Text Numbered": "ol",
+    "Table Notes": "table-note",
+})
+
+
+def role_of(name: str) -> str:
+    return ROLES.get(name) or LEAF_ROLES.get(name.rsplit(":", 1)[-1], "")
 
 # Chapter titles that close a part: back matter sits beside the parts in the
 # outline rather than inside the last of them.
@@ -204,7 +234,54 @@ class Para:
 
     def empty(self) -> bool:
         return not self.text().strip() and not any(
-            isinstance(i, (Note, Picture)) for i in self.items)
+            isinstance(i, (Note, Picture, Table)) for i in self.items)
+
+
+@dataclass
+class Cell:
+    row: int
+    col: int
+    rows: int            # rows and columns it spans
+    cols: int
+    paras: list
+    style: str = ""      # the cell style's name
+
+    def filled(self) -> bool:
+        return any(not p.empty() for p in self.paras)
+
+
+@dataclass
+class Table:
+    """A table as InDesign keeps it: the cells it lists (a cell another one
+    spans over is not listed), the rows it sets as header and footer rows,
+    and the column widths in points."""
+    self_id: str
+    columns: int
+    header_rows: int
+    footer_rows: int
+    row_count: int
+    widths: list
+    cells: list
+
+    def grid(self) -> List[List[Cell]]:
+        """The cells row by row, in reading order."""
+        n = max([self.row_count] + [c.row + 1 for c in self.cells])
+        rows: List[List[Cell]] = [[] for _ in range(n)]
+        for c in self.cells:
+            rows[c.row].append(c)
+        return [sorted(r, key=lambda c: c.col) for r in rows]
+
+    def paras(self) -> List["Para"]:
+        return [p for row in self.grid() for c in row for p in c.paras]
+
+
+def walk_paras(paras: List["Para"]):
+    """Every paragraph, with those in table cells where the table stands."""
+    for p in paras:
+        yield p
+        for item in p.items:
+            if isinstance(item, Table):
+                yield from walk_paras(item.paras())
 
 
 @dataclass
@@ -257,9 +334,7 @@ class _Walker:
                 for pic in self.pkg.pictures(child):
                     self.para().items.append(pic)
             elif tag == "Table":
-                raise NotImplementedError(
-                    f"story {self.story} holds a table ({child.get('Self')}); "
-                    f"tables are not read yet")
+                self.para().items.append(self.table(child))
             elif tag == "Change" and child.get("ChangeType") == "DeletedText":
                 continue
             elif tag in _SKIP:
@@ -276,7 +351,7 @@ class _Walker:
             pdict = dict(self.pkg.pstyle(self.p[0]))
             pdict.update(self.p[1])
             name = style_name(self.p[0])
-            self.cur = Para(style=name, role=ROLES.get(name, ""), base=_look(pdict),
+            self.cur = Para(style=name, role=role_of(name), base=_look(pdict),
                             story=self.story,
                             numbering={k: v for k, v in pdict.items() if "Numbering" in k})
         return self.cur
@@ -297,6 +372,21 @@ class _Walker:
             self.paras.append(self.cur)
         self.cur = None
 
+    def table(self, el) -> Table:
+        cells = []
+        for c in el.findall("Cell"):
+            col, row = (int(x) for x in c.get("Name", "0:0").split(":"))
+            sub = _Walker(self.pkg, self.story)
+            sub.walk(c)
+            sub.end()
+            cells.append(Cell(row, col, int(c.get("RowSpan") or 1), int(c.get("ColumnSpan") or 1),
+                              sub.paras, style_name(c.get("AppliedCellStyle"))))
+        head, body, foot = (int(el.get(k) or 0) for k in
+                            ("HeaderRowCount", "BodyRowCount", "FooterRowCount"))
+        widths = [float(c.get("SingleColumnWidth") or 0) for c in el.findall("Column")]
+        return Table(el.get("Self") or "", int(el.get("ColumnCount") or len(widths)),
+                     head, foot, head + body + foot, widths, cells)
+
 
 def _local(el) -> dict:
     out = {k: el.get(k) for k in _LOOK_KEYS if el.get(k) is not None}
@@ -304,6 +394,22 @@ def _local(el) -> dict:
     if fmt is not None and fmt.text:
         out["NumberingFormat"] = fmt.text
     return out
+
+
+def _link_address(url: str) -> str:
+    """The address a link can go to, or "" where it cannot go anywhere: a
+    reading system has no page to open for "http://doi:10.1108/…"."""
+    url = url.strip()
+    if url.lower().startswith("www."):
+        url = "https://" + url
+    try:
+        parts = urllib.parse.urlsplit(url)
+        parts.port
+    except ValueError:
+        return ""
+    if parts.scheme in ("http", "https", "ftp"):
+        return url if parts.hostname and "." in parts.hostname else ""
+    return url if parts.scheme == "mailto" and "@" in urllib.parse.unquote(parts.path) else ""
 
 
 class Package:
@@ -326,7 +432,12 @@ class Package:
                 continue
             kind, _, key = dest.text.partition("/")
             if kind == "HyperlinkURLDestination" and urls.get(dest.text):
-                self.links[h.get("Source")] = urls[dest.text]
+                url = _link_address(urls[dest.text])
+                if url:
+                    self.links[h.get("Source")] = url
+                else:
+                    self.report.append(f"A link to “{urls[dest.text]}” is not a valid address; "
+                                       f"its text is kept without the link.")
         self.order: Dict[str, tuple] = {}
         spreads = [el.get("src") for el in design
                    if (el.get("src") or "").startswith("Spreads/")]
@@ -440,7 +551,7 @@ def read_book(idml: Path) -> Book:
                       f"check the pairing above.")
 
     unknown: Dict[str, int] = {}
-    for p in body + series + copyright:
+    for p in walk_paras(body + series + copyright):
         if not p.role and p.style not in ("Front Matter:Series Title",
                                           "Front Matter:Series Editor",
                                           "Front Matter:Page 2 Text",
@@ -490,7 +601,7 @@ def _alnum(text: str) -> str:
 @dataclass
 class PageStart:
     label: str
-    probe: str         # the first characters of the page's text, letters and digits
+    probe: str         # the page's first letters and digits (48 are searched for)
     blank: bool
 
 
@@ -505,28 +616,59 @@ def page_starts(pdf: Path, title: str = "") -> List[PageStart]:
     import pikepdf
 
     labels = _page_labels(pikepdf.open(pdf))
-    out = []
-    head = _alnum(title)[:40]
+    pages: List[List[str]] = []
     with pdfplumber.open(pdf) as doc:
-        for i, page in enumerate(doc.pages):
-            parts: List[str] = []
+        for page in doc.pages:
+            # The page's lines, in the order they are drawn. A new line is a
+            # break between words even where the PDF draws no space, so the
+            # DOI line is not read into the title set under it.
+            lines: List[List[str]] = []
             prev = None
             for c in page.chars:
                 if c.get("tag") == "Artifact":
                     continue
-                # A new line is a break between words even where the PDF
-                # draws no space, so the DOI line is not read into the
-                # title set under it.
-                if prev is not None and abs(c["top"] - prev["top"]) > 1:
-                    parts.append(" ")
-                parts.append(c["text"])
+                if prev is None or abs(c["top"] - prev["top"]) > 1:
+                    lines.append([])
+                lines[-1].append(c["text"])
                 prev = c
-            text = re.sub(r"DOI:\s*https?://doi\.org/\S+", " ", "".join(parts))
-            probe = _alnum(text)
-            if head and probe.startswith(head):
-                probe = ""          # a title page; it takes the next page's place
-            out.append(PageStart(labels[i], probe[:48], not probe))
+            pages.append(["".join(line) for line in lines])
+    heads = _running_heads(pages, labels)
+    out = []
+    head = _alnum(title)[:40]
+    for i, lines in enumerate(pages):
+        if i in heads:
+            lines = lines[1:]
+        text = re.sub(r"DOI:\s*https?://doi\.org/\S+", " ", " ".join(lines))
+        probe = _alnum(text)
+        if head and probe.startswith(head):
+            probe = ""          # a title page; it takes the next page's place
+        out.append(PageStart(labels[i], probe[:240], not probe))
     return out
+
+
+def _running_heads(pages: List[List[str]], labels: List[str]) -> set:
+    """The pages whose first line is a running head or a folio left in the
+    text, as in a PDF that does not mark them as artifacts.
+
+    A first line is one if it is the page's number alone, or if it holds
+    the number and what is left of it starts another two pages (the
+    author's name over the even pages, the chapter's over the odd).
+    """
+    def bare(i: int) -> Optional[str]:
+        if not pages[i]:
+            return None
+        line, num = _alnum(pages[i][0]), _alnum(labels[i])
+        if not num:
+            return None
+        if line.startswith(num):
+            return line[len(num):]
+        if line.endswith(num):
+            return line[:-len(num)]
+        return None
+
+    rest = {i: bare(i) for i in range(len(pages))}
+    count = Counter(r for r in rest.values() if r)
+    return {i for i, r in rest.items() if r == "" or (r and count[r] >= 3)}
 
 
 def _page_labels(pdf) -> List[str]:
@@ -600,55 +742,98 @@ def place_pages(paras: List[Para], pages: List[PageStart], first: int = 0,
     """Put a Marker where each page starts. Returns what it could not place.
 
     The text is read in order with the notes left out, because a note sits at
-    the foot of its page in the PDF and so does not start one. Each page is
-    looked for after the one before it, within `window` characters; a page
-    that is blank, or not found there, takes the place of the next page that
-    is found, so every number a reader might cite still goes somewhere.
+    the foot of its page in the PDF and so does not start one. A table is
+    read where it stands, row by row. Each page is looked for after the one
+    before it, within `window` characters; a page that is blank, or not
+    found there, takes the place of the next page that is found, so every
+    number a reader might cite still goes somewhere.
+
+    A table continued onto a page repeats its header rows there, as text, so
+    a page that is not found as it reads is looked for again without them.
     """
-    stream: List[Tuple[int, int, int]] = []   # (para, item, offset) per character
+    stream: List[Tuple[Para, int, int]] = []   # (paragraph, item, offset) per character
     chars: List[str] = []
-    for pi, p in enumerate(paras):
+    heads: List[str] = []
+
+    def read(p: Para) -> None:
         for ii, item in enumerate(p.items):
             if isinstance(item, Run):
-                for oi, ch in enumerate(item.text):
-                    for a in _alnum(ch):
+                t, oi = item.text, 0
+                while oi < len(t):
+                    # A letter and the accents combined with it are read
+                    # together, as the PDF's text is: "e" and U+0301 are "é".
+                    end = oi + 1
+                    while end < len(t) and unicodedata.combining(t[end]):
+                        end += 1
+                    for a in _alnum(t[oi:end]):
                         chars.append(a)
-                        stream.append((pi, ii, oi))
+                        stream.append((p, ii, oi))
+                    oi = end
+            elif isinstance(item, Table):
+                grid = item.grid()
+                head = "".join(_alnum(x.text) for row in grid[:item.header_rows] for c in row
+                               for q in c.paras for x in q.items if isinstance(x, Run))
+                if len(head) >= 8:
+                    heads.append(head)
+                for row in grid:
+                    for c in row:
+                        for q in c.paras:
+                            read(q)
+
+    for p in paras:
+        read(p)
+    heads.sort(key=len, reverse=True)
     text = "".join(chars)
     pos = 0
     waiting: List[str] = []
     placed: List[Tuple[int, List[str]]] = []
     missed = []
+    tail_missed = 0                         # of `missed`, those still waiting at the end
     for page in pages[first:]:
         if not re.fullmatch(r"\d+|[ivxlcdm]+|[IVXLCDM]+", page.label):
             continue                        # a cover: not a page of the book
         if page.blank:
             waiting.append(page.label)
             continue
-        at = _find_start(text, page.probe, pos, pos + window + len(page.probe))
+        hi = pos + window + len(page.probe)
+        at = text.find(page.probe[:40], pos, hi)
+        # Before a looser search, which would find the header rows where the
+        # table starts: a page that opens with them repeated.
+        for head in heads if at < 0 else []:
+            rest = page.probe[len(head):]
+            if page.probe.startswith(head) and len(rest) >= 16:
+                at = _find_start(text, rest, pos, pos + window + len(rest))
+                if at >= 0:
+                    break
+        if at < 0:
+            at = _find_start(text, page.probe, pos, hi)
         if at < 0:
             missed.append(page.label)
             waiting.append(page.label)
+            tail_missed += 1
             continue
         placed.append((at, waiting + [page.label]))
         waiting = []
+        tail_missed = 0
         pos = at + 1
     # Insert from the end so earlier positions stay good.
     for at, labels in reversed(placed):
-        pi, ii, oi = stream[at]
-        run = paras[pi].items[ii]
+        para, ii, oi = stream[at]
+        run = para.items[ii]
         # A page that starts inside a word broken across the page turn is
         # marked after that word, so the marker never splits a word.
         while oi > 0 and oi < len(run.text) and run.text[oi - 1].isalnum():
             oi += 1
         markers = [Marker(l) for l in labels]
         if oi >= len(run.text):
-            paras[pi].items[ii + 1:ii + 1] = markers
+            para.items[ii + 1:ii + 1] = markers
         elif oi == 0:
-            paras[pi].items[ii:ii] = markers
+            para.items[ii:ii] = markers
         else:
             head, tail = Run(run.text[:oi], run.look, run.href), Run(run.text[oi:], run.look, run.href)
-            paras[pi].items[ii:ii + 1] = [head] + markers + [tail]
+            para.items[ii:ii + 1] = [head] + markers + [tail]
+    # A page after the last one found is listed once, with those after it.
+    missed = missed[:len(missed) - tail_missed]
     return missed + ([f"{', '.join(waiting)} (after the last page found)"] if waiting else [])
 
 
@@ -724,8 +909,12 @@ class _Inlines:
                     merged.append(r)
             for r in merged:
                 inl.extend(_styled(r.text, r.look, self.base))
-            if href:
+            if href and _trim(inl):
                 inl = [{"t": "Link", "c": [["", [], []], _trim(inl), [href, ""]]}]
+            elif href:
+                # Set on a space alone: a link nobody can see in print, and
+                # one a screen reader would announce with no name.
+                self.conv.report.append(f"A link to “{href}” is set on no text; dropped.")
             out.extend(inl)
             group = []
 
@@ -791,12 +980,28 @@ def _header(level: int, inl: list, classes: list) -> dict:
     return {"t": "Header", "c": [level, ["", classes, []], inl]}
 
 
+def _has_table(p: Para) -> bool:
+    return any(isinstance(x, Table) for x in p.items)
+
+
 class Converter:
     def __init__(self, book: Book, figures: Dict[str, str]):
         self.book = book
         self.figures = figures
         self.report = book.report
         self.level = 1          # the level a chapter title takes
+        self.ids: set = set()
+        self.pictures_seen: set = set()     # placed in a figure, or reported as left out
+
+    def unique(self, base: str) -> str:
+        """`base`, or `base-2` and on where a chapter numbers its tables or
+        figures the way another one does."""
+        out, k = base, 1
+        while out in self.ids:
+            k += 1
+            out = f"{base}-{k}"
+        self.ids.add(out)
+        return out
 
     def inlines(self, p: Para, items: Optional[list] = None) -> list:
         return _Inlines(self, p.base)(p.items if items is None else items)
@@ -846,6 +1051,30 @@ class Converter:
         while i < len(paras):
             p = paras[i]
             role = p.role or "p"
+            caption = None
+            if role == "table-title":
+                # A title may have a line of its own between it and its
+                # table, a lead-in set in the body style; that line stays
+                # where it is, above the table.
+                lead = (i + 2 < len(paras) and not _has_table(paras[i + 1])
+                        and _has_table(paras[i + 2])
+                        and paras[i + 1].role not in ("table-title", "part", "chapter", "head1",
+                                                      "head2", "head3", "head4"))
+                if lead:
+                    out.extend(self.blocks([paras[i + 1]]))
+                if lead or (i + 1 < len(paras) and _has_table(paras[i + 1])):
+                    caption, i = p, i + 1 + lead
+                    p = paras[i]
+                    role = p.role or "p"
+            if _has_table(p):
+                notes = []
+                while (i + 1 < len(paras) and paras[i + 1].role == "table-note"
+                       and not _has_table(paras[i + 1])):
+                    i += 1
+                    notes.append(paras[i])
+                out.extend(self.table_para(p, caption, notes))
+                i += 1
+                continue
             if role in ("part", "chapter", "head1", "head2", "head3", "head4"):
                 inl, markers = self.heading_text(p)
                 title = _clean(p.text()).lower()
@@ -969,7 +1198,20 @@ class Converter:
                     group.append(paras[i])
                 out.append(_div(["syllabus"], [_para(self.inlines(q)) for q in group]))
             elif role == "caption":
-                out.append(_div(["caption"], [_para(self.inlines(p))]))
+                pics = [x for x in p.items if isinstance(x, Picture) and not x.artifact]
+                if pics:
+                    # The picture anchored in its own caption, as some books
+                    # set it: the figure is the picture with that caption.
+                    for k, pic in enumerate(pics):
+                        out.append(self.figure(pic, p if k == len(pics) - 1 else None))
+                else:
+                    out.append(_div(["caption"], [_para(self.inlines(p))]))
+            elif role == "table-title":
+                self.report.append(f"A table title with no table after it: "
+                                   f"“{_clean(p.text())[:60]}”.")
+                out.append(_div(["table-title"], [_para(self.inlines(p))]))
+            elif role == "table-note":
+                out.append(_div(["table-notes"], [_para(self.inlines(p))]))
             elif role == "note":
                 self.report.append(f"A footnote paragraph outside a footnote: "
                                    f"“{_clean(p.text())[:50]}”.")
@@ -981,12 +1223,162 @@ class Converter:
                 pics = [x for x in p.items if isinstance(x, Picture)]
                 for pic in pics:
                     if not pic.artifact:
+                        self.pictures_seen.add(id(pic))
                         self.report.append(f"A picture ({pic.link}) in a {p.style} paragraph "
                                            f"was left out.")
             i += 1
         return out
 
+    def table_para(self, p: Para, caption: Optional[Para], notes: List[Para]) -> list:
+        """A paragraph that holds a table: the text around the table, the
+        table, and the notes set after it. Text after the table in a Table
+        Notes paragraph is a note."""
+        segs: list = []
+        cur: list = []
+        for x in p.items:
+            if isinstance(x, Table):
+                segs.extend([cur, x])
+                cur = []
+            else:
+                cur.append(x)
+        as_note = p.role == "table-note"
+        tables = [x for x in segs if isinstance(x, Table)]
+        out = []
+        for x in segs:
+            if isinstance(x, Table):
+                extra = []
+                if x is tables[-1]:
+                    tail = self.inlines(p, cur) if as_note else []
+                    extra = ([_para(tail)] if tail else []) + [_para(self.inlines(q)) for q in notes]
+                out.append(self.table(x, caption if x is tables[0] else None, extra))
+            else:
+                inl = self.inlines(p, x)
+                if inl:
+                    out.append(_para(inl))
+        if not as_note:
+            inl = self.inlines(p, cur)
+            if inl:
+                out.append(_para(inl))
+        return out
+
+    def table(self, t: Table, caption: Optional[Para], notes: list) -> dict:
+        """A table, in a `table` div that carries what Markdown cannot: the
+        print's column widths and whether the first column heads its rows.
+        `epub_tables` puts them back for the EPUB.
+
+        Header rows are InDesign's. A table set without one whose first
+        rows are set in the Table Header style has them made header rows (or
+        its first row, where only that row is set bold); a
+        count of header rows that runs past the rows set as headers is cut
+        back to them. A row of the body set as a header is the head of the
+        rows under it, and is marked so with a `table-section` span.
+        """
+        grid = t.grid()
+        n = len(grid)
+        if caption is not None:
+            name = f"“{_clean(caption.text())[:60]}”"
+        else:
+            first = next((_clean(q.text()) for row in grid for c in row for q in c.paras
+                          if q.text().strip()), "")
+            name = f"starting “{first[:40]}”"
+
+        def head_cell(c: Cell) -> bool:
+            filled = [q for q in c.paras if not q.empty()]
+            return bool(filled) and (all(q.role == "table-head" for q in filled)
+                                     or "head" in c.style.rsplit(":", 1)[-1].lower())
+
+        def head_row(r: int) -> bool:
+            cells = [c for c in grid[r] if c.filled()]
+            return bool(cells) and all(head_cell(c) for c in cells)
+
+        def full_width(r: int) -> bool:
+            return len(grid[r]) == 1 and grid[r][0].cols >= t.columns
+
+        def bold_row(r: int) -> bool:
+            """Every word of the row set bold, by hand rather than by style."""
+            runs = [x for c in grid[r] for q in c.paras for x in q.items
+                    if isinstance(x, Run) and x.text.strip()]
+            return bool(runs) and all(x.look[1] for x in runs)
+
+        foot = min(t.footer_rows, n)
+        head = t.header_rows
+        styled = any(head_cell(c) for row in grid for c in row)
+        set_as_heads = 0
+        while set_as_heads < n - foot and head_row(set_as_heads):
+            set_as_heads += 1
+        # Rows made header rows here stop at a row that is one cell across
+        # the table: under the column headers, that row heads the rows
+        # below it ("Participation Expectations" above the participation
+        # rows), not the columns.
+        lead = 0
+        while lead < n - foot and head_row(lead) and not (lead and full_width(lead)):
+            lead += 1
+        if head and styled and 0 < set_as_heads < head:
+            self.report.append(f"Table {name}: InDesign sets {head} header rows but only the "
+                               f"first {set_as_heads} are set as headers; kept {set_as_heads}.")
+            head = set_as_heads
+        elif not head and 0 < lead < n - foot:
+            head = lead
+            self.report.append(f"Table {name}: the first {'row is' if lead == 1 else f'{lead} rows are'} "
+                               f"set in a header style but not made a header row in InDesign; "
+                               f"made {'a header row' if lead == 1 else 'header rows'}.")
+        elif not head and not styled and n - foot > 1 and bold_row(0) and not bold_row(1):
+            # Older books set a header row apart by setting it bold.
+            head = 1
+            self.report.append(f"Table {name}: the first row is set bold, apart from the rows "
+                               f"under it, but not made a header row in InDesign; made a "
+                               f"header row.")
+        head = min(head, n - foot)
+        body = list(range(head, n - foot))
+        sections = {r for r in body if head_row(r)}
+        if len(sections) == len(body):
+            sections = set()
+        plain = [r for r in body if r not in sections and grid[r]]
+        row_heads = bool(plain) and all(grid[r][0].col == 0 and head_cell(grid[r][0])
+                                        for r in plain)
+        if not head and not row_heads:
+            self.report.append(f"Table {name} has no header row: check whether its first row "
+                               f"or column should be one.")
+
+        def row(r: int) -> list:
+            cells, marked = [], r not in sections
+            for c in grid[r]:
+                blocks = self.blocks(c.paras)
+                if len(blocks) == 1 and blocks[0]["t"] == "Para":
+                    blocks = [{"t": "Plain", "c": blocks[0]["c"]}]
+                for b in blocks if not marked else []:
+                    if b["t"] in ("Plain", "Para"):
+                        b["c"] = [{"t": "Span", "c": [["", ["table-section"], []], b["c"]]}]
+                        marked = True
+                        break
+                cells.append([["", [], []], {"t": "AlignDefault"}, c.rows, c.cols, blocks])
+            return [["", [], []], cells]
+
+        tid = ""
+        cap: list = []
+        if caption is not None:
+            cap = [{"t": "Plain", "c": self.inlines(caption)}]
+            m = re.match(r"Table\s+([A-Z]?\d+(?:\.\d+)*)", _clean(caption.text()))
+            if m:
+                tid = self.unique("table-" + m.group(1).lower().replace(".", "-"))
+        attr = ["", [], []]
+        table = {"t": "Table", "c": [
+            [tid, [], []], [None, cap],
+            [[{"t": "AlignDefault"}, {"t": "ColWidthDefault"}]] * t.columns,
+            [attr, [row(r) for r in range(head)]],
+            [[attr, 0, [], [row(r) for r in body]]],
+            [attr, [row(r) for r in range(n - foot, n)]],
+        ]}
+        kv = []
+        total = sum(t.widths)
+        if total > 0 and len(t.widths) == t.columns:
+            kv.append(["widths", " ".join(f"{w / total:.3f}" for w in t.widths)])
+        if row_heads:
+            kv.append(["row-heads", "1"])
+        return _div(["table"], [table] + ([_div(["table-notes"], notes)] if notes else []), kv)
+
     def figure(self, pic: Picture, caption: Optional[Para]) -> dict:
+        self.pictures_seen.add(id(pic))
         src = self.figures.get(pic.link)
         if not src:
             self.report.append(f"No image file for {pic.link}.")
@@ -998,7 +1390,7 @@ class Converter:
         cap = self.inlines(caption) if caption is not None else []
         kv = [["fig-alt", pic.alt]] if pic.alt else []
         m = re.match(r"Figure\s+(\d+[.\d]*)", _clean(caption.text())) if caption else None
-        fid = "figure-" + m.group(1).rstrip(".").replace(".", "-") if m else ""
+        fid = self.unique("figure-" + m.group(1).rstrip(".").replace(".", "-")) if m else ""
         image = {"t": "Image", "c": [[fid, [], kv], cap, [src, ""]]}
         # Graphion's dialect: an image alone in a paragraph is a figure, its
         # bracket the caption and `fig-alt` the description.
@@ -1018,7 +1410,22 @@ def to_ast(book: Book, figures: Dict[str, str], api: list) -> dict:
                            f"and copyright pages: hidden on screen, heard and listed in the "
                            f"contents.")
     blocks.extend(conv.blocks(book.body))
+    # A picture no part of the conversion placed or reported: say so,
+    # rather than let a figure go missing from the EPUB unremarked.
+    for p in walk_paras(book.body):
+        for x in p.items:
+            if isinstance(x, Picture) and not x.artifact and id(x) not in conv.pictures_seen:
+                book.report.append(f"A picture ({x.link}) in a {p.style} paragraph was left out.")
     return {"pandoc-api-version": api, "meta": {}, "blocks": blocks}
+
+
+def _count(node, kind: str) -> int:
+    """How many Pandoc elements of `kind` are in `node`, at any depth."""
+    if isinstance(node, dict):
+        return (node.get("t") == kind) + sum(_count(v, kind) for v in node.values())
+    if isinstance(node, list):
+        return sum(_count(v, kind) for v in node)
+    return 0
 
 
 def _front_blocks(conv: Converter, paras: List[Para]) -> list:
@@ -1063,23 +1470,36 @@ def to_markdown(idml: Path, out_dir: Path, meta: dict, figures: Dict[str, str],
     api = _pandoc_api()
     ast = to_ast(book, figures, api)
     md = subprocess.run(
-        [PANDOC, "-f", "json", "-t", "markdown-smart", "--wrap=none"],
+        # No simple or multiline tables: neither can hold an empty row (a
+        # blank form, TPC's Table 9.2), which reads back as paragraphs.
+        # Pipe tables stay, and with them the escaping of `|` in text.
+        [PANDOC, "-f", "json", "-t", "markdown-smart-simple_tables-multiline_tables",
+         "--wrap=none"],
         input=json.dumps(ast).encode("utf-8"), capture_output=True, check=True,
-    ).stdout.decode("utf-8")
+    ).stdout.decode("utf-8").replace("\r\n", "\n")    # Pandoc writes CRLF on Windows
     if pdf:
         # Every page placed has to reach the Markdown: a paragraph folded into
         # another (a sender's name, a heading) can drop what it held.
-        placed = [m.label for p in book.front + book.body for m in p.items
+        placed = [m.label for p in walk_paras(book.front + book.body) for m in p.items
                   if isinstance(m, Marker)]
         written = set(re.findall(r'aria-label="([^"]+)"', md))
         lost = [l for l in placed if l not in written]
         if lost:
             raise ValueError(f"Page markers lost on the way to Markdown: {', '.join(lost)}")
+    # Every table has to read back as one: Markdown has table forms that
+    # cannot hold every table, and what they drop reads back as paragraphs.
+    back = json.loads(subprocess.run([PANDOC, "-f", "markdown-smart", "-t", "json"],
+                                     input=md.encode("utf-8"), capture_output=True,
+                                     check=True).stdout)
+    made, read = _count(ast["blocks"], "Table"), _count(back["blocks"], "Table")
+    if read != made:
+        raise ValueError(f"Tables lost on the way to Markdown: {made} made, {read} read back.")
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "book.md").write_text(_front_matter_yaml(book, meta) + md, encoding="utf-8")
+    (out_dir / "book.md").write_text(_front_matter_yaml(book, meta) + md, encoding="utf-8",
+                                     newline="\n")
     (out_dir / "idml-facts.yaml").write_text(
         yaml.safe_dump(book.meta, sort_keys=False, allow_unicode=True, width=10_000),
-        encoding="utf-8")
+        encoding="utf-8", newline="\n")
     return book.report
 
 
@@ -1106,7 +1526,12 @@ def figures_from_pdf(pdf: Path, idml: Path, out_dir: Path,
     for i, p in enumerate(book.body):
         for x in p.items:
             if isinstance(x, Picture) and not x.artifact:
-                cap = book.body[i + 1] if i + 1 < len(book.body) and book.body[i + 1].role == "caption" else None
+                if p.role == "caption":
+                    cap = p             # the picture anchored in its own caption
+                elif i + 1 < len(book.body) and book.body[i + 1].role == "caption":
+                    cap = book.body[i + 1]
+                else:
+                    cap = None
                 m = re.match(r"Figure\s+(\d+(?:\.\d+)*)", _clean(cap.text())) if cap else None
                 pics.append((x, m.group(1) if m else None))
     found: List[Tuple[str, object]] = []
@@ -1159,6 +1584,83 @@ def figures_from_pdf(pdf: Path, idml: Path, out_dir: Path,
 # --------------------------------------------------------------------------
 
 
+def epub_tables(node) -> None:
+    """Give each table in a `table` div what its Markdown cannot hold.
+
+    - The print's column widths (`widths`), in place of the ones Pandoc
+      reckons from the Markdown's dashes.
+    - A row marked with a `table-section` span is the head of the rows
+      under it, so it opens a body of its own with that row as its head.
+    - With `row-heads`, the first cell of each row is the row's header.
+    - Each header cell gets a scope saying what it heads: its column
+      (`col`, or `colgroup` where it spans several), its group of rows
+      (`rowgroup`) or its row (`row`).
+    """
+    if isinstance(node, list):
+        for x in node:
+            epub_tables(x)
+        return
+    if not isinstance(node, dict):
+        return
+    if node.get("t") == "Div" and "table" in node["c"][0][1]:
+        kv = dict(node["c"][0][2])
+        for b in node["c"][1]:
+            if b.get("t") == "Table":
+                _restore_table(b, kv)
+    epub_tables(node.get("c"))
+
+
+def _section_row(row: list) -> bool:
+    """Whether a row is marked as a section's head; the mark is taken off."""
+    found = False
+    for cell in row[1]:
+        for b in cell[4][:1]:
+            if (b["t"] in ("Plain", "Para") and len(b["c"]) == 1 and b["c"][0]["t"] == "Span"
+                    and "table-section" in b["c"][0]["c"][0][1]):
+                b["c"] = b["c"][0]["c"][1]
+                found = True
+    return found
+
+
+def _scope(cell: list, scope: str) -> None:
+    attrs = [kv for kv in cell[0][2] if kv[0] != "scope"]
+    cell[0] = [cell[0][0], cell[0][1], attrs + [["scope", scope]]]
+
+
+def _restore_table(t: dict, kv: dict) -> None:
+    attr, caption, specs, head, bodies, foot = t["c"]
+    widths = kv.get("widths", "").split()
+    if len(widths) == len(specs):
+        specs = [[s[0], {"t": "ColWidth", "c": float(w)}] for s, w in zip(specs, widths)]
+    row_heads = 1 if kv.get("row-heads") == "1" else 0
+    out: list = []
+    for battr, _, ihead, rows in bodies:
+        cur = None
+        for row in rows:
+            if _section_row(row):
+                if cur is None or cur[3]:
+                    cur = [battr, row_heads, [], []]
+                    out.append(cur)
+                cur[2].append(row)
+            else:
+                if cur is None:
+                    cur = [battr, row_heads, list(ihead), []]
+                    out.append(cur)
+                cur[3].append(row)
+    out = out or bodies
+    for row in head[1]:
+        for cell in row[1]:
+            _scope(cell, "colgroup" if cell[3] > 1 else "col")
+    for body in out:
+        for row in body[2]:
+            for cell in row[1]:
+                _scope(cell, "rowgroup")
+        for row in body[3]:
+            for cell in row[1][:body[1]]:
+                _scope(cell, "row")
+    t["c"] = [attr, caption, specs, head, out, foot]
+
+
 def build_epub(book_dir: Path, out: Path, css: Path, certifier: str = "") -> List[str]:
     """`book.md` -> EPUB 3, then the package finished by hand where Pandoc
     cannot: the page list, its source, and the accessibility claim."""
@@ -1169,8 +1671,17 @@ def build_epub(book_dir: Path, out: Path, css: Path, certifier: str = "") -> Lis
     md = book_dir / "book.md"
     text = md.read_text(encoding="utf-8")
     fm = yaml.safe_load(text.split("\n---\n", 1)[0].lstrip("-\n"))
+    # Read once, so the tables can be given back what Markdown does not
+    # keep before the EPUB is written.
+    res = subprocess.run([PANDOC, str(md), "-f", "markdown-smart+yaml_metadata_block",
+                          "-t", "json"], capture_output=True, cwd=str(book_dir))
+    if res.returncode:
+        raise RuntimeError(res.stderr.decode("utf-8", "replace"))
+    notes = [l for l in res.stderr.decode("utf-8", "replace").splitlines() if l.strip()]
+    ast = json.loads(res.stdout)
+    epub_tables(ast["blocks"])
     args = [
-        PANDOC, str(md), "-f", "markdown-smart+yaml_metadata_block", "-t", "epub3",
+        PANDOC, "-f", "json", "-t", "epub3",
         "--split-level=2", "--toc", "--toc-depth=2",
         "--resource-path", str(book_dir), "--css", str(css),
         "-o", str(out),
@@ -1180,10 +1691,11 @@ def build_epub(book_dir: Path, out: Path, css: Path, certifier: str = "") -> Lis
     args.extend(conversion._long_description_filter_args())
     if fm.get("cover-image"):
         args.extend(["--epub-cover-image", str(book_dir / fm["cover-image"])])
-    res = subprocess.run(args, capture_output=True, cwd=str(book_dir))
+    res = subprocess.run(args, input=json.dumps(ast).encode("utf-8"), capture_output=True,
+                         cwd=str(book_dir))
     if res.returncode:
         raise RuntimeError(res.stderr.decode("utf-8", "replace"))
-    notes = [l for l in res.stderr.decode("utf-8", "replace").splitlines() if l.strip()]
+    notes += [l for l in res.stderr.decode("utf-8", "replace").splitlines() if l.strip()]
     body = text.split("\n---\n", 1)[1]
     claim = epub_a11y.describe(fm, body, certifier=certifier)
     claim.summary = claim.summary.replace("the chapter carries", "the book carries")
@@ -1219,6 +1731,13 @@ def _finish(epub: Path, fm: dict, claim) -> None:
                                      files[path].decode("utf-8")):
             rel = os.path.relpath(path, base.rstrip("/")).replace("\\", "/")
             entries.append(f'<li><a href="{rel}#{pid}">{label}</a></li>')
+    # An empty header cell (the corner over a header column) is a data
+    # cell: a header with no text names nothing, and Pandoc makes every
+    # cell of a header row a header.
+    for n in names:
+        if n.endswith(".xhtml") and n != nav_name and b"<th" in files[n]:
+            files[n] = re.sub(rb'<th((?: (?!scope=)[a-z-]+="[^"]*")*)(?: scope="[^"]*")?'
+                              rb'((?: [a-z-]+="[^"]*")*)>\s*</th>', rb"<td\1\2></td>", files[n])
     nav = files[nav_name].decode("utf-8")
     if entries:
         page_list = ('<nav epub:type="page-list" role="doc-pagelist" id="page-list" hidden="hidden">\n'
