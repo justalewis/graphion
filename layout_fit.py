@@ -146,6 +146,86 @@ def _font_style(fontname: str) -> tuple:
     return face, weight, italic
 
 
+# ---------- long pages ----------
+
+# The template's frame foot per design (article.typ, `bottom`).
+FRAME_BOTTOM = {"ws1": 64.4, "ws2": 59.9}
+FRAME_BOTTOM_DEFAULT = 55.65
+# A long page's lines lie under the deepest baseline the frame allows by
+# up to this: two lines and a little (print pulled some frames 18pt).
+LONG_MAX = 30.0
+
+
+def _deepest_baseline(design: str, typ: str) -> float:
+    """The deepest baseline of an 11pt line the template's frame lets onto a
+    page: the frame's foot less the line's depth. A chapter set on other
+    margins than its volume's says so in its front matter, which the
+    template writes into `d`."""
+    bottom = FRAME_BOTTOM.get(design, FRAME_BOTTOM_DEFAULT)
+    m = re.search(r"#let d = d \+ \([^()]*?\bbottom: ([\d.]+)pt", typ)
+    if m:
+        bottom = float(m.group(1))
+    return 648.0 - bottom - 0.25 * 11.0
+
+
+def _long_lines(layout: dict, typ: str, o_pages: list, owhere: list, where: dict,
+                design: str) -> dict:
+    """Pages print set longer than the frame, to keep lines on them.
+
+    InDesign's frames are drawn by hand, and the designer pulled one down
+    now and then (a few pages in volume 7's layout) to keep a paragraph's
+    last line, or the line before a page that would otherwise open on it,
+    where it is. The template has one frame for every page, so those lines
+    went over, and every page after started a line late, until a page print
+    left short took them back. The lines under the frame's foot, where they
+    continue the paragraph of the line above them, are drawn there instead
+    (line_lock's `longline`): first token -> their left edge and measure on
+    print's page, the first one's baseline under the line above, and the
+    last line's last token ("s" and the token's index where the first opens
+    on the second half of a broken word, as `page` has it). Body lines only: a caption that hangs below the
+    frame is the figure's (`figure`, "over").
+    """
+    foot = _deepest_baseline(design, typ)
+    start_of = {id(owhere[oi][1]): oi for oi in layout["line_starts"]}
+    last_of: dict = {}
+    for i, (_p, line) in enumerate(owhere):
+        last_of[id(line)] = i
+    out = {}
+    for page in o_pages:
+        body = sorted((l for l in page.lines
+                       if l.words and not l.note and not getattr(l, "side", False)), key=_ybase)
+        under = [l for l in body if _ybase(l) > foot + 0.5]
+        above = [l for l in body if _ybase(l) <= foot + 0.5]
+        if not under or not above or _ybase(under[-1]) > foot + LONG_MAX:
+            continue
+        lines = [above[-1]] + under
+        if any(l.size < 10.5 for l in lines):
+            continue
+        if any(not 9.0 <= _ybase(b) - _ybase(a) <= 20.0 for a, b in zip(lines, lines[1:])):
+            continue
+        oi = start_of.get(id(under[0]))
+        key = str(oi)
+        if oi is None:
+            # the first of them opens on the second half of a word broken at
+            # the foot of the frame: they start at the break in that word
+            split = last_of.get(id(above[-1]))
+            if split is None or str(split) not in (layout.get("splits") or {}):
+                continue
+            oi, key = split + 1, f"s{split}"
+        last = last_of.get(id(under[-1]))
+        if last is None or last < oi:
+            continue
+        # every one of them continues the paragraph: none opens a block
+        if any(where.get(start_of[id(l)], ("line",))[0] != "line"
+               for l in under if id(l) in start_of):
+            continue
+        x0 = under[0].x0
+        x1 = max(l.x1 for l in lines)
+        out[key] = {"x": round(x0, 2), "w": round(x1 - x0, 2),
+                        "dy": round(_ybase(under[0]) - _ybase(above[-1]), 2), "last": last}
+    return out
+
+
 # ---------- measuring ----------
 
 def measure(layout: dict, typ: str, o_pages: list, o_pdf: Path, r_pages: list, r_pdf: Path,
@@ -174,6 +254,11 @@ def measure(layout: dict, typ: str, o_pages: list, o_pdf: Path, r_pages: list, r
         for j in range(b.size):
             o2r[b.a + j] = b.b + j
     where = line_lock.analyze(typ, layout)
+    long = _long_lines(layout, typ, o_pages, owhere, where, design)
+    if long:
+        fit["long"] = long
+    else:
+        fit.pop("long", None)
 
     # Events in reading order: original line starts and pictures.
     events = []

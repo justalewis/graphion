@@ -1102,6 +1102,7 @@ def apply(typ: str, layout: dict) -> tuple:
     _hold_tables(typ, start, layout.get("held"), inserts)
     _fit_inserts(typ, layout.get("fit") or {}, where, inserts, start, brk, layout.get("held"),
                  split_at)
+    _long_lines(typ, layout, where, inserts, toks, o2r, brk)
     if not inserts:
         return typ, 0
     if held:
@@ -1210,6 +1211,130 @@ PAGE_BREAK_RAGGED = "#pagelock-ragged;"
 
 def _pt(x: float) -> str:
     return f"{x:.2f}pt"
+
+
+# A line print sets below the frame's foot, on a page whose frame the
+# designer pulled down (layout_fit's `long`): written into the line above,
+# after its last word, and drawn under it by the template's `longline`. The
+# weak space takes the word space before it away.
+LONG_OPEN = "#h(0pt, weak: true)#longline({x}, {w}, dy: {dy}, justify: {j})["
+# The long line ends its paragraph: the line above is then the rebuild's
+# last, which print justifies.
+LONG_LAST = "#linebreak(justify: true);"
+
+
+def _bracket_depth(text: str) -> Optional[int]:
+    """Net depth of the content brackets in Typst markup, escapes aside;
+    None where it closes one it did not open."""
+    depth, i = 0, 0
+    while i < len(text):
+        c = text[i]
+        if c == "\\":
+            i += 2
+            continue
+        if c == "[":
+            depth += 1
+        elif c == "]":
+            depth -= 1
+            if depth < 0:
+                return None
+        i += 1
+    return depth
+
+
+def _long_lines(typ: str, layout: dict, where: dict, inserts: dict, toks: list, o2r: dict,
+                brk: str) -> None:
+    """Write each long page's lines under the frame's foot (`fit["long"]`:
+    the first line's first token, and under "last" the last line's last)
+    after the last word of the line above them, as a `longline`. Only lines
+    that continue the paragraph of the line above, and whose source is whole
+    markup by itself (no emphasis opened above them or closed below, no
+    note): the rest break as they did."""
+    long = (layout.get("fit") or {}).get("long") or {}
+    if not long or "#let longline" not in typ:
+        return
+    splits = {int(k): v for k, v in (layout.get("splits") or {}).items()}
+    n = len(layout["tokens"])
+    breaks = (brk, RAGGED_BREAK, PAGE_BREAK, PAGE_BREAK_RAGGED)
+    for key, spec in sorted(long.items(), key=lambda kv: int(kv[0].lstrip("s"))):
+        last = int(spec["last"])
+        if key.startswith("s"):
+            # the first line opens on the second half of a broken word: the
+            # box opens at the break, after the hyphen
+            split = int(key[1:])
+            rs = o2r.get(split)
+            if rs is None or split not in splits:
+                continue
+            p0 = toks[rs][0] + splits[split]
+            if inserts.get(p0) != "-" + brk:
+                continue
+            oi, opened = split, "-"
+        else:
+            oi = int(key)
+            hit = where.get(oi)
+            if not hit or hit[0] != "line" or inserts.get(hit[1]) not in (brk, RAGGED_BREAK):
+                continue
+            p0, opened = hit[1], ""
+        above_ragged = inserts[p0] == RAGGED_BREAK
+        ri = o2r.get(last)
+        if ri is None or o2r.get(oi) is None or ri < o2r[oi]:
+            continue
+        s, e, _k = toks[ri]
+        tail = None          # (position, new insert) of the break after the line
+        justify = False
+        if last in splits and inserts.get(s + splits[last], "").startswith("-"):
+            # a word broken at the line's end: its hyphen goes in the box,
+            # and the break after it, justified, ends the line above
+            if above_ragged:
+                continue
+            p1 = s + splits[last]
+            close = "-]" + inserts[p1][1:]
+            justify = True
+        else:
+            p1 = e
+            while p1 < len(typ):
+                c = typ[p1]
+                if c == "\\" and p1 + 1 < len(typ) and not typ[p1 + 1].isspace():
+                    p1 += 2
+                elif c == "]" and (_bracket_depth(typ[p0:p1]) or 0) > 0:
+                    p1 += 1
+                elif c not in " \t\r\n#[]\\":
+                    p1 += 1
+                else:
+                    break
+            close = "]" + inserts.get(p1, "")
+            after = where.get(last + 1) if last + 1 < n else ("block", None)
+            # a blank line after it ends the paragraph, whatever comes next
+            # (a held table's text is no line start of its own)
+            if ((after is None or after[0] not in ("line", "block"))
+                    and re.match(r"[ \t]*\n[ \t]*\n", typ[p1:])):
+                after = ("block", None)
+            if after is None or after[0] not in ("line", "block"):
+                continue
+            if after[0] == "line":
+                b = inserts.get(after[1])
+                if b not in breaks:
+                    continue
+                justify = b in (brk, PAGE_BREAK)
+                page = b in (PAGE_BREAK, PAGE_BREAK_RAGGED)
+                tail = (after[1], (PAGE_BREAK_RAGGED if page else RAGGED_BREAK) if above_ragged
+                        else (PAGE_BREAK if page else brk))
+            elif not above_ragged:
+                close += LONG_LAST
+            if tail is not None and tail[0] == p1:
+                close, tail = "]" + tail[1], None
+        body = typ[p0:p1]
+        # two lines under the foot are one box, broken where print breaks them
+        inner = (brk, RAGGED_BREAK, "-" + brk)
+        if (_bracket_depth(body) != 0 or "\n\n" in body or "#footnote" in body
+                or any(p0 < q < p1 and inserts[q] not in inner for q in inserts)):
+            continue
+        j = "true" if justify else "false"
+        inserts[p0] = opened + LONG_OPEN.format(x=_pt(spec["x"]), w=_pt(spec["w"]),
+                                                dy=_pt(spec.get("dy", 13.2)), j=j)
+        inserts[p1] = close
+        if tail is not None:
+            inserts[tail[0]] = tail[1]
 
 
 _ITEM = re.compile(r"\s*(?:[-+]|\d+\.)\s")

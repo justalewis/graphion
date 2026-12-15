@@ -238,6 +238,22 @@
 // (line_lock.py picks it): weak spacing there is dropped with the
 // container's edge and the page would not break, so this one is not weak.
 #let hardbreak = context v(page.height)
+// The line print sets below the frame's foot on a long page, where the
+// designer pulled one page's text frame down to keep a line on it
+// (layout_fit.py, `long`). Typst has one frame for every page, so the line
+// is written after the last word of the line above it and drawn one of
+// print's baselines (`dy`) below that, at print's left edge (`x`, from the
+// page's left) and measure (`w`). Its words stay where they are in the
+// paragraph, for a screen reader, search and copy. The box takes no room,
+// and line_lock writes a weak space before it, which takes the word space
+// with it, so the line above still ends at the measure.
+#let longline(x, w, dy: 13.2pt, justify: true, body) = box(width: 0pt, height: 0pt, context {
+  let p = here().position()
+  place(top + left, dx: x - p.x, dy: dy - 0.75em, box(width: w, {
+    body
+    if justify { linebreak(justify: true) }
+  }))
+})
 
 // A scene break is a centred asterisk, not a rule across the measure.
 #let scene-break = {

@@ -132,6 +132,57 @@ def test_a_page_break_held_inside_a_paragraph_replaces_the_line_break():
     assert "two #pagelock;three" in out
 
 
+def _long(rec, first, last):
+    t = rec["tokens"]
+    return {str(t.index(first)): {"x": 58.5, "w": 315.0, "dy": 13.2, "last": t.index(last)}}
+
+
+def test_a_line_under_the_frame_foot_is_written_after_the_line_above_it():
+    typ = MARK + "\n#let longline = none\n#let pagelock = none\nOne two three four five six.\n"
+    rec = _record(["One two", "three four", "five six."])
+    rec["fit"] = {"long": _long(rec, "three", "four"), "page": [rec["tokens"].index("five")]}
+    out, _ = line_lock.apply(typ, rec)
+    assert ("two #h(0pt, weak: true)#longline(58.50pt, 315.00pt, dy: 13.20pt, justify: true)"
+            "[three four] #pagelock;five six.") in out
+
+
+def test_a_long_line_that_ends_its_paragraph_leaves_the_line_above_justified():
+    typ = MARK + "\n#let longline = none\nOne two three four.\n\nFive six.\n"
+    rec = _record(["One two", "three four.", "Five six."])
+    rec["fit"] = {"long": _long(rec, "three", "four")}
+    out, _ = line_lock.apply(typ, rec)
+    assert "justify: false)[three four.]#linebreak(justify: true);\n\nFive six." in out
+
+
+def test_two_lines_under_the_foot_are_one_box_broken_where_print_breaks_them():
+    typ = MARK + "\n#let longline = none\nOne two three four five seven eight.\n"
+    rec = _record(["One two", "three four", "five sev-", "en eight."])
+    rec["fit"] = {"long": _long(rec, "three", "seven")}
+    out, _ = line_lock.apply(typ, rec)
+    assert ("justify: true)[three four #linebreak(justify: true);five sev-]"
+            "#linebreak(justify: true);en eight.") in out
+
+
+def test_a_long_line_opening_on_a_broken_word_starts_after_the_hyphen():
+    typ = MARK + "\n#let longline = none\nOne two sometimes three four five.\n"
+    rec = _record(["One two some-", "times three", "four five."])
+    t = rec["tokens"]
+    rec["fit"] = {"long": {f"s{t.index('sometimes')}": {"x": 58.5, "w": 315.0, "dy": 13.2,
+                                                        "last": t.index("three")}}}
+    out, _ = line_lock.apply(typ, rec)
+    assert ("two some-#h(0pt, weak: true)#longline(58.50pt, 315.00pt, dy: 13.20pt, "
+            "justify: true)[times three] #linebreak(justify: true);four five.") in out
+
+
+def test_a_long_line_inside_emphasis_opened_above_it_is_left_to_break():
+    typ = MARK + "\n#let longline = none\nOne #emph[two three] four.\n"
+    rec = _record(["One two", "three four."])
+    rec["fit"] = {"long": _long(rec, "three", "four")}
+    out, _ = line_lock.apply(typ, rec)
+    assert "longline(" not in out
+    assert "#emph[two #linebreak(justify: true);three] four." in out
+
+
 def test_footnote_lines_are_held_inside_the_note():
     typ = MARK + "\nBody text.#footnote[A note that runs on to a second line here.]\n"
     rec = _record(["Body text."])

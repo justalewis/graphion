@@ -2464,9 +2464,22 @@ and styling come out as meant.
       held table's invisible text it read as visible, and volume 2's
       Critical Thinking reported text printed over its tables. A character
       with no width no longer decides it.
-    - Not yet done: the layout pulls a few text frames a line or two taller
-      (about 11 in volume 7; volume 5's print has 9 such pages, 7 beside a
-      page-start finding), and the fit has no taller frame for one page.
+    - The layout pulls a few text frames a line or two taller. The fit now
+      draws the lines print sets under the frame's foot there (`long`, under
+      `layout_fit.py`): 15 pages in 13 chapters of volumes 1-5 (none in 6
+      or 7), worth 49 page starts (1,374 to 1,423 of 1,555 in volumes 1-5;
+      Tremain 2 to 12 of 12, Taking Flight 13 to 25 of 25, Assessing Source
+      Credibility 7 to 13 of 13), and four chapters lost the extra page they
+      ran to. Cicchino and DePiero-Dippre gained a page start each: the long
+      page was not their only cause (Cicchino's next page hangs a figure's
+      caption below the frame; DePiero's seventh page comes out nearly
+      empty).
+    - Found along the way, not yet fixed: a held page break inside a
+      paragraph (`pagelock`) is spacing, and spacing in a Typst paragraph
+      ends it, so each such paragraph is tagged as two `P` elements, the
+      second opening on the next page (714 of them across the seven
+      volumes). PDF/UA does not catch it; a screen reader announces a new
+      paragraph there.
     - Not causes, though they looked likely: the 198 passages tracked +20
       hold 924 characters in all, and the stretched lines fall in body
       text, not the Works Cited (which the layout sets ragged at 10pt).
@@ -2516,6 +2529,30 @@ it. A chapter whose original prints its title with no byline (contributors,
 editors, acknowledgments) is recorded with `byline: false` in its opener,
 and the template drops the byline and runs the title in both running heads,
 as those printed pages do.
+
+**Long pages: `long`.** InDesign's frames are drawn by hand, and now and
+then the designer pulled one page's frame down a line or so to keep a
+paragraph's last line on it, or so the next page would not open on one.
+The template has one frame for every page, so that line went over and every
+page after it started a line late (Cicchino and Tremain in volume 5 kept 2
+or 3 of 12 to 15 page starts). Each print page whose body lines run under
+the deepest baseline the frame allows (648pt less the design's `bottom` and
+an 11pt line's depth, or the chapter's `geometry-bottom`), by no more than
+30pt, records them under `long`: the first one's first token (or `s` and
+the index of a word broken at the line above, as `page` has it), print's
+left edge and measure for them, the first one's baseline under the line
+above (`dy`), and the last one's last token. line_lock writes their source
+after the last word of the line above as `#longline(x, w, dy:, justify:)[...]`:
+a box that takes no room, whose content is placed `dy` under that line's
+baseline at print's left edge, broken where print breaks it. A weak
+`#h(0pt, weak: true)` before it takes the word space with it, so the line
+above still ends at the measure, and where the long line ends its paragraph
+`#linebreak(justify: true)` after the box keeps the line above justified.
+The words stay in their paragraph's tag, in reading order, and PDF/UA
+passes. Not taken: lines that open a block (a list item, a paragraph), a
+caption (smaller than 10.5pt: that is the figure's `over`), and source that
+is not whole markup by itself (an emphasis opened above the line or closed
+below it, a note); those still go over.
 
 **Running heads, chapter by chapter.** The verso names sit on a tab stop the
 series moved from chapter to chapter (18pt, 27.5pt and 29.9pt from the folio's
@@ -2660,9 +2697,10 @@ pass found by hand that no check had caught:
   becomes one cause.
 - **Long pages**: a page whose last line print sets below the deepest line
   the rebuild sets anywhere (the median of its three deepest feet) is one
-  `long page` finding; the template cannot lengthen a page, so the line goes
-  over. Print's own feet vary by a line or more, so print's commonest foot
-  is no measure.
+  `long page` finding where the rebuild's page does not reach as far (the
+  fit draws such lines under the frame's foot where it can: `long`, under
+  `layout_fit.py`). Print's own feet vary by a line or more, so print's
+  commonest foot is no measure.
 - **Styling lost either way**: colour print has that the rebuild sets black
   (Miller's revision markup), strike-through and underline print draws that
   the rebuild loses (`decoration`), and coloured text under WCAG's 4.5:1
