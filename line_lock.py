@@ -1536,11 +1536,13 @@ def _fit_inserts(typ: str, fit: dict, where: dict, inserts: dict, start: int, br
         at = _container_start(typ, hit[1])
         if at is not None:
             put(at, code, "line")
-    for k, (ls, region) in enumerate(_picture_anchors(typ, start, held)):
+    for k, (ls, region, inline) in enumerate(_picture_anchors(typ, start, held)):
         if ls is None:
             continue
+        # Only the figure rule reads `figure-fit`. Written before an inline
+        # picture it did nothing there, and waited for the next figure.
         adj = (fit.get("figure") or {}).get(str(k))
-        if adj and region is None and "#let figure-fit" in typ:
+        if adj and region is None and not inline and "#let figure-fit" in typ:
             parts = ", ".join(f"{name}: {_pt(val)}" for name, val in sorted(adj.items()))
             put(ls, f"#figure-fit.update(({parts},))", "line")
         dy = (fit.get("image") or {}).get(str(k))
@@ -1571,8 +1573,11 @@ def _held_wraps(typ: str, start: int, held: list) -> list:
 
 def _picture_anchors(typ: str, start: int, held: list) -> list:
     """Every picture of the body in page order, as (line start where space
-    before it goes, held region or None): the images the Markdown places
-    and each region of a held table, the order the rendered PDF draws them."""
+    before it goes, held region or None, whether it is set inline): the
+    images the Markdown places and each region of a held table, the order
+    the rendered PDF draws them. An inline picture is a `#box(image(...))`
+    in a paragraph of its own, not a `#figure`, so the template's figure
+    rule never reaches it."""
     wraps = _held_wraps(typ, start, held)
     items = []
     for m in re.finditer(r"\bimage\(\"", typ[start:]):
@@ -1581,18 +1586,30 @@ def _picture_anchors(typ: str, start: int, held: list) -> list:
             continue
         call = max(typ.rfind("#figure(", 0, at), typ.rfind("#box(", 0, at))
         ls = None
+        inline = False
         if call >= 0 and at - call <= 400:
+            inline = typ.startswith("#box(", call)
             ls = typ.rfind("\n", 0, call) + 1
             if typ[ls:call].strip():
                 ls = None
-        items.append((at, ls, None))
+        items.append((at, ls, None, inline))
     for a, b, regions in wraps:
         ls = typ.rfind("\n", 0, a) + 1
-        items.append((a, ls if not typ[ls:a].strip() else None, regions[0]))
+        items.append((a, ls if not typ[ls:a].strip() else None, regions[0], False))
         for r in regions[1:]:
-            items.append((a + 1, None, r))
+            items.append((a + 1, None, r, False))
     items.sort(key=lambda x: x[0])
-    return [(ls, r) for _, ls, r in items]
+    return [(ls, r, inline) for _, ls, r, inline in items]
+
+
+def inline_pictures(typ: str, layout: dict) -> set:
+    """The pictures, counted as `_picture_anchors` and the rendered PDF count
+    them, set inline: no `figure-fit` reaches them (see `_fit_inserts`)."""
+    start = typ.find(LOCK_MARKER)
+    if start < 0:
+        return set()
+    return {k for k, (_, _, inline) in enumerate(_picture_anchors(typ, start, layout.get("held")))
+            if inline}
 
 
 def _follows_caption(typ: str, pos: int) -> bool:

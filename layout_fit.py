@@ -288,6 +288,11 @@ def measure(layout: dict, typ: str, o_pages: list, o_pdf: Path, r_pages: list, r
     shape = lambda im: round((im[4] - im[3]) / max(im[2] - im[1], 1), 1)
     ism = difflib.SequenceMatcher(None, [shape(i) for i in o_imgs], [shape(i) for i in r_imgs], autojunk=False)
     held_r = _held_rebuild_pictures(layout, r_imgs)
+    # A picture set inline, not as a figure, is where its paragraph puts it:
+    # no `figure-fit` reaches it (line_lock writes none), so a `dx` measured
+    # for it came back every round and grew by itself, as `v` did before a
+    # page's first line (Complexity of Simplicity's to -266pt).
+    inline = line_lock.inline_pictures(typ, layout)
     frame_bottom = 648.0 - (64.4 if design == "ws1" else 59.9 if design == "ws2" else 55.65)
     for b in ism.get_matching_blocks():
         for j in range(b.size):
@@ -296,6 +301,9 @@ def measure(layout: dict, typ: str, o_pages: list, o_pdf: Path, r_pages: list, r
                 continue
             events.append((oim[0], oim[1], "image", b.b + j, oim, rim[0], rim, True))
             if b.b + j in held_r:
+                continue
+            if b.b + j in inline:
+                fit["figure"].pop(str(b.b + j), None)
                 continue
             # where the picture sits across the measure, and how far it and
             # its caption hang below the text frame in the original
@@ -368,6 +376,16 @@ def measure(layout: dict, typ: str, o_pages: list, o_pdf: Path, r_pages: list, r
     r_bases = {i: sorted(_ybase(l) for l in pg.lines if l.words and not l.note
                          and not getattr(l, "side", False))
                for i, pg in enumerate(r_pages)}
+
+    # Space before a line or picture that opens its page in the rebuild does
+    # not move it: Typst ends the page before with that space. Measured there,
+    # the offset comes back the same every round, and each round added it to
+    # the correction again, so every refit grew it (Backpacks' 92pt before a
+    # list item to 210pt, two others to -77pt), with no page start to show.
+    def opens_page(rp: int, top: float, picture=None) -> bool:
+        if any(b < top - 0.5 for b in r_bases.get(rp, [])):
+            return False
+        return not any(im[0] == rp and im is not picture and im[2] <= top + 0.5 for im in r_imgs)
     for ev in events:
         op, oy, kind, key, oobj, rp, robj, rstart = ev
         if kind == "line":
@@ -385,7 +403,8 @@ def measure(layout: dict, typ: str, o_pages: list, o_pdf: Path, r_pages: list, r
             if on_ok_page and abs(off) < 0.5:
                 report["lines_placed"] += 1
             hit = where.get(key)
-            correctable = hit is not None and hit[0] == "block" and rstart
+            correctable = (hit is not None and hit[0] == "block" and rstart
+                           and not opens_page(rp, ry))
             if correctable and (prev_off is not None or on_ok_page):
                 base = prev_off if (prev_off is not None and prev_fixed) else 0.0
                 delta = off - base
@@ -408,7 +427,7 @@ def measure(layout: dict, typ: str, o_pages: list, o_pdf: Path, r_pages: list, r
             if prev_off is not None or on_ok_page:
                 base = prev_off if (prev_off is not None and prev_fixed) else 0.0
                 delta = off - base
-                if V_TOL < abs(delta) <= V_MAX:
+                if V_TOL < abs(delta) <= V_MAX and not opens_page(rp, robj[1], robj):
                     fit["image"][str(key)] = round(fit["image"].get(str(key), 0.0) - delta, 2)
                     report["blocks_moved"] += 1
             elif (rp == op + 1 and op in last_line_on and str(key) not in fit["image"]
@@ -917,6 +936,12 @@ def fit_article(article_dir: Path, original: Path, rounds: int = 5, log=print) -
                 break
             r_pages = vd.read_pdf(pdf, drop_over_images=True)
             typ = typ_path.read_text(encoding="utf-8")
+            if n == 1:
+                # A record from before line_lock stopped writing them: no
+                # render reads a figure correction for an inline picture,
+                # and the earlier round a tie keeps would keep it forever.
+                for k in line_lock.inline_pictures(typ, rec):
+                    ((rec.get("fit") or {}).get("figure") or {}).pop(str(k), None)
             fit_prev = copy.deepcopy(rec.get("fit") or {})
             new_fit, report = measure(rec, typ, o_pages, original, r_pages, pdf, design,
                                       fit_prev, round_no=n)
@@ -933,7 +958,11 @@ def fit_article(article_dir: Path, original: Path, rounds: int = 5, log=print) -
             # it measured do not depend on where a page broke. Not more: a
             # round that loses the opener and every page after it is worse.
             score = (report["page_starts"] + (1 if fit_prev else 0), report["lines_placed"])
-            if not overprinted and (best is None or score >= best[0]):
+            # On a tie the earlier round stands: a refit of a chapter already
+            # fitted then leaves its record as it was unless a round does
+            # better, rather than ending on whatever a correction that moves
+            # nothing has grown to by the last round.
+            if not overprinted and (best is None or score > best[0]):
                 best = (score, fit_prev, report)
             if new_fit == fit_prev:
                 settled = True

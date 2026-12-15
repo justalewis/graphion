@@ -211,28 +211,83 @@
 // A line break held from the original (line_lock.py): justified wherever
 // the paragraph it falls in is justified, ragged where it is not.
 #let lockbreak = context linebreak(justify: par.justify)
-// A page break held from the original inside a paragraph: the line before
-// it is justified, as a line inside a paragraph is, and the line after it
-// on the next page carries no first-line indent, being no paragraph's first.
+// Where each footnote entry begins and ends on its page (see the entries
+// below): a page break held inside a paragraph measures the room above a
+// page's notes from them.
+#let note-start = metadata("graphion-note-start")
+#let note-end = metadata("graphion-note-end")
+// The foot of the text frame on page `p` as the layout before set it: the
+// top of the notes there, less their rule, its gap and its clearance, or else
+// the bottom margin. None where it cannot be told: a note run on from the
+// page before, whose part on this page begins no one knows where. Lengths
+// given in em are taken at the break's own size of type.
+#let frame-foot(p) = {
+  let m = page.margin
+  if type(page.height) != length or type(m) != dictionary or "bottom" not in m { return none }
+  let mb = m.bottom
+  if type(mb) == relative and mb.ratio == 0% { mb = mb.length }
+  if type(mb) != length { return none }
+  mb = mb.to-absolute()
+  let first = none
+  for n in query(metadata.where(value: "graphion-note-start")) {
+    let q = n.location().position()
+    if q.page == p and (first == none or q.y < first) { first = q.y }
+  }
+  for n in query(metadata.where(value: "graphion-note-end")) {
+    let q = n.location().position()
+    if q.page == p and (first == none or q.y < first) { return none }
+  }
+  if first == none { return page.height.to-absolute() - mb }
+  let e = footnote.entry
+  first - e.gap.to-absolute() - measure(e.separator).height - e.clearance.to-absolute()
+}
+// A page break held from the original inside a paragraph (line_lock.py, where
+// print turns a page mid-paragraph). The paragraph stays one paragraph, tagged
+// as one P, so a screen reader reads on where print turns the page: the line
+// before the break is made as deep as the room left under it on its page (an
+// empty box hung from its baseline), and the next line, finding no room, opens
+// the next page. The line before is justified, as a line inside a paragraph
+// is; `pagelock-ragged` is the same after a line print leaves short.
 //
-// The break is spacing as tall as the page: unlike a column break it is
-// allowed inside a quotation, list item or other container, and spacing that
-// runs past the foot of a page does not carry over to the next. It is weak,
-// so where the page before ended full and the break falls at the top of the
-// next, it goes rather than leave that page empty.
-#let pagelock = {
-  linebreak(justify: true)
-  context v(page.height, weak: true)
-  context h(-par.first-line-indent.amount)
+// The room is measured on the layout before (Typst lays a document out again
+// until nothing moves): from the line's baseline to the frame's foot, or to
+// the notes' rule and clearance where the page has notes, less 6pt, which no
+// line fits in. A box deeper than the room would push the line itself over,
+// and the line would stay there, the room measured from the next page then
+// being deeper still. So the box is used only once the line has stood in the
+// same place in two layouts running: the mark written below is where it stood
+// in the layout before, and its value where it stood in the one before that.
+//
+// Until then, and where the room cannot be told, the break is spacing as tall
+// as the page, as it was before: unlike a column break it is allowed inside a
+// quotation, list item or other container, and spacing that runs past the
+// foot of a page does not carry over to the next. It is weak, so where the
+// page before ended full and the break falls at the top of the next, it goes
+// rather than leave that page empty. Spacing ends the paragraph, so the line
+// after it is set flush, being no paragraph's first, and the paragraph is
+// tagged as two.
+//
+// The empty box ends the line in both cases, so the line sets the same either
+// way and the layout settles. The weak space before it takes the word space
+// with it, as a line break would.
+#let pagelock-at(justify) = context {
+  let mark = query(selector(<graphion-pagelock>).after(here())).at(0, default: none)
+  let at = if mark != none { let q = mark.location().position(); (q.page, q.y) }
+  let foot = if at != none and mark.value == at { frame-foot(at.first()) }
+  let room = if foot != none { calc.max(foot - at.last() - 6pt, 0pt) } else { 0pt }
+  h(0pt, weak: true)
+  [#metadata(at)<graphion-pagelock>]
+  box(width: 0pt, height: room, baseline: room)
+  linebreak(justify: justify)
+  if foot == none {
+    v(page.height, weak: true)
+    h(-par.first-line-indent.amount)
+  }
 }
-// The same after a line print leaves short (line_lock.py): that line is
-// not justified.
-#let pagelock-ragged = {
-  linebreak()
-  context v(page.height, weak: true)
-  context h(-par.first-line-indent.amount)
-}
-// The same, held before a block: a head, list item or paragraph.
+#let pagelock = pagelock-at(true)
+#let pagelock-ragged = pagelock-at(false)
+// A page break held before a block: a head, list item or paragraph. It is
+// spacing as tall as the page, weak, as above.
 #let blockbreak = context v(page.height, weak: true)
 // The same inside a list item or content block, written at its end or start
 // (line_lock.py picks it): weak spacing there is dropped with the
@@ -321,7 +376,13 @@
     par(first-line-indent: 0pt, justify: true,
         if below != none { beside + linebreak(justify: true) } else { beside }),
   ))
-  if below != none { par(first-line-indent: 0pt, below) }
+  // The rest at full measure, flush. Not given to `par`: inside its body a
+  // held page break's spacing is ignored (Typst warns that `v` may not occur
+  // in a paragraph), and print's page turned elsewhere.
+  if below != none {
+    set par(first-line-indent: 0pt)
+    below
+  }
 }
 #let dropcap(body) = if d.drop-cap and original-faces {
   let held = initial-at(body)
@@ -509,6 +570,11 @@
   // 5.7pt); tabular ones, 5.5pt each, ran a line of dates or statistics
   // past the measure.
   number-width: "proportional",
+  // Print hangs nothing past the measure: a line ending in a hyphen, stop,
+  // comma, colon or dash ends where a line ending in a letter does, in every
+  // volume, and none starts left of it. Typst hangs them in justified text
+  // by default, a hyphen 1.9pt, a stop or comma 2.2pt, a colon 0.8pt.
+  overhang: false,
 )
 #set strong(delta: d.strong-weight - 400)
 // The series sets justified and hyphenated text; its lines break mid-word
@@ -689,13 +755,20 @@
           marker: box(width: bullet-at.at(1) - bullet-at.at(0), baseline: 0.25em, [•]))
 #set enum(indent: 14.4pt, body-indent: 0pt, spacing: 2.2pt, number-align: start + top,
           numbering: n => box(width: 18pt, baseline: 0.25em, [#n.]))
+// The outer list of a nest stands 15.4pt clear of the text around it; a list
+// nested in an item does not. Every list counts itself in and out of
+// `list-depth`, whatever its depth, so the updates are the same in every
+// layout and the depth is right from the second. Updating only where the
+// depth read 0 made which updates there were depend on the depth, and a nest
+// of lists took Typst a layout more per level to settle: with the held page
+// break's own layout, more than the five Typst allows. Content measured off
+// the page (a held table's, to scale it) reads the depth as 0, and its lists
+// are taken for outer ones, as they always were.
 #let list-depth = state("list-depth", 0)
-#let outer-list(it) = context {
-  if list-depth.get() == 0 {
-    list-depth.update(1)
-    block(above: 15.4pt, below: 15.4pt, it)
-    list-depth.update(0)
-  } else { it }
+#let outer-list(it) = {
+  list-depth.update(n => n + 1)
+  context if list-depth.get() <= 1 { block(above: 15.4pt, below: 15.4pt, it) } else { it }
+  list-depth.update(n => n - 1)
 }
 #show list: outer-list
 #show enum: outer-list
@@ -868,12 +941,15 @@
   if last != none and not teacher-part and counter(page).at(loc).first() == start-page-val {
     foot = (648pt - d.bottom) - desc(d.note-size) - last
   }
+  // marked where it begins and ends, for a held page break (`frame-foot`)
+  note-start
   pad(bottom: foot, block(above: 0pt, below: 0pt,
     if design-name in ("ws5", "ws7") and it.note.numbering != "*" {
       [#label. #it.note.body]
     } else {
       [#label#h(0.5em)#it.note.body]
     }))
+  note-end
 }
 
 #show link: it => text(fill: ink, it)
