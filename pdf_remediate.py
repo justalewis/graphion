@@ -43,7 +43,9 @@ content streams are rewritten only to correct a language property, to wrap
 an untagged rule in an Artifact sequence, or to turn into an artifact what
 is furniture by any reading (a figure a person has said is decorative, a
 repeated header row that reads the same as the first, a running head drawn
-from a shared form, marked content that draws nothing).
+from a shared form, marked content that draws nothing). A font program is
+rewritten only to give its glyphs the widths the page already draws them
+at (see "Fonts").
 
 What it will not decide is anything that is a person's to decide, and the
 line is drawn the way `remediate.py` draws it for course cartridges.
@@ -1113,17 +1115,25 @@ def _fix_grid(pdf, table, rows, rolemap, pg_of, pages, text: PageText,
                     isinstance(k, Dictionary) and k.objgen == c.objgen
                     for c in cells)]
                 new: list = []
+
+                def blank(role=role, row=row):
+                    # a header row's blank is a header cell, and every
+                    # header cell needs a scope (PDF/UA-1 7.5)
+                    cell = _new_elem(pdf, role, row)
+                    if role == "/TH":
+                        _set_table_attr(cell, "/Scope", Name.Column)
+                    report.bump("empty table cells added")
+                    return cell
+
                 j = 0
                 for (start, k), c in zip(slots, cells):
                     while j < start:
-                        new.append(_new_elem(pdf, role, row))
-                        report.bump("empty table cells added")
+                        new.append(blank())
                         j += 1
                     new.append(c)
                     j = start + k
                 while j < full:
-                    new.append(_new_elem(pdf, role, row))
-                    report.bump("empty table cells added")
+                    new.append(blank())
                     j += 1
                 row.K = Array(new + others)
                 continue
@@ -1153,8 +1163,83 @@ def _prune_headers(table, ids: Set[str], report: Report) -> None:
                 report.bump("table header references that named nothing removed")
 
 
+def _squash(text: str) -> str:
+    return re.sub(r"[^0-9a-z]", "", text.lower())
+
+
+TABLE_PARTS = ("/Table", "/THead", "/TBody", "/TFoot", "/TR", "/TH", "/TD")
+
+
+def _unmake_table(table, rolemap) -> None:
+    """A table that is layout (a boxed tip, a page set as one big cell)
+    reads as blocks: its rows and sections become Divs, and a cell becomes a
+    P where it holds text itself, a Div where it holds elements."""
+    for elem in [table] + [e for e, _p in _walk(table)]:
+        role = _resolve(str(elem.S), rolemap)
+        if role not in TABLE_PARTS:
+            continue
+        if role in ("/TH", "/TD") and not any(_is_elem(k) for k in _kids(elem)):
+            elem.S = Name.P
+        else:
+            elem.S = Name.Div
+        # table attributes (spans, scope, headers) mean nothing outside one
+        a = elem.get("/A")
+        if a is not None:
+            keep = [d for d in (list(a) if isinstance(a, Array) else [a])
+                    if not (isinstance(d, Dictionary) and d.get("/O") == Name.Table)]
+            if not keep:
+                del elem["/A"]
+            elif len(keep) == 1:
+                elem.A = keep[0]
+            else:
+                elem.A = Array(keep)
+
+
+def _table_heads_from_config(table, rows, rolemap, pages, pg_of, pg,
+                             text: PageText, said: List[dict],
+                             report: Report) -> bool:
+    """Header cells where the config says a table has them, or no table
+    where it says the table is layout. True if the table is gone.
+
+    An entry names the table by its page and, where a page holds more than
+    one, by how its first row starts, and gives `header_rows` (rows from the
+    top) and `header_columns` (cells from the left of every other row), or
+    `layout: true`. Header cells become TH; the scope pass that follows
+    gives them their scope."""
+    keys = _mcids(table, pages, True, pg)
+    page = keys[0][0] + 1 if keys else None
+    first_row = ""
+    if rows:
+        row = rows[0][0]
+        first_row = text.by_mcid(_mcids(row, pages, True,
+                                        pg_of.get(row.objgen, pg)))[0]
+    for entry in said:
+        starts = _squash(str(entry.get("starts") or ""))
+        if (int(entry.get("page", 0)) != page
+                or starts and not _squash(first_row).startswith(starts)):
+            continue
+        if entry.get("layout"):
+            _unmake_table(table, rolemap)
+            report.bump("layout tables read as blocks")
+            return True
+        head_rows = int(entry.get("header_rows") or 0)
+        head_cols = int(entry.get("header_columns") or 0)
+        made = 0
+        for index, (row, _section) in enumerate(rows):
+            cells = _cells(row, rolemap)
+            for col, cell in enumerate(cells):
+                if ((index < head_rows or col < head_cols)
+                        and _resolve(str(cell.S), rolemap) != "/TH"):
+                    cell.S = Name.TH
+                    made += 1
+        report.bump("table header cells set from the config", made)
+        return False
+    return False
+
+
 def _fix_tables(pdf, tree, rolemap, pages, ptree: ParentTree,
-                text: PageText, artifact_mcids, report: Report) -> None:
+                text: PageText, artifact_mcids, report: Report,
+                said: Optional[List[dict]] = None) -> None:
     walk = list(_walk_pg(tree))
     pg_of = {e.objgen: pg for e, _p, pg in walk}
     ids = {str(e.ID) for e, _p, _pg in walk if "/ID" in e}
@@ -1184,6 +1269,11 @@ def _fix_tables(pdf, tree, rolemap, pages, ptree: ParentTree,
                 report.bump("extra table headers made body rows")
 
         rows = _table_rows(table, rolemap)
+        if said and not any(_resolve(str(c.S), rolemap) == "/TH"
+                            for row, _s in rows for c in _cells(row, rolemap)):
+            if _table_heads_from_config(table, rows, rolemap, pages, pg_of,
+                                        pg, text, said, report):
+                continue
         for row, section in rows:
             cells = _cells(row, rolemap)
             all_th = all(_resolve(str(c.S), rolemap) == "/TH" for c in cells)
@@ -1718,6 +1808,143 @@ def _name_oc_configs(root, report: Report) -> None:
 
 
 # --------------------------------------------------------------------------
+# Fonts
+# --------------------------------------------------------------------------
+#
+# A page is drawn from the font dictionary's /Widths; PDF/UA-1 7.21.5 also
+# wants each glyph's width in the embedded program to agree with it, so a
+# screen reader's text and the page's layout come from the same numbers.
+# The license page the WAC Clearinghouse put in front of every Writing
+# Spaces 2 chapter (2011, made outside InDesign) embeds four subset Type 1
+# programs in which every glyph is `0 1000 hsbw`. The program's widths are
+# set to /Widths, which leaves every glyph where it was drawn.
+
+T1_EEXEC_KEY = 55665
+T1_CHARSTRING_KEY = 4330
+# "ND /name 123 RD " in the CharStrings dictionary: the previous entry's
+# ND (or |-, or noaccess def), then a glyph's name, length and RD (or -|).
+T1_CHARSTRING = re.compile(
+    rb"(?:\s*(?:ND|\|-|noaccess\s+def))?\s*/([^\s/\[\]{}()<>%]+)\s+(\d+)\s+(\S+) ")
+
+
+@functools.lru_cache(maxsize=None)
+def _base_encodings() -> Dict[str, Dict[int, str]]:
+    """Code to glyph name in the encodings a font dictionary may name."""
+    from pdfminer.latin_enc import ENCODING
+    out: Dict[str, Dict[int, str]] = {
+        "/StandardEncoding": {}, "/MacRomanEncoding": {}, "/WinAnsiEncoding": {}}
+    for name, std, mac, win, _pdf in ENCODING:
+        for key, code in (("/StandardEncoding", std), ("/MacRomanEncoding", mac),
+                          ("/WinAnsiEncoding", win)):
+            if code is not None:
+                out[key][code] = name
+    return out
+
+
+def _type1_codes(font, clear: bytes) -> Dict[int, str]:
+    """Code to glyph name, as a reader finds it: the program's own encoding,
+    or the base encoding the font dictionary names, then its /Differences."""
+    if re.search(rb"/Encoding\s+StandardEncoding", clear):
+        codes = dict(_base_encodings()["/StandardEncoding"])
+    else:
+        codes = {int(m.group(1)): m.group(2).decode("latin-1")
+                 for m in re.finditer(rb"dup\s+(\d+)\s*/([^\s/]+)\s+put", clear)}
+    enc = font.get("/Encoding")
+    base = enc if isinstance(enc, Name) else (
+        enc.get("/BaseEncoding") if isinstance(enc, Dictionary) else None)
+    if base is not None and str(base) in _base_encodings():
+        codes = dict(_base_encodings()[str(base)])
+    if isinstance(enc, Dictionary) and isinstance(enc.get("/Differences"), Array):
+        code = 0
+        for item in enc.Differences:
+            if isinstance(item, Name):
+                codes[code] = str(item)[1:]
+                code += 1
+            else:
+                code = int(item)
+    return codes
+
+
+def _match_type1_widths(font, report: Report) -> None:
+    """Set the widths in an embedded Type 1 program to the font's /Widths."""
+    from fontTools.misc import eexec
+    from fontTools.misc.psCharStrings import T1CharString
+
+    fd = font.get("/FontDescriptor")
+    widths = font.get("/Widths")
+    if (not isinstance(fd, Dictionary) or "/FontFile" not in fd
+            or not isinstance(widths, Array)):
+        return
+    stream = fd.FontFile
+    try:
+        data = stream.read_bytes()
+        l1, l2 = int(stream.Length1), int(stream.Length2)
+    except Exception:
+        return
+    clear, secret, rest = data[:l1], data[l1:l1 + l2], data[l1 + l2:]
+    if not secret or all(chr(b) in "0123456789abcdefABCDEF \r\n\t"
+                         for b in secret[:4]):
+        return  # hex eexec, which no PDF this pass has met carries
+    plain, _ = eexec.decrypt(secret, T1_EEXEC_KEY)
+    found = re.search(rb"/lenIV\s+(\d+)", plain)
+    len_iv = int(found.group(1)) if found else 4
+    begin = plain.find(b"/CharStrings")
+    begin = plain.find(b"begin", begin) + len(b"begin") if begin >= 0 else -1
+    if begin < len(b"begin"):
+        return
+
+    first = int(font.get("/FirstChar", 0))
+    wanted: Dict[str, Optional[float]] = {}
+    for code, name in _type1_codes(font, clear).items():
+        if first <= code < first + len(widths):
+            w = float(widths[code - first])
+            # two codes for one glyph at two widths: no one width is right
+            wanted[name] = w if wanted.get(name, w) == w else None
+
+    out = bytearray(plain[:begin])
+    pos, changed = begin, 0
+    while True:
+        m = T1_CHARSTRING.match(plain, pos)
+        if not m:
+            break
+        size, start = int(m.group(2)), m.end()
+        blob = plain[start:start + size]
+        want = wanted.get(m.group(1).decode("latin-1"))
+        new_blob = None
+        if want is not None and len(blob) == size:
+            body, _ = eexec.decrypt(blob, T1_CHARSTRING_KEY)
+            glyph = T1CharString(body[len_iv:])
+            try:
+                glyph.decompile()
+                ops = list(glyph.program)
+            except Exception:
+                ops = []
+            # sbx wx hsbw, or sbx sby wx wy sbw, opens every charstring
+            at = (1 if len(ops) > 2 and ops[2] == "hsbw" else
+                  2 if len(ops) > 4 and ops[4] == "sbw" else None)
+            if at is not None and abs(float(ops[at]) - want) > 1:
+                ops[at] = int(round(want))
+                rebuilt = T1CharString(program=ops)
+                rebuilt.compile()
+                new_blob, _ = eexec.encrypt(body[:len_iv] + rebuilt.bytecode,
+                                            T1_CHARSTRING_KEY)
+        if new_blob is None:
+            out += plain[pos:start + size]
+        else:
+            out += (plain[pos:m.start(2)] + str(len(new_blob)).encode()
+                    + plain[m.end(2):start] + new_blob)
+            changed += 1
+        pos = start + size
+    if not changed:
+        return
+    out += plain[pos:]
+    secret, _ = eexec.encrypt(bytes(out), T1_EEXEC_KEY)
+    stream.write(clear + secret + rest)
+    stream.Length1, stream.Length2, stream.Length3 = len(clear), len(secret), len(rest)
+    report.bump("Type 1 glyph widths set to the page's", changed)
+
+
+# --------------------------------------------------------------------------
 # The pass
 # --------------------------------------------------------------------------
 
@@ -1820,7 +2047,8 @@ def remediate(src: Path, dst: Path, config: dict, claim: bool = True) -> Report:
                        text, artifact_mcids, report)
         _fix_lists(pdf, tree, rolemap, pages, ptree, report)
         _fix_tables(pdf, tree, rolemap, pages, ptree, text, artifact_mcids,
-                    report)
+                    report, ((config.get("files") or {}).get(src.name)
+                             or {}).get("tables"))
         _form_marks(pdf, tree, pages, ptree, report)
         elements = list(_walk(tree))
 
@@ -2017,6 +2245,10 @@ def remediate(src: Path, dst: Path, config: dict, claim: bool = True) -> Report:
                     and "/CIDSet" in obj):
                 del obj["/CIDSet"]
                 report.bump("CIDSet entries removed")
+            elif (isinstance(obj, Dictionary)
+                    and obj.get("/Type") == Name.Font
+                    and obj.get("/Subtype") in (Name.Type1, Name.MMType1)):
+                _match_type1_widths(obj, report)
 
         # Bookmarks from the corrected outline, where the file has none.
         outlines = root.get("/Outlines")

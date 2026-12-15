@@ -1254,3 +1254,203 @@ def test_book_notes_on_other_pages_stay_with_the_book():
     own = ["Figure on page 2 has no alt text (image ab12)."]
     assert pdf_remediate._notes_on(book, [5, 6], own) == [
         "pp.4-6: text that was in no structure element now is, ..."]
+
+
+# --- fonts ------------------------------------------------------------------
+
+def _type1_font(pdf, program_widths, page_widths, first=65):
+    """A Type 1 font embedded the way the Writing Spaces 2 license page has
+    it: glyphs named in the program's own encoding from `first` on, each
+    with the width `program_widths` gives, and /Widths from `page_widths`."""
+    from fontTools.misc import eexec
+    from fontTools.misc.psCharStrings import T1CharString
+
+    names = list(program_widths)
+    clear = (b"%!PS-AdobeFont-1.0: Test 001\n11 dict begin\n/FontName /Test def\n"
+             b"/Encoding 256 array\n0 1 255 {1 index exch /.notdef put} for\n"
+             + b"".join(b"dup %d /%s put\n" % (first + i, n.encode())
+                        for i, n in enumerate(names))
+             + b"readonly def\n/FontType 1 def\n"
+             b"/FontMatrix [0.001 0 0 0.001 0 0] readonly def\n"
+             b"/FontBBox {0 0 1000 1000} readonly def\n"
+             b"currentdict end\ncurrentfile eexec\n")
+    entries = b""
+    for name in ["notdef"] + names:
+        glyph = T1CharString(program=[0, program_widths.get(name, 500), "hsbw",
+                                      100, "hmoveto", "endchar"])
+        glyph.compile()
+        blob, _ = eexec.encrypt(b"\0\0\0\0" + glyph.bytecode, 4330)
+        label = b".notdef" if name == "notdef" else name.encode()
+        entries += b"/%s %d RD " % (label, len(blob)) + blob + b" ND\n"
+    private = (b"\0\0\0\0dup /Private 8 dict dup begin\n"
+               b"/RD{string currentfile exch readstring pop}executeonly def\n"
+               b"/ND{noaccess def}executeonly def\n/lenIV 4 def\n"
+               b"2 index /CharStrings %d dict dup begin\n" % (len(names) + 1)
+               + entries + b"end\nend\nreadonly put\nnoaccess put\n"
+               b"dup /FontName get exch definefont pop\nmark currentfile closefile\n")
+    secret, _ = eexec.encrypt(private, 55665)
+    rest = b"0" * 512 + b"\ncleartomark\n"
+    program = pdf.make_stream(clear + secret + rest)
+    program.Length1, program.Length2, program.Length3 = len(clear), len(secret), len(rest)
+    descriptor = pdf.make_indirect(Dictionary(
+        Type=Name.FontDescriptor, FontName=Name("/Test"), Flags=32,
+        FontBBox=Array([0, 0, 1000, 1000]), ItalicAngle=0, Ascent=800,
+        Descent=-200, CapHeight=700, StemV=80, FontFile=program))
+    return pdf.make_indirect(Dictionary(
+        Type=Name.Font, Subtype=Name.Type1, BaseFont=Name("/Test"),
+        FirstChar=first, LastChar=first + len(page_widths) - 1,
+        Widths=Array(page_widths), FontDescriptor=descriptor))
+
+
+def _program_widths(font):
+    from fontTools.misc import eexec
+    from fontTools.misc.psCharStrings import T1CharString
+
+    stream = font.FontDescriptor.FontFile
+    data = stream.read_bytes()
+    l1, l2 = int(stream.Length1), int(stream.Length2)
+    assert len(data) == l1 + l2 + int(stream.Length3)
+    plain, _ = eexec.decrypt(data[l1:l1 + l2], 55665)
+    out, pos = {}, plain.find(b"begin", plain.find(b"/CharStrings")) + 5
+    while True:
+        m = pdf_remediate.T1_CHARSTRING.match(plain, pos)
+        if not m:
+            return out
+        size, start = int(m.group(2)), m.end()
+        body, _ = eexec.decrypt(plain[start:start + size], 4330)
+        glyph = T1CharString(body[4:])
+        glyph.decompile()
+        out[m.group(1).decode()] = glyph.program[1]
+        pos = start + size
+
+
+def test_a_type1_program_gets_the_widths_the_page_is_drawn_with(tmp_path):
+    pdf = pikepdf.new()
+    font = _type1_font(pdf, {"A": 1000, "B": 500}, [600, 500])
+    report = pdf_remediate.Report(path="x")
+    pdf_remediate._match_type1_widths(font, report)
+    assert report.changes == {"Type 1 glyph widths set to the page's": 1}
+    assert _program_widths(font) == {".notdef": 500, "A": 600, "B": 500}
+
+
+def test_a_type1_program_that_agrees_with_the_page_is_left_alone(tmp_path):
+    pdf = pikepdf.new()
+    font = _type1_font(pdf, {"A": 600, "B": 500}, [600, 500.4])
+    before = font.FontDescriptor.FontFile.read_bytes()
+    report = pdf_remediate.Report(path="x")
+    pdf_remediate._match_type1_widths(font, report)
+    assert report.changes == {}
+    assert font.FontDescriptor.FontFile.read_bytes() == before
+
+
+def test_differences_decide_which_glyph_a_code_draws(tmp_path):
+    pdf = pikepdf.new()
+    font = _type1_font(pdf, {"A": 1000, "B": 1000}, [700, 300])
+    font.Encoding = Dictionary(Type=Name.Encoding,
+                               Differences=Array([65, Name("/B"), Name("/A")]))
+    pdf_remediate._match_type1_widths(font, pdf_remediate.Report(path="x"))
+    assert _program_widths(font) == {".notdef": 500, "A": 300, "B": 700}
+
+
+def test_the_pass_repairs_an_embedded_type1_font(tmp_path):
+    doc = Doc(text_line(0, 72, 700, "AB"))
+    doc.el("/P", 0)
+    font = _type1_font(doc.pdf, {"A": 1000, "B": 1000}, [600, 500])
+    doc.page().Resources.Font.F1 = font
+    dst, report = fix(tmp_path, doc)
+    assert report.changes["Type 1 glyph widths set to the page's"] == 2
+    with pikepdf.open(dst) as pdf:
+        assert _program_widths(pdf.pages[0].Resources.Font.F1) == {
+            ".notdef": 500, "A": 600, "B": 500}
+
+
+# --- table headers from the config -------------------------------------------
+
+def _plain_grid(doc, start=0):
+    """A three-by-two table of TD cells, MCIDs from `start`, in one TBody."""
+    rows = [("/TBody", [("/TD", start + r * 2), ("/TD", start + r * 2 + 1)])
+            for r in range(3)]
+    return _table(doc, rows)
+
+
+def _grid_content(start, top, words):
+    return b"".join(text_line(start + i, 72 + 128 * (i % 2), top - 20 * (i // 2), w)
+                    for i, w in enumerate(words))
+
+
+def test_the_config_says_which_row_and_column_head_a_table(tmp_path):
+    doc = Doc(_grid_content(0, 700, ["Name", "Score", "Ada", "1", "Grace", "2"])
+              + _grid_content(6, 500, ["Year", "Event", "1843", "Notes", "1952", "A-0"]))
+    _plain_grid(doc, 0)
+    _plain_grid(doc, 6)
+    config = {"language": "en-US", "files": {"in.pdf": {"tables": [
+        {"page": 1, "starts": "Year Event", "header_rows": 1},
+        {"page": 1, "starts": "Name", "header_rows": 1, "header_columns": 1}]}}}
+    dst, report = fix(tmp_path, doc, config)
+    assert report.changes["table header cells set from the config"] == 6
+    assert not any("has no header cells" in n for n in report.needs_person)
+    pdf, tree, _rm = opened(dst)
+    with pdf:
+        tables = [e for e, _p in pdf_remediate._walk(tree) if str(e.S) == "/Table"]
+        grids = [[[(str(c.S), str(pdf_remediate._attr(c, "/Scope")))
+                   for c in pdf_remediate._cells(r, {})]
+                  for r, _s in pdf_remediate._table_rows(t, {})] for t in tables]
+    assert grids[0] == [[("/TH", "/Column"), ("/TH", "/Column")],
+                        [("/TH", "/Row"), ("/TD", "None")],
+                        [("/TH", "/Row"), ("/TD", "None")]]
+    assert grids[1] == [[("/TH", "/Column"), ("/TH", "/Column")],
+                        [("/TD", "None"), ("/TD", "None")],
+                        [("/TD", "None"), ("/TD", "None")]]
+
+
+def test_a_config_entry_for_another_page_or_first_row_changes_nothing(tmp_path):
+    doc = Doc(_grid_content(0, 700, ["Name", "Score", "Ada", "1", "Grace", "2"]))
+    _plain_grid(doc, 0)
+    config = {"language": "en-US", "files": {"in.pdf": {"tables": [
+        {"page": 2, "header_rows": 1},
+        {"page": 1, "starts": "Year", "header_rows": 1}]}}}
+    _dst, report = fix(tmp_path, doc, config)
+    assert "table header cells set from the config" not in report.changes
+    assert any("has no header cells" in n for n in report.needs_person)
+
+
+def test_a_table_the_config_calls_layout_reads_as_blocks(tmp_path):
+    doc = Doc(text_line(0, 72, 700, "Useful tip: plan ahead.")
+              + text_line(1, 72, 680, "Second paragraph of the box."))
+    table = _table(doc, [("/TBody", [("/TD", 0)]), ("/TBody", [("/TD", 1)])])
+    cell = next(e for e, _p in pdf_remediate._walk(table) if str(e.S) == "/TD")
+    pdf_remediate._set_table_attr(cell, "/ColSpan", 1)
+    config = {"language": "en-US", "files": {"in.pdf": {"tables": [
+        {"page": 1, "starts": "Useful tip", "layout": True}]}}}
+    dst, report = fix(tmp_path, doc, config)
+    assert report.changes["layout tables read as blocks"] == 1
+    assert not any("Table on page" in n for n in report.needs_person)
+    pdf, tree, _rm = opened(dst)
+    with pdf:
+        roles = [str(e.S) for e, _p in pdf_remediate._walk(tree)]
+        # table, its one TBody, and two rows of one cell each
+        assert roles == ["/Document", "/Div", "/Div", "/Div", "/P", "/Div", "/P"]
+        assert all("/A" not in e for e, _p in pdf_remediate._walk(tree))
+        assert held_by(pdf, tree, 0, 1).S == Name.P
+
+
+def test_a_blank_put_back_into_a_header_row_is_a_header_with_a_scope(tmp_path):
+    content = b"".join(text_line(m, x, 700, t) for m, x, t in
+                       ((0, 200, "Expected"), (1, 300, "Observed"), (2, 400, "Gap")))
+    cells, m = [], 3
+    for y in (680, 660):
+        row = []
+        for x, t in ((72, "16. A skill"), (210, "2.15"), (310, "1.83"), (405, "0.32")):
+            content += text_line(m, x, y, t)
+            row.append(("/TD", m))
+            m += 1
+        cells.append(("/TBody", row))
+    doc = Doc(content)
+    _table(doc, [("/THead", [("/TH", 0), ("/TH", 1), ("/TH", 2)])] + cells)
+    dst, report = fix(tmp_path, doc)
+    assert report.changes["empty table cells added"] == 1
+    pdf, tree, _rm = opened(dst)
+    with pdf:
+        heads = [e for e, _p in pdf_remediate._walk(tree) if str(e.S) == "/TH"]
+        assert len(heads) == 4
+        assert all(str(pdf_remediate._attr(h, "/Scope")) == "/Column" for h in heads)
