@@ -159,13 +159,36 @@ def TC(style: str, *texts: str) -> X:
     return X("".join(P(style, t, br=k < len(texts) - 1) for k, t in enumerate(texts)))
 
 
+def page_xml(name: str, x: float = 0, master: str = "", overrides: str = "") -> str:
+    """A page 432 points wide whose left edge is at `x` on its spread."""
+    extra = (f' AppliedMaster="{master}"' if master else "") + (
+        f' OverrideList="{overrides}"' if overrides else "")
+    return (f'<Page Self="p{name}" Name="{name}" GeometricBounds="0 0 648 432" '
+            f'ItemTransform="1 0 0 1 {x} -324"{extra}/>')
+
+
+def frame_xml(story: str, x: float, y: float, self_id: str = "", prev: str = "n",
+              nxt: str = "n", w: float = 300, h: float = 100) -> str:
+    """A text frame whose top left corner is at (x, y) on its spread."""
+    pts = "".join(f'<PathPointType Anchor="{a} {b}" LeftDirection="{a} {b}" '
+                  f'RightDirection="{a} {b}"/>' for a, b in ((0, 0), (0, h), (w, h), (w, 0)))
+    return (f'<TextFrame Self="{self_id or "f" + story}" ParentStory="{story}" '
+            f'PreviousTextFrame="{prev}" NextTextFrame="{nxt}" ItemTransform="1 0 0 1 {x} {y}">'
+            f"<Properties><PathGeometry><GeometryPathType PathOpen=\"false\"><PathPointArray>"
+            f"{pts}</PathPointArray></GeometryPathType></PathGeometry></Properties></TextFrame>")
+
+
 def build_idml(path: Path, stories: list, spreads: list = None, links: dict = None,
-               styles: dict = None) -> Path:
+               styles: dict = None, masters: dict = None) -> Path:
     """`stories` is (id, xml) pairs. Each spread lists the stories its
-    frames hold, in frame order; by default one spread holds them all in
-    the order given. `links` maps a text source to its URL."""
+    frames hold, in frame order, or is the XML inside it as a string (its
+    pages and frames); by default one spread holds them all in the order
+    given. `links` maps a text source to its URL; `masters` maps a master
+    spread's id to the XML inside it."""
     spreads = spreads if spreads is not None else [[sid for sid, _ in stories]]
     design = [f'{HEAD}<Document xmlns:idPkg="{PKG}" DOMVersion="20.0">']
+    design += [f'<idPkg:MasterSpread src="MasterSpreads/MasterSpread_{m}.xml"/>'
+               for m in (masters or {})]
     design += [f'<idPkg:Spread src="Spreads/Spread_s{k}.xml"/>' for k in range(len(spreads))]
     for n, (source, url) in enumerate((links or {}).items()):
         design.append(f'<HyperlinkURLDestination Self="HyperlinkURLDestination/d{n}" '
@@ -178,8 +201,14 @@ def build_idml(path: Path, stories: list, spreads: list = None, links: dict = No
         z.writestr("mimetype", "application/vnd.adobe.indesign-idml-package")
         z.writestr("designmap.xml", "".join(design))
         z.writestr("Resources/Styles.xml", styles_xml(styles))
+        for m, inner in (masters or {}).items():
+            z.writestr(f"MasterSpreads/MasterSpread_{m}.xml",
+                       f'{HEAD}<idPkg:MasterSpread xmlns:idPkg="{PKG}">'
+                       f'<MasterSpread Self="{m}" Name="A-Master">{inner}</MasterSpread>'
+                       f"</idPkg:MasterSpread>")
         for k, ids in enumerate(spreads):
-            frames = "".join(f'<TextFrame Self="tf{k}{sid}" ParentStory="{sid}"/>' for sid in ids)
+            frames = ids if isinstance(ids, str) else "".join(
+                f'<TextFrame Self="tf{k}{sid}" ParentStory="{sid}"/>' for sid in ids)
             z.writestr(f"Spreads/Spread_s{k}.xml",
                        f'{HEAD}<idPkg:Spread xmlns:idPkg="{PKG}"><Spread Self="s{k}">'
                        f"{frames}</Spread></idPkg:Spread>")
@@ -461,6 +490,161 @@ def test_stories_follow_the_spreads(tmp_path):
     assert [p.text() for p in ib.read_book(path).body] == ["Beta.", "Alpha.", "Gamma."]
 
 
+def test_frames_are_read_by_page_then_top_to_bottom(tmp_path):
+    stories = [("ubody", P("Body Text:Body Text", "The chapter's text.")),
+               ("utitle", P("Headings:Chapter Title", "Chapter 2. Second")),
+               ("uleft", P("Body Text:Body Text", "The end of chapter 1."))]
+    # The file lists the right-hand page's text frame before the title drawn
+    # above it, and both before the left-hand page.
+    spread = (page_xml("4", -432) + page_xml("5", 0)
+              + frame_xml("ubody", 36, -100) + frame_xml("utitle", 36, -300)
+              + frame_xml("uleft", -400, -300))
+    book = ib.read_book(build_idml(tmp_path / "b.idml", stories, spreads=[spread]))
+    assert [p.text() for p in book.body] == [
+        "The end of chapter 1.", "Chapter 2. Second", "The chapter's text."]
+
+
+def test_a_story_that_opens_with_a_page_break_starts_in_its_next_frame(tmp_path):
+    stories = [("uch", P("Body Text:Body Text", C(inner="<Br/>", ParagraphBreakType="NextPage"),
+                         br=False) + P("Body Text:Body Text", "Chapter 3 starts here.")),
+               ("uend", P("Body Text:Body Text", "The end of chapter 2."))]
+    # Chapter 3's thread starts in an empty frame on a left-hand page, beside
+    # the end of chapter 2; its text starts on the next spread.
+    spreads = [page_xml("6", -432) + page_xml("7", 0)
+               + frame_xml("uch", -400, -300, "c1", nxt="c2") + frame_xml("uend", 36, -300),
+               page_xml("8", -432) + frame_xml("uch", -400, -300, "c2", prev="c1")]
+    book = ib.read_book(build_idml(tmp_path / "b.idml", stories, spreads=spreads))
+    assert [p.text() for p in book.body] == ["The end of chapter 2.", "Chapter 3 starts here."]
+
+
+def test_a_title_in_an_anchored_frame_is_read_in_place_as_one_heading(tmp_path):
+    stories = [("ubody", P("Body Text:Body Text",
+                           C(inner='<TextFrame Self="a1" ParentStory="utitle"/>'))
+                + P("Body Text:Body Text", "The chapter's text.")),
+               ("utitle", P("Headings:Chapter Title", "2 Starts, False Starts,")
+                + P("Headings:Chapter Title", "and Getting Started"))]
+    book = ib.read_book(build_idml(tmp_path / "b.idml", stories, spreads=[["ubody"]]))
+    assert [(p.role, p.text()) for p in book.body] == [
+        ("chapter", "2 Starts, False Starts, and Getting Started"), ("p", "The chapter's text.")]
+    assert any("read where it is anchored" in r for r in book.report)
+
+
+def test_the_front_matter_keeps_the_order_of_its_pages(tmp_path):
+    stories = [("useries", P("Front Matter:Series Title", "Perspectives on Writing")),
+               ("ucopy", P("Front Matter:Copyright Page", "© 2026 by Ana Author.")),
+               ("udedic", P("Body Text:Body Text", "For Cheryl")),
+               ("utoc", P("TOC:TOC Title", "Contents") + P("TOC:TOC Chapter", "Chapter 1\t1")),
+               ("ubody", P("Headings:Chapter Title", "Chapter 1. One"))]
+    book = ib.read_book(build_idml(tmp_path / "b.idml", stories))
+    # The dedication (page v) follows the copyright page (iv); before, the
+    # front matter no style names went before the series page.
+    assert [p.text() for p in book.front] == [
+        "Perspectives on Writing", "© 2026 by Ana Author.", "For Cheryl"]
+
+
+def test_a_running_head_set_in_a_frame_of_its_own_is_left_out(tmp_path):
+    stories = [("uch", P("Headings:Chapter Title", "Preface")
+                + P("Body Text:Body Text", "Some words about the book.")),
+               ("urh", P("Body Text:Body Text", "Preface")),
+               ("upq", P("Body Text:Body Text", "A box that says something else."))]
+    book = ib.read_book(build_idml(tmp_path / "b.idml", stories))
+    assert [p.text() for p in book.body] == [
+        "Preface", "Some words about the book.", "A box that says something else."]
+    assert "“Preface”, a running head set in a frame of its own, was left out." in book.report
+
+
+def _paged_book(tmp_path, half_title: bool = False) -> Path:
+    """One story threaded across three one-page spreads, with a table set in
+    a frame of its own on the second page, and with `half_title`, the
+    book's title in another there."""
+    host = (P("Body Text:Body Text", "Page one text runs here for a good long while.")
+            + P("Body Text:Body Text", "A paragraph that starts on page one and runs on "
+                                       "past the table onto page three.")
+            + P("Body Text:Body Text", "Page three's next paragraph."))
+    stories = [("uhost", host),
+               ("utable", P("Body Text:Body Text", "Table 1. The box set on page two.")),
+               ("udoi", P("Body Text:DOI", "DOI: https://doi.org/10.1/x.2.02"))]
+    if half_title:
+        stories.append(("uhalf", P("Front Matter:Book Title", "Radical Things")))
+    spreads = [page_xml("1") + frame_xml("uhost", 36, -300, "h1", nxt="h2"),
+               page_xml("2") + frame_xml("uhost", 36, -300, "h2", prev="h1", nxt="h3")
+               + frame_xml("utable", 36, 0) + frame_xml("udoi", 36, 250)
+               + (frame_xml("uhalf", 36, 200) if half_title else ""),
+               page_xml("3") + frame_xml("uhost", 36, -300, "h3", prev="h2")]
+    return build_idml(tmp_path / "b.idml", stories, spreads=spreads)
+
+
+def test_a_frame_among_another_storys_pages_goes_where_it_prints(tmp_path):
+    path = _paged_book(tmp_path)
+    pages = [_start("1", "Page one text runs here for a good long while."),
+             _start("2", "Table 1. The box set on page two."),
+             _start("3", "onto page three. Page three's next paragraph.")]
+    # Without the PDF, the table follows the whole of the text it sits in.
+    assert [p.text()[:9] for p in ib.read_book(path).body] == [
+        "Page one ", "A paragra", "Page thre", "Table 1. "]
+    # A DOI line goes with its chapter, so it is not moved.
+    pkg = ib.Package(path)
+    assert pkg.floats(pkg.stories()) == {"utable": ("uhost", "2")}
+    pieces = ib.place_floats(pkg.stories(), pkg.floats(pkg.stories()), pages, [])
+    assert [(st.id, st.cont, len(st.paras)) for st in pieces] == [
+        ("uhost", False, 1), ("utable", False, 1), ("uhost", True, 2), ("udoi", False, 1)]
+    book = ib.read_book(path, pages=pages)
+    # With it, the table goes before the paragraph that runs across its page,
+    # so each page still starts after the one before.
+    assert [p.text()[:9] for p in book.body] == [
+        "Page one ", "Table 1. ", "A paragra", "Page thre"]
+    assert ("“Table 1. The box set on page two.”, set in a frame of its own on page 2, "
+            "moved into the text where that page prints it." in book.report)
+    assert ib.place_pages(book.body, pages) == []
+    assert [x.label for x in book.body[1].items if isinstance(x, ib.Marker)] == ["2"]
+
+
+def test_a_frame_whose_page_is_not_found_stays_after_the_text(tmp_path):
+    pages = [_start("1", "Words that are not in this book at all, anywhere."),
+             _start("2", "Table 1. The box set on page two."),
+             _start("3", "More words that are not in this book anywhere at all.")]
+    book = ib.read_book(_paged_book(tmp_path), pages=pages)
+    assert book.body[-1].text().startswith("Table 1.")
+    assert ("Frame set among the pages of another story, on page 2, could not be placed "
+            "in its text, so it follows that story." in book.report)
+    # A frame whose text is left out anyway (a half-title) is not reported.
+    path = _paged_book(tmp_path, half_title=True)
+    pkg = ib.Package(path)
+    assert set(pkg.floats(pkg.stories())) == {"utable", "uhalf"}
+    book = ib.read_book(path, pages=pages)
+    assert [r for r in book.report if "could not be placed" in r] == [
+        "Frame set among the pages of another story, on page 2, could not be placed "
+        "in its text, so it follows that story."]
+
+
+def test_doi_lines_go_with_the_chapter_that_opens_on_their_page(tmp_path):
+    stories = [("uch1", P("Headings:Chapter Title", "Chapter 1. One")
+                + P("Body Text:Body Text", "Text of one.")),
+               ("udoi1", P("Body Text:DOI", "DOI: https://doi.org/10.1/x.2.01")),
+               ("uch2", P("Headings:Chapter Title", "Chapter 2. Two")
+                + P("Body Text:Body Text", "Text of two.")),
+               ("uch3", P("Headings:Chapter Title", "Chapter 3. Three")
+                + P("Body Text:Body Text", "Text of three.")),
+               ("udoi3", P("Body Text:DOI", "DOI: https://doi.org/10.1/x.2.03")),
+               ("umdoi", P("Body Text:DOI", "DOI: https://doi.org/10.1/x.2.02"))]
+    # Every opening page uses a master with a DOI frame. Chapters 1 and 3
+    # override it with their own; chapter 2's page shows the master's.
+    master = frame_xml("umdoi", 36, 250, "mdoi")
+    spreads = [page_xml("1", 0, "um", "mdoi") + frame_xml("uch1", 36, -300)
+               + frame_xml("udoi1", 36, 250, "d1"),
+               page_xml("2", 0, "um") + frame_xml("uch2", 36, -300),
+               page_xml("3", 0, "um", "mdoi") + frame_xml("uch3", 36, -300)
+               + frame_xml("udoi3", 36, 250, "d3")]
+    book = ib.read_book(build_idml(tmp_path / "b.idml", stories, spreads=spreads,
+                                   masters={"um": master}))
+    assert [p.text()[-4:] for p in book.body if p.role == "doi"] == ["2.01", "2.02", "2.03"]
+    assert [book.body[i - 1].text() for i, p in enumerate(book.body) if p.role == "doi"] == [
+        "Chapter 1. One", "Chapter 2. Two", "Chapter 3. Three"]
+    assert "The DOI line on page 2 is set on its master page; read as that page's." in book.report
+    assert ("DOI 10.1/x.2.02 given to “Chapter 2. Two”, the chapter that opens on its page."
+            in book.report)
+
+
 def test_tables_are_read(book_idml):
     book = ib.read_book(book_idml)
     anchor = next(p for p in book.body if ib._has_table(p))
@@ -579,10 +763,14 @@ def test_page_starts_read_the_page_and_not_its_furniture(tmp_path):
         + _line("Chapter 2. The Next One", 690),
         _line("Radical Things", 700),
         "",
+        # A DOI broken across two lines (WRAB 2023).
+        _line("DOI: https://doi.org/", 720) + _line("10.1234/abc.3", 705)
+        + _line("Chapter 3. Wrapped", 690),
     ]
     path = _pdf(tmp_path / "p.pdf", pages, labels=[0, Dictionary(S=Name.D)])
     starts = ib.page_starts(path, title="Radical Things")
-    assert [s.label for s in starts] == ["1", "2", "3", "4"]
+    assert [s.label for s in starts] == ["1", "2", "3", "4", "5"]
+    assert starts[4].probe == "chapter3wrapped"
     assert starts[0].probe == ib._alnum("The first page of the book begins here and goes on.")[:48]
     # The DOI goes and the title under it stays whole.
     assert starts[1].probe.startswith("chapter2thenextone")
@@ -621,9 +809,11 @@ def test_place_pages():
              _start("6", ""),
              _start("7", "Back matter that is not in the IDML")]
     missed = ib.place_pages(paras, pages)
-    # 7 is listed once, with the pages after the last one found.
-    assert missed == ["4", "6, 7 (after the last page found)"]
-    assert page_labels(convert(paras)[0]) == ["1", "2", "3", "4", "5"]
+    # 7 is listed once, with the pages after the last one found, which are
+    # marked at the end of the text so the page list still has them.
+    assert missed == ["4", "6, 7 (after the last page found, so marked at the end)"]
+    assert page_labels(convert(paras)[0]) == ["1", "2", "3", "4", "5", "6", "7"]
+    assert [type(x).__name__ for x in paras[2].items][-2:] == ["Marker", "Marker"]
     assert [type(x).__name__ for x in paras[0].items] == ["Marker", "Run"]
     # A page that turns inside a word is marked at the next word, so the
     # marker never splits one.
@@ -631,7 +821,60 @@ def test_place_pages():
     assert [x.text if isinstance(x, ib.Run) else x.label for x in second] == [
         "Then a sentence whose continuation ", "2", "3", "turns the page."]
     # A blank or missing page goes with the next page that is found.
-    assert [x.label for x in paras[2].items if isinstance(x, ib.Marker)] == ["4", "5"]
+    assert [x.label for x in paras[2].items if isinstance(x, ib.Marker)] == ["4", "5", "6", "7"]
+
+
+def test_place_pages_knows_the_contents_running_heads_and_dois():
+    body = [para("Headings:Chapter Title", "Preface"),
+            para("Body Text:Body Text", "The preface opens."),
+            para("Body Text:DOI", "DOI: https://doi.org/10.1/x.1"),
+            para("Body Text:Body Text", "Its second paragraph goes on from here to the end."),
+            para("Body Text:Body Text", "A third page opens with this sentence."),
+            para("Headings:Chapter Title", "Chapter 1. First Things"),
+            para("Body Text:Body Text", "Table 1. Frames compared across the pages of a book.")]
+    body[2].role = "doi"
+    caption = "Table 1. Frames compared across the pages of a book 3"
+    contents = ib._alnum("Contents Preface ix Chapter 1. First Things 1 Tables " + caption)
+    pages = [ib.PageStart("vii", ib._alnum("Contents Preface ix Chapter 1. First Things 1"),
+                          False),
+             # A list of tables whose second line is a caption in the text.
+             ib.PageStart("viii", ib._alnum("Tables " + caption), False, ib._alnum(caption)),
+             # The PDF drops the DOI line, which the IDML sets under the title.
+             _start("ix", "Preface The preface opens. Its second paragraph goes on"),
+             # A running head the PDF does not mark as one.
+             ib.PageStart("x", ib._alnum("Preface A third page opens with this sentence."),
+                          False, ib._alnum("A third page opens with this sentence.")),
+             _start("1", "Chapter 1. First Things Table 1. Frames compared across")]
+    listed = []
+    assert ib.place_pages(body, pages, contents=contents, in_contents=listed) == []
+    assert listed == ["vii", "viii"]
+    marks = {x.label: k for k, p in enumerate(body) for x in p.items if isinstance(x, ib.Marker)}
+    # The contents pages go with the next page found, the preface's.
+    assert marks == {"vii": 0, "viii": 0, "ix": 0, "x": 4, "1": 5}
+
+
+def test_printed_labels_follow_the_folios():
+    labels = ["i", "ii", "iii", "iv", "v", "1", "2", "3"]
+    pages = [[], ["A Title"], ["Contents", "Chapter 1 1", "ii"], ["Preface", "Words.", "iii"],
+             ["iv", "Preface", "More words."], ["Chapter text.", "1"], ["More text.", "2"],
+             ["1", "Chapter One", "3"]]
+    report = []
+    # A page before the book's first (a cover) puts the front matter one
+    # ahead; the chapter's number over its title does not move the body.
+    assert ib._printed_labels(pages, labels, report) == ["", "i", "ii", "iii", "iv", "1", "2", "3"]
+    assert report == ["The PDF labels pages i–v 1 ahead of the numbers printed on them; the page "
+                      "list gives the printed numbers. The PDF's own labels need the same fix."]
+    report = []
+    assert ib._printed_labels([["ii"], ["Words."], ["iv"]], ["i", "ii", "iii"], report) == [
+        "i", "ii", "iii"]           # too few folios to go on
+    assert report == []
+
+
+def test_title_pages():
+    pages = [_start("i", "Radical Things: A Book"), _start("ii", "Other words here at all.")]
+    out = ib.title_pages(pages, "Radical Things: A Book")
+    assert [(p.label, p.blank) for p in out] == [("i", True), ("ii", False)]
+    assert ib.title_pages(pages, "") == pages
 
 
 def test_place_pages_passes_over_notes():
@@ -1233,7 +1476,7 @@ META = {"title": "Radical Things", "subtitle": "A Test Book", "lang": "en-US",
 def book_dir(tmp_path, book_idml, monkeypatch) -> Path:
     from PIL import Image
 
-    monkeypatch.setattr(ib, "page_starts", lambda pdf, title="": PAGES)
+    monkeypatch.setattr(ib, "page_starts", lambda pdf, title="", report=None: PAGES)
     out = tmp_path / "out"
     (out / "assets").mkdir(parents=True)
     Image.new("RGB", (8, 8), (30, 90, 160)).save(out / "assets" / "figure-1-1.png")
@@ -1283,7 +1526,7 @@ def test_a_blank_form_stays_a_table(tmp_path):
 
 
 def test_a_page_marker_lost_on_the_way_is_an_error(tmp_path, book_idml, monkeypatch):
-    monkeypatch.setattr(ib, "page_starts", lambda pdf, title="": PAGES)
+    monkeypatch.setattr(ib, "page_starts", lambda pdf, title="", report=None: PAGES)
     real = ib.to_ast
 
     def drop_pages(book, figures, api):

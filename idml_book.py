@@ -177,6 +177,10 @@ _SPACES = dict.fromkeys(map(ord, "\t\u2000\u2001\u2002\u2003\u2004\u2005\u2006"
                                  "\u2007\u2008\u2009\u200a\u205f\u3000"), " ")
 _SKIP = {"Properties", "Note", "TextFrame", "GraphicLine", "Oval", "Polygon",
          "Button", "FormField", "MultiStateObject"}
+_HEADING_ROLES = ("part", "chapter", "chapter-number", "head1", "head2", "head3", "head4")
+# A break that sends the text after it to the next frame: a story that
+# opens with one starts in its second frame.
+_FRAME_BREAKS = ("NextPage", "NextFrame", "NextOddPage", "NextEvenPage", "NextColumn")
 
 
 def style_name(self_id: Optional[str]) -> str:
@@ -323,6 +327,7 @@ class Story:
     id: str
     order: tuple
     paras: list
+    cont: bool = False      # a later piece of a story that `place_floats` cut
 
     def styles(self) -> set:
         return {p.style for p in self.paras}
@@ -373,9 +378,27 @@ class _Walker:
                 continue
             elif tag in _SKIP:
                 if tag == "TextFrame":
-                    self.pkg.report.append(
-                        f"An anchored text frame in story {self.story} "
-                        f"(story {child.get('ParentStory')}) was left out.")
+                    inner = self.pkg.anchored(child.get("ParentStory"))
+                    if any(q.role in _HEADING_ROLES for q in inner):
+                        # A chapter's title set in a frame anchored in its
+                        # text (Design Discourse's chapter 2): read in place,
+                        # a title broken into paragraphs made one again.
+                        self.end()
+                        for q in inner:
+                            last = self.paras[-1] if self.paras else None
+                            if (last is not None and q.role in _HEADING_ROLES
+                                    and last.role == q.role and last.story == q.story):
+                                self.paras[-1] = replace(last, items=last.items + [Run(" ")]
+                                                         + q.items)
+                            else:
+                                self.paras.append(q)
+                        self.pkg.report.append(
+                            f"A heading in an anchored text frame in story {self.story} "
+                            f"(story {child.get('ParentStory')}) was read where it is anchored.")
+                    else:
+                        self.pkg.report.append(
+                            f"An anchored text frame in story {self.story} "
+                            f"(story {child.get('ParentStory')}) was left out.")
                 continue
             else:
                 self.walk(child)
@@ -442,6 +465,89 @@ def _local(el) -> dict:
     return out
 
 
+_IDENTITY = (1.0, 0.0, 0.0, 1.0, 0.0, 0.0)
+
+
+def _transform(el) -> tuple:
+    t = (el.get("ItemTransform") or "").split()
+    return tuple(float(x) for x in t) if len(t) == 6 else _IDENTITY
+
+
+def _then(inner: tuple, outer: tuple) -> tuple:
+    """The transform that applies `inner`, then `outer`."""
+    a1, b1, c1, d1, e1, f1 = inner
+    a2, b2, c2, d2, e2, f2 = outer
+    return (a1 * a2 + b1 * c2, a1 * b2 + b1 * d2, c1 * a2 + d1 * c2, c1 * b2 + d1 * d2,
+            e1 * a2 + f1 * c2 + e2, e1 * b2 + f1 * d2 + f2)
+
+
+def _apply(m: tuple, x: float, y: float) -> Tuple[float, float]:
+    a, b, c, d, e, f = m
+    return a * x + c * y + e, b * x + d * y + f
+
+
+def _frames_in_order(spread) -> List[tuple]:
+    """The text frames of a spread in reading order, each as its key (page,
+    top, left, place in the file), its story, its id, the frames before
+    and after it in the story's thread, and the name of its page.
+
+    A spread's file lists its frames in the order they were made, not where
+    they stand: a chapter's title frame, drawn after the frame its text runs
+    in, would come after the whole chapter. So the frames are read page by
+    page, top to bottom, then left to right.
+    """
+    pages: List[Tuple[float, float, str]] = []
+    frames: List[Tuple[float, float, float, int, tuple]] = []
+
+    def walk(el, m: tuple) -> None:
+        for child in el:
+            cm = _then(_transform(child), m)
+            if child.tag == "Page":
+                b = [float(v) for v in (child.get("GeometricBounds") or "0 0 0 0").split()]
+                xs = [_apply(cm, x, y)[0] for x in (b[1], b[3]) for y in (b[0], b[2])]
+                pages.append((min(xs), max(xs), child.get("Name") or ""))
+            elif child.tag == "TextFrame":
+                pts = [_apply(cm, *map(float, a.get("Anchor").split()))
+                       for a in child.iter("PathPointType") if a.get("Anchor")]
+                link = (child.get("ParentStory"), child.get("Self"),
+                        child.get("PreviousTextFrame"), child.get("NextTextFrame"))
+                if pts:
+                    xs, ys = [x for x, _ in pts], [y for _, y in pts]
+                    frames.append(((min(xs) + max(xs)) / 2, min(ys), min(xs), len(frames), link))
+                else:
+                    frames.append((0.0, 0.0, 0.0, len(frames), link))
+            elif child.tag in ("Spread", "Group"):
+                walk(child, cm if child.tag == "Group" else _IDENTITY)
+
+    walk(spread, _IDENTITY)
+
+    def page_of(cx: float) -> int:
+        for k, (lo, hi, _) in enumerate(pages):
+            if lo <= cx <= hi:
+                return k
+        return (min(range(len(pages)), key=lambda k: abs(cx - (pages[k][0] + pages[k][1]) / 2))
+                if pages else 0)
+
+    keyed = []
+    for cx, top, left, n, link in frames:
+        k = page_of(cx)
+        keyed.append(((k, round(top, 1), round(left, 1), n),) + link
+                     + (pages[k][2] if pages else "",))
+    return sorted(keyed, key=lambda f: f[0])
+
+
+def _leading_breaks(root) -> int:
+    """How many page or frame breaks a story opens with, before any text."""
+    n = 0
+    for csr in root.iter("CharacterStyleRange"):
+        for child in csr:
+            if child.tag == "Content" and (child.text or "").strip():
+                return n
+            if child.tag == "Br" and csr.get("ParagraphBreakType") in _FRAME_BREAKS:
+                n += 1
+    return n
+
+
 def _link_address(url: str) -> str:
     """The address a link can go to, or "" where it cannot go anywhere: a
     reading system has no page to open for "http://doi:10.1108/…"."""
@@ -493,9 +599,69 @@ class Package:
         self.order: Dict[str, tuple] = {}
         spreads = [el.get("src") for el in design
                    if (el.get("src") or "").startswith("Spreads/")]
+        # Each story's frames, in the order its text runs through them.
+        frames: Dict[str, List[tuple]] = {}
         for si, src in enumerate(spreads):
-            for fi, frame in enumerate(ET.fromstring(self.zip.read(src)).iter("TextFrame")):
-                self.order.setdefault(frame.get("ParentStory"), (si, fi))
+            for key, story, fid, prev, nxt, page in _frames_in_order(
+                    ET.fromstring(self.zip.read(src))):
+                self.order.setdefault(story, (si,) + key)
+                frames.setdefault(story, []).append(((si,) + key, fid, prev, nxt, page))
+        # Each story's frames in thread order: (key, page name).
+        self.chains: Dict[str, List[Tuple[tuple, str]]] = {}
+        for story, fs in frames.items():
+            by_id = {f[1]: f for f in fs}
+            first = [f for f in fs if f[2] in (None, "", "n") or f[2] not in by_id]
+            chain, f, seen = [], (first or fs)[0], set()
+            while f is not None and f[1] not in seen:
+                seen.add(f[1])
+                chain.append((f[0], f[4]))
+                f = by_id.get(f[3])
+            self.chains[story] = (chain if len(chain) == len(fs)
+                                  else sorted((x[0], x[4]) for x in fs))
+        self._master_dois(design, spreads)
+
+    def _master_dois(self, design, spreads: List[str]) -> None:
+        """A DOI line set on a master page, read as the page's that shows it,
+        at its foot. Design Discourse's chapter openers share a master with
+        a DOI frame, which every opener overrides with its own but chapter
+        1's: the master's text is chapter 1's DOI. A frame that more than
+        one page shows is left out, with a report."""
+        on: Dict[str, List[Tuple[str, str]]] = {}   # master -> its (frame, DOI story)
+        for el in design:
+            if not (el.get("src") or "").startswith("MasterSpreads/"):
+                continue
+            master = ET.fromstring(self.zip.read(el.get("src"))).find("MasterSpread")
+            for frame in master.iter("TextFrame") if master is not None else ():
+                sid = frame.get("ParentStory")
+                if sid in self.order:
+                    continue
+                try:
+                    root = ET.fromstring(self.zip.read(f"Stories/Story_{sid}.xml"))
+                except KeyError:
+                    continue
+                if _DOI.match(_clean("".join(c.text or "" for c in root.iter("Content")))):
+                    on.setdefault(master.get("Self"), []).append((frame.get("Self"), sid))
+        if not on:
+            return
+        shown: Dict[str, list] = {}             # DOI story -> the pages that show it
+        for si, src in enumerate(spreads):
+            for k, page in enumerate(ET.fromstring(self.zip.read(src)).iter("Page")):
+                overridden = set((page.get("OverrideList") or "").split())
+                for frame, sid in on.get(page.get("AppliedMaster"), []):
+                    if frame not in overridden:
+                        shown.setdefault(sid, []).append((si, k, page.get("Name") or ""))
+        for n, (sid, where) in enumerate(shown.items()):
+            names = ", ".join(name for _, _, name in where)
+            if len(where) > 1:
+                self.report.append(f"A DOI line set on a master page shows on pages {names}; "
+                                   f"left out.")
+                continue
+            si, k, name = where[0]
+            key = (si, k, 1e9, 0.0, n)
+            self.order[sid] = key
+            self.chains[sid] = [(key, name)]
+            self.report.append(f"The DOI line on page {name} is set on its master page; "
+                               f"read as that page's.")
 
     def pictures(self, el) -> List[Picture]:
         out = []
@@ -517,20 +683,60 @@ class Package:
         return out
 
     def stories(self) -> List[Story]:
-        """Every story that is set on a page, in the order it first appears."""
+        """Every story that is set on a page, in the order it first appears:
+        where its first frame stands, or the frame its text starts in when
+        it opens with a page break (a chapter that starts on the right-hand
+        page, its first frame left empty on the left)."""
         out = []
-        for sid, order in sorted(self.order.items(), key=lambda kv: kv[1]):
+        for sid, order in self.order.items():
             try:
                 root = ET.fromstring(self.zip.read(f"Stories/Story_{sid}.xml"))
             except KeyError:
                 continue
+            chain = [key for key, _ in self.chains.get(sid, [])] or [order]
+            order = chain[min(_leading_breaks(root), len(chain) - 1)]
             w = _Walker(self, sid)
             for st in root.iter("Story"):
                 w.walk(st)
             w.end()
             if w.paras:
                 out.append(Story(sid, order, w.paras))
+        return sorted(out, key=lambda st: st.order)
+
+    def floats(self, stories: List[Story]) -> Dict[str, Tuple[str, str]]:
+        """The stories set in frames among the pages of another story's text,
+        as a table or a box on a page of a book set as one long story: each
+        with that story and the name of the page it starts on. In story
+        order they would come after the whole of the text they sit in."""
+        span = {}
+        for st in stories:
+            spreads = [key[0] for key, _ in self.chains.get(st.id, [])]
+            if spreads:
+                span[st.id] = (min(spreads), max(spreads))
+        out = {}
+        for st in stories:
+            if st.id not in span or (len(st.paras) == 1 and _DOI.match(st.paras[0].text())):
+                continue                # a DOI line goes with its chapter (see read_book)
+            lo, hi = span[st.id]
+            if hi - lo > 2:
+                continue                # a run of pages of its own, not a box
+            hosts = [h for h, (a, b) in span.items() if h != st.id and a < lo and b > hi]
+            if hosts:
+                host = max(hosts, key=lambda h: span[h][0])
+                out[st.id] = (host, self.chains[st.id][0][1])
         return out
+
+    def anchored(self, sid: Optional[str]) -> List[Para]:
+        """The paragraphs of a story set in an anchored frame."""
+        try:
+            root = ET.fromstring(self.zip.read(f"Stories/Story_{sid}.xml"))
+        except KeyError:
+            return []
+        w = _Walker(self, sid or "")
+        for st in root.iter("Story"):
+            w.walk(st)
+        w.end()
+        return w.paras
 
 
 # --------------------------------------------------------------------------
@@ -544,18 +750,22 @@ class Book:
     front: List[Para]          # series page, copyright page
     body: List[Para]
     report: List[str]
+    contents: str = ""         # the printed contents' text, as `_alnum` reads it
 
 
 _DOI = re.compile(r"^\s*DOI:\s*(https?://doi\.org/)?(10\.\S+)\s*$")
 
 
-def read_book(idml: Path, roles: Optional[Dict[str, str]] = None, title: str = "") -> Book:
+def read_book(idml: Path, roles: Optional[Dict[str, str]] = None, title: str = "",
+              pages: Optional[List[PageStart]] = None) -> Book:
     """The book's text in reading order, sorted into front matter and body.
 
     `roles` is the book's own map of paragraph styles to roles, for a book
     set in a template other than the house one. `title` is the book's
     title, by which a title page or a half-title repeated inside the book
-    is known where its styles do not say so.
+    is known where its styles do not say so. With the PDF's `pages`, a
+    frame set among the pages of another story is moved into its text
+    where the PDF prints it (see `place_floats`).
     """
     pkg = Package(idml, roles)
     report = pkg.report
@@ -565,6 +775,7 @@ def read_book(idml: Path, roles: Optional[Dict[str, str]] = None, title: str = "
     copyright: List[Para] = []
     body: List[Para] = []
     dois: List[Para] = []
+    page_of: Dict[int, tuple] = {}      # a DOI line or a chapter's title: the page it opens on
     full = re.sub(r"[^0-9a-z]", "", title.lower())
     full = full if len(full) >= 8 else ""
 
@@ -587,15 +798,31 @@ def read_book(idml: Path, roles: Optional[Dict[str, str]] = None, title: str = "
                 or bool(leaves) and all(l.startswith(("Contents", "TOC")) for l in leaves))
 
     stories = pkg.stories()
+    unplaced: Dict[str, str] = {}
+    if pages:
+        stories = place_floats(stories, pkg.floats(stories), pages, report, unplaced)
+    contents: List[str] = []
     # Front matter that no style names is what comes before the printed
     # contents; a book with no printed contents has none of it.
-    contents_seen = not any(is_contents(st) for st in stories)
+    contents_seen = not any(is_contents(st) for st in stories if not st.cont)
+    # The front matter in reading order, whatever kind each page is: a
+    # dedication (page v) after the copyright page (iv), not before the
+    # series page.
+    matter: List[Para] = []
+    went: Dict[str, List[List[Para]]] = {}    # a story: the lists its paragraphs went to
     for story in stories:
+        if story.cont and story.id in went:
+            # The text after a frame set among its pages goes on where the
+            # story's first piece went, with none of the tests for a story.
+            for dest in went[story.id]:
+                dest.extend(story.paras)
+            continue
         styles = story.styles()
         text = " ".join(p.text() for p in story.paras).strip()
         first = re.sub(r"[^0-9a-z]", "", _clean(story.paras[0].text()).lower()) if story.paras else ""
         if is_contents(story):
             contents_seen = True
+            contents.append(_alnum(text))
             continue                                    # the printed contents, or its list of tables
         if styles <= {"Front Matter:Book Title"}:
             meta.setdefault("title_full", _clean(text))
@@ -609,44 +836,84 @@ def read_book(idml: Path, roles: Optional[Dict[str, str]] = None, title: str = "
             continue                                    # a title page, or a half-title again
         if "Front Matter:Series Title" in styles or "Front Matter:Front Matter Headings" in styles:
             series.extend(story.paras)
+            matter.extend(story.paras)
+            went[story.id] = [series, matter]
             continue
         if "Front Matter:Copyright Page" in styles:
             copyright.extend(story.paras)
+            matter.extend(story.paras)
+            went[story.id] = [copyright, matter]
             continue
         if len(story.paras) == 1 and _DOI.match(story.paras[0].text()):
             dois.append(story.paras[0])
+            page_of[id(story.paras[0])] = story.order[:2]
             continue
         if len(story.paras) == 1 and _RUNS_ON.fullmatch(_clean(text)):
             report.append(f"“{_clean(text)}”, which print sets where a table runs on to the "
                           f"next page, was left out.")
             continue
+        if _running_head(story, body):
+            report.append(f"“{_clean(text)}”, a running head set in a frame of its own, "
+                          f"was left out.")
+            continue
         if not contents_seen:
             # Before the printed contents: a series page, a copyright page,
             # a dedication, set in a template that does not name them.
             front.extend(story.paras)
+            matter.extend(story.paras)
+            went[story.id] = [front, matter]
             continue
         body.extend(story.paras)
+        went[story.id] = [body]
+        head = next((p for p in story.paras[:3] if p.role == "chapter"), None)
+        if head is not None:
+            page_of[id(head)] = story.order[:2]
+    kept = [page for sid, page in unplaced.items() if sid in went]
+    if kept:
+        report.append(f"Frame{'s' if len(kept) > 1 else ''} set among the pages of another "
+                      f"story, on page{'s' if len(kept) > 1 else ''} {', '.join(kept)}, "
+                      f"could not be placed in its text, so "
+                      f"{'they follow' if len(kept) > 1 else 'it follows'} that story.")
     body = _gather_notes(body, report)
 
     # The DOI lines sit in frames of their own on each chapter's first page.
     # They are given to the chapters that open after the front matter, in
     # order, and the pairing is reported so somebody can check it.
+    def bare(p: Para) -> str:
+        """A title without the mark print sets before it ("§ Acknowledgments")."""
+        return re.sub(r"^[^\w]+", "", _clean(p.text())).lower()
+
     chapters = [i for i, p in enumerate(body) if p.role == "chapter"
-                and _clean(p.text()).lower() not in BACK_MATTER
-                and not _clean(p.text()).lower().startswith("acknowledg")]
-    pairs = list(zip(chapters, dois))
+                and bare(p) not in BACK_MATTER and not bare(p).startswith("acknowledg")]
+    # Each DOI line goes with the chapter whose title is on its page, where
+    # every one has such a chapter; otherwise they go in order.
+    opens = {page_of[id(body[i])]: i for i in chapters if id(body[i]) in page_of}
+    by_page = [(opens.get(page_of.get(id(d))), d) for d in dois]
+    if dois and all(i is not None for i, _ in by_page) \
+            and len({i for i, _ in by_page}) == len(by_page):
+        pairs = sorted(by_page, key=lambda x: x[0])
+        paired_by_page = True
+    else:
+        pairs = list(zip(chapters, dois))
+        paired_by_page = False
     for i, d in pairs:
         report.append(f"DOI {_DOI.match(d.text()).group(2)} given to "
-                      f"“{_clean(body[i].text())[:70]}”.")
+                      f"“{_clean(body[i].text())[:70]}”"
+                      f"{', the chapter that opens on its page' if paired_by_page else ''}.")
+    if dois and len(dois) != len(chapters) and not paired_by_page:
+        report.append(f"{len(dois)} DOI lines for {len(chapters)} chapters: "
+                      f"check the pairing above.")
+    elif paired_by_page and len(dois) != len(chapters):
+        given = {i for i, _ in pairs}
+        none = [_clean(body[i].text())[:50] for i in chapters if i not in given]
+        report.append(f"No DOI line on the opening page of: "
+                      f"{'; '.join(f'“{t}”' for t in none)}.")
     for i, d in reversed(pairs):
         d.role = "doi"
         j = i + 1
         while j < len(body) and body[j].role in ("author", "affiliation"):
             j += 1
         body.insert(j, d)
-    if dois and len(dois) != len(chapters):
-        report.append(f"{len(dois)} DOI lines for {len(chapters)} chapters: "
-                      f"check the pairing above.")
 
     for style, n in sorted(pkg.listed.items()):
         report.append(f"{n} paragraph{'s' if n > 1 else ''} in the body style “{style}” "
@@ -665,7 +932,7 @@ def read_book(idml: Path, roles: Optional[Dict[str, str]] = None, title: str = "
         report.append(f"Paragraph style “{name}” ({n}) has no role; "
                       f"set as body text.")
     meta.update(_copyright_facts(copyright))
-    return Book(meta, front + series + copyright, body, report)
+    return Book(meta, matter, body, report, "".join(contents))
 
 
 def _clean(text: str) -> str:
@@ -704,16 +971,20 @@ def _alnum(text: str) -> str:
 @dataclass
 class PageStart:
     label: str
-    probe: str         # the page's first letters and digits (48 are searched for)
+    probe: str         # the page's first letters and digits (40 are searched for)
     blank: bool
+    alt: str = ""      # the same, from its second line
 
 
-def page_starts(pdf: Path, title: str = "") -> List[PageStart]:
+def page_starts(pdf: Path, title: str = "",
+                report: Optional[List[str]] = None) -> List[PageStart]:
     """Each page's label and the text it starts with.
 
     A tagged PDF marks running heads and folios as artifacts, so the page's
     own text is what is left; a DOI line printed above a chapter title is
-    dropped, since the EPUB sets it under the title.
+    dropped, since the EPUB sets it under the title. A run of labels that
+    disagrees with the numbers printed on its pages is put right, and
+    said so in `report`.
     """
     import pdfplumber
     import pikepdf
@@ -735,17 +1006,84 @@ def page_starts(pdf: Path, title: str = "") -> List[PageStart]:
                 lines[-1].append(c["text"])
                 prev = c
             pages.append(["".join(line) for line in lines])
+    labels = _printed_labels(pages, labels, report if report is not None else [])
     heads = _running_heads(pages, labels)
     out = []
-    head = _alnum(title)[:40]
     for i, lines in enumerate(pages):
         if i in heads:
             lines = lines[1:]
-        text = re.sub(r"DOI:\s*https?://doi\.org/\S+", " ", " ".join(lines))
-        probe = _alnum(text)
-        if head and probe.startswith(head):
-            probe = ""          # a title page; it takes the next page's place
-        out.append(PageStart(labels[i], probe[:240], not probe))
+
+        def letters(ls: List[str]) -> str:
+            return _alnum(re.sub(r"DOI:\s*https?://doi\.org/\s*\S+", " ", " ".join(ls)))[:240]
+
+        probe = letters(lines)
+        out.append(PageStart(labels[i], probe, not probe, letters(lines[1:])))
+    return title_pages(out, title)
+
+
+def title_pages(pages: List[PageStart], title: str) -> List[PageStart]:
+    """`pages` with those that start with the book's title made blank: a
+    title page, which takes the next page's place."""
+    head = _alnum(title)[:40]
+    if not head:
+        return pages
+    return [PageStart(p.label, "", True) if p.probe.startswith(head) else p for p in pages]
+
+
+def _printed_labels(pages: List[List[str]], labels: List[str], report: List[str]) -> List[str]:
+    """`labels`, with a run of them in one style that disagrees with the
+    numbers printed on its pages moved to agree. A PDF with a page added
+    before its first (Long's cover) labels every front-matter page one
+    ahead of its folio, and the page list should give the printed number.
+
+    A folio is a first or last line that is a number alone in the run's
+    style; most of those found have to give the same difference, and at
+    least three, so a chapter's number over its title does not count.
+    """
+    romans = {_roman(n): n for n in range(1, 400)}
+
+    def value(label: str) -> Tuple[Optional[str], int]:
+        if label.isdigit():
+            return "d", int(label)
+        if label.lower() in romans:
+            return "r", romans[label.lower()]
+        return None, 0
+
+    out = list(labels)
+    k = 0
+    while k < len(labels):
+        style = value(labels[k])[0]
+        end = k
+        while end < len(labels) and value(labels[end])[0] == style:
+            end += 1
+        if style is not None:
+            votes: Counter = Counter()
+            for i in range(k, end):
+                v = value(labels[i])[1]
+                for line in {pages[i][0], pages[i][-1]} if pages[i] else ():
+                    a = _alnum(line)
+                    if style == "d" and a.isdigit():
+                        votes[int(a) - v] += 1
+                    elif style == "r" and a in romans:
+                        votes[romans[a] - v] += 1
+            if votes:
+                d, n = votes.most_common(1)[0]
+                if d and n >= 3 and n >= 0.8 * sum(votes.values()):
+                    for i in range(k, end):
+                        v = value(labels[i])[1] + d
+                        if v < 1:
+                            out[i] = ""         # a page before the book's first
+                        elif style == "d":
+                            out[i] = str(v)
+                        else:
+                            r = _roman(v)
+                            out[i] = r.upper() if labels[i].isupper() else r
+                    report.append(
+                        f"The PDF labels pages {labels[k]}–{labels[end - 1]} {abs(d)} "
+                        f"{'ahead of' if d < 0 else 'behind'} the numbers printed on them; "
+                        f"the page list gives the printed numbers. The PDF's own labels "
+                        f"need the same fix.")
+        k = end
     return out
 
 
@@ -840,25 +1178,24 @@ def _subsequence(short: str, long: str) -> bool:
     return all(ch in it for ch in short)
 
 
-def place_pages(paras: List[Para], pages: List[PageStart], first: int = 0,
-                window: int = 15000) -> List[str]:
-    """Put a Marker where each page starts. Returns what it could not place.
+def _read_text(paras: List[Para]) -> Tuple[str, List[Tuple[Para, int, int]], List[str],
+                                           List[int]]:
+    """The letters and digits of `paras` as the PDF's text gives them: the
+    text, the (paragraph, item, offset) of each character, the header rows
+    of the tables, longest first, and where each paragraph starts.
 
-    The text is read in order with the notes left out, because a note sits at
-    the foot of its page in the PDF and so does not start one. A table is
-    read where it stands, row by row. Each page is looked for after the one
-    before it, within `window` characters; a page that is blank, or not
-    found there, takes the place of the next page that is found, so every
-    number a reader might cite still goes somewhere.
-
-    A table continued onto a page repeats its header rows there, as text, so
-    a page that is not found as it reads is looked for again without them.
+    The notes are left out, because a note sits at the foot of its page in
+    the PDF and so does not start one. A table is read where it stands, row
+    by row. A DOI line is left out, as `page_starts` drops it.
     """
     stream: List[Tuple[Para, int, int]] = []   # (paragraph, item, offset) per character
     chars: List[str] = []
     heads: List[str] = []
+    starts: List[int] = []
 
     def read(p: Para) -> None:
+        if p.role == "doi":
+            return
         for ii, item in enumerate(p.items):
             if isinstance(item, Run):
                 t, oi = item.text, 0
@@ -884,9 +1221,114 @@ def place_pages(paras: List[Para], pages: List[PageStart], first: int = 0,
                             read(q)
 
     for p in paras:
+        starts.append(len(chars))
         read(p)
     heads.sort(key=len, reverse=True)
-    text = "".join(chars)
+    return "".join(chars), stream, heads, starts
+
+
+def place_floats(stories: List[Story], floats: Dict[str, Tuple[str, str]],
+                 pages: List[PageStart], report: List[str],
+                 unplaced: Optional[Dict[str, str]] = None) -> List[Story]:
+    """The stories in `floats` moved into the text of the story they sit in,
+    where the PDF prints them.
+
+    A box is put at the last paragraph that starts after the page before
+    its own starts, and no later than the page after it: before the
+    paragraph that runs across it, so each page still starts after the one
+    before. A box whose neighbouring pages are not found in the text it
+    sits in stays where it was, after that text: reported, or with
+    `unplaced` given, put there (story: page) for the caller to report if
+    it keeps the box's text.
+    """
+    if not floats or not pages:
+        return stories
+    index = {p.label: k for k, p in enumerate(pages)}
+    by_id = {st.id: st for st in stories}
+    moves: Dict[str, List[Tuple[int, str]]] = {}     # host -> [(paragraph, float)]
+    kept: List[str] = []
+    for sid, (host, page) in floats.items():
+        if host not in by_id or sid not in by_id:
+            continue
+        hst = by_id[host]
+        text, _, _, starts = _read_text(hst.paras)
+        k = index.get(page)
+        at = None
+        if k is not None:
+            prev = nxt = -1
+            for j in range(k, max(k - 4, -1), -1):          # this page, or one before it
+                probe = pages[j].probe
+                if len(probe) >= 24:
+                    prev = text.find(probe[:40])
+                    if prev >= 0:
+                        break
+            for j in range(k + 1, min(k + 4, len(pages))):    # a page after it
+                probe = pages[j].probe
+                if prev >= 0 and len(probe) >= 24:
+                    nxt = text.find(probe[:40], prev + 1, prev + 20000)
+                    if nxt >= 0:
+                        break
+            if prev >= 0 and nxt >= 0:
+                inside = [i for i, b in enumerate(starts) if prev < b <= nxt]
+                after = [i for i, b in enumerate(starts) if b > nxt]
+                at = inside[-1] if inside else (after[0] if after else len(starts))
+        if at is None:
+            if unplaced is not None:
+                unplaced[sid] = page or "?"
+            else:
+                kept.append(page or "?")
+            continue
+        moves.setdefault(host, []).append((at, sid))
+    if kept:
+        report.append(f"Frame{'s' if len(kept) > 1 else ''} set among the pages of another "
+                      f"story, on page{'s' if len(kept) > 1 else ''} {', '.join(kept)}, "
+                      f"could not be placed in its text, so "
+                      f"{'they follow' if len(kept) > 1 else 'it follows'} that story.")
+    if not moves:
+        return stories
+    moved = {sid for m in moves.values() for _, sid in m}
+    out: List[Story] = []
+    for st in stories:
+        if st.id in moved:
+            continue
+        if st.id not in moves:
+            out.append(st)
+            continue
+        last = 0
+        for at, sid in sorted(moves[st.id], key=lambda m: (m[0], by_id[m[1]].order)):
+            if at > last:
+                out.append(Story(st.id, st.order, st.paras[last:at], cont=last > 0))
+                last = at
+            out.append(by_id[sid])
+            report.append(f"“{_clean(by_id[sid].paras[0].text())[:50]}”, set in a frame of its "
+                          f"own on page {floats[sid][1]}, moved into the text where that page "
+                          f"prints it.")
+        if last < len(st.paras):
+            out.append(Story(st.id, st.order, st.paras[last:], cont=last > 0))
+    return out
+
+
+def place_pages(paras: List[Para], pages: List[PageStart], first: int = 0,
+                window: int = 15000, contents: str = "",
+                in_contents: Optional[List[str]] = None) -> List[str]:
+    """Put a Marker where each page starts. Returns what it could not place.
+
+    A page of the printed contents, which the EPUB does not carry (it has
+    its own), is known by its text in `contents`: it is not looked for, so
+    its list of titles cannot be taken for a chapter's text, and it goes
+    with the next page found. Such pages are added to `in_contents`. The
+    pages after the last one found are marked at the end of the text.
+
+    The text is read as `_read_text` reads it. Each page is looked for after
+    the one before it, within `window` characters, as it starts and then
+    without its first line; a page that is blank, or not found there, takes
+    the place of the next page that is found, so every number a reader might
+    cite still goes somewhere.
+
+    A table continued onto a page repeats its header rows there, as text, so
+    a page that is not found as it reads is looked for again without them.
+    """
+    text, stream, heads, _ = _read_text(paras)
     pos = 0
     waiting: List[str] = []
     placed: List[Tuple[int, List[str]]] = []
@@ -900,6 +1342,13 @@ def place_pages(paras: List[Para], pages: List[PageStart], first: int = 0,
             continue
         hi = pos + window + len(page.probe)
         at = text.find(page.probe[:40], pos, hi)
+        if at < 0 and contents and len(page.probe) >= 24 and (
+                page.probe[:120] in contents or (len(page.alt) >= 24
+                                                 and page.alt[:120] in contents)):
+            waiting.append(page.label)
+            if in_contents is not None:
+                in_contents.append(page.label)
+            continue
         # Before a looser search, which would find the header rows where the
         # table starts: a page that opens with them repeated.
         for head in heads if at < 0 else []:
@@ -910,6 +1359,9 @@ def place_pages(paras: List[Para], pages: List[PageStart], first: int = 0,
                     break
         if at < 0:
             at = _find_start(text, page.probe, pos, hi)
+        if at < 0 and len(page.alt) >= 24:
+            # Without its first line: a running head the PDF does not mark.
+            at = text.find(page.alt[:40], pos, hi)
         if at < 0:
             missed.append(page.label)
             waiting.append(page.label)
@@ -919,6 +1371,11 @@ def place_pages(paras: List[Para], pages: List[PageStart], first: int = 0,
         waiting = []
         tail_missed = 0
         pos = at + 1
+    if waiting and stream:
+        # After the last page found (blank pages, a page of notices): at
+        # the end of the text, so the page list still has them.
+        last, ii, oi = stream[-1]
+        last.items[ii + 1:ii + 1] = [Marker(l) for l in waiting]
     # Insert from the end so earlier positions stay good.
     for at, labels in reversed(placed):
         para, ii, oi = stream[at]
@@ -937,7 +1394,8 @@ def place_pages(paras: List[Para], pages: List[PageStart], first: int = 0,
             para.items[ii:ii + 1] = [head] + markers + [tail]
     # A page after the last one found is listed once, with those after it.
     missed = missed[:len(missed) - tail_missed]
-    return missed + ([f"{', '.join(waiting)} (after the last page found)"] if waiting else [])
+    return missed + ([f"{', '.join(waiting)} (after the last page found, so marked at the end)"]
+                     if waiting else [])
 
 
 # --------------------------------------------------------------------------
@@ -1118,6 +1576,19 @@ def _has_table(p: Para) -> bool:
 _CAPTION_BELOW = re.compile(r"(?:table|figure|exhibit)\s+[\w.-]+\s*(?:[:.]|$)", re.I)
 _CAPTION_ROLES = ("p", "", "caption", "epigraph-source", "table-note")
 # A line print sets where a table runs on to the next page.
+def _running_head(story: Story, body: List[Para]) -> bool:
+    """Whether `story` is a running head set by hand in a frame of its own:
+    one short paragraph, not a heading, that repeats the start of the title
+    of the chapter it sits in (Design Discourse's "Preface" on page xv)."""
+    if len(story.paras) != 1 or story.paras[0].role in _HEADING_ROLES:
+        return False
+    words = _alnum(story.paras[0].text())
+    if not 4 <= len(words) <= 80:
+        return False
+    title = next((p for p in reversed(body) if p.role == "chapter"), None)
+    return title is not None and _alnum(title.text()).lstrip("0123456789").startswith(words)
+
+
 _RUNS_ON = re.compile(r"\(?(?:more|continued|cont(?:inued|’d|'d)? on next page)\)?\.?", re.I)
 
 
@@ -1925,11 +2396,19 @@ def to_markdown(idml: Path, out_dir: Path, meta: dict, figures: Dict[str, str],
     """Write `book.md` and return the report. `roles` is the book's own map
     of paragraph styles to roles (see `role_of`)."""
     title = _title_text(meta.get("title", ""))
-    book = read_book(idml, roles, title)
+    early: List[str] = []
+    pages = page_starts(pdf, report=early) if pdf else []
+    book = read_book(idml, roles, title, pages)
+    book.report[:0] = early
     if pdf:
-        pages = page_starts(pdf, book.meta.get("title_full") or title)
+        pages = title_pages(pages, book.meta.get("title_full") or title)
         order = book.front + book.body
-        missed = place_pages(order, pages)
+        listed: List[str] = []
+        missed = place_pages(order, pages, contents=book.contents, in_contents=listed)
+        if listed:
+            book.report.append(f"Page{'s' if len(listed) > 1 else ''} {', '.join(listed)} "
+                               f"print{'' if len(listed) > 1 else 's'} the contents, which the "
+                               f"EPUB gives as its own; marked at the next page.")
         if missed:
             book.report.append("Pages not found in the text, so marked at the next page "
                                "that was: " + ", ".join(missed) + ".")
