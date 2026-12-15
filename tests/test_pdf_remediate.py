@@ -407,6 +407,64 @@ def test_pages_before_page_one_take_the_roman_numbers_they_print(tmp_path):
                           "them, moved to match"] == 6
 
 
+def test_a_book_without_labels_is_labelled_as_it_prints(tmp_path):
+    # A cover; the front matter in roman; a part title with no folio,
+    # which is page 1; then arabic.
+    _src, dst, report = run(tmp_path, folios=["", "ii", "iii", "", "2", "3", "4"])
+    assert labels_of(dst) == [(0, {"/P": "Cover"}), (1, {"/S": "/r"}), (4, {"/S": "/D"})]
+    assert report.changes["page labels set"] == 1
+    # One number in the margins of one page (a year) labels nothing.
+    (tmp_path / "year").mkdir()
+    _src, dst, report = run(tmp_path / "year", folios=["", "", "2025", "", ""])
+    with pikepdf.open(dst) as pdf:
+        assert "/PageLabels" not in pdf.Root
+    assert "page labels set" not in report.changes
+
+
+def test_labels_wrong_in_more_than_one_place_are_set_as_the_pages_print(tmp_path):
+    # A scan that leaves out two blank pages after its page 3.
+    dst, report = run_labelled(tmp_path, ["2", "3", "6", "7", "8", "9", "10", "11"],
+                               [0, Dictionary(S=Name.D)])
+    assert labels_of(dst) == [(0, {"/S": "/D"}), (3, {"/S": "/D", "/St": "6"})]
+    assert report.changes["page labels 1–9, most of them not the folios printed "
+                          "on them, set from those folios"] == 9
+
+
+class Margins:
+    """What PageText reads for labels: each page's margin words, and the
+    words of its first and last lines."""
+
+    def __init__(self, band, edges=None):
+        self._band, self._edges = band, edges or {}
+
+    def band(self, i):
+        return self._band.get(i, [])
+
+    def edges(self, i):
+        return self._edges.get(i, [])
+
+
+def entries(nums):
+    return [(at, {str(k): str(v) for k, v in d.items()}) for at, d in nums]
+
+
+def test_a_run_split_by_a_numbered_list_is_one_run():
+    text = Margins({0: ["1"], 1: ["2"], 2: ["3"], 3: ["4"], 4: ["1"], 5: ["2"],
+                    6: ["7"], 7: ["8"], 8: ["9"], 9: ["10"]})
+    assert entries(pdf_remediate.labels_from_print(text, 0, 10)) == [(0, {"/S": "/D"})]
+
+
+def test_a_page_between_two_runs_goes_with_the_number_it_shows():
+    band = {0: ["1"], 1: ["2"], 2: ["3"], 4: ["7"], 5: ["8"]}
+    # Nothing on page 3 says which: it opens what comes after the gap.
+    assert entries(pdf_remediate.labels_from_print(Margins(band), 0, 6)) == [
+        (0, {"/S": "/D"}), (3, {"/S": "/D", "/St": "6"})]
+    # Its first line, below the margin, says 4: the gap comes after it.
+    text = Margins(band, {3: ["4", "Chapter", "Two"]})
+    assert entries(pdf_remediate.labels_from_print(text, 0, 6)) == [
+        (0, {"/S": "/D"}), (4, {"/S": "/D", "/St": "7"})]
+
+
 def test_page_labels_that_agree_or_cannot_be_checked_are_kept(tmp_path):
     for name, folios in (("agree", ["ii", "iii", "iv", "v"]),
                          # Two folios are too few to go on.

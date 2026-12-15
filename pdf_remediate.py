@@ -304,6 +304,7 @@ class PageText:
         self._pdf = pdfplumber.open(str(path))
         self._chars: Dict[int, list] = {}
         self._band: Dict[int, List[str]] = {}
+        self._edges: Dict[int, List[str]] = {}
 
     def close(self) -> None:
         self._pdf.close()
@@ -321,6 +322,23 @@ class PageText:
             except Exception:
                 self._chars[index] = []
         return self._chars[index]
+
+    def edges(self, index: int) -> List[str]:
+        """The words of the page's first and last lines, wherever they sit:
+        a scan can print its folio below the top margin."""
+        if index not in self._edges:
+            out = []
+            try:
+                words = self._pdf.pages[index].dedupe_chars().extract_words()
+                if words:
+                    top = min(float(w["top"]) for w in words)
+                    bottom = max(float(w["bottom"]) for w in words)
+                    out = [w["text"] for w in words
+                           if float(w["top"]) < top + 2 or float(w["bottom"]) > bottom - 2]
+            except Exception:
+                pass
+            self._edges[index] = out
+        return self._edges[index]
 
     def by_mcid(self, keys: Iterable[Tuple[int, int]]) -> Tuple[str, float]:
         """The text of some marked content, and the top of its first line
@@ -365,10 +383,6 @@ class PageText:
                 pass
             self._band[index] = out
         return self._band[index]
-
-    def folios(self, limit: int = 10) -> List[Tuple[int, str]]:
-        return [(index, w) for index in range(min(limit, len(self._pdf.pages)))
-                for w in self.band(index) if re.fullmatch(r"\d{1,4}", w)]
 
 
 def _folio(word: str, style: str) -> Optional[int]:
@@ -446,6 +460,98 @@ def _before_page_one(start: int, n: int, before: Optional[Tuple[int, Dictionary]
     return out
 
 
+def _runs(text: "PageText", pages: range) -> List[list]:
+    """The runs of pages numbered as printed, in order: [style, value less
+    page index, first page with a folio, last page with one, how many].
+
+    A page shows each number in its margins that could be its folio, in
+    arabic or roman. A run goes on while its pages show the same number
+    less their index; a number shown once in the book (a year, a chapter's
+    number) is passed over, and so is a run of one folio, or a run shorter
+    than the two it splits when those two go on as one (a numbered list,
+    or a scan's text that reads "37" as "3 7"). A scan that leaves out a
+    blank page starts a run with the next folio."""
+    shown: Dict[int, set] = {}
+    support: collections.Counter = collections.Counter()
+    for i in pages:
+        keys = {(style, v - i) for w in text.band(i) for style in ("/D", "/r")
+                for v in [_folio(w, style)] if v is not None and v >= 1}
+        if keys:
+            shown[i] = keys
+            support.update(keys)
+    runs: List[list] = []
+    for i in sorted(shown):
+        keys = {k for k in shown[i] if support[k] >= 2}
+        if not keys:
+            continue
+        if runs and (runs[-1][0], runs[-1][1]) in keys:
+            runs[-1][3] = i
+            runs[-1][4] += 1
+            continue
+        style, less = max(keys, key=lambda k: (support[k], k[0] == "/D"))
+        runs.append([style, less, i, i, 1])
+    runs = [r for r in runs if r[4] >= 2]
+    while True:
+        joined: List[list] = []
+        for run in runs:
+            if joined and joined[-1][:2] == run[:2]:
+                joined[-1][3] = run[3]
+                joined[-1][4] += run[4]
+            else:
+                joined.append(run)
+        runs = joined
+        stray = next((k for k in range(1, len(runs) - 1)
+                      if runs[k - 1][:2] == runs[k + 1][:2]
+                      and runs[k][4] < min(runs[k - 1][4], runs[k + 1][4])), None)
+        if stray is None:
+            return runs
+        del runs[stray]
+
+
+def labels_from_print(text: "PageText", start: int, end: int) -> Optional[list]:
+    """/Nums entries for pages `start` to `end` numbered as they print,
+    for a PDF without labels or a range whose labels go wrong in more than
+    one place; None if no run of folios is found.
+
+    A run takes the pages without a folio before its first, back to the
+    run before it or to its own page 1: a chapter's opening page, or a
+    front matter's half-title. Between two runs, a page whose first or last
+    line shows one run's number goes with that run. Pages before the first
+    run's page 1 have no number (the first of the PDF is called "Cover");
+    pages after the last run's last folio go on with it.
+    """
+    runs = _runs(text, range(start, end))
+    if not runs:
+        return None
+    out: list = []
+    for k, (style, less, first, _last, _n) in enumerate(runs):
+        lo = start
+        if k:
+            before = runs[k - 1]
+            lo = before[3] + 1
+            for g in range(before[3] + 1, first):
+                shown = text.edges(g) + text.band(g)
+                if any(_folio(w, style) == g + less for w in shown):
+                    break
+                if any(_folio(w, before[0]) == g + before[1] for w in shown):
+                    lo = g + 1
+        begin = max(lo, 1 - less)
+        if k == 0 and begin > start:
+            out.extend(_unnumbered(start, begin - start))
+        label = Dictionary(S=Name(style))
+        if begin + less != 1:
+            label.St = begin + less
+        out.append((begin, label))
+    return out
+
+
+def _wrong(text: "PageText", start: int, end: int, style: str, first: int) -> bool:
+    """Whether a label range's folios mostly disagree with it."""
+    _shift, _count, seen, agree = _vote(text, _sample(start, end), style,
+                                        lambda i: first + i - start)
+    return seen >= 3 and agree < 0.5 * seen
+
+
 def labels_by_print(nums, n_pages: int, text: "PageText"
                     ) -> Tuple[Optional[list], Dict[str, int]]:
     """/PageLabels' /Nums with each numbered range that disagrees with the
@@ -458,7 +564,9 @@ def labels_by_print(nums, n_pages: int, text: "PageText"
     of its pages show between label and folio, if at least three show it
     and at most a fifth show none. Pages left before the range's page 1
     take the roman numbers they print, if they print them (a book whose
-    arabic numbers ran from its cover), or none.
+    arabic numbers ran from its cover), or none. A range whose folios
+    mostly disagree with it but by no one difference (a scan that leaves
+    out blank pages here and there) is numbered as its pages print.
     """
     ranges = [(int(nums[k]), nums[k + 1]) for k in range(0, len(nums) - 1, 2)]
     out: list = []
@@ -472,8 +580,17 @@ def labels_by_print(nums, n_pages: int, text: "PageText"
             continue
         shift, count, seen, agree = _vote(text, _sample(start, end), style,
                                           lambda i: first + i - start)
+        span = end - start
+        name = f"page labels {_label(style, first)}–{_label(style, first + span - 1)}"
         if shift == 0 or count < 3 or count < 0.8 * seen or agree > 0.2 * seen:
-            out.append((start, d))
+            built = (labels_from_print(text, start, end)
+                     if _wrong(text, start, end, style, first) else None)
+            if built is None:
+                out.append((start, d))
+            else:
+                out.extend(built)
+                moved[f"{name}, most of them not the folios printed on them, "
+                      f"set from those folios"] = span
             continue
         new = Dictionary({k: v for k, v in d.items()})
         if first + shift >= 1:
@@ -485,10 +602,8 @@ def labels_by_print(nums, n_pages: int, text: "PageText"
             if start + n < end:
                 new.St = 1
                 out.append((start + n, new))
-        span = end - start
-        moved[f"page labels {_label(style, first)}–{_label(style, first + span - 1)}, "
-              f"{abs(shift)} {'ahead of' if shift < 0 else 'behind'} the folios "
-              f"printed on them, moved to match"] = span
+        moved[f"{name}, {abs(shift)} {'ahead of' if shift < 0 else 'behind'} the "
+              f"folios printed on them, moved to match"] = span
     if not moved:
         return None, {}
     return [x for pair in out for x in pair], moved
@@ -2190,14 +2305,11 @@ def remediate(src: Path, dst: Path, config: dict, claim: bool = True) -> Report:
 
         # Page labels from the folios, so page 1 of a chapter is called 19.
         if "/PageLabels" not in root:
-            folios = text.folios()
-            offsets = collections.Counter(int(t) - i for i, t in folios)
-            if offsets:
-                start, count = offsets.most_common(1)[0]
-                if start >= 1 and count >= 3 and count >= 0.6 * len(folios):
-                    root.PageLabels = Dictionary(Nums=Array([
-                        0, Dictionary(S=Name.D, St=start)]))
-                    report.bump("page labels set")
+            nums = labels_from_print(text, 0, len(pdf.pages))
+            if nums is not None:
+                root.PageLabels = Dictionary(Nums=Array(
+                    [x for pair in nums for x in pair]))
+                report.bump("page labels set")
         elif root.PageLabels.get("/Nums") is not None:
             # Labels already there are checked against the folios.
             nums, moved = labels_by_print(root.PageLabels.Nums, len(pdf.pages), text)
