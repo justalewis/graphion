@@ -275,6 +275,24 @@ def test_a_picture_set_inline_gets_no_figure_correction(tmp_path):
                                 vd.read_pdf(fig_rebuild, drop_over_images=True), fig_rebuild, "ws5", {})
     assert fit["figure"]["0"]["dx"] == pytest.approx(56, abs=1)
 
+
+def test_a_quotation_once_a_list_item_gets_its_insets(tmp_path):
+    # Nora-Wrench's quotation opens "(1) autism", which Pandoc read as a list
+    # until the source escaped it. The list position recorded then is still
+    # written before the block, between the quotation's opener and its text,
+    # and it kept the measure from recording the quotation's insets.
+    quote = " ".join(f"quoted{i}" for i in range(40))
+    orig = _pdf(tmp_path, "orig", f"{TEXT_A}\n\n#pad(left: 36pt, right: 36pt)[{quote}]\n\n{TEXT_B}\n")
+    stale = "#set enum(indent: 3.6pt)"
+    body = f"{TEXT_A}\n\n#quote(block: true)[\n{stale}\n{quote}\n]\n\n{TEXT_B}\n"
+    rebuild = _pdf(tmp_path, "rebuild", body)
+    o_pages = vd.read_pdf(orig)
+    layout = line_lock._record(o_pages)
+    key = str(layout["tokens"].index("quoted"))
+    fit, _ = layout_fit.measure(layout, PAGE + MARK + "\n" + body, o_pages, orig, vd.read_pdf(rebuild),
+                                rebuild, "ws5", {"pre": {key: stale}})
+    assert fit["pre"][key].startswith("#quote-fit.update((left: ")
+
 def test_a_nested_list_is_set_where_the_original_sets_it(tmp_path):
     style = "#set list(indent: 23.4pt, body-indent: 0pt, marker: box(width: 9pt, [•]))\n"
     items = (f"{TEXT_A}\n\n- Parent item words\n  #set list(indent: {{nest}}, marker: box(width: 18pt, [•]))\n"

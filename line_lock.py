@@ -1424,9 +1424,11 @@ def _container_start(typ: str, pos: int) -> Optional[int]:
     if _ITEM.match(prefix):
         return ls
     q = typ.rfind(QUOTE_OPEN, 0, pos)
-    # the quotation's first word may open in emphasis ("#strong[Quote 1]:")
+    # the quotation's first word may open in emphasis ("#strong[Quote 1]:"),
+    # or after an opening bracket, escaped where Pandoc would read a list
+    # (Nora-Wrench's "\(1) autism": the word is the 1)
     lead = _EMPHASIS_OPEN.sub("", typ[q + len(QUOTE_OPEN):pos]) if q >= 0 else ""
-    if q >= 0 and not lead.strip(" \t\n\"'" + chr(0x201C) + chr(0x2018)):
+    if q >= 0 and not lead.strip(" \t\n\"'([\\" + chr(0x201C) + chr(0x2018)):
         qs = typ.rfind("\n", 0, q) + 1
         if not typ[qs:q].strip():
             return qs

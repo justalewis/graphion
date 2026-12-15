@@ -718,7 +718,14 @@ def _horizontal(fit, oi, typ, pos, oline, rline, layout, owhere, where, left, ri
         return
     # inside a quotation: its insets, from the lines down to the next block
     qopen = typ.rfind("#quote(block: true)[", 0, pos)
-    if qopen >= 0 and not typ[qopen + len("#quote(block: true)["):ls].strip():
+    # The block's own correction, written before it last render, stands
+    # between: one recorded when the block was something else (a list item
+    # whose "(1)" the source now escapes) would otherwise keep out the
+    # insets that replace it.
+    between = typ[qopen + len("#quote(block: true)["):ls] if qopen >= 0 else "x"
+    if fit["pre"].get(key):
+        between = between.replace(fit["pre"][key], "")
+    if qopen >= 0 and not between.strip():
         # every printed line down to the next block, those continuing a
         # hyphenated word included (not line starts in the record)
         lines = []

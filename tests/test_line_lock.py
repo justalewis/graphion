@@ -713,3 +713,13 @@ def test_a_figure_correction_is_written_only_before_a_figure():
     assert "#figure-fit.update((dx: -38.70pt,))" in written
     assert "31.50pt" not in written
     assert line_lock.inline_pictures(typ, {}) == {0}
+
+
+def test_a_quotation_that_opens_on_an_escaped_bracket_takes_its_style():
+    # Nora-Wrench's quotation opens "(1) autism", escaped so Pandoc does not
+    # read a list. The lock places its first word at the 1; the style the
+    # fitter records for it (`quote-fit`) still goes before the quotation.
+    typ = 'Text.\n\n#quote(block: true)[\n\\(1) autism, (2) deafness.\n]\n'
+    q = typ.index("#quote")
+    assert line_lock._container_start(typ, typ.index("1) autism")) == q
+    assert line_lock._container_start(typ.replace("\\(1)", "(1)"), typ.index("1) autism") - 1) == q

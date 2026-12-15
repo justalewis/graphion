@@ -3205,6 +3205,57 @@ What the audit does not count as a fault, and why:
   drawn where print has it, it takes no room, so space before its mark moved
   only the text after it, and the fitter, never seeing the picture move,
   pulled the text 66pt up over the page.
+- Five sources set print's structure wrong, and each first wrong page
+  pushed every later one (44 page starts in all). Found by comparing
+  print with the rebuild line by line at each worst chapter's first wrong
+  page. All five are fixed in `article.md`:
+  - Writing Toward Racial Literacy: a paragraph's last sentence ("examine
+    the effects of race …") was a bullet item.
+  - Rhetorical Possibilities: the italic scenario paragraph was split into
+    a paragraph, an H2 and an H1. Print sets its last four lines at 12pt
+    on 14.4pt (its own slip), which is why ingest took them for heads. The
+    rebuild sets one 11pt paragraph, and the audit reports print's 12pt
+    lines as "a head set as body text".
+  - Nora-Wrench: a quotation that opens "(1) autism, (2) …" was a numbered
+    list (Pandoc's `fancy_lists`); the source escapes it, `\(1)`.
+  - Wilkes: Duffy's two questions, inside a paragraph in print, were two
+    bullets.
+  - Clinnin-Huffman-Keating, three fixes:
+    - "… reading filters in" / "Table 1. You can apply …" was two
+      paragraphs and is now one;
+    - Table 1's caption followed the table and now precedes it;
+    - the "What Works Well" table sat under Table 1, five pages before
+      print's, and now follows "the table structure below".
+  - Nora-Wrench's refit needed two more fixes before its quotation took
+    print's insets (36pt left, 0 right, where the default is 32.4pt each
+    side and lines broke short):
+    - `layout_fit._horizontal` measured a quotation's insets only with
+      nothing between `#quote(block: true)[` and its first line. The
+      chapter's `#set enum` from its list days stood there, so it kept
+      itself. The block's own `pre` line no longer counts.
+    - `line_lock._container_start` wrote no style for a quotation whose
+      first word follows anything but quote marks. The lock places
+      `\(1) autism`'s first word at the 1, so the `quote-fit` was never
+      written. It now also passes over an opening bracket, escaped or not.
+  - Page starts, refit twice (the second changed no fit):
+    - Writing Toward Racial Literacy 2 → 14, Rhetorical Possibilities
+      2 → 12, Clinnin 8 → 14, Wilkes 11 → 16, Nora-Wrench 2 → 12.
+    - The bracket fix reached quotations that had never been refit:
+      Composition as a Write of Passage 9 → 12, Jimenez-Salonga 11 → 12.
+    - The corpus went from 2,099 to 2,146 of 2,320 page starts, 79 to 77
+      critical findings and 1,308 to 1,250 major. No galley lost a page
+      start, and all 254 PDFs pass veraPDF.
+    - HTML and EPUB were rendered again from the fixed sources.
+- Three more heads were a two-line head split in two, with the second
+  line made an H1. Each is one head again, at its first line's level:
+  - writing-in-global-contexts' "Question 5: …" (H2);
+  - effectively-and-efficiently's "Recognizing the Difference Between
+    Primary Sources and Secondary Sources While Reading Laterally" (H2);
+  - writing-with-your-peers' teacher "Reflection guidelines: …" (H4).
+
+  A scan for a head followed straight by a higher one finds no others.
+  Each galley loses one false H1. No page start or finding changed, and
+  the second refit changed no fit.
 
 **Boxes and callouts: `::: {.tip}` and `::: {.callout}`.** A ruled box
 ("Useful tip:" in Technical Writing Spaces) is a `{.tip}` div; a comment

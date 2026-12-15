@@ -54,9 +54,7 @@ Professional fact-checkers capitalize on what the Web has to offer---a seemingly
 
 As you move through these steps you want to do so deliberately and “take your bearings” as you do so. The successful fact checkers in Wineburg and McGrew’s study regularly took their bearings, which amounted to making a plan for moving forward (12). Applying the steps above, the following plan emerges: Beginning with #1, keep track of any fact-checking sites that suggest the source/site in question is not credible. As you move onto #2 and #3 to other sites where you read about the author and the site in question, track the credibility of those sites, too. Move outward from them to read about those sites on at least three other sites or until you feel confident and have not found any conflicting information about their credibility. Make notes as you go. Finally, review your notes in order to make an informed determination about the credibility of the source in question.
 
-## Recognizing the Difference Between Primary Sources
-
-# and Secondary Sources While Reading Laterally
+## Recognizing the Difference Between Primary Sources and Secondary Sources While Reading Laterally
 
 As you are reading laterally you will likely encounter both primary and secondary sources. Primary sources provide first-hand or direct information and include photographs, video and audio recordings, letters, diaries, government documents, speeches, historical documents, pieces of literature, art, research studies, and interviews. Secondary sources offer secondary accounts of the information or evidence in a primary source. Secondary sources are *about* primary sources. Secondary sources include book and movie reviews, scholarly articles about novels, and news stories about scientific studies. Secondary sources summarize, interpret, or draw on primary sources in some way.
 

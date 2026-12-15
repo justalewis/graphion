@@ -45,9 +45,9 @@ You are probably familiar with the concept of filters from social media. When yo
 ![A two-by-two grid of black-and-white photographs of the same tabby cat looking straight at the camera with the tip of its tongue showing. Top left is the unedited photo on a patterned bedspread; top right cuts the cat out against a plain white background; bottom left turns it into a high-contrast line drawing; bottom right blurs it.](assets/figure-p004-1.jpg){width=315.0pt}\
 Figure 1. Image of Kaitlin’s cat and three filtered images. Photo by Kaitlin Clinnin.
 
-Like social media filters, reading filters are ways of “seeing” a text that can reveal new insights into a text. You can see all of the reading filters in
+Like social media filters, reading filters are ways of “seeing” a text that can reveal new insights into a text. You can see all of the reading filters in Table 1. You can apply different reading filters to a single draft to notice different aspects of a text. You will likely need to read each draft at least twice, possibly more, to use the reading filters. Not all reading filters will be appropriate in all contexts; you may find that one filter does not reveal anything new or interesting about a text. The reading filters are presented individually, but you will most often use them together. You may find that you can use multiple filters when you read through a draft, but that other filters require more focus and are best used on their own.
 
-Table 1. You can apply different reading filters to a single draft to notice different aspects of a text. You will likely need to read each draft at least twice, possibly more, to use the reading filters. Not all reading filters will be appropriate in all contexts; you may find that one filter does not reveal anything new or interesting about a text. The reading filters are presented individually, but you will most often use them together. You may find that you can use multiple filters when you read through a draft, but that other filters require more focus and are best used on their own.
+Table 1: Reading Filters at a Glance
 
 | Reading Filter | Filter Purpose | Filter Activity |
 | --- | --- | --- |
@@ -59,12 +59,6 @@ Table 1. You can apply different reading filters to a single draft to notice dif
 | Successes | To highlight aspects of the draft that work well and to explain why | Celebrating Successes |
 | Connections | To connect to relevant course materials or personal experiences | Making Connections |
 | Lower-Order Concerns | To identify sentence-level problems that prevent understanding | Slowing Down |
-
-Table 1: Reading Filters at a Glance
-
-| What Works Well | Why/How It Works Well |
-| --- | --- |
-| Element of draft that you believe is successful | Specific information about why or how the element is working |
 
 # Reading Filter: Understanding
 
@@ -167,6 +161,10 @@ Reading for successes means identifying and encouraging aspects of the draft tha
 # Practice: Celebrating Successes
 
 List the successes in the draft as you read using various filters. Try to be as specific as possible about what you see working well in the draft. The specificity will help you provide more effective feedback to the writer so they understand exactly what they are doing well. You may want to organize your feedback using the table structure below.
+
+| What Works Well | Why/How It Works Well |
+| --- | --- |
+| Element of draft that you believe is successful | Specific information about why or how the element is working |
 
 # Reading Filter: Connections
 
