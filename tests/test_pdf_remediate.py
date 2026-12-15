@@ -359,6 +359,74 @@ def test_page_labels_follow_the_printed_folios(tmp_path):
     assert report.changes["page labels set"] == 1
 
 
+
+def run_labelled(tmp_path, folios, nums):
+    """A chapter whose extra pages print `folios`, labelled with `nums`."""
+    tmp_path.mkdir(parents=True, exist_ok=True)
+    src = build(tmp_path / "chapter.pdf", folios=folios)
+    with pikepdf.open(src, allow_overwriting_input=True) as pdf:
+        pdf.Root.PageLabels = Dictionary(Nums=Array(nums))
+        pdf.save(src)
+    dst = tmp_path / "out" / "chapter.pdf"
+    return dst, pdf_remediate.remediate(src, dst, CONFIG)
+
+
+def labels_of(path):
+    with pikepdf.open(path) as pdf:
+        nums = pdf.Root.PageLabels.Nums
+        return [(int(nums[k]), {str(key): str(v) for key, v in nums[k + 1].items()})
+                for k in range(0, len(nums), 2)]
+
+
+def test_page_labels_that_disagree_with_the_folios_are_moved(tmp_path):
+    # A cover put before the book's first page: each page labelled one
+    # ahead of the number it prints. The cover is left unnumbered.
+    dst, report = run_labelled(tmp_path / "a", ["i", "ii", "iii", "iv"],
+                               [0, Dictionary(S=Name.r)])
+    assert labels_of(dst) == [(0, {"/P": "Cover"}), (1, {"/S": "/r", "/St": "1"})]
+    assert report.changes["page labels i–v, 1 ahead of the folios printed on "
+                          "them, moved to match"] == 5
+    # Behind them, in a chapter cut from the book.
+    dst, report = run_labelled(tmp_path / "b", ["22", "23", "24", "25"],
+                               [0, Dictionary(S=Name.D, St=19)])
+    assert labels_of(dst) == [(0, {"/S": "/D", "/St": "21"})]
+
+
+def test_pages_before_page_one_take_the_roman_numbers_they_print(tmp_path):
+    # Arabic labels that ran from the cover over a front matter numbered
+    # in roman: a cover, then i–iii, then 1.
+    dst, report = run_labelled(tmp_path / "a", ["i", "ii", "iii", "1", "2", "3", "4"],
+                               [0, Dictionary(S=Name.D)])
+    assert labels_of(dst) == [(0, {"/P": "Cover"}), (1, {"/S": "/r", "/St": "1"}),
+                              (4, {"/S": "/D", "/St": "1"})]
+    # Arabic labels begun two pages early: the roman pages before go on.
+    dst, report = run_labelled(tmp_path / "b", ["ii", "iii", "iv", "v", "1", "2", "3", "4"],
+                               [0, Dictionary(S=Name.r), 3, Dictionary(S=Name.D)])
+    assert labels_of(dst) == [(0, {"/S": "/r"}), (5, {"/S": "/D", "/St": "1"})]
+    assert report.changes["page labels 1–6, 2 ahead of the folios printed on "
+                          "them, moved to match"] == 6
+
+
+def test_page_labels_that_agree_or_cannot_be_checked_are_kept(tmp_path):
+    for name, folios in (("agree", ["ii", "iii", "iv", "v"]),
+                         # Two folios are too few to go on.
+                         ("few", ["i", "ii"]),
+                         # A capital I in the margin is a word, not page i.
+                         ("words", ["I", "II", "III", "IV"])):
+        dst, report = run_labelled(tmp_path / name, folios, [0, Dictionary(S=Name.r)])
+        assert labels_of(dst) == [(0, {"/S": "/r"})], name
+        assert not any(k.startswith("page labels") for k in report.changes), name
+
+
+def test_folios_are_read_in_the_labels_style():
+    assert pdf_remediate._folio("xiv", "/r") == 14
+    assert pdf_remediate._folio("XIV", "/R") == 14
+    assert pdf_remediate._folio("XIV", "/r") is None
+    assert pdf_remediate._folio("Li", "/r") is None
+    assert pdf_remediate._folio("103", "/D") == 103
+    assert pdf_remediate._folio("3.", "/D") is None
+
+
 # --- what it refuses ---------------------------------------------------------
 
 def test_an_untagged_file_is_reported_and_not_written(tmp_path):
