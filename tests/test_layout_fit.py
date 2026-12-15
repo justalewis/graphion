@@ -56,6 +56,64 @@ def test_an_original_page_the_rebuild_runs_past_gets_a_held_break(tmp_path):
     assert first_on_two in fit["page"]
 
 
+# The 2020 design's page, on a frame `b` points from the foot.
+WS = ("#set page(width: 432pt, height: 648pt, margin: (x: 58.5pt, top: 58.25pt, bottom: {b}pt))\n"
+      "#set text(size: 11pt, top-edge: 0.75em, bottom-edge: -0.25em)\n"
+      "#set par(justify: true, leading: 2.2pt)\n")
+TEMPLATE = (Path(__file__).resolve().parent.parent
+            / "content" / "journals" / "writing-spaces" / "template" / "article.typ")
+
+
+def test_a_line_print_sets_under_the_frame_foot_is_recorded_as_long(tmp_path):
+    words = " ".join(f"word{i}" for i in range(700))
+    # print's frame a line deeper than the template's (55.65pt from the foot)
+    src = tmp_path / "orig.typ"
+    src.write_text(WS.format(b=42.45) + words + "\n", encoding="utf-8")
+    orig = tmp_path / "orig.pdf"
+    typst.compile(str(src), output=str(orig))
+    o_pages = vd.read_pdf(orig)
+    layout = line_lock._record(o_pages)
+    typ = WS.format(b=55.65) + MARK + "\n" + words + "\n"
+    fit, _report = layout_fit.measure(layout, typ, o_pages, orig, o_pages, orig, "ws5", {})
+    nxt = layout["page_starts"][1]
+    last_line = max(s for s in layout["line_starts"] if s < nxt)
+    spec = fit["long"][str(last_line)]
+    assert spec["dy"] == pytest.approx(13.2, abs=0.1)
+    assert spec["x"] == pytest.approx(58.5, abs=0.5)
+    assert spec["last"] == nxt - 1
+    # on the template's own frame nothing is long
+    src.write_text(WS.format(b=55.65) + words + "\n", encoding="utf-8")
+    typst.compile(str(src), output=str(orig))
+    o_pages = vd.read_pdf(orig)
+    layout = line_lock._record(o_pages)
+    fit, _report = layout_fit.measure(layout, typ, o_pages, orig, o_pages, orig, "ws5", {})
+    assert "long" not in fit
+
+
+def test_the_template_draws_a_long_line_a_baseline_under_the_line_above(tmp_path):
+    import re
+    tpl = TEMPLATE.read_text(encoding="utf-8")
+    longline = re.search(r"#let longline\(.*?\n\}\)\n", tpl, re.S).group(0)
+    body = ("The first line of the paragraph, held where print breaks it, and"
+            "#linebreak(justify: true) the second, the last the frame holds on this"
+            "#h(0pt, weak: true)#longline(58.5pt, 315pt, justify: false)[page, and the third.]"
+            "#linebreak(justify: true)\n\nThe next paragraph.\n")
+    src = tmp_path / "t.typ"
+    src.write_text(WS.format(b=55.65) + longline + body, encoding="utf-8")
+    out = tmp_path / "t.pdf"
+    typst.compile(str(src), output=str(out))
+    lines = sorted(vd.read_pdf(out)[0].lines, key=layout_fit._ybase)
+    second = next(l for l in lines if l.words[0].text == "the")
+    third = next(l for l in lines if l.words[0].text == "page,")
+    assert layout_fit._ybase(third) - layout_fit._ybase(second) == pytest.approx(13.2, abs=0.05)
+    assert third.x0 == pytest.approx(58.5, abs=0.3)
+    # the line above still ends at the measure: the word space went with the weak space
+    assert second.x1 == pytest.approx(373.5, abs=0.5)
+    # in reading order, the long line's words come before the next paragraph's
+    text = " ".join(l.text for l in vd.read_pdf(out)[0].lines)
+    assert text.index("third") < text.index("next")
+
+
 def test_a_head_is_tracked_to_the_original_width_once_its_style_is_set(tmp_path):
     head = "= Rhetorical Moves Before the Letter"
     orig = _pdf(tmp_path, "orig", f"#show heading: set text(tracking: -0.3pt)\n{TEXT_A}\n\n{head}\n\n{TEXT_B}\n")
