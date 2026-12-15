@@ -10,6 +10,7 @@ the print source named in the package.
 """
 from __future__ import annotations
 
+import json
 import os
 import random
 import re
@@ -121,6 +122,39 @@ def picture(name: str, alt: str = "", ai: bool = False, artifact: bool = False,
                    f'<Link Self="l{self_id}" LinkResourceURI="{uri}"/></Image>{oe}</Rectangle>')
 
 
+def table_xml(rows: list, head: int = 0, foot: int = 0, widths: list = None,
+              self_id: str = "t1", cell_style: str = "$ID/[None]") -> X:
+    """A table in InDesign's shape. Each row lists its cells as XML, or as
+    (XML, rows, columns) for a cell that spans; a cell another one spans
+    over is not listed, as InDesign does not list it."""
+    ncols = max(sum(c[2] if isinstance(c, tuple) else 1 for c in row) for row in rows)
+    widths = widths or [100.0] * ncols
+    out = [f'<Table Self="{self_id}" HeaderRowCount="{head}" FooterRowCount="{foot}" '
+           f'BodyRowCount="{len(rows) - head - foot}" ColumnCount="{ncols}" '
+           f'AppliedTableStyle="TableStyle/Standard Table">']
+    out += [f'<Row Self="{self_id}Row{r}" Name="{r}"/>' for r in range(len(rows))]
+    out += [f'<Column Self="{self_id}Column{k}" Name="{k}" SingleColumnWidth="{w}"/>'
+            for k, w in enumerate(widths)]
+    taken = set()
+    for r, row in enumerate(rows):
+        col = 0
+        for cell in row:
+            while (r, col) in taken:
+                col += 1
+            xml, nr, nc = cell if isinstance(cell, tuple) else (cell, 1, 1)
+            taken |= {(r + a, col + b) for a in range(nr) for b in range(nc)}
+            out.append(f'<Cell Self="{self_id}i{r}_{col}" Name="{col}:{r}" RowSpan="{nr}" '
+                       f'ColumnSpan="{nc}" AppliedCellStyle="CellStyle/{cell_style}">{xml}</Cell>')
+            col += nc
+    return C(inner="".join(out) + "</Table>")
+
+
+def TC(style: str, *texts: str) -> X:
+    """A cell's paragraphs, the last one with no break after it, as
+    InDesign writes them."""
+    return X("".join(P(style, t, br=k < len(texts) - 1) for k, t in enumerate(texts)))
+
+
 def build_idml(path: Path, stories: list, spreads: list = None, links: dict = None,
                styles: dict = None) -> Path:
     """`stories` is (id, xml) pairs. Each spread lists the stories its
@@ -182,6 +216,17 @@ def book_stories() -> list:
         P("Body Text:Text Message Left", "Can I have an extension?"),
         P("Body Text:Text Message Right First", "Sure. When"),
         P("Body Text:Text Message Right", "do you need it?"),
+        P("Body Text:Table Title", "Table 1.1. Minimum Expectations"),
+        P("Body Text:Table Notes", table_xml([
+            [TC("Body Text:Figure", ""), TC("Body Text:Table Header", "A"),
+             TC("Body Text:Table Header", "B")],
+            [(TC("Body Text:Table Header", "Participation"), 1, 3)],
+            [TC("Body Text:Table Text", "Weekly reflections"), TC("Body Text:Table Text", "13+"),
+             TC("Body Text:Table Text", "11")],
+            [TC("Body Text:Table Text", "Late projects"), TC("Body Text:Table Text", "1"),
+             TC("Body Text:Table Text", "2", "or more")],
+        ], widths=[150, 75, 75]), "* Projects may overlap."),
+        P("Body Text:Table Notes", "Source: the authors."),
         P("Body Text:Mystery", "An odd paragraph."),
         P("Headings:Chapter Title", "Contributors"),
         P("Body Text:Body Text", "Ana Author teaches."),
@@ -265,7 +310,7 @@ def para(style: str, *items, base=ib.PLAIN, numbering=None) -> ib.Para:
     """A paragraph as the reader makes one: text set in the style's own look
     unless a Run says otherwise."""
     items = [ib.Run(x, base) if isinstance(x, str) else x for x in items]
-    return ib.Para(style, ib.ROLES.get(style, ""), base, items, "u1", numbering or {})
+    return ib.Para(style, ib.role_of(style), base, items, "u1", numbering or {})
 
 
 def convert(paras: list, figures: dict = None):
@@ -406,10 +451,59 @@ def test_stories_follow_the_spreads(tmp_path):
     assert [p.text() for p in ib.read_book(path).body] == ["Beta.", "Alpha.", "Gamma."]
 
 
-def test_a_table_stops_the_reader(tmp_path):
-    stories = [("ua", P("Body Text:Body Text", C(inner='<Table Self="t1"/>')))]
-    with pytest.raises(NotImplementedError, match="tables are not read yet"):
-        ib.read_book(build_idml(tmp_path / "b.idml", stories))
+def test_tables_are_read(book_idml):
+    book = ib.read_book(book_idml)
+    anchor = next(p for p in book.body if ib._has_table(p))
+    assert anchor.role == "table-note"
+    table = next(x for x in anchor.items if isinstance(x, ib.Table))
+    assert anchor.text() == "* Projects may overlap."
+    assert (table.columns, table.header_rows, table.footer_rows, table.row_count) == (3, 0, 0, 4)
+    assert table.widths == [150.0, 75.0, 75.0]
+    grid = table.grid()
+    assert [[c.col for c in row] for row in grid] == [[0, 1, 2], [0], [0, 1, 2], [0, 1, 2]]
+    assert (grid[1][0].rows, grid[1][0].cols) == (1, 3)
+    assert [q.role for q in grid[0][1].paras] == ["table-head"]
+    # The empty corner cell keeps no paragraph; the last cell keeps two.
+    assert grid[0][0].paras == [] and not grid[0][0].filled()
+    assert [q.text() for q in grid[3][2].paras] == ["2", "or more"]
+    # The cells are read where the table stands.
+    texts = [q.text() for q in ib.walk_paras(book.body)]
+    k = texts.index("* Projects may overlap.")
+    assert texts[k + 1:k + 4] == ["A", "B", "Participation"]
+
+
+@pytest.mark.parametrize("name,role", [
+    ("Body Text:Body Text", "p"),
+    ("Body:Body Text", "p"),
+    ("Body Text List:Table Title", "table-title"),
+    ("Body:Table Header", "table-head"),
+    ("Body Text:Table Text - Bulleted", "ul"),
+    ("Headings:Heading A", "head1"),
+    ("Table Text", "p"),
+    ("Body Text:Mystery", ""),
+])
+def test_role_of(name, role):
+    assert ib.role_of(name) == role
+
+
+@pytest.mark.parametrize("url,address", [
+    ("https://example.org/x", "https://example.org/x"),
+    ("www.example.org", "https://www.example.org"),
+    ("mailto:someone%40example.org?subject=", "mailto:someone%40example.org?subject="),
+    ("http://doi:10.1108/S1572-6304(2012)0000024014", ""),
+    ("file:///C:/Books/x.pdf", ""),
+    ("http://localhost/", ""),
+])
+def test_link_address(url, address):
+    assert ib._link_address(url) == address
+
+
+def test_a_link_that_goes_nowhere_keeps_its_text(tmp_path):
+    stories = [("ua", P("Body Text:Body Text", "See ", link("hts1", "the chapter"), "."))]
+    book = ib.read_book(build_idml(tmp_path / "b.idml", stories,
+                                   links={"hts1": "http://doi:10.1108/x"}))
+    assert [r.href for r in book.body[0].items] == [None, None, None]
+    assert any("is not a valid address" in r for r in book.report)
 
 
 # --------------------------------------------------------------------------
@@ -514,9 +608,11 @@ def test_place_pages():
              _start("3", "ation turns the page. A last"),
              _start("4", "Words that are nowhere in the text at all"),
              _start("5", "A last paragraph of the book."),
-             _start("6", "")]
+             _start("6", ""),
+             _start("7", "Back matter that is not in the IDML")]
     missed = ib.place_pages(paras, pages)
-    assert missed == ["4", "6 (after the last page found)"]
+    # 7 is listed once, with the pages after the last one found.
+    assert missed == ["4", "6, 7 (after the last page found)"]
     assert page_labels(convert(paras)[0]) == ["1", "2", "3", "4", "5"]
     assert [type(x).__name__ for x in paras[0].items] == ["Marker", "Run"]
     # A page that turns inside a word is marked at the next word, so the
@@ -569,6 +665,18 @@ def test_runs_that_look_alike_are_one_word_and_links_wrap_theirs():
     assert page_labels(inl) == ["12"]
     assert " ".join(words(inl).split()) == "transfer, see the site. More."
     assert inl[-1]["t"] == "Str"
+
+
+def test_a_link_set_on_no_text_is_dropped():
+    # Inclusive STEM sets two links on a space alone, which print does not
+    # show; on screen they would be links a reader could not name.
+    book = ib.Book({}, [], [], [])
+    conv = ib.Converter(book, {})
+    items = [ib.Run("[archived]."), ib.Run(" ", href=SITE), ib.Run("tinyurl", href="https://tinyurl.com/x")]
+    inl = ib._Inlines(conv, ib.PLAIN)(items)
+    assert [x["c"][2][0] for x in of_type(inl, "Link")] == ["https://tinyurl.com/x"]
+    assert words(inl) == "[archived]. tinyurl"
+    assert book.report == [f"A link to “{SITE}” is set on no text; dropped."]
 
 
 def test_trim():
@@ -746,6 +854,25 @@ def test_figure_problems_are_reported():
     ]
 
 
+def test_a_picture_in_its_own_caption_is_a_figure():
+    # Writing Pathways anchors each picture in its caption paragraph.
+    pic = ib.Picture("Table 6-1.tif", "Bar chart of values.", False, False, "r1")
+    paras = [para("Body Text List:Figure Caption", pic, "Figure 6.1. Percentage of students"),
+             para("Body Text List:Body Text", "The issue of greatest concern.")]
+    blocks, report = convert(paras, {"Table 6-1.tif": "assets/figure-6-1.png"})
+    image = of_type(blocks, "Image")[0]
+    assert image["c"][0][0] == "figure-6-1" and image["c"][2][0] == "assets/figure-6-1.png"
+    assert words(image["c"][1]) == "Figure 6.1. Percentage of students"
+    assert not divs(blocks, "caption") and report == []
+
+
+def test_a_picture_no_branch_places_is_reported():
+    pic = ib.Picture("chart.png", "A chart.", False, False, "r1")
+    book = ib.Book({}, [], [para("Body Text:Table Title", "Table 2.1. Rates", pic)], [])
+    ib.to_ast(book, {}, [1, 23, 1])
+    assert "A picture (chart.png) in a Body Text:Table Title paragraph was left out." in book.report
+
+
 def test_front_matter_gets_a_hidden_heading(book_idml):
     book = ib.read_book(book_idml)
     ast = ib.to_ast(book, {}, [1, 23, 1])
@@ -767,6 +894,222 @@ def test_front_matter_yaml_types_a_subtitle():
     assert "subtitle" not in fm
     fm = yaml.safe_load(ib._front_matter_yaml(book, {"title": "T"}).strip("-\n"))
     assert fm["title"] == "T"
+
+
+# --------------------------------------------------------------------------
+# Tables
+# --------------------------------------------------------------------------
+
+TH = "Body Text:Table Header"
+TD = "Body Text:Table Text"
+
+
+def tcell(row: int, col: int, *texts: str, style: str = TD, cols: int = 1,
+          cell_style: str = "$ID/[None]") -> ib.Cell:
+    return ib.Cell(row, col, 1, cols, [para(style, t) for t in texts if t], cell_style)
+
+
+def trow(r: int, *texts: str, heads: int = 0) -> list:
+    """A row of single cells; the first `heads` set in the header style."""
+    return [tcell(r, k, t, style=TH if k < heads else TD) for k, t in enumerate(texts)]
+
+
+def mk_table(rows: list, head: int = 0, widths: list = None) -> ib.Table:
+    ncols = max(sum(c.cols for c in r) for r in rows)
+    return ib.Table("t1", ncols, head, 0, len(rows), widths or [], [c for r in rows for c in r])
+
+
+def convert_table(t: ib.Table, caption: str = "Table 3.1. Things", *after: ib.Para):
+    paras = ([para("Body Text:Table Title", caption)] if caption else []) + \
+        [para("Body Text:Body Text", t)] + list(after)
+    blocks, report = convert(paras)
+    div = divs(blocks, "table")[0]
+    return blocks, div, of_type(div, "Table")[0], report
+
+
+def head_rows(table: dict) -> int:
+    return len(table["c"][3][1])
+
+
+def test_a_table_with_its_caption_and_widths():
+    t = mk_table([trow(0, "Name", "Count", heads=2), trow(1, "Alpha", "3")], widths=[150, 50])
+    blocks, div, table, report = convert_table(t)
+    assert div["c"][0][2] == [["widths", "0.750 0.250"]]
+    assert table["c"][0][0] == "table-3-1"
+    assert words(table["c"][1][1]) == "Table 3.1. Things"
+    assert head_rows(table) == 1
+    # A cell of one paragraph is plain text in the table, not a paragraph.
+    body = table["c"][4][0][3]
+    assert body[0][1][0][4] == [{"t": "Plain", "c": [{"t": "Str", "c": "Alpha"}]}]
+    assert report == ["Table “Table 3.1. Things”: the first row is set in a header style "
+                      "but not made a header row in InDesign; made a header row."]
+
+
+def test_header_rows_set_in_indesign_are_kept():
+    t = mk_table([trow(0, "Name", "Count"), trow(1, "Alpha", "3")], head=1)
+    _, _, table, report = convert_table(t)
+    assert head_rows(table) == 1 and report == []
+
+
+def test_a_header_count_past_the_rows_set_as_headers_is_cut_back():
+    # TPC's Table 9.1 sets nine header rows; only the first is set as one.
+    t = mk_table([trow(0, "Journal", "Audience", heads=2)] +
+                 [trow(r, f"Journal {r}", "teachers") for r in range(1, 10)], head=9)
+    _, _, table, report = convert_table(t)
+    assert head_rows(table) == 1
+    assert report == ["Table “Table 3.1. Things”: InDesign sets 9 header rows but only "
+                      "the first 1 are set as headers; kept 1."]
+
+
+def test_a_table_with_no_header_is_reported():
+    t = mk_table([trow(0, "Alpha", "3"), trow(1, "Beta", "4")])
+    _, div, table, report = convert_table(t)
+    assert head_rows(table) == 0
+    assert report == ["Table “Table 3.1. Things” has no header row: check whether its "
+                      "first row or column should be one."]
+
+
+def test_a_first_row_set_bold_by_hand_is_a_header_row():
+    # Long's tables: every cell in Table Text, the first row set semibold.
+    def row(r, *texts, bold=False):
+        return [ib.Cell(r, k, 1, 1, [para(TD, ib.Run(x, BOLD if bold else ib.PLAIN))], "$ID/[None]")
+                for k, x in enumerate(texts)]
+    t = mk_table([row(0, "Literacy Scholar/s", "Metaphor", bold=True),
+                  row(1, "Shirley Brice Heath", "an impromptu street theater")])
+    _, _, table, report = convert_table(t)
+    assert head_rows(table) == 1
+    assert report == ["Table “Table 3.1. Things”: the first row is set bold, apart from the rows "
+                      "under it, but not made a header row in InDesign; made a header row."]
+    # A table bold throughout has nothing set apart.
+    t = mk_table([row(0, "A", "B", bold=True), row(1, "C", "D", bold=True)])
+    _, _, table, report = convert_table(t)
+    assert head_rows(table) == 0 and "has no header row" in report[0]
+
+
+def test_a_first_column_set_as_headers_heads_the_rows():
+    # Pretty Girl's participant tables: a header row and a header column.
+    t = mk_table([[tcell(0, 0, ""), tcell(0, 1, "Eva", style=TH), tcell(0, 2, "Min", style=TH)],
+                  trow(1, "Generation", "2nd", "1st", heads=1),
+                  trow(2, "Age", "22", "24", heads=1)])
+    _, div, table, report = convert_table(t)
+    assert head_rows(table) == 1
+    assert ["row-heads", "1"] in div["c"][0][2]
+    # WRAB's Table 6.5 has the header column and no header row: not a fault.
+    t = mk_table([trow(0, "Language", "L1", "L2", heads=1), trow(1, "Time", "1:16", "1:13", heads=1)])
+    _, div, table, report = convert_table(t)
+    assert head_rows(table) == 0 and ["row-heads", "1"] in div["c"][0][2] and report == []
+
+
+def test_a_row_across_the_table_heads_the_rows_under_it():
+    t = mk_table([trow(0, "", "A", "B", heads=3),
+                  [tcell(1, 0, "Participation", style=TH, cols=3)],
+                  trow(2, "Weekly reflections", "13+", "11"),
+                  [tcell(3, 0, "Projects", style=TH, cols=3)],
+                  trow(4, "Late projects", "1", "2")])
+    _, div, table, _ = convert_table(t)
+    assert head_rows(table) == 1
+    spans = [words(x) for x in of_type(table, "Span") if "table-section" in x["c"][0][1]]
+    assert spans == ["Participation", "Projects"]
+    # For the EPUB: each section row heads a body of its own, and every
+    # header cell says what it heads.
+    ib.epub_tables([div])
+    head, bodies = table["c"][3], table["c"][4]
+    assert [cell[0][2] for cell in head[1][0][1]] == [[["scope", "col"]]] * 3
+    assert [(words(b[2]), len(b[3])) for b in bodies] == [("Participation", 1), ("Projects", 1)]
+    assert bodies[0][2][0][1][0][0][2] == [["scope", "rowgroup"]]
+    assert not of_type(table, "Span")
+    assert [spec[1] for spec in table["c"][2]] == [{"t": "ColWidthDefault"}] * 3
+
+
+def test_epub_tables_widths_and_row_heads():
+    t = mk_table([[tcell(0, 0, ""), tcell(0, 1, "Eva", style=TH)],
+                  trow(1, "Age", "22", heads=1)], widths=[100, 300])
+    _, div, table, _ = convert_table(t)
+    ib.epub_tables([div])
+    assert [spec[1] for spec in table["c"][2]] == [{"t": "ColWidth", "c": 0.25},
+                                                   {"t": "ColWidth", "c": 0.75}]
+    body = table["c"][4][0]
+    assert body[1] == 1
+    assert body[3][0][1][0][0][2] == [["scope", "row"]] and body[3][0][1][1][0][2] == []
+
+
+def test_a_title_reaches_past_a_lead_in_line():
+    t = mk_table([trow(0, "Score", "Descriptor", heads=2), trow(1, "0", "Fails")])
+    paras = [para("Body Text:Table Title", "Table 8.3. Descriptors"),
+             para("Body Text:Body Text", "Schematic structure: the stages."),
+             para("Body Text:Body Text", t),
+             para("Body Text:Table Title", "Table 8.4. Lost"),
+             para("Headings:Heading A", "Results")]
+    blocks, report = convert(paras)
+    assert blocks[0]["t"] == "Para" and words(blocks[0]) == "Schematic structure: the stages."
+    assert words(of_type(blocks[1], "Table")[0]["c"][1][1]) == "Table 8.3. Descriptors"
+    assert "A table title with no table after it: “Table 8.4. Lost”." in report
+
+
+def test_table_ids_stay_unique():
+    t1 = mk_table([trow(0, "A", "B", heads=2), trow(1, "1", "2")])
+    t2 = mk_table([trow(0, "A", "B", heads=2), trow(1, "3", "4")])
+    paras = [para("Body Text:Table Title", "Table 1. One"), para("Body Text:Body Text", t1),
+             para("Body Text:Table Title", "Table 1. Again"), para("Body Text:Body Text", t2)]
+    blocks, _ = convert(paras)
+    assert [t["c"][0][0] for t in of_type(blocks, "Table")] == ["table-1", "table-1-2"]
+
+
+def test_text_beside_a_table():
+    t = mk_table([trow(0, "A", heads=1), trow(1, "1")])
+    note = para("Body Text:Table Notes", t, "* A note set in the table's paragraph.")
+    blocks, _ = convert([note, para("Body Text:Table Notes", "Source: us.")])
+    assert [words(x) for x in divs(blocks, "table-notes")[0]["c"][1]] == [
+        "* A note set in the table's paragraph.", "Source: us."]
+    body = para("Body Text:Body Text", "Fill out the table.", t, "Then go on.")
+    blocks, _ = convert([body])
+    assert [b["t"] for b in blocks] == ["Para", "Div", "Para"]
+    assert words(blocks[2]) == "Then go on."
+
+
+def test_pages_are_found_in_tables_and_past_repeated_headers():
+    rows = [trow(0, "Language proficiency", "Mean words", heads=2)] + \
+        [trow(r, f"Level {r} learners", f"{r * 111} words per text") for r in range(1, 9)]
+    t = mk_table(rows, head=1)
+    paras = [para("Body Text:Body Text", "The results are in the table below, as follows."),
+             para("Body Text:Body Text", t),
+             para("Body Text:Body Text", "After the table the discussion resumes.")]
+    pages = [_start("1", "The results are in the table below"),
+             # The table goes on to the next page and repeats its header row.
+             _start("2", "Language proficiency Mean words Level 5 learners 555 words per text"),
+             _start("3", "After the table the discussion resumes.")]
+    assert ib.place_pages(paras, pages) == []
+    cell = t.grid()[5][0].paras[0]
+    assert isinstance(cell.items[0], ib.Marker) and cell.items[0].label == "2"
+    assert page_labels(convert(paras)[0]) == ["1", "2", "3"]
+
+
+def test_running_heads_left_in_the_text_are_found():
+    # Long's PDF marks no artifacts: each page starts with its running head.
+    labels = ["2", "3", "4", "5", "6", "7", "8", "9", "12"]
+    pages = [["Elenore Long2", "the work of the"],
+             ["3", "1 Introduction and Overview", "Over the past"],       # a chapter opens
+             ["Elenore Long4", "porting the literacies"],
+             ["Introduction and Overview5", "Among the questions"],
+             ["Elenore Long6", "vein, Jeffery Grabill"],
+             ["Introduction and Overview7", "sponsorship"],
+             ["8 students took part, and", "the rest"],                   # body text
+             ["Introduction and Overview9", "and classrooms"],
+             ["12", "Introduction and Overview12"]]                       # a folio alone
+    assert ib._running_heads(pages, labels) == {0, 1, 2, 3, 4, 5, 7, 8}
+    # A PDF that marks them has none left.
+    assert ib._running_heads([["the work of the"], ["Over the past"]], ["2", "3"]) == set()
+
+
+def test_pages_are_found_where_accents_are_combined():
+    # "Barré" with its accent as a combining character, as InDesign keeps
+    # some imported text; the PDF's text has the letter whole.
+    paras = [para("Body Text:Body Text", "Text before the references."),
+             para("Headings:Heading A", "References"),
+             para("Body Text:Reference/Works Cited List", "Barre\u0301-de Miniac, C. (2015).")]
+    pages = [_start("1", "Text before the references."),
+             _start("2", "References Barr\u00e9-de Miniac, C. (2015).")]
+    assert ib.place_pages(paras, pages) == []
 
 
 # --------------------------------------------------------------------------
@@ -804,12 +1147,15 @@ def _figure_pdf(path: Path, figures: list) -> Path:
     return path
 
 
-def _figure_idml(path: Path, captions: list) -> Path:
-    xml = "".join(
-        P("Body Text:Figure", picture(f"Figure 1-{k}.tif", alt=f"Figure {k}.", self_id=f"r{k}"))
-        + P("Body Text:Figure Caption", cap)
-        for k, cap in enumerate(captions, 1))
-    return build_idml(path, [("ua", xml)])
+def _figure_idml(path: Path, captions: list, in_caption: bool = False) -> Path:
+    """Each figure a picture and its caption: the picture in a paragraph of
+    its own, or anchored in the caption, as Writing Pathways sets them."""
+    def fig(k, cap):
+        pic = picture(f"Figure 1-{k}.tif", alt=f"Figure {k}.", self_id=f"r{k}")
+        if in_caption:
+            return P("Body Text:Figure Caption", pic, cap)
+        return P("Body Text:Figure", pic) + P("Body Text:Figure Caption", cap)
+    return build_idml(path, [("ua", "".join(fig(k, cap) for k, cap in enumerate(captions, 1)))])
 
 
 def test_figures_from_pdf(tmp_path):
@@ -834,6 +1180,15 @@ def test_figures_from_pdf(tmp_path):
         assert im.size == (80, 80)
 
 
+def test_figures_from_pdf_with_pictures_in_their_captions(tmp_path):
+    pytest.importorskip("PIL")
+    caps = ["Figure 6.1. Values.", "Figure 6.2. Issues."]
+    pdf = _figure_pdf(tmp_path / "f.pdf", [(c, 4, 4, bytes([9, 9, 9]) * 16) for c in caps])
+    idml = _figure_idml(tmp_path / "f.idml", caps, in_caption=True)
+    assert ib.figures_from_pdf(pdf, idml, tmp_path / "assets") == {
+        "Figure 1-1.tif": "assets/figure-6-1.png", "Figure 1-2.tif": "assets/figure-6-2.png"}
+
+
 def test_a_figure_with_no_image_on_its_page_is_an_error(tmp_path):
     pytest.importorskip("PIL")
     caps = ["Figure 1.1. Two colours.", "Figure 1.2. Missing."]
@@ -855,7 +1210,8 @@ PAGES = [_start("Cover", ""),
          _start("1", "Part One. Openings Chapter 1. Starting Out"),
          _start("2", "Background We read Writing Across Contexts"),
          _start("3", "Student Can I have an extension?"),
-         _start("4", "Contributors Ana Author teaches.")]
+         _start("4", "Late projects 1 2 or more * Projects may overlap."),
+         _start("5", "Contributors Ana Author teaches.")]
 
 META = {"title": "Radical Things", "subtitle": "A Test Book", "lang": "en-US",
         "creator": [{"role": "edt", "text": "Ana Author"}],
@@ -879,9 +1235,17 @@ def book_dir(tmp_path, book_idml, monkeypatch) -> Path:
 
 @needs_pandoc
 def test_to_markdown(book_dir):
-    md = (book_dir / "book.md").read_text(encoding="utf-8")
+    raw = (book_dir / "book.md").read_bytes()
+    assert b"\r" not in raw                      # LF only, whatever the platform
+    md = raw.decode("utf-8")
     assert md.startswith("---\ntitle:\n- type: main\n  text: Radical Things\n- type: subtitle\n")
-    assert re.findall(r'aria-label="([^"]+)"', md) == ["i", "ii", "iii", "1", "2", "3", "4"]
+    assert re.findall(r'aria-label="([^"]+)"', md) == ["i", "ii", "iii", "1", "2", "3", "4", "5"]
+    # The table: a grid table in a div that keeps the print's widths, with
+    # its section row marked and its notes beside it.
+    assert '::: {.table widths="0.500 0.250 0.250"}' in md
+    assert "[Participation]{.table-section}" in md
+    assert ": Table 1.1. Minimum Expectations {#table-1-1}" in md
+    assert re.search(r"::: table-notes\n\\\* Projects may overlap\.\n\nSource: the authors\.\n:::", md)
     assert '{#figure-1-1 fig-alt="A map of the campus."}' in md
     assert "(assets/figure-1-1.png)" in md
     assert f"[the site]({SITE})" in md
@@ -891,6 +1255,23 @@ def test_to_markdown(book_dir):
 
 
 @needs_pandoc
+@needs_pandoc
+def test_a_blank_form_stays_a_table(tmp_path):
+    # TPC's Table 9.2: a header row over empty rows, a form to fill in. As a
+    # simple table its empty rows end it, and it reads back as paragraphs.
+    head = [TC("Body Text:Table Header", h) for h in ("Citation", "Notes")]
+    blank = [TC("Body Text:Table Text", ""), TC("Body Text:Table Text", "")]
+    stories = [("ua", P("Body Text:Table Title", "Table 9.2. Synthesis Matrix")
+                + P("Body Text:Body Text", table_xml([head, blank, blank], head=1)))]
+    idml = build_idml(tmp_path / "b.idml", stories)
+    ib.to_markdown(idml, tmp_path / "out", {"title": "T"}, {})
+    md = (tmp_path / "out" / "book.md").read_text(encoding="utf-8")
+    back = json.loads(subprocess.run([ib.PANDOC, "-f", "markdown", "-t", "json"],
+                                     input=md.encode("utf-8"), capture_output=True).stdout)
+    tables = of_type(back["blocks"], "Table")
+    assert len(tables) == 1 and len(tables[0]["c"][4][0][3]) == 2     # both empty rows
+
+
 def test_a_page_marker_lost_on_the_way_is_an_error(tmp_path, book_idml, monkeypatch):
     monkeypatch.setattr(ib, "page_starts", lambda pdf, title="": PAGES)
     real = ib.to_ast
@@ -919,7 +1300,7 @@ def test_build_epub(book_dir, tmp_path):
         pages = {n: z.read(n).decode("utf-8") for n in names if n.endswith(".xhtml")}
     page_list = re.search(r'<nav epub:type="page-list".*?</nav>', nav, re.S).group(0)
     entries = re.findall(r'<a href="([^"#]+)#(page-[^"]+)">([^<]+)</a>', page_list)
-    assert [label for _, _, label in entries] == ["i", "ii", "iii", "1", "2", "3", "4"]
+    assert [label for _, _, label in entries] == ["i", "ii", "iii", "1", "2", "3", "4", "5"]
     for href, pid_, _ in entries:
         target = next(n for n in pages if n.endswith(href))
         assert f'id="{pid_}"' in pages[target]
@@ -930,6 +1311,18 @@ def test_build_epub(book_dir, tmp_path):
     assert "Page numbers follow the print and PDF editions." in opf
     assert "A Test Book" in opf and ">subtitle<" in opf
     assert 'alt="A map of the campus."' in "".join(pages.values())
+    xhtml = "".join(pages.values())
+    table = re.search(r"<table id=\"table-1-1\">.*?</table>", xhtml, re.S).group(0)
+    assert "<caption>Table 1.1. Minimum Expectations</caption>" in table
+    assert re.search(r'<col style="width: 50%" />', table)
+    assert re.search(r'<th[^>]*scope="col"[^>]*>A</th>', table)
+    # The empty corner is a data cell: a header with no text names nothing.
+    assert re.search(r"<thead>\s*<tr[^>]*>\s*<td[^>]*></td>", table)
+    assert not re.search(r"<th[^>]*>\s*</th>", xhtml)
+    assert re.search(r'<tbody>\s*<tr>\s*<th[^>]*colspan="3"[^>]*>Participation</th>', table) \
+        and 'scope="rowgroup"' in table
+    # The page that starts in the table is marked in its cell.
+    assert re.search(r'<td[^>]*><span id="page-4"[^>]*></span>Late projects</td>', table)
 
     epubcheck = os.environ.get("EPUBCHECK_PATH")
     if epubcheck and Path(epubcheck).exists() and shutil.which("java"):
