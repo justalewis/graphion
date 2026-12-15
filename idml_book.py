@@ -116,16 +116,49 @@ LEAF_ROLES.update({
     "Table Text - Bulleted": "ul",
     "Table Text Numbered": "ol",
     "Table Notes": "table-note",
+    # The house template's other names for its quotes and lists. A quote
+    # set in "Initial Paragraphs" goes on into the next paragraph; "Block
+    # Quote" is a quote's last paragraph, or all of a one-paragraph quote.
+    "Block Quote": "quote-only",
+    "Block Quote - Initial Paragraphs": "quote-open",
+    "Bulleted List - First Line": "ul-first",
+    "Bulleted List - Last Line": "ul",
+    "Numbered List - First Line": "ol-first",
+    "Numbered List - Last Line": "ol",
+    "Numbered List - No Indent": "ol",
+    "Block Quote Numbered": "ol",
+    "Bulleted List Level 2": "ul2",
+    "Bulleted List - 2nd Level": "ul2",
+    "Numbered List Level 2": "ol2",
+    "Block Quote Numbered L2": "ol2",
+    "Endnotes Text": "ol",
+    "Separator": "separator",
 })
 
+# Paragraph roles, for a book's own `roles:` map, beyond the ones above:
+#   p            body text, named so that it is not reported
+#   index        an index entry
+#   chapter-number  a chapter's number set apart above its title
+#   caption      a figure's caption, or a table's when it says "Table"
+ALL_ROLES = sorted(set(ROLES.values()) | set(LEAF_ROLES.values())
+                   | {"p", "index", "chapter-number", "caption", "doi"})
 
-def role_of(name: str) -> str:
-    return ROLES.get(name) or LEAF_ROLES.get(name.rsplit(":", 1)[-1], "")
+
+def role_of(name: str, book: Optional[Dict[str, str]] = None) -> str:
+    """A paragraph style's role: from the book's own map (a style named
+    in full or by its name alone), then the house template's names."""
+    leaf = name.rsplit(":", 1)[-1]
+    for table in (book or {}, ROLES):
+        if name in table:
+            return table[name]
+    return (book or {}).get(leaf) or LEAF_ROLES.get(leaf, "")
 
 # Chapter titles that close a part: back matter sits beside the parts in the
 # outline rather than inside the last of them.
 BACK_MATTER = {"contributors", "index", "about the contributors",
-               "about the authors", "about the editors", "contributor biographies"}
+               "about the authors", "about the editors", "contributor biographies",
+               "about the author", "about the editor", "author", "authors", "editors",
+               "references", "works cited", "bibliography", "glossary"}
 
 # The label a reader hears for the side of a text-message exchange that the
 # page shows only by setting it on the right. Reported, because it is words
@@ -351,7 +384,13 @@ class _Walker:
             pdict = dict(self.pkg.pstyle(self.p[0]))
             pdict.update(self.p[1])
             name = style_name(self.p[0])
-            self.cur = Para(style=name, role=role_of(name), base=_look(pdict),
+            role = role_of(name, self.pkg.roles)
+            shown_as = pdict.get("BulletsAndNumberingListType")
+            if role == "p" and shown_as in ("NumberedList", "BulletList"):
+                # Body text numbered or bulleted by hand: an item in print.
+                role = "ol" if shown_as == "NumberedList" else "ul"
+                self.pkg.listed[name] = self.pkg.listed.get(name, 0) + 1
+            self.cur = Para(style=name, role=role, base=_look(pdict),
                             story=self.story,
                             numbering={k: v for k, v in pdict.items() if "Numbering" in k})
         return self.cur
@@ -390,9 +429,14 @@ class _Walker:
 
 def _local(el) -> dict:
     out = {k: el.get(k) for k in _LOOK_KEYS if el.get(k) is not None}
-    fmt = el.find("Properties/NumberingFormat")
-    if fmt is not None and fmt.text:
-        out["NumberingFormat"] = fmt.text
+    for key in ("NumberingFormat", "AppliedNumberingList"):
+        # Kept as properties, not attributes. A named list counts apart
+        # from InDesign's default one (MENA's endnotes and its survey).
+        prop = el.find("Properties/" + key)
+        if prop is not None and prop.text:
+            out[key] = prop.text
+    if el.get("AppliedNumberingList"):
+        out["AppliedNumberingList"] = el.get("AppliedNumberingList")
     return out
 
 
@@ -415,10 +459,16 @@ def _link_address(url: str) -> str:
 class Package:
     """An IDML package, read once."""
 
-    def __init__(self, path: Path):
+    def __init__(self, path: Path, roles: Optional[Dict[str, str]] = None):
         self.path = Path(path)
         self.zip = zipfile.ZipFile(self.path)
         self.report: List[str] = []
+        bad = sorted(r for r in (roles or {}).values() if r not in ALL_ROLES)
+        if bad:
+            raise ValueError(f"Unknown roles in the book's role map: {', '.join(bad)}. "
+                             f"Roles: {', '.join(ALL_ROLES)}.")
+        self.roles = dict(roles or {})
+        self.listed: Dict[str, int] = {}   # body paragraphs numbered by hand, by style
         styles = ET.fromstring(self.zip.read("Resources/Styles.xml"))
         self.pstyle = _resolver({el.get("Self"): el for el in styles.iter("ParagraphStyle")})
         self.cstyle = _resolver({el.get("Self"): el for el in styles.iter("CharacterStyle")})
@@ -497,29 +547,65 @@ class Book:
 _DOI = re.compile(r"^\s*DOI:\s*(https?://doi\.org/)?(10\.\S+)\s*$")
 
 
-def read_book(idml: Path) -> Book:
-    pkg = Package(idml)
+def read_book(idml: Path, roles: Optional[Dict[str, str]] = None, title: str = "") -> Book:
+    """The book's text in reading order, sorted into front matter and body.
+
+    `roles` is the book's own map of paragraph styles to roles, for a book
+    set in a template other than the house one. `title` is the book's
+    title, by which a title page or a half-title repeated inside the book
+    is known where its styles do not say so.
+    """
+    pkg = Package(idml, roles)
     report = pkg.report
     meta: dict = {}
+    front: List[Para] = []
     series: List[Para] = []
     copyright: List[Para] = []
     body: List[Para] = []
     dois: List[Para] = []
-    for story in pkg.stories():
+    full = re.sub(r"[^0-9a-z]", "", title.lower())
+    full = full if len(full) >= 8 else ""
+
+    def is_title(story: Story, first: str) -> bool:
+        """A title page (before the contents: it opens with the title) or
+        a half-title set again inside the book (all of it is the title,
+        with its subtitle at most)."""
+        if not full:
+            return False
+        if not contents_seen:
+            return first.startswith(full[:30])
+        whole = re.sub(r"[^0-9a-z]", "", _clean(" ".join(p.text() for p in story.paras)).lower())
+        return (whole.startswith(full) and len(whole) <= len(full) + 80
+                or len(whole) >= 8 and full.startswith(whole))      # the main title alone
+
+    def is_contents(story: Story) -> bool:
+        leaves = [p.style.rsplit(":", 1)[-1] for p in story.paras[1:]]
+        return (any(s.startswith("TOC:") for s in story.styles())
+                or any(p.text().strip() == "Contents" for p in story.paras[:1])
+                or bool(leaves) and all(l.startswith(("Contents", "TOC")) for l in leaves))
+
+    stories = pkg.stories()
+    # Front matter that no style names is what comes before the printed
+    # contents; a book with no printed contents has none of it.
+    contents_seen = not any(is_contents(st) for st in stories)
+    for story in stories:
         styles = story.styles()
         text = " ".join(p.text() for p in story.paras).strip()
-        if any(s.startswith("TOC:") for s in styles) or any(
-                p.text().strip() == "Contents" for p in story.paras[:1]):
-            continue                                    # the printed contents
+        first = re.sub(r"[^0-9a-z]", "", _clean(story.paras[0].text()).lower()) if story.paras else ""
+        if is_contents(story):
+            contents_seen = True
+            continue                                    # the printed contents, or its list of tables
         if styles <= {"Front Matter:Book Title"}:
             meta.setdefault("title_full", _clean(text))
             continue                                    # a half-title
-        if "Front Matter:Page 3 Press Info" in styles:
+        if "Front Matter:Page 3 Press Info" in styles or "Front Matter:Press Info" in styles:
             meta["title_page"] = [_clean(p.text()) for p in story.paras]
             continue                                    # the title page
         if all(s.startswith("Master Pages:") for s in styles):
             continue
-        if "Front Matter:Series Title" in styles:
+        if is_title(story, first):
+            continue                                    # a title page, or a half-title again
+        if "Front Matter:Series Title" in styles or "Front Matter:Front Matter Headings" in styles:
             series.extend(story.paras)
             continue
         if "Front Matter:Copyright Page" in styles:
@@ -527,6 +613,11 @@ def read_book(idml: Path) -> Book:
             continue
         if len(story.paras) == 1 and _DOI.match(story.paras[0].text()):
             dois.append(story.paras[0])
+            continue
+        if not contents_seen:
+            # Before the printed contents: a series page, a copyright page,
+            # a dedication, set in a template that does not name them.
+            front.extend(story.paras)
             continue
         body.extend(story.paras)
 
@@ -546,13 +637,18 @@ def read_book(idml: Path) -> Book:
         while j < len(body) and body[j].role in ("author", "affiliation"):
             j += 1
         body.insert(j, d)
-    if len(dois) != len(chapters):
+    if dois and len(dois) != len(chapters):
         report.append(f"{len(dois)} DOI lines for {len(chapters)} chapters: "
                       f"check the pairing above.")
 
+    for style, n in sorted(pkg.listed.items()):
+        report.append(f"{n} paragraph{'s' if n > 1 else ''} in the body style “{style}” "
+                      f"{'are' if n > 1 else 'is'} numbered or bulleted in print; made list "
+                      f"item{'s' if n > 1 else ''}.")
     unknown: Dict[str, int] = {}
     for p in walk_paras(body + series + copyright):
         if not p.role and p.style not in ("Front Matter:Series Title",
+                                          "Front Matter:Front Matter Headings",
                                           "Front Matter:Series Editor",
                                           "Front Matter:Page 2 Text",
                                           "Front Matter:Page 2 Book List",
@@ -562,7 +658,7 @@ def read_book(idml: Path) -> Book:
         report.append(f"Paragraph style “{name}” ({n}) has no role; "
                       f"set as body text.")
     meta.update(_copyright_facts(copyright))
-    return Book(meta, series + copyright, body, report)
+    return Book(meta, front + series + copyright, body, report)
 
 
 def _clean(text: str) -> str:
@@ -954,18 +1050,44 @@ _NUMBER_STYLES = {"1": "Decimal", "a": "LowerAlpha", "A": "UpperAlpha",
                   "i": "LowerRoman", "I": "UpperRoman"}
 
 
-def _list_attrs(p: Para) -> list:
+def _list_attrs(p: Para, start: Optional[int] = None) -> list:
     """Pandoc's (start, style, delimiter) for a numbered list, from the first
     item's numbering: InDesign keeps the format ("a, b, c, d..."), the
-    expression around the number ("^1.^t") and a start where it restarts."""
+    expression around the number ("^1.^t") and a start where it restarts.
+    `start` is the number counted to, where the list goes on from another."""
     n = p.numbering
     fmt = (n.get("NumberingFormat") or "1").strip()[:1]
     style = _NUMBER_STYLES.get(fmt, "Decimal")
     expr = n.get("NumberingExpression") or "^1.^t"
     delim = "TwoParens" if re.search(r"\(\^\d\)", expr) else (
         "OneParen" if re.search(r"\^\d\)", expr) else "Period")
-    start = int(n.get("NumberingStartAt") or 1) if n.get("NumberingContinue") == "false" else 1
+    if start is None:
+        start = int(n.get("NumberingStartAt") or 1) if n.get("NumberingContinue") == "false" else 1
     return [start, {"t": style}, {"t": delim}]
+
+
+# A bullet or a number typed at the start of a list item, where the style
+# sets none (older templates): "•<tab>", "1) ", "2. ".
+_TYPED_BULLET = re.compile(r"[•◦▪▫‣·](?:\t|\s+)")
+_TYPED_NUMBER = re.compile(r"\(?(\d{1,3})([.)])(?:\t|\s+)")
+
+
+def _lead_text(p: Para) -> str:
+    return next((x.text for x in p.items if isinstance(x, Run) and x.text.strip()), "").lstrip()
+
+
+def _strip_typed(p: Para, mark: "re.Pattern") -> Optional[Para]:
+    """`p` without the bullet or number typed at its start, or None if it
+    has none."""
+    items = list(p.items)
+    for k, x in enumerate(items):
+        if isinstance(x, Run) and x.text.strip():
+            m = mark.match(x.text.lstrip())
+            if not m:
+                return None
+            items[k] = Run(x.text.lstrip()[m.end():], x.look, x.href)
+            return Para(p.style, p.role, p.base, items, p.story, p.numbering)
+    return None
 
 
 def _para(inl: list) -> dict:
@@ -992,6 +1114,9 @@ class Converter:
         self.level = 1          # the level a chapter title takes
         self.ids: set = set()
         self.pictures_seen: set = set()     # placed in a figure, or reported as left out
+        self.number = None                  # a chapter number waiting for its title
+        self.counts: Dict[tuple, int] = {}  # InDesign's running list numbers
+        self.plain_list: Dict[str, int] = {}  # list paragraphs print sets with no mark
 
     def unique(self, base: str) -> str:
         """`base`, or `base-2` and on where a chapter numbers its tables or
@@ -1052,7 +1177,8 @@ class Converter:
             p = paras[i]
             role = p.role or "p"
             caption = None
-            if role == "table-title":
+            if role == "table-title" or (role == "caption"
+                                         and re.match(r"Table\s+\w", _clean(p.text()))):
                 # A title may have a line of its own between it and its
                 # table, a lead-in set in the body style; that line stays
                 # where it is, above the table.
@@ -1075,8 +1201,19 @@ class Converter:
                 out.extend(self.table_para(p, caption, notes))
                 i += 1
                 continue
+            if role == "chapter-number" and i + 1 < len(paras) and paras[i + 1].role == "chapter":
+                # The number set above a chapter's title: one heading with it.
+                self.number = self.heading_text(p)
+                i += 1
+                continue
             if role in ("part", "chapter", "head1", "head2", "head3", "head4"):
                 inl, markers = self.heading_text(p)
+                if role == "chapter" and self.number:
+                    num, held = self.number
+                    inl = [{"t": "Span", "c": [["", ["chapter-number"], []], num]},
+                           {"t": "Space"}] + inl
+                    markers = held + markers
+                self.number = None
                 title = _clean(p.text()).lower()
                 if role == "part":
                     in_part = True
@@ -1088,6 +1225,10 @@ class Converter:
                     self.level = level
                 else:
                     level, cls = self.level + int(role[-1]), []
+                if p.base[2]:
+                    # Set in small capitals by its style, over text typed
+                    # in lower case: the class shows it so.
+                    cls = cls + ["smallcaps"]
                 out.append(_header(level, inl, cls))
                 if markers:
                     out.append(_para([{"t": "RawInline", "c": ["html", _marker_html(m.label)]}
@@ -1113,24 +1254,35 @@ class Converter:
                 else:
                     out.append(_div(["abstract"], [_para(self.inlines(p))],
                                     [["role", "doc-abstract"]]))
-            elif role in ("quote-only", "quote-first", "quote"):
+            elif role in ("quote-only", "quote-first", "quote", "quote-open"):
                 group = [p]
-                if role != "quote-only":
+                if role in ("quote-first", "quote"):
                     while i + 1 < len(paras) and paras[i + 1].role == "quote":
                         i += 1
                         group.append(paras[i])
-                out.append({"t": "BlockQuote", "c": [_para(self.inlines(q)) for q in group]})
-            elif role in ("ol-first", "ol", "ul-first", "ul"):
-                kind = role[:2]
-                items = [p]
-                while i + 1 < len(paras) and paras[i + 1].role == kind:
+                while (group[-1].role == "quote-open" and i + 1 < len(paras)
+                       and paras[i + 1].role in ("quote-open", "quote-only", "quote")):
                     i += 1
-                    items.append(paras[i])
-                body = [[{"t": "Plain", "c": self.inlines(q)}] for q in items]
-                if kind == "ol":
-                    out.append({"t": "OrderedList", "c": [_list_attrs(p), body]})
-                else:
-                    out.append({"t": "BulletList", "c": body})
+                    group.append(paras[i])
+                out.append({"t": "BlockQuote", "c": [_para(self.inlines(q)) for q in group]})
+            elif role in ("ol-first", "ol", "ul-first", "ul", "ol2", "ul2"):
+                blocks, i = self.list_blocks(paras, i)
+                out.extend(blocks)
+                continue
+            elif role == "separator":
+                # A row of ornaments between sections ("~~~"): a break a
+                # screen reader names, not text.
+                markers = [x for x in p.items if isinstance(x, Marker)]
+                if markers:
+                    out.append(_para([{"t": "RawInline", "c": ["html", _marker_html(m.label)]}
+                                      for m in markers]))
+                out.append({"t": "HorizontalRule"})
+            elif role == "index":
+                group = [p]
+                while i + 1 < len(paras) and paras[i + 1].role == "index":
+                    i += 1
+                    group.append(paras[i])
+                out.append(_div(["index"], [_para(self.inlines(q)) for q in group]))
             elif role == "ref":
                 group = [p]
                 while i + 1 < len(paras) and paras[i + 1].role == "ref":
@@ -1228,6 +1380,94 @@ class Converter:
                                            f"was left out.")
             i += 1
         return out
+
+    def list_blocks(self, paras: List[Para], i: int) -> Tuple[list, int]:
+        """The list that starts at `paras[i]`, and the index after it. Items
+        set at the second level are a list inside the item above them."""
+        level = 2 if paras[i].role in ("ol2", "ul2") else 1
+        kind = paras[i].role[:2]
+        firsts = ("ol", "ul", "ol-first", "ul-first") if level == 1 else ("ol2", "ul2")
+        run: List[Tuple[Para, List[Para]]] = []
+        j = i
+        while j < len(paras):
+            r = paras[j].role
+            if level == 1 and r in ("ol2", "ul2") and run:
+                run[-1][1].append(paras[j])
+            elif r in firsts and r[:2] == kind and (j == i or not r.endswith("-first")):
+                run.append((paras[j], []))
+            else:
+                break
+            j += 1
+        return self.list_level(run, level), j
+
+    def list_level(self, run: List[Tuple[Para, List[Para]]], level: int) -> list:
+        """One level of a list. Its numbers are InDesign's count, so a list
+        broken by a paragraph between its items goes on where it left off;
+        a number typed into the text is taken from the text. A paragraph in
+        a list style that print sets with no bullet or number is kept as a
+        paragraph."""
+        out: list = []
+        items: list = []
+        kind = None
+        attrs: list = []
+        last = None
+
+        def flush():
+            nonlocal items
+            if items:
+                out.append({"t": "OrderedList", "c": [attrs, items]} if kind == "ol"
+                           else {"t": "BulletList", "c": items})
+            items = []
+
+        for q, children in run:
+            k = q.role[:2]
+            shown, n, restart, typed = self.list_mark(q, k, level)
+            if shown is None:
+                flush()
+                self.plain_list[q.style] = self.plain_list.get(q.style, 0) + 1
+                out.append(_para(self.inlines(q)))
+                out.extend(self.list_level([(c, []) for c in children], 2))
+                continue
+            # A restart at the number that comes next anyway (Radical's
+            # "b." set to start at 2) goes on with the same list.
+            if items and (k != kind or (k == "ol" and n != last + 1)):
+                flush()
+            if not items:
+                kind = k
+                attrs = ([n, {"t": "Decimal"}, {"t": typed}] if typed
+                         else _list_attrs(q, n)) if k == "ol" else []
+            body = [{"t": "Plain", "c": self.inlines(shown)}]
+            body += self.list_level([(c, []) for c in children], 2)
+            items.append(body)
+            last = n
+        flush()
+        return out
+
+    def list_mark(self, q: Para, kind: str, level: int) -> tuple:
+        """(the paragraph as set, its number, whether its number starts
+        again, the delimiter of a number typed into it), or Nones for a
+        paragraph print sets with no bullet or number."""
+        shown_as = q.numbering.get("BulletsAndNumberingListType", "")
+        listname = q.numbering.get("AppliedNumberingList", "")
+        if level == 1:
+            # InDesign starts the count of the level below again here.
+            self.counts[(q.story, listname, 2)] = 0
+        if kind == "ul":
+            if shown_as == "BulletList":
+                return q, None, False, None
+            bare = _strip_typed(q, _TYPED_BULLET)
+            return (bare, None, False, None) if bare else (None, None, False, None)
+        if shown_as == "NumberedList":
+            key = (q.story, listname, level)
+            restart = q.numbering.get("NumberingContinue") == "false"
+            n = int(q.numbering.get("NumberingStartAt") or 1) if restart else self.counts.get(key, 0) + 1
+            self.counts[key] = n
+            return q, n, restart, None
+        m = _TYPED_NUMBER.match(_lead_text(q))
+        if m:
+            return (_strip_typed(q, _TYPED_NUMBER), int(m.group(1)), False,
+                    "OneParen" if m.group(2) == ")" else "Period")
+        return None, None, False, None
 
     def table_para(self, p: Para, caption: Optional[Para], notes: List[Para]) -> list:
         """A paragraph that holds a table: the text around the table, the
@@ -1410,6 +1650,10 @@ def to_ast(book: Book, figures: Dict[str, str], api: list) -> dict:
                            f"and copyright pages: hidden on screen, heard and listed in the "
                            f"contents.")
     blocks.extend(conv.blocks(book.body))
+    for style, n in sorted(conv.plain_list.items()):
+        book.report.append(f"{n} paragraph{'s' if n > 1 else ''} in the list style “{style}” "
+                           f"{'have' if n > 1 else 'has'} no bullet or number in print; kept as "
+                           f"{'paragraphs' if n > 1 else 'a paragraph'}.")
     # A picture no part of the conversion placed or reported: say so,
     # rather than let a figure go missing from the EPUB unremarked.
     for p in walk_paras(book.body):
@@ -1432,6 +1676,7 @@ def _front_blocks(conv: Converter, paras: List[Para]) -> list:
     out = []
     for p in paras:
         cls = {"Front Matter:Series Title": "series-title",
+               "Front Matter:Front Matter Headings": "series-title",
                "Front Matter:Series Editor": "series-editor",
                "Front Matter:Page 2 Book List": "book-list",
                "Front Matter:Copyright Page": "copyright"}.get(p.style, "front")
@@ -1445,6 +1690,24 @@ def _pandoc_api() -> list:
     return json.loads(out)["pandoc-api-version"]
 
 
+def _title_text(title) -> str:
+    """The main title, from book.yaml's title as a string or as Pandoc's
+    typed list of titles."""
+    if isinstance(title, list):
+        return next((t.get("text", "") for t in title if t.get("type") == "main"), "")
+    return str(title or "")
+
+
+def book_roles(cfg: dict, book_dir: Path) -> Dict[str, str]:
+    """book.yaml's `roles:`, a map of style names to roles, or the path
+    (from the book's folder) of a YAML file that holds one, as a template
+    shared by several books."""
+    roles = cfg.get("roles") or {}
+    if isinstance(roles, str):
+        roles = yaml.safe_load((book_dir / roles).read_text(encoding="utf-8")) or {}
+    return {str(k): str(v) for k, v in roles.items()}
+
+
 def _front_matter_yaml(book: Book, extra: dict) -> str:
     meta = dict(extra)
     if meta.get("subtitle") and isinstance(meta.get("title"), str):
@@ -1456,11 +1719,13 @@ def _front_matter_yaml(book: Book, extra: dict) -> str:
 
 
 def to_markdown(idml: Path, out_dir: Path, meta: dict, figures: Dict[str, str],
-                pdf: Optional[Path] = None) -> List[str]:
-    """Write `book.md` and return the report."""
-    book = read_book(idml)
+                pdf: Optional[Path] = None, roles: Optional[Dict[str, str]] = None) -> List[str]:
+    """Write `book.md` and return the report. `roles` is the book's own map
+    of paragraph styles to roles (see `role_of`)."""
+    title = _title_text(meta.get("title", ""))
+    book = read_book(idml, roles, title)
     if pdf:
-        pages = page_starts(pdf, book.meta.get("title_full", ""))
+        pages = page_starts(pdf, book.meta.get("title_full") or title)
         order = book.front + book.body
         missed = place_pages(order, pages)
         if missed:
@@ -1509,7 +1774,8 @@ def to_markdown(idml: Path, out_dir: Path, meta: dict, figures: Dict[str, str],
 
 
 def figures_from_pdf(pdf: Path, idml: Path, out_dir: Path,
-                     profile: Optional[Path] = None) -> Dict[str, str]:
+                     profile: Optional[Path] = None,
+                     roles: Optional[Dict[str, str]] = None) -> Dict[str, str]:
     """The interior figures, taken from the PDF in the order the IDML places
     them, converted to sRGB. Returns {linked file name: asset path}.
 
@@ -1521,7 +1787,7 @@ def figures_from_pdf(pdf: Path, idml: Path, out_dir: Path,
     import pdfplumber
     from PIL import Image, ImageChops, ImageCms
 
-    book = read_book(idml)
+    book = read_book(idml, roles)
     pics = []
     for i, p in enumerate(book.body):
         for x in p.items:
@@ -1788,9 +2054,10 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     sys.stdout.reconfigure(encoding="utf-8")
     if a.cmd == "figures":
-        res = figures_from_pdf(a.pdf, a.idml, a.book_dir / "assets", a.cmyk_profile)
         cfg = a.book_dir / "book.yaml"
         data = yaml.safe_load(cfg.read_text(encoding="utf-8")) if cfg.exists() else {}
+        res = figures_from_pdf(a.pdf, a.idml, a.book_dir / "assets", a.cmyk_profile,
+                               book_roles(data, a.book_dir))
         data["figures"] = res
         cfg.write_text(yaml.safe_dump(data, sort_keys=False, allow_unicode=True), encoding="utf-8")
         for k, v in res.items():
@@ -1798,7 +2065,7 @@ def main(argv=None) -> int:
     elif a.cmd == "md":
         cfg = yaml.safe_load((a.book_dir / "book.yaml").read_text(encoding="utf-8"))
         report = to_markdown(a.idml, a.book_dir, cfg.get("metadata", {}),
-                             cfg.get("figures", {}), a.pdf)
+                             cfg.get("figures", {}), a.pdf, book_roles(cfg, a.book_dir))
         (a.book_dir / "report.txt").write_text("\n".join(report) + "\n", encoding="utf-8")
         print("\n".join(report))
     elif a.cmd == "epub":
