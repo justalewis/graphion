@@ -71,9 +71,12 @@ def styles_xml(extra: dict = None) -> str:
         attrs = dict(attrs)
         based = attrs.pop("BasedOn", None if name.startswith("$ID") else "$ID/NormalParagraphStyle")
         fmt = attrs.pop("NumberingFormat", None)
+        listname = attrs.pop("AppliedNumberingList", None)
         props = f'<BasedOn type="object">{pid(based)}</BasedOn>' if based else ""
         if fmt:
             props += f'<NumberingFormat type="string">{escape(fmt)}</NumberingFormat>'
+        if listname:
+            props += f'<AppliedNumberingList type="object">{escape(listname)}</AppliedNumberingList>'
         a = "".join(f" {k}={quoteattr(v)}" for k, v in attrs.items())
         out.append(f"<ParagraphStyle Self={quoteattr(pid(name))} Name={quoteattr(name)}{a}>"
                    f"<Properties>{props}</Properties></ParagraphStyle>")
@@ -310,7 +313,13 @@ def para(style: str, *items, base=ib.PLAIN, numbering=None) -> ib.Para:
     """A paragraph as the reader makes one: text set in the style's own look
     unless a Run says otherwise."""
     items = [ib.Run(x, base) if isinstance(x, str) else x for x in items]
-    return ib.Para(style, ib.role_of(style), base, items, "u1", numbering or {})
+    role = ib.role_of(style)
+    numbering = dict(numbering or {})
+    if role[:2] in ("ol", "ul"):
+        # As InDesign's list styles say how they mark their items.
+        numbering.setdefault("BulletsAndNumberingListType",
+                             "NumberedList" if role[:2] == "ol" else "BulletList")
+    return ib.Para(style, role, base, items, "u1", numbering)
 
 
 def convert(paras: list, figures: dict = None):
@@ -1329,3 +1338,212 @@ def test_build_epub(book_dir, tmp_path):
         res = subprocess.run(["java", "-jar", epubcheck, str(epub)], capture_output=True,
                              text=True, encoding="utf-8", errors="replace")
         assert res.returncode == 0, res.stdout + res.stderr
+
+
+# --------------------------------------------------------------------------
+# Roles: the house template's variants, and templates of their own
+# --------------------------------------------------------------------------
+
+
+def bare(style: str, role: str, text: str, base=ib.PLAIN) -> ib.Para:
+    """A paragraph in a style that sets no bullet or number of its own, as
+    in the older templates, with its role given."""
+    return ib.Para(style, role, base, [ib.Run(text, base)], "u1", {})
+
+
+def test_a_book_map_names_roles_the_house_map_does_not():
+    roles = {"Text": "p", "Section Heading": "head1", "Headings:A Head": "head1"}
+    assert ib.role_of("Section Heading", roles) == "head1"
+    assert ib.role_of("Headings:A Head", roles) == "head1"
+    assert ib.role_of("Headings:Heading A", roles) == "head1"      # the house map still holds
+    assert ib.role_of("Mystery", roles) == ""
+    # The book's map comes first.
+    assert ib.role_of("Headings:Heading A", {"Headings:Heading A": "head2"}) == "head2"
+
+
+def test_a_book_map_with_a_role_that_does_not_exist_is_refused(tmp_path):
+    path = build_idml(tmp_path / "b.idml", [("ua", P("Text", "Hello."))], styles={"Text": {}})
+    with pytest.raises(ValueError, match="Unknown roles in the book's role map: Heading 1"):
+        ib.Package(path, {"Text": "Heading 1"})
+
+
+def test_book_roles_come_from_the_book_or_a_shared_file(tmp_path):
+    (tmp_path / "roles").mkdir()
+    (tmp_path / "roles" / "early.yaml").write_text("Text: p\nSection Heading: head1\n",
+                                                   encoding="utf-8")
+    assert ib.book_roles({"roles": "roles/early.yaml"}, tmp_path) == {
+        "Text": "p", "Section Heading": "head1"}
+    assert ib.book_roles({"roles": {"Text": "p"}}, tmp_path) == {"Text": "p"}
+    assert ib.book_roles({}, tmp_path) == {}
+
+
+def test_quoted_paragraphs_run_on_to_the_last_one():
+    blocks, _ = convert([para("Block Quote - Initial Paragraphs", "First."),
+                         para("Block Quote - Initial Paragraphs", "Second."),
+                         para("Block Quote", "Last."),
+                         para("Body Text:Body Text", "After."),
+                         para("Block Quote", "Alone.")])
+    assert [b["t"] for b in blocks] == ["BlockQuote", "Para", "BlockQuote"]
+    assert [words(q) for q in blocks[0]["c"]] == ["First.", "Second.", "Last."]
+
+
+def test_a_second_level_item_is_a_list_inside_the_item_above():
+    blocks, _ = convert([para("Bulleted List - First Line", "One"),
+                         para("Bulleted List Level 2", "One a"),
+                         para("Bulleted List Level 2", "One b"),
+                         para("Bulleted List - Last Line", "Two"),
+                         para("Numbered List Level 2", "Two a"),
+                         para("Numbered List Level 2", "Two b")])
+    assert [b["t"] for b in blocks] == ["BulletList"]
+    one, two = blocks[0]["c"]
+    assert one[1]["t"] == "BulletList" and [words(i) for i in one[1]["c"]] == ["One a", "One b"]
+    assert two[1]["t"] == "OrderedList" and two[1]["c"][0][0] == 1
+
+
+def test_list_numbers_go_on_where_print_goes_on():
+    # InDesign counts on through a paragraph between items of a story, and
+    # starts again where the paragraph says so.
+    blocks, _ = convert([para("Numbered List - First Line", "One"),
+                         para("Numbered List - Last Line", "Two"),
+                         para("Body Text:Body Text", "A word between."),
+                         para("Numbered List - Last Line", "Three"),
+                         para("Body Text:Body Text", "Another list."),
+                         para("Numbered List - First Line", "One again",
+                              numbering={"NumberingContinue": "false"}),
+                         para("Numbered List - Last Line", "Two again")])
+    lists = of_type(blocks, "OrderedList")
+    assert [(l["c"][0][0], len(l["c"][1])) for l in lists] == [(1, 2), (3, 1), (1, 2)]
+
+
+def test_a_restart_at_the_next_number_is_the_same_list():
+    blocks, _ = convert([para("Numbered List - First Line", "a thing"),
+                         para("Numbered List - Last Line", "b thing",
+                              numbering={"NumberingContinue": "false", "NumberingStartAt": "2"})])
+    assert [b["t"] for b in blocks] == ["OrderedList"] and len(blocks[0]["c"][1]) == 2
+
+
+def test_bullets_and_numbers_typed_into_the_text_are_taken_from_it():
+    paras = [bare("Bulleted List", "ul", "•\tOne"), bare("Bulleted List", "ul", "• Two"),
+             bare("Numbered List", "ol", "3) Three"), bare("Numbered List", "ol", "4) Four"),
+             bare("Numbered List", "ol", "A step with no number.")]
+    book = ib.Book({}, [], paras, [])
+    conv = ib.Converter(book, {})
+    blocks = conv.blocks(paras)
+    assert [b["t"] for b in blocks] == ["BulletList", "OrderedList", "Para"]
+    assert [words(i) for i in blocks[0]["c"]] == ["One", "Two"]
+    assert blocks[1]["c"][0] == [3, {"t": "Decimal"}, {"t": "OneParen"}]
+    assert [words(i) for i in blocks[1]["c"][1]] == ["Three", "Four"]
+    assert words(blocks[2]) == "A step with no number."
+    assert conv.plain_list == {"Numbered List": 1}
+
+
+def test_a_list_paragraph_print_sets_with_no_mark_is_reported():
+    book = ib.Book({}, [], [bare("Bulleted List", "ul", "Just words.")], [])
+    ib.to_ast(book, {}, [1, 23])
+    assert ("1 paragraph in the list style “Bulleted List” has no bullet or number in "
+            "print; kept as a paragraph.") in book.report
+
+
+def test_chapter_numbers_section_breaks_and_index_entries():
+    blocks, _ = convert([bare("Chapter Number", "chapter-number", "3", BOLD),
+                         para("Headings:Chapter Title", "Basic Writing", base=BOLD),
+                         para("Body Text:Body Text", "Text."),
+                         para("Separator", "* * *"),
+                         para("Body Text:Body Text", "More."),
+                         bare("Index", "index", "access, 12"),
+                         bare("Index", "index", "audience, 40")])
+    head = blocks[0]
+    assert head["t"] == "Header" and head["c"][1][1] == ["chapter"]
+    assert head["c"][2][0] == {"t": "Span", "c": [["", ["chapter-number"], []],
+                                                  [{"t": "Str", "c": "3"}]]}
+    assert words(head) == "3 Basic Writing"
+    assert [b["t"] for b in blocks[1:]] == ["Para", "HorizontalRule", "Para", "Div"]
+    assert blocks[-1]["c"][0][1] == ["index"] and len(blocks[-1]["c"][1]) == 2
+
+
+def test_a_caption_that_names_a_table_is_its_title():
+    t = mk_table([trow(0, "Head", "Other", heads=2), trow(1, "a", "b")], head=1)
+    blocks, _ = convert([bare("Caption Text", "caption", "Table 1. Things"),
+                         para("Body Text:Body Text", t)])
+    assert [b["t"] for b in blocks] == ["Div"]
+    assert words(of_type(blocks, "Table")[0]["c"][1]) == "Table 1. Things"
+
+
+def test_small_capitals_and_back_matter_after_the_parts():
+    sc = (False, True, True) + (False,) * 4
+    blocks, _ = convert([para("Headings:Section Title", "Part One", base=BOLD),
+                         para("Headings:Chapter Title", "Chapter 1", base=BOLD),
+                         bare("Section Heading", "head1", "works cited", sc),
+                         para("Headings:Chapter Title", "References", base=BOLD)])
+    assert [(h["c"][0], h["c"][1][1]) for h in of_type(blocks, "Header")] == [
+        (1, ["part"]), (2, ["chapter"]), (3, ["smallcaps"]), (1, ["chapter"])]
+
+
+def test_front_matter_no_style_names_is_what_comes_before_the_contents(tmp_path):
+    styles = {n: {} for n in ("Text", "Title", "Contents Text", "Contents Heading",
+                              "Chapter Titles")}
+    stories = [("ua", P("Title", "Design Matters: A Book") + P("Text", "Edited by Someone")),
+               ("ub", P("Text", "A Series Name") + P("Text", "Series editor, Someone")),
+               ("uc", P("Text", "Copyright © 2010 Someone.")),
+               ("ud", P("Contents Heading", "Contents") + P("Contents Text", "1 Starting\t1")),
+               ("ue", P("Contents Heading", "Tables") + P("Contents Text", "Table 1. Things\t4")),
+               ("uf", P("Title", "Design Matters")),
+               ("ug", P("Chapter Titles", "1 Starting") + P("Text", "Body."))]
+    path = build_idml(tmp_path / "b.idml", stories, styles=styles)
+    book = ib.read_book(path, {"Text": "p", "Chapter Titles": "chapter"}, "Design Matters: A Book")
+    assert [p.text() for p in book.front] == [
+        "A Series Name", "Series editor, Someone", "Copyright © 2010 Someone."]
+    assert [p.text() for p in book.body] == ["1 Starting", "Body."]
+    # With no printed contents, nothing is taken for front matter.
+    path = build_idml(tmp_path / "c.idml", [stories[2], stories[6]], styles=styles)
+    book = ib.read_book(path, {"Text": "p", "Chapter Titles": "chapter"})
+    assert [p.text() for p in book.body] == ["Copyright © 2010 Someone.", "1 Starting", "Body."]
+
+
+def test_a_title_page_and_series_heading_in_house_styles(tmp_path):
+    stories = [("ua", P("Front Matter:Book Title", "A Book")
+                + P("Front Matter:Press Info", "The WAC Clearinghouse")),
+               ("ub", P("Front Matter:Front Matter Headings", "Perspectives on Writing")
+                + P("Front Matter:Series Editor", "Series Editor, Someone")),
+               ("uc", P("Headings:Chapter Title", "Chapter 1. Starting")
+                + P("Body Text:Body Text", "Body."))]
+    book = ib.read_book(build_idml(tmp_path / "b.idml", stories))
+    assert book.meta["title_page"] == ["A Book", "The WAC Clearinghouse"]
+    assert [p.text() for p in book.front] == ["Perspectives on Writing", "Series Editor, Someone"]
+    assert not any("has no role" in r for r in book.report)
+
+
+def test_a_named_list_counts_apart_from_the_default_one(tmp_path):
+    # MENA: two endnotes in a list of their own, then the appendix's
+    # questions in InDesign's default list, which print numbers from 1.
+    styles = {"Body Text:Endnotes Text": {
+                  "BulletsAndNumberingListType": "NumberedList",
+                  "AppliedNumberingList": "NumberingList/Word Imported List 1"},
+              "Body Text:Numbered List - First Line": {
+                  "BulletsAndNumberingListType": "NumberedList"}}
+    stories = [("ua", P("Body Text:Endnotes Text", "A note.", NumberingContinue="false")
+                + P("Body Text:Endnotes Text", "Another note.")
+                + P("Body Text:Body Text", "Appendix.")
+                + P("Body Text:Numbered List - First Line", "A question?"))]
+    book = ib.read_book(build_idml(tmp_path / "b.idml", stories, styles=styles))
+    assert book.body[0].numbering["AppliedNumberingList"] == "NumberingList/Word Imported List 1"
+    blocks = ib.Converter(book, {}).blocks(book.body)
+    assert [(l["c"][0][0], len(l["c"][1])) for l in of_type(blocks, "OrderedList")] == [
+        (1, 2), (1, 1)]
+
+
+def test_body_text_numbered_by_hand_is_a_list_item(tmp_path):
+    # MENA's focus-group questions: the first in a list style, the rest in
+    # Body Text with numbering switched on, numbered 1, 2, 3 in print.
+    styles = {"Body Text:Numbered List - No Indent": {"BulletsAndNumberingListType": "NumberedList"}}
+    stories = [("ua", P("Body Text:Numbered List - No Indent", "First?", NumberingContinue="false")
+                + P("Body Text:Body Text", "Second?", BulletsAndNumberingListType="NumberedList")
+                + P("Body Text:Body Text", "Third?", BulletsAndNumberingListType="NumberedList")
+                + P("Body Text:Body Text", "After."))]
+    book = ib.read_book(build_idml(tmp_path / "b.idml", stories, styles=styles))
+    assert [p.role for p in book.body] == ["ol", "ol", "ol", "p"]
+    assert ("2 paragraphs in the body style “Body Text:Body Text” are numbered or bulleted "
+            "in print; made list items.") in book.report
+    blocks = ib.Converter(book, {}).blocks(book.body)
+    assert [b["t"] for b in blocks] == ["OrderedList", "Para"]
+    assert [words(i) for i in blocks[0]["c"][1]] == ["First?", "Second?", "Third?"]
