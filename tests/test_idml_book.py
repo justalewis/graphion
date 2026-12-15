@@ -19,6 +19,7 @@ import subprocess
 import sys
 import zipfile
 from pathlib import Path
+from dataclasses import replace
 from xml.sax.saxutils import escape, quoteattr
 
 import pytest
@@ -1547,3 +1548,177 @@ def test_body_text_numbered_by_hand_is_a_list_item(tmp_path):
     blocks = ib.Converter(book, {}).blocks(book.body)
     assert [b["t"] for b in blocks] == ["OrderedList", "Para"]
     assert [words(i) for i in blocks[0]["c"][1]] == ["First?", "Second?", "Third?"]
+
+
+# --------------------------------------------------------------------------
+# Tables of an older make: sub-rows stacked in one row, captions under the
+# table, notes in a frame of their own
+# --------------------------------------------------------------------------
+
+SUP = (False,) * 3 + (True,) + (False,) * 3
+BODY = "Body Text:Body Text"
+
+
+def line(text: str, indent: float = 0, base=ib.PLAIN) -> ib.Para:
+    return replace(para(TD, ib.Run(text, base)), indent=indent)
+
+
+def stacked(r: int, labels: list, *columns: list) -> list:
+    """A row as Design Discourse sets one: its labels stacked in the first
+    cell, each column's figures stacked beside them."""
+    return [ib.Cell(r, 0, 1, 1, list(labels), "$ID/[None]")] + [
+        ib.Cell(r, k, 1, 1, [para(TD, x) for x in col], "$ID/[None]")
+        for k, col in enumerate(columns, 1)]
+
+
+def marked_head(*names: str) -> list:
+    """A header row whose cells after the first carry note marks: "#R¹"."""
+    cells = [tcell(0, 0, names[0], style=TH)]
+    for k, name in enumerate(names[1:], 1):
+        cells.append(ib.Cell(0, k, 1, 1, [para(TH, name, ib.Run(str(k), SUP))], "$ID/[None]"))
+    return cells
+
+
+def stacked_table() -> ib.Table:
+    return mk_table([trow(0, "course category", "#R", "%R", heads=3),
+                     stacked(1, [line("Other Writing", base=BOLD), line("Composition\t\t\t", 20),
+                                 line("Introductory Service Course", 40), line("Other\t", 40),
+                                 line("Creative Writing\tOther\t\t", 20)],
+                             ["18", "12", "10", "1", "0", "2"],
+                             ["29%", "19%", "16%", "2%", "0%", "3%"]),
+                     stacked(2, [line("Editing", base=BOLD), line("Grammar", 20)],
+                             ["28", "8"], ["45%", "13%"])], head=1)
+
+
+def test_sub_rows_stacked_in_one_row_become_rows_of_their_own():
+    # The labels' paragraphs do not agree with the figures (a tab sets
+    # "Other" on a line of its own), so the labels are cut at their tabs.
+    new, levels, split = ib.unstack(stacked_table())
+    assert split == 2 and new.row_count == 9
+    grid = new.grid()
+    assert [ib._clean(r[0].paras[0].text()) for r in grid] == [
+        "course category", "Other Writing", "Composition", "Introductory Service Course",
+        "Other", "Creative Writing", "Other", "Editing", "Grammar"]
+    assert [ib._clean(r[2].paras[0].text()) for r in grid[1:]] == [
+        "29%", "19%", "16%", "2%", "0%", "3%", "45%", "13%"]
+    assert [levels.get(r) for r in range(9)] == [None, 1, 2, 3, 3, 2, 2, 1, 2]
+
+
+def test_a_page_start_on_a_line_of_tabs_goes_with_the_next_line():
+    labels = [line("Editing", base=BOLD),
+              replace(para(TD, "\t", ib.Marker("163")), indent=20), line("Grammar", 20)]
+    new, _, split = ib.unstack(mk_table([trow(0, "Course", "#R", heads=2),
+                                         stacked(1, labels, ["28", "8"])], head=1))
+    grid = new.grid()
+    assert split == 1 and [x.label for x in grid[2][0].paras[0].items
+                           if isinstance(x, ib.Marker)] == ["163"]
+
+
+def test_lines_of_text_side_by_side_are_not_sub_rows():
+    # Design Discourse's Figure 2a sets two curricula side by side.
+    t = mk_table([trow(0, "English", "Writing", heads=2),
+                  stacked(1, [line("Six English electives"), line("(excludes writing courses)")],
+                          ["One English elective", "(excludes writing courses)"])], head=1)
+    assert ib.unstack(t) == (t, {}, 0)
+
+
+def test_stacked_sub_rows_in_the_epub():
+    _, div, table, report = convert_table(stacked_table())
+    assert report[0].endswith("2 rows stack their sub-rows as lines in each cell; made one row "
+                              "per line (3 rows became 9), with the indents as levels.")
+    assert ["row-heads", "1"] in div["c"][0][2]
+    ib.epub_tables([div])
+    tid, bodies = table["c"][0][0], table["c"][4]
+    assert tid == "table-3-1" and "levelled" in table["c"][0][1]
+    # A body for each category, its first row heading the group.
+    assert [len(b[3]) for b in bodies] == [6, 2]
+    rows = [row for b in bodies for row in b[3]]
+    labels = [row[1][0] for row in rows]
+    assert [c[0][1] for c in labels] == [["level-1"], ["level-2"], ["level-3"], ["level-3"],
+                                         ["level-2"], ["level-2"], ["level-1"], ["level-2"]]
+    assert [dict(c[0][2])["scope"] for c in labels] == [
+        "rowgroup", "row", "row", "row", "row", "row", "rowgroup", "row"]
+    # "Other" under "Composition" is heard with it and with its category,
+    # not as the category's own "Other".
+    other = rows[3]
+    assert words(other[1][0][4]) == "Other"
+    assert dict(other[1][1][0][2])["headers"] == (
+        f"{tid}-col-1-2 {tid}-row-1 {tid}-row-2 {tid}-row-4")
+    assert dict(other[1][0][0][2])["headers"] == f"{tid}-col-1-1 {tid}-row-1 {tid}-row-2"
+    assert dict(rows[5][1][1][0][2])["headers"] == f"{tid}-col-1-2 {tid}-row-1 {tid}-row-6"
+    assert [c[0][0] for c in table["c"][3][1][0][1]] == [f"{tid}-col-1-{k}" for k in (1, 2, 3)]
+    assert not [s for s in of_type(table, "Span") if any(
+        c.startswith("table-level") for c in s["c"][0][1])]
+
+
+@needs_pandoc
+def test_stacked_sub_rows_reach_the_epub(tmp_path):
+    _, div, _, _ = convert_table(stacked_table())
+    doc = {"pandoc-api-version": ib._pandoc_api(), "meta": {}, "blocks": [div]}
+    md = tmp_path / "t.md"
+    subprocess.run([ib.PANDOC, "-f", "json", "-t", "markdown-smart-simple_tables-multiline_tables",
+                    "-o", str(md)], input=json.dumps(doc).encode("utf-8"), check=True)
+    back = json.loads(subprocess.run([ib.PANDOC, str(md), "-f", "markdown-smart", "-t", "json"],
+                                     capture_output=True, check=True).stdout)
+    ib.epub_tables(back["blocks"])
+    html_out = subprocess.run([ib.PANDOC, "-f", "json", "-t", "html"],
+                              input=json.dumps(back).encode("utf-8"),
+                              capture_output=True, check=True).stdout.decode("utf-8")
+    assert html_out.count("<tbody>") == 2
+    assert ('<th id="table-3-1-row-4" class="level-3" '
+            'headers="table-3-1-col-1-1 table-3-1-row-1 table-3-1-row-2" scope="row">Other</th>'
+            in re.sub(r"\s+", " ", html_out))
+
+
+def test_a_caption_set_under_its_table_and_the_notes_around_it():
+    t = mk_table([marked_head("Course", "#R"), trow(1, "Editing", "28")], head=1)
+    paras = [para(BODY, t),
+             para(BODY, "* indicates a new course"),
+             para(BODY, "table 1: the data"),
+             para(BODY, ib.Run("1", SUP), " The number requiring one."),
+             para(BODY, "After.")]
+    blocks, report = convert(paras)
+    assert [b["t"] for b in blocks] == ["Div", "Para"]
+    table = of_type(blocks[0], "Table")[0]
+    assert words(table["c"][1][1]) == "table 1: the data" and table["c"][0][0] == "table-1"
+    assert [words(x) for x in divs(blocks[0], "table-notes")[0]["c"][1]] == [
+        "* indicates a new course", "1 The number requiring one."]
+    assert "Table “table 1: the data”: its caption is set under it; made its caption." in report
+
+
+def test_a_caption_between_two_tables_goes_where_the_book_sets_them():
+    t1 = mk_table([trow(0, "A", "B", heads=2), trow(1, "1", "2")], head=1)
+    t2 = mk_table([trow(0, "C", "D", heads=2), trow(1, "3", "4")], head=1)
+    # Design Discourse: each caption under its table.
+    blocks, _ = convert([para(BODY, t1), para(BODY, "figure 2a: one"),
+                         para(BODY, t2), para(BODY, "figure 2b: two")])
+    assert [words(t["c"][1][1]) for t in of_type(blocks, "Table")] == [
+        "figure 2a: one", "figure 2b: two"]
+    # A line naming the table after it, which has no caption under it, is
+    # not the first table's.
+    blocks, _ = convert([para(BODY, t1), para(BODY, "Table 2. Next"),
+                         para(BODY, t2), para(BODY, "More text.")])
+    assert [t["c"][1][1] for t in of_type(blocks, "Table")] == [[], []]
+
+
+def test_notes_in_a_frame_of_their_own_move_under_their_table():
+    t = mk_table([marked_head("Course", "#R", "#E"), trow(1, "Editing", "28", "27")], head=1)
+
+    def at(story, *items):
+        return replace(para(BODY, *items), story=story)
+
+    body = [at("ua", t), at("ua", "table 1: the data"), at("ua", ib.Run("2", SUP), " Electives."),
+            at("ub", "Next chapter."), at("uc", ib.Run("1", SUP), " Required.")]
+    report: list = []
+    out = ib._gather_notes(body, report)
+    assert [q.text() for q in out] == ["", "1 Required.", "table 1: the data", "2 Electives.",
+                                       "Next chapter."]
+    assert report == ["Note 1 to a table, set in a frame of its own, moved under it."]
+
+
+def test_a_line_print_sets_where_a_table_runs_on_is_left_out(tmp_path):
+    stories = [("ua", P(BODY, "Text.")), ("ub", P(BODY, "(more)"))]
+    book = ib.read_book(build_idml(tmp_path / "b.idml", stories))
+    assert [p.text() for p in book.body] == ["Text."]
+    assert ("“(more)”, which print sets where a table runs on to the next page, was left out."
+            in book.report)

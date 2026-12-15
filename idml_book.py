@@ -53,7 +53,7 @@ import unicodedata
 import urllib.parse
 import zipfile
 import xml.etree.ElementTree as ET
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
@@ -171,7 +171,7 @@ FRONT_HEADING = "Series and Copyright Information"
 
 _LOOK_KEYS = ("FontStyle", "Position", "Capitalization", "Underline", "StrikeThru",
               "BulletsAndNumberingListType", "NumberingExpression", "NumberingStartAt",
-              "NumberingContinue")
+              "NumberingContinue", "LeftIndent")
 _DROP = dict.fromkeys(map(ord, "\u00ad\u200b\u200c\u200d\ufeff\ufffc"), None)
 _SPACES = dict.fromkeys(map(ord, "\t\u2000\u2001\u2002\u2003\u2004\u2005\u2006"
                                  "\u2007\u2008\u2009\u200a\u205f\u3000"), " ")
@@ -261,6 +261,7 @@ class Para:
     items: list = field(default_factory=list)
     story: str = ""
     numbering: dict = field(default_factory=dict)
+    indent: float = 0.0     # its left indent, in points
 
     def text(self) -> str:
         return "".join(i.text for i in self.items if isinstance(i, Run))
@@ -391,6 +392,7 @@ class _Walker:
                 role = "ol" if shown_as == "NumberedList" else "ul"
                 self.pkg.listed[name] = self.pkg.listed.get(name, 0) + 1
             self.cur = Para(style=name, role=role, base=_look(pdict),
+                            indent=float(pdict.get("LeftIndent") or 0),
                             story=self.story,
                             numbering={k: v for k, v in pdict.items() if "Numbering" in k})
         return self.cur
@@ -614,12 +616,17 @@ def read_book(idml: Path, roles: Optional[Dict[str, str]] = None, title: str = "
         if len(story.paras) == 1 and _DOI.match(story.paras[0].text()):
             dois.append(story.paras[0])
             continue
+        if len(story.paras) == 1 and _RUNS_ON.fullmatch(_clean(text)):
+            report.append(f"“{_clean(text)}”, which print sets where a table runs on to the "
+                          f"next page, was left out.")
+            continue
         if not contents_seen:
             # Before the printed contents: a series page, a copyright page,
             # a dedication, set in a template that does not name them.
             front.extend(story.paras)
             continue
         body.extend(story.paras)
+    body = _gather_notes(body, report)
 
     # The DOI lines sit in frames of their own on each chapter's first page.
     # They are given to the chapters that open after the front matter, in
@@ -1086,7 +1093,7 @@ def _strip_typed(p: Para, mark: "re.Pattern") -> Optional[Para]:
             if not m:
                 return None
             items[k] = Run(x.text.lstrip()[m.end():], x.look, x.href)
-            return Para(p.style, p.role, p.base, items, p.story, p.numbering)
+            return replace(p, items=items)
     return None
 
 
@@ -1104,6 +1111,146 @@ def _header(level: int, inl: list, classes: list) -> dict:
 
 def _has_table(p: Para) -> bool:
     return any(isinstance(x, Table) for x in p.items)
+
+
+# A caption under a table names it; the roles a caption set there has in
+# the older templates (Design Discourse sets one in its epigraph source).
+_CAPTION_BELOW = re.compile(r"(?:table|figure|exhibit)\s+[\w.-]+\s*(?:[:.]|$)", re.I)
+_CAPTION_ROLES = ("p", "", "caption", "epigraph-source", "table-note")
+# A line print sets where a table runs on to the next page.
+_RUNS_ON = re.compile(r"\(?(?:more|continued|cont(?:inued|’d|'d)? on next page)\)?\.?", re.I)
+
+
+def _note_mark(p: Para) -> Optional[str]:
+    """The mark a note opens with, set as a superscript ("¹ The number of
+    …"), or None."""
+    first = next((x for x in p.items if isinstance(x, Run) and x.text.strip()), None)
+    return first.text.strip() if first is not None and first.look[3] else None
+
+
+def _table_marks(t: Table) -> set:
+    """The note marks set as superscripts in a table's cells."""
+    return {x.text.strip() for q in walk_paras(t.paras()) for x in q.items
+            if isinstance(x, Run) and x.look[3] and x.text.strip()}
+
+
+def _gather_notes(body: List[Para], report: List[str]) -> List[Para]:
+    """Notes to a table that print sets in a frame of their own, which the
+    reading order puts somewhere else, moved under the table: a story
+    whose every paragraph is a note keyed to a mark in the table that no
+    note near it has."""
+    i = 0
+    while i < len(body):
+        p = body[i]
+        marks = set().union(*(_table_marks(x) for x in p.items if isinstance(x, Table)))
+        missing = marks - {_note_mark(q) for q in body[i + 1:i + 8] if q.story == p.story}
+        j = i + 1
+        while missing and j < min(len(body), i + 400):
+            k = j
+            while k < len(body) and body[k].story == body[j].story:
+                k += 1
+            found = [_note_mark(q) for q in body[j:k]]
+            if body[j].story != p.story and all(m in missing for m in found):
+                body = body[:i + 1] + body[j:k] + body[i + 1:j] + body[k:]
+                report.append(f"Note{'s' if len(found) > 1 else ''} {', '.join(found)} to a table, "
+                              f"set in a frame of {'their' if len(found) > 1 else 'its'} own, "
+                              f"moved under it.")
+                break
+            j = k
+        i += 1
+    return body
+
+
+def _split_at_tabs(p: Para) -> List[Para]:
+    """`p` cut wherever a tab stands between two pieces of its text."""
+    pieces: List[list] = [[]]
+    for x in p.items:
+        if isinstance(x, Run) and "\t" in x.text:
+            for k, part in enumerate(re.split(r"\t+", x.text)):
+                if k:
+                    pieces.append([])
+                if part:
+                    pieces[-1].append(Run(part, x.look, x.href))
+        else:
+            pieces[-1].append(x)
+    return [replace(p, items=items) for items in pieces]
+
+
+def _lines(c: Cell, at_tabs: bool) -> List[Para]:
+    """A cell's printed lines: its paragraphs with text in them, or with
+    `at_tabs`, each piece of text a tab sets apart. A page start on a line
+    with no text goes with the next line."""
+    out: List[Para] = []
+    held: list = []
+    for p in c.paras:
+        for q in (_split_at_tabs(p) if at_tabs else [p]):
+            if q.empty():
+                held += [x for x in q.items if isinstance(x, Marker)]
+                continue
+            out.append(replace(q, items=held + q.items) if held else q)
+            held = []
+    if held and out:
+        out[-1] = replace(out[-1], items=out[-1].items + held)
+    return out
+
+
+# In a table that stacks its sub-rows as lines in each cell: a line of a
+# cell of figures (a count, a percentage, a sum, a dash for none), and
+# the longest line of a row's label.
+_FIGURE_LINE = re.compile(r"\(?[-–—+±]?[$€£]?\s?\d[\d.,]*\s?%?\)?|[-–—]+|n/?a", re.I)
+_STACK_LABEL = 100
+
+
+def unstack(t: Table) -> Tuple[Table, Dict[int, int], int]:
+    """A table that sets its sub-rows as lines stacked in each cell of one
+    row (older templates: a category, then the courses under it, each
+    line's figures in the cells beside it), made one row per line.
+
+    A row is split where every cell holds the same number of lines, two or
+    more, and every cell but the label's holds figures. Where the labels alone
+    do not agree, a label that a tab sets on a second line is taken as two
+    lines. Returns the table, the level of each row (1 for a row's first
+    line; below it, deeper for each further indent of the label), and the
+    number of rows split. A table with none split comes back as it was.
+    """
+    grid = t.grid()
+    n = len(grid)
+    plan: Dict[int, List[List[Para]]] = {}
+    for r in range(t.header_rows, n - t.footer_rows):
+        row = grid[r]
+        if not row or any(c.rows > 1 or c.cols > 1 for c in row) or any(
+                _has_table(q) for c in row for q in c.paras):
+            continue
+        for at_tabs in (False, True):
+            lines = [_lines(c, at_tabs) for c in row]
+            k = len(lines[0])
+            if k >= 2 and len(row) >= 2 and all(len(l) == k for l in lines) and all(
+                    len(_clean(q.text())) <= _STACK_LABEL if j == 0
+                    else _FIGURE_LINE.fullmatch(_clean(q.text()))
+                    for j, l in enumerate(lines) for q in l):
+                plan[r] = lines
+                break
+    if not plan:
+        return t, {}, 0
+    sub = sorted({l[0][m].indent for l in plan.values() for m in range(1, len(l[0]))})
+    cells: List[Cell] = []
+    levels: Dict[int, int] = {}
+    at = 0
+    for r, row in enumerate(grid):
+        if r in plan:
+            lines = plan[r]
+            for m in range(len(lines[0])):
+                for c, l in zip(row, lines):
+                    cells.append(Cell(at + m, c.col, 1, 1, [l[m]], c.style))
+                levels[at + m] = 1 if m == 0 else 2 + sub.index(lines[0][m].indent)
+            at += len(lines[0])
+        else:
+            for c in row:
+                cells.append(replace(c, row=at))
+            if t.header_rows <= r < n - t.footer_rows:
+                levels[at] = 1
+            at += 1
+    return replace(t, row_count=at, cells=cells), levels, len(plan)
 
 
 class Converter:
@@ -1198,6 +1345,9 @@ class Converter:
                        and not _has_table(paras[i + 1])):
                     i += 1
                     notes.append(paras[i])
+                below = self.caption_below(paras, i, p) if caption is None and not notes else None
+                if below:
+                    caption, notes, i = below
                 out.extend(self.table_para(p, caption, notes))
                 i += 1
                 continue
@@ -1314,7 +1464,7 @@ class Converter:
                 while i < len(paras) and paras[i].role.startswith("sms-"):
                     q = paras[i]
                     if held and q.role != "sms-name":
-                        q = Para(q.style, q.role, q.base, held + q.items, q.story, q.numbering)
+                        q = replace(q, items=held + q.items)
                         held = []
                     if q.role == "sms-name":
                         sender = _clean(q.text())
@@ -1380,6 +1530,43 @@ class Converter:
                                            f"was left out.")
             i += 1
         return out
+
+    def caption_below(self, paras: List[Para], i: int, p: Para, peek: bool = False):
+        """A caption set under its table, as older templates do: the line
+        that names the table ("table 1: the data …", "Figure 2a. …"), after
+        at most two short lines (its notes). Notes keyed to the table's
+        marks that follow the caption are its notes too. Returns (caption,
+        notes, index of the last of them), or None."""
+        marks = set().union(*(_table_marks(x) for x in p.items if isinstance(x, Table)))
+        between: List[Para] = []
+        j = i + 1
+        while j < len(paras) and len(between) <= 2:
+            q = paras[j]
+            text = _clean(q.text())
+            if (q.empty() or _has_table(q) or q.role not in _CAPTION_ROLES
+                    or any(isinstance(x, Picture) for x in q.items)):
+                return None
+            if _CAPTION_BELOW.match(text) and len(text) <= 200:
+                nxt = paras[j + 1] if j + 1 < len(paras) else None
+                if nxt is not None and any(isinstance(x, Picture) for x in nxt.items):
+                    return None                 # a figure's caption
+                if nxt is not None and _has_table(nxt) and (
+                        peek or not self.caption_below(paras, j + 1, nxt, peek=True)):
+                    return None                 # the title of the table after it
+                notes = list(between)
+                while (j + 1 < len(paras) and marks
+                       and _note_mark(paras[j + 1]) in marks):
+                    j += 1
+                    notes.append(paras[j])
+                if not peek:
+                    self.report.append(f"Table “{text[:60]}”: its caption is set under it; "
+                                       f"made its caption.")
+                return q, notes, j
+            if len(text) > 120:
+                return None
+            between.append(q)
+            j += 1
+        return None
 
     def list_blocks(self, paras: List[Para], i: int) -> Tuple[list, int]:
         """The list that starts at `paras[i]`, and the index after it. Items
@@ -1513,14 +1700,21 @@ class Converter:
         back to them. A row of the body set as a header is the head of the
         rows under it, and is marked so with a `table-section` span.
         """
-        grid = t.grid()
-        n = len(grid)
         if caption is not None:
             name = f"“{_clean(caption.text())[:60]}”"
         else:
-            first = next((_clean(q.text()) for row in grid for c in row for q in c.paras
+            first = next((_clean(q.text()) for row in t.grid() for c in row for q in c.paras
                           if q.text().strip()), "")
             name = f"starting “{first[:40]}”"
+        before = t.row_count
+        t, levels, split = unstack(t)
+        if split:
+            self.report.append(
+                f"Table {name}: {split} row{'s' if split > 1 else ''} stack{'' if split > 1 else 's'} "
+                f"{'their' if split > 1 else 'its'} sub-rows as lines in each cell; made one row "
+                f"per line ({before} rows became {t.row_count}), with the indents as levels.")
+        grid = t.grid()
+        n = len(grid)
 
         def head_cell(c: Cell) -> bool:
             filled = [q for q in c.paras if not q.empty()]
@@ -1576,13 +1770,15 @@ class Converter:
         plain = [r for r in body if r not in sections and grid[r]]
         row_heads = bool(plain) and all(grid[r][0].col == 0 and head_cell(grid[r][0])
                                         for r in plain)
+        # A table of stacked sub-rows names its rows in its first column.
+        row_heads = row_heads or bool(split)
         if not head and not row_heads:
             self.report.append(f"Table {name} has no header row: check whether its first row "
                                f"or column should be one.")
 
         def row(r: int) -> list:
             cells, marked = [], r not in sections
-            for c in grid[r]:
+            for k, c in enumerate(grid[r]):
                 blocks = self.blocks(c.paras)
                 if len(blocks) == 1 and blocks[0]["t"] == "Para":
                     blocks = [{"t": "Plain", "c": blocks[0]["c"]}]
@@ -1591,6 +1787,12 @@ class Converter:
                         b["c"] = [{"t": "Span", "c": [["", ["table-section"], []], b["c"]]}]
                         marked = True
                         break
+                if (k == 0 and r in levels and head <= r < n - foot and blocks
+                        and blocks[0]["t"] in ("Plain", "Para")):
+                    # The row's level, for epub_tables to make the label
+                    # head its row and the rows under it.
+                    blocks[0]["c"] = [{"t": "Span", "c": [["", [f"table-level-{levels[r]}"], []],
+                                                          blocks[0]["c"]]}]
                 cells.append([["", [], []], {"t": "AlignDefault"}, c.rows, c.cols, blocks])
             return [["", [], []], cells]
 
@@ -1598,7 +1800,7 @@ class Converter:
         cap: list = []
         if caption is not None:
             cap = [{"t": "Plain", "c": self.inlines(caption)}]
-            m = re.match(r"Table\s+([A-Z]?\d+(?:\.\d+)*)", _clean(caption.text()))
+            m = re.match(r"Table\s+([A-Z]?\d+(?:\.\d+)*)", _clean(caption.text()), re.I)
             if m:
                 tid = self.unique("table-" + m.group(1).lower().replace(".", "-"))
         attr = ["", [], []]
@@ -1861,10 +2063,19 @@ def epub_tables(node) -> None:
     - Each header cell gets a scope saying what it heads: its column
       (`col`, or `colgroup` where it spans several), its group of rows
       (`rowgroup`) or its row (`row`).
+    - Rows marked with a level (`table-level-N`: sub-rows that print
+      stacked in one row) are grouped under each first-level row, and
+      every cell names all its headers, the rows above its own included,
+      so "Other" under "Title Software" is heard as that and not as the
+      "Other" of the group. The level is a class on the row's label.
     """
+    _tables(node, [0])
+
+
+def _tables(node, count: list) -> None:
     if isinstance(node, list):
         for x in node:
-            epub_tables(x)
+            _tables(x, count)
         return
     if not isinstance(node, dict):
         return
@@ -1872,8 +2083,9 @@ def epub_tables(node) -> None:
         kv = dict(node["c"][0][2])
         for b in node["c"][1]:
             if b.get("t") == "Table":
-                _restore_table(b, kv)
-    epub_tables(node.get("c"))
+                count[0] += 1
+                _restore_table(b, kv, count[0])
+    _tables(node.get("c"), count)
 
 
 def _section_row(row: list) -> bool:
@@ -1893,7 +2105,58 @@ def _scope(cell: list, scope: str) -> None:
     cell[0] = [cell[0][0], cell[0][1], attrs + [["scope", scope]]]
 
 
-def _restore_table(t: dict, kv: dict) -> None:
+def _row_level(row: list) -> int:
+    """A row's level as Converter.table marked it, or 0; the mark is taken
+    off."""
+    if not row[1] or not row[1][0][4]:
+        return 0
+    b = row[1][0][4][0]
+    if b["t"] in ("Plain", "Para") and b["c"] and b["c"][0]["t"] == "Span":
+        mark = [c for c in b["c"][0]["c"][0][1] if c.startswith("table-level-")]
+        if mark:
+            b["c"] = b["c"][0]["c"][1] + b["c"][1:]
+            return int(mark[0].rsplit("-", 1)[1])
+    return 0
+
+
+def _levelled(prefix: str, head: list, bodies: list, row_heads: int) -> Optional[list]:
+    """The bodies regrouped by level, with ids and headers (see
+    `epub_tables`), or None where no row is marked with a level."""
+    rows = [(battr, row, _row_level(row)) for battr, _, ihead, rs in bodies
+            for row in ihead + rs]
+    if not any(lv for _, _, lv in rows):
+        return None
+    cols: Dict[int, List[str]] = {}
+    for r, row in enumerate(head[1]):
+        j = 0
+        for k, cell in enumerate(row[1]):
+            cid = f"{prefix}-col-{r + 1}-{k + 1}"
+            cell[0] = [cid, cell[0][1], cell[0][2]]
+            for jj in range(j, j + cell[3]):
+                cols.setdefault(jj, []).append(cid)
+            j += cell[3]
+    out: list = []
+    above: List[str] = []
+    for k, (battr, row, lv) in enumerate(rows):
+        lv = lv or 1
+        if lv == 1 or not out:
+            out.append([battr, row_heads, [], []])
+        out[-1][3].append(row)
+        rid = f"{prefix}-row-{k + 1}"
+        above = above[:lv - 1] + [rid]
+        first = row[1][0]
+        first[0] = [rid, first[0][1] + [f"level-{lv}"], first[0][2]]
+        j = 0
+        for c, cell in enumerate(row[1]):
+            ids = cols.get(j, []) + (above[:-1] if c == 0 else above)
+            if ids:
+                cell[0] = [cell[0][0], cell[0][1],
+                           [a for a in cell[0][2] if a[0] != "headers"] + [["headers", " ".join(ids)]]]
+            j += cell[3]
+    return out
+
+
+def _restore_table(t: dict, kv: dict, number: int = 0) -> None:
     attr, caption, specs, head, bodies, foot = t["c"]
     widths = kv.get("widths", "").split()
     if len(widths) == len(specs):
@@ -1914,6 +2177,10 @@ def _restore_table(t: dict, kv: dict) -> None:
                     out.append(cur)
                 cur[3].append(row)
     out = out or bodies
+    levelled = _levelled(attr[0] or f"t{number}", head, out, row_heads)
+    if levelled:
+        out = levelled
+        attr = [attr[0], attr[1] + ["levelled"], attr[2]]
     for row in head[1]:
         for cell in row[1]:
             _scope(cell, "colgroup" if cell[3] > 1 else "col")
@@ -1921,9 +2188,9 @@ def _restore_table(t: dict, kv: dict) -> None:
         for row in body[2]:
             for cell in row[1]:
                 _scope(cell, "rowgroup")
-        for row in body[3]:
+        for k, row in enumerate(body[3]):
             for cell in row[1][:body[1]]:
-                _scope(cell, "row")
+                _scope(cell, "rowgroup" if levelled and k == 0 else "row")
     t["c"] = [attr, caption, specs, head, out, foot]
 
 
