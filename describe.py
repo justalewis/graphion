@@ -75,10 +75,20 @@ class Figure:
     of_text: bool
     essential: bool
     exists: bool
+    has_proposal: bool = False
 
     @property
     def owed(self) -> bool:
         return self.state in lint.OWED
+
+    @property
+    def proposed(self) -> bool:
+        """A proposed description is sitting in `_proposed_alt_text/`,
+        awaiting human review. The figure is still `owed` until someone
+        accepts the proposal — a proposal is a candidate, not a saved
+        description. Used by the review UI to flag figures that have
+        something to look at before they have something to publish."""
+        return self.has_proposal
 
     @property
     def label(self) -> str:
@@ -303,6 +313,7 @@ def figures_in(article: dict, fm: dict, body: str) -> List[Figure]:
             of_text=name in listed,
             essential=name in essential,
             exists=bool(apath) and (apath / src).exists(),
+            has_proposal=bool(apath) and has_proposed(apath, name),
         ))
     return out
 
@@ -456,3 +467,181 @@ def record_images_of_text(
     if changed:
         conversion.write_article_metadata(article_path, fm, body)
     return kept
+
+
+# ---------------------------------------------------------------------
+# Proposed-alt-text queue (§7.4 of SESSION_HANDOFF.md)
+#
+# An AI-generated description lands in `_proposed_alt_text/{name}.json`
+# beside the article, NOT in `article.md`. A human reviewer either
+# accepts (moved into article.md via write_description), revises
+# (proposal text replaced, still awaiting), or rejects (file deleted,
+# figure stays owed). Nothing here writes to article.md until a human
+# accepts. That separation is the whole point: 833 AI-generated
+# descriptions need a human pass, and the queue is where that pass
+# lives.
+#
+# JSON is the storage format rather than YAML or plain text so a batch
+# run can record what model wrote the proposal, what it cost, and what
+# context fed the prompt, alongside the description itself — the receipt
+# an auditor would want next to the alt text.
+# ---------------------------------------------------------------------
+
+PROPOSED_DIR = "_proposed_alt_text"
+
+
+def _proposal_path(article_path: Path, name: str) -> Path:
+    """Where the JSON for one figure's proposal lives. `name` is the
+    image's basename, not a full path — the directory is flat."""
+    return Path(article_path) / PROPOSED_DIR / f"{Path(name).name}.json"
+
+
+def has_proposed(article_path: Path, name: str) -> bool:
+    """True when a proposal is waiting for this figure. Called from
+    `figures_in` on every figure, so it must be cheap: a stat call,
+    no JSON parse."""
+    return _proposal_path(article_path, name).exists()
+
+
+def write_proposed(article_path: Path,
+                   name: str,
+                   description: str,
+                   *,
+                   long_desc: Optional[str] = None,
+                   model: str = "",
+                   cost_log_id: Optional[int] = None,
+                   context: Optional[dict] = None,
+                   metadata: Optional[dict] = None) -> Path:
+    """Write one AI-generated proposal to the review queue. Overwrites
+    any existing proposal for the same figure — the batch runner calls
+    this with the latest model output, and a rerun should replace the
+    prior attempt rather than accumulate every try. Returns the path
+    the proposal landed at, which is what the review UI links to.
+
+    `context` is the §7.1 gather() output; preserving it next to the
+    description lets a reviewer see what the model saw.
+    `cost_log_id` is the row id from `cost_log.log_call()`, so a
+    proposal can be traced to its receipt without a query.
+    """
+    import json
+
+    path = _proposal_path(article_path, name)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    payload = {
+        "name": Path(name).name,
+        "description": description,
+        "long_description": long_desc or "",
+        "model": model,
+        "cost_log_id": cost_log_id,
+        "created_at": _utc_now(),
+        "context": context or {},
+    }
+    if metadata:
+        payload["metadata"] = metadata
+    path.write_text(
+        json.dumps(payload, indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
+    return path
+
+
+def read_proposed(article_path: Path, name: str) -> Optional[dict]:
+    """The proposal dict, or None where none exists or the JSON is
+    unreadable. Doesn't raise on malformed JSON — a corrupt file
+    reads as "no proposal," which is the state the batch runner's
+    resume logic treats as "generate again."
+    """
+    import json
+
+    path = _proposal_path(article_path, name)
+    if not path.exists():
+        return None
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+
+
+def list_proposed(article_path: Path) -> List[dict]:
+    """Every proposal for one article, in filename order. Returns an
+    empty list where no `_proposed_alt_text/` directory exists — the
+    common case for articles nobody has run through the pipeline yet.
+    """
+    directory = Path(article_path) / PROPOSED_DIR
+    if not directory.is_dir():
+        return []
+    out = []
+    for path in sorted(directory.glob("*.json")):
+        try:
+            import json
+            out.append(json.loads(path.read_text(encoding="utf-8")))
+        except Exception:
+            continue
+    return out
+
+
+def accept_proposed(article_path: Path, name: str) -> int:
+    """Move a proposal into the article's body. Reads the proposal,
+    calls `write_description` to splice it into every `![](name)`
+    image, then deletes the proposal file. Returns how many images
+    changed, zero where no proposal existed or the description was
+    already there.
+    """
+    proposal = read_proposed(article_path, name)
+    if proposal is None:
+        return 0
+    description = proposal.get("description") or ""
+    if not description.strip():
+        # An empty-description proposal is a bug on the write side;
+        # delete it rather than clearing a figure's description with
+        # it, so the queue doesn't advance on a no-op.
+        _proposal_path(article_path, name).unlink()
+        return 0
+    changed = write_description(article_path, name, description)
+    _proposal_path(article_path, name).unlink()
+    return changed
+
+
+def revise_proposed(article_path: Path, name: str,
+                    new_text: str,
+                    *, long_desc: Optional[str] = None) -> Optional[Path]:
+    """Replace the description text in an existing proposal with a
+    human edit. The rest of the proposal's record — model, context,
+    cost-log link — stays, so the receipt still ties back to the
+    original call. Returns the path, or None where the proposal
+    wasn't there to revise.
+    """
+    import json
+
+    existing = read_proposed(article_path, name)
+    if existing is None:
+        return None
+    existing["description"] = new_text
+    if long_desc is not None:
+        existing["long_description"] = long_desc
+    existing["revised_at"] = _utc_now()
+    path = _proposal_path(article_path, name)
+    path.write_text(
+        json.dumps(existing, indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
+    return path
+
+
+def reject_proposed(article_path: Path, name: str) -> bool:
+    """Delete one proposal. The figure stays owed a description.
+    Returns True where there was a proposal to delete, False
+    otherwise.
+    """
+    path = _proposal_path(article_path, name)
+    if not path.exists():
+        return False
+    path.unlink()
+    return True
+
+
+def _utc_now() -> str:
+    """"YYYY-MM-DDTHH:MM:SSZ" — matches cost_log's timestamp shape so
+    the two kinds of record can be joined by a human reading them."""
+    from datetime import datetime, timezone
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")

@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-18
 **Written for:** a fresh Claude session picking up the Perspectives on Writing alt-text build
-**Status at handoff:** pilot complete and shipped to Mike Palmquist; budget proposal in review; batch-export script + directions sent; **alt-text pipeline foundations (§7.1 context, §7.2 format bridge, §7.6 cost log) are built and tested**; VPAT 2.5 export and language-of-parts check are done (see §13). Still gated on Mike's budget signoff + the Links folder: the API call (§7.3), review queue (§7.4), batch runner (§7.5), prompt caching (§7.7), and model routing (§7.8).
+**Status at handoff:** pilot complete and shipped to Mike Palmquist; budget proposal in review; batch-export script + directions sent; **alt-text pipeline foundations (§7.1 context, §7.2 format bridge, §7.4 review queue, §7.6 cost log) are built and tested**; VPAT 2.5 export and language-of-parts check are done (see §13). Still gated on Mike's budget signoff + the Links folder: the API call (§7.3), batch runner (§7.5), prompt caching (§7.7), and model routing (§7.8).
 
 ---
 
@@ -146,9 +146,13 @@ def to_vision_ready(image_path: Path, cache_dir: Path) -> Optional[Path]
 
 **Prompt note:** use `response_format` with a JSON schema if the API supports it in the current version of the Python SDK, else parse structured output from a `<figure_description>` XML block in the response.
 
-### 7.4 Review queue (no API cost)
+### 7.4 Review queue (no API cost) — **BUILT** (commit forthcoming)
 
-**File:** extend `describe.py`.
+**File:** extended `describe.py` + 20 tests in `tests/test_proposed_alt_text.py`.
+
+**What landed:** `write_proposed`, `read_proposed`, `list_proposed`, `has_proposed`, `accept_proposed`, `revise_proposed`, `reject_proposed`, all keyed on `(article_path, name)`. Storage is one JSON per proposal at `{article_path}/_proposed_alt_text/{name}.json`, carrying the description + long_description + model + cost_log_id + context + timestamps. Accept moves the description into `article.md` via the existing `write_description` and deletes the JSON; revise replaces the text and preserves the receipt; reject deletes the file and leaves the figure owed. `Figure` gains a `has_proposal: bool` field (and a `proposed` property alias) set by `figures_in` so the review UI can flag "something to look at" without reading the file.
+
+**Original spec:** extend `describe.py`.
 
 **Behavior:**
 - Add a `proposed` state to `Figure` (alongside the existing has-description / owes-description states)
@@ -345,7 +349,7 @@ pa11y runs at its default `WCAG2AA` standard (no `--standard` flag in `validator
 
 1. ✅ VPAT 2.5 export (item 8) — DONE.
 2. ✅ Language of parts (item 1) — DONE.
-3. Finish the alt-text pipeline (§7) — foundations built; still need §7.3 API call (prompt-design round-trip with Justin first), §7.4 review queue, §7.5 batch runner, §7.7 caching, §7.8 routing. Gated on Mike's budget signoff + Links folder.
+3. Finish the alt-text pipeline (§7) — foundations built (§7.1 context, §7.2 format bridge, §7.4 review queue, §7.6 cost log); still need §7.3 API call (prompt-design round-trip with Justin first), §7.5 batch runner, §7.7 caching, §7.8 routing. Gated on Mike's budget signoff + Links folder.
 4. Public conformance dashboard (item 9) — recordkeeping surface for Title II.
 5. Reflow + text-spacing (items 3, 4) — Playwright steps, shared build.
 6. PDF reading-order verification (item 2).
