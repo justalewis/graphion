@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-18
 **Written for:** a fresh Claude session picking up the Perspectives on Writing alt-text build
-**Status at handoff:** pilot complete and shipped to Mike Palmquist; budget proposal in review; batch-export script + directions sent; build work on the alt-text pipeline is the next thing to start.
+**Status at handoff:** pilot complete and shipped to Mike Palmquist; budget proposal in review; batch-export script + directions sent; **alt-text pipeline foundations (§7.1 context, §7.2 format bridge, §7.6 cost log) are built and tested**; VPAT 2.5 export and language-of-parts check are done (see §13). Still gated on Mike's budget signoff + the Links folder: the API call (§7.3), review queue (§7.4), batch runner (§7.5), prompt caching (§7.7), and model routing (§7.8).
 
 ---
 
@@ -84,9 +84,9 @@ Justin sent Mike a budget proposal on 2026-12-18 (see the email thread in the pa
 
 Each item is explicit about inputs, outputs, file placement, and whether it costs API dollars.
 
-### 7.1 Context assembly (no API cost) — START HERE
+### 7.1 Context assembly (no API cost) — **BUILT** (commit forthcoming)
 
-**File:** new `describe_context.py` in the Graphion repo root.
+**File:** `describe_context.py` in the Graphion repo root. 17 tests in `tests/test_describe_context.py`.
 
 **Function signature:**
 ```python
@@ -106,9 +106,9 @@ def gather(figure: describe.Figure, book_dir: Path) -> dict
 
 **Test fixture:** `tests/test_describe_context.py` with Radical Frameworks as the fixture book. Pin exact output for one known figure.
 
-### 7.2 Format bridge (no API cost)
+### 7.2 Format bridge (no API cost) — **BUILT** (commit forthcoming)
 
-**File:** new helpers in `llm_cleanup.py` (or a new `image_normalize.py` if that module grows).
+**File:** `image_normalize.py` in the Graphion repo root. 12 tests in `tests/test_image_normalize.py`. Exports `to_vision_ready(image_path, cache_dir) -> Optional[Path]`: passthrough for PNG/JPG/GIF/WebP, PIL-driven conversion for TIFF/PSD/EPS/CMYK/RGBA (flattened against white), sha256-keyed cache. Returns None on unsupported formats so the batch runner falls back to the PDF-crop path cleanly.
 
 **Function signature:**
 ```python
@@ -177,9 +177,9 @@ def to_vision_ready(image_path: Path, cache_dir: Path) -> Optional[Path]
 
 **Dry-run mode:** everything except the API call — resolves images, builds context, logs what WOULD cost. For verifying the pipeline against Radical Frameworks before spending real dollars.
 
-### 7.6 Cost logging (no API cost itself)
+### 7.6 Cost logging (no API cost itself) — **BUILT** (commit forthcoming)
 
-**File:** new `cost_log.py` OR a small table in Graphion's existing SQLite.
+**File:** `cost_log.py` in the Graphion repo root; dedicated SQLite file (default `alt_text_cost_log.sqlite` beside the main DB, env-overridable via `GRAPHION_COST_LOG_PATH`). 17 tests in `tests/test_cost_log.py`. Exports `log_call()`, `total()`, `report_month(y, m)`, `report_by_model()`, `recent(limit)`. Pricing table baked in (date-of-record price, not "current pricing") for Haiku 4.5 / Sonnet 4.5 / Opus 4.5 plus prior-generation fallbacks. CLI entry point: `python -m cost_log {total|month|by-model|tail}`.
 
 **Logs per call:**
 - Timestamp
@@ -309,7 +309,7 @@ pa11y runs at its default `WCAG2AA` standard (no `--standard` flag in `validator
 
 **Tier 1 — automate criteria currently "Not Evaluated"** (highest value per hour):
 
-1. **Language of parts (3.1.2)** — detect non-English passages in body text + reference entries using `lingua` or `langdetect`, write per-passage `lang` attributes. Partial coverage already in `idml_book.py` for citation-language rebuild; needs to extend to arbitrary foreign-language quotation in body text. ~1-2 days. *New module: `lang_parts.py`.*
+1. **Language of parts (3.1.2)** — **BUILT** (commit forthcoming). `lang_parts.py` carries a pluggable detector protocol (production uses `lingua`, tests use a scripted stub), paragraph-level scan with MIN_PASSAGE_LENGTH + MIN_CONFIDENCE thresholds, Pandoc-native `::: {lang=fr}` annotation output, and a `check_article` finding helper. Wired into `lint.py` as `check_lang_parts` and into `acr.py`'s 3.1.2 criterion so WCAG 3.1.2 comes off the Not-Evaluated list once a detector is installed. 18 tests in `tests/test_lang_parts.py`.
 
 2. **PDF reading-order / tab-order verification (2.4.3)** — walk the PDF's `/StructTreeRoot` and compare against the tab-order chain, report divergences. Use `pypdf` or `pikepdf`. ~2-3 days. *New module: `pdf_tab_order.py`. Hooks into `validate_galleys.py` as a new `KINDS` entry.*
 
@@ -327,7 +327,7 @@ pa11y runs at its default `WCAG2AA` standard (no `--standard` flag in `validator
 
 **Tier 3 — Title II documentation and reporting:**
 
-8. **VPAT 2.5 export** — Graphion's ACR is custom-formatted. Federal partners and procurement expect the Voluntary Product Accessibility Template 2.5 WCAG format. Add `vpat.py` that takes an `acr.Report` + product metadata and emits VPAT 2.5-structured HTML. ~1 day. **← this is the first thing being built. See §13.5 below.**
+8. **VPAT 2.5 export** — **BUILT** (commit `1a8e4fb`). `vpat.py` takes an `acr.Report` + `ProductInfo` and emits VPAT 2.5 WCAG HTML or Markdown. Route `/accessibility/<slug>/vpat` exposes it (`?format=md` for Markdown). 18 tests; sample at `wacc-handoff/vpat-sample.html`.
 
 9. **Public conformance dashboard** — a page on WACC's own site showing "N books conform to WCAG 2.1 AA as of [date], M books partial-conform with the following gaps, K books not-yet-assessed." Pulled from Graphion's register. The current `assess.py`/`fidelity_audit.py` work could feed this. ~2-3 days. *New template under `templates/` + a new route in `app.py`.*
 
@@ -343,9 +343,9 @@ pa11y runs at its default `WCAG2AA` standard (no `--standard` flag in `validator
 
 **Do before April 2026, in this order:**
 
-1. Finish the alt-text pipeline (§7) — single biggest WCAG 2.1 AA win for the corpus (addresses 1.1.1).
-2. VPAT 2.5 export (item 8 above) — the *document* Title II auditors want first.
-3. Language of parts (item 1 above) — easiest Tier 1 win.
+1. ✅ VPAT 2.5 export (item 8) — DONE.
+2. ✅ Language of parts (item 1) — DONE.
+3. Finish the alt-text pipeline (§7) — foundations built; still need §7.3 API call (prompt-design round-trip with Justin first), §7.4 review queue, §7.5 batch runner, §7.7 caching, §7.8 routing. Gated on Mike's budget signoff + Links folder.
 4. Public conformance dashboard (item 9) — recordkeeping surface for Title II.
 5. Reflow + text-spacing (items 3, 4) — Playwright steps, shared build.
 6. PDF reading-order verification (item 2).

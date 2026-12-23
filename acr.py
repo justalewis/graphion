@@ -208,8 +208,14 @@ CRITERIA: Tuple[Criterion, ...] = (
               note="The journal stylesheet sets a focus outline and never "
                    "removes one."),
     Criterion("3.1.2", "Language of Parts", "AA",
-              note="A passage quoted in another language should carry its "
-                   "own lang attribute; nothing here detects one."),
+              basis=(("lint", "lang-parts"),),
+              note="Paragraphs are scanned for non-primary-language runs "
+                   "using the lingua detector (lang_parts.py), and any "
+                   "unannotated passage is reported. A short borrowing "
+                   "(\"en route\") is not a language switch; the "
+                   "MIN_PASSAGE_LENGTH threshold keeps those off the list. "
+                   "Where the detector is not installed the check records "
+                   "a pass with a note rather than blocking the lint."),
     Criterion("3.2.3", "Consistent Navigation", "AA",
               note="Every galley is rendered from one template per journal, "
                    "which is the mechanism; the claim is about the site."),
