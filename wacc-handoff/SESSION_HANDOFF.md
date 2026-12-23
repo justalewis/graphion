@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-18
 **Written for:** a fresh Claude session picking up the Perspectives on Writing alt-text build
-**Status at handoff:** pilot complete and shipped to Mike Palmquist; budget proposal in review; batch-export script + directions sent; **alt-text pipeline foundations (§7.1 context, §7.2 format bridge, §7.4 review queue, §7.6 cost log) are built and tested**; VPAT 2.5 export and language-of-parts check are done (see §13). Still gated on Mike's budget signoff + the Links folder: the API call (§7.3), batch runner (§7.5), prompt caching (§7.7), and model routing (§7.8).
+**Status at handoff:** pilot complete and shipped to Mike Palmquist; budget proposal in review; batch-export script + directions sent; **alt-text pipeline foundations (§7.1 context, §7.2 format bridge, §7.4 review queue, §7.6 cost log) are built and tested; §7.5 batch runner is scaffolded with working dry-run mode; §7.3 prompt design is drafted in wacc-handoff/PROMPT_DESIGN.md awaiting Justin's review**; VPAT 2.5 export and language-of-parts check are done (see §13). Still gated on Mike's budget signoff + the Links folder + Justin's prompt-design signoff: the live API call (§7.3), §7.7 caching, and §7.8 routing.
 
 ---
 
@@ -163,9 +163,15 @@ def to_vision_ready(image_path: Path, cache_dir: Path) -> Optional[Path]
 
 **Why:** 833 AI-generated descriptions need at minimum a spot-check pass. The queue is the natural review surface — Justin's description-writing page already renders the queue.
 
-### 7.5 Batch runner + resume (API cost = the full run)
+### 7.5 Batch runner + resume (API cost = the full run) — **SCAFFOLDED** (commit forthcoming)
 
-**File:** new `batch_alt_text.py` in the Graphion repo root. CLI, invokable as `python -m batch_alt_text --book <path> [--limit N] [--dry-run]`.
+**Files:** `alt_text.py` (per-figure entry point) + `batch_alt_text.py` (CLI) in the Graphion repo root. 18 tests across `tests/test_alt_text.py` + `tests/test_batch_alt_text.py`.
+
+**What works today:** `python -m batch_alt_text --book <path> --dry-run` walks every figure under a book directory, resolves it via the Links/-preferred then PDF-crop-fallback path, pushes it through §7.2's format bridge, gathers §7.1 context, and emits a Markdown summary with per-figure token + cost estimates. Resume behavior is live: figures with an existing `_proposed_alt_text/` entry are skipped. Error states (missing image, corrupt source, unsupported format) are reported, not crashed-on.
+
+**What's deliberately stubbed:** `alt_text.describe_figure(..., dry_run=False)` raises NotImplementedError pointing at `wacc-handoff/PROMPT_DESIGN.md`. The gate is intentional — live mode doesn't ship until the prompt design is settled. The whole rest of the pipeline is proven by the dry-run tests.
+
+**Original spec:** new `batch_alt_text.py` in the Graphion repo root. CLI, invokable as `python -m batch_alt_text --book <path> [--limit N] [--dry-run]`.
 
 **Flow for each book:**
 1. Build the figure queue via `describe.build([book])`
