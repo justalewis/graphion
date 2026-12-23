@@ -3907,6 +3907,56 @@ def register_routes(app: Flask):
         )
         return render_template("acr.html", journal=journal, report=report)
 
+    @app.route("/accessibility/<slug>/vpat")
+    @login_required
+    def accessibility_vpat(slug):
+        """The VPAT 2.5 WCAG report, assembled from the same ACR evidence.
+
+        A VPAT is the specific document a procuring agency, a federal
+        partner, or a Title II auditor asks for by name. Format is
+        Information Technology Industry Council (ITI) VPAT 2.5, WCAG
+        edition, pinned to WCAG 2.1 A + AA — the exact standard the
+        DOJ's April 2024 Title II final rule mandates. Honoring
+        `?format=md` renders the Markdown version for editors who want
+        to fold in organizational boilerplate or paste into Word.
+        """
+        import vpat
+        journal = db.query_one("SELECT * FROM journals WHERE slug = ?", (slug,))
+        if not journal:
+            abort(404)
+        articles = db.query_all(
+            "SELECT id, project_path FROM articles WHERE journal_id = ?",
+            (journal["id"],),
+        )
+        report = acr.report(
+            journal["name"], [dict(a) for a in articles],
+            template_dir=conversion.template_dir(slug),
+        )
+        product = vpat.ProductInfo(
+            name=journal["name"],
+            author_organization=request.args.get("org", ""),
+            author_name=request.args.get("author", ""),
+            author_email=request.args.get("email", ""),
+            evaluation_methods=(
+                "verapdf (PDF/UA-1 validator)",
+                "pa11y (HTML accessibility auditor, WCAG 2.1 AA)",
+                "epubcheck (EPUB conformance validator)",
+                "ACE by DAISY (EPUB accessibility checker)",
+                "Graphion lint (per-article structural and alt-text checks)",
+            ),
+        )
+        fmt = request.args.get("format", "html").lower()
+        if fmt == "md":
+            body = vpat.render_markdown(report, product)
+            from flask import Response
+            return Response(body, mimetype="text/markdown; charset=utf-8",
+                            headers={
+                                "Content-Disposition":
+                                f'attachment; filename="vpat-{slug}.md"',
+                            })
+        body = vpat.render_html(report, product)
+        return body, 200, {"Content-Type": "text/html; charset=utf-8"}
+
     # ---------- the description queue ----------
 
     # 201 of the Writing Spaces archive's 203 descriptions were written by
