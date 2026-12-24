@@ -1,5 +1,10 @@
 ---
 title: Contributors
+author:
+- name: Dana Lynn Driscoll
+- name: Megan Heise
+- name: Mary K. Stewart
+- name: Matthew Vetter
 short-title: Contributors
 volume: 4
 year: 2022

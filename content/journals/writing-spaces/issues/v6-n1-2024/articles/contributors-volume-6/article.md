@@ -1,5 +1,8 @@
 ---
 title: Contributors
+author:
+- name: Kirk St.Amant
+- name: Pavel Zemliansky
 short-title: Contributors
 volume: 6
 year: 2024

@@ -13,6 +13,8 @@ volume-title: Technical Writing Spaces 6
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
 license-url: https://creativecommons.org/licenses/by-nc-nd/4.0/
 teacher-resources: separate
+images-of-text:
+- figure-p008-1.png
 start-page-locked: true
 ---
 With the international spread of business, you are now globally connected.[^1] This global interconnectedness has increased your ability to understand and function as an informed member of and participant in diverse national and global cultures. To design and compose more effective texts (print, digital, multimedia, visual) for audiences from other cultures, you need to understand how cultural factors affect people’s perception of your message in those cultures.

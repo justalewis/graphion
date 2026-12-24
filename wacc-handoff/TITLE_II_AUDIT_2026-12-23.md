@@ -5,7 +5,7 @@
 **Articles:** 152 across 8 volumes  
 **Figures:** 227  
 **Lint crashes:** 0  
-**Audit runtime:** 0.9s  
+**Audit runtime:** 1.9s  
 
 ## Per-volume article counts
 
@@ -26,7 +26,7 @@
 |---|---:|
 | described | 227 |
 | **total** | **227** |
-| of-text (fail 1.4.5) | 128 |
+| of-text (fail 1.4.5) | 145 |
 | has proposal pending review | 0 |
 | source image exists on disk | 227 |
 
@@ -41,14 +41,14 @@
 | figure-coverage | 150 | 2 | 0 | figures-referred-absent=2; figures-referred-to=198 |
 | figure-references | 152 | 0 | 0 |  |
 | hyperlink-format | 151 | 1 | 0 |  |
-| images-of-text | 108 | 44 | 0 | figures-judged-for-text=200; images-of-text=128 |
+| images-of-text | 97 | 55 | 0 | figures-judged-for-text=227; images-of-text=145 |
 | lang-parts | 152 | 0 | 0 |  |
 | long-descriptions | 152 | 0 | 0 | figures-long-described=6 |
 | math-alt-text | 152 | 0 | 0 |  |
 | orcid-format | 152 | 0 | 0 |  |
 | reading-order | 149 | 3 | 0 | chapters-order-checked=8; order-descents=66 |
-| required-fields | 143 | 0 | 9 |  |
-| short-authors-length | 145 | 7 | 0 |  |
+| required-fields | 152 | 0 | 0 |  |
+| short-authors-length | 150 | 2 | 0 |  |
 | short-title-length | 140 | 12 | 0 |  |
 | short-title-matches | 148 | 4 | 0 |  |
 | unreadable-characters | 152 | 0 | 0 |  |
@@ -58,7 +58,7 @@
 
 | # | Name | Level | Status | Basis | Reason |
 |---|---|---|---|---|---|
-| 1.4.5 | Images of Text | AA | **Does Not Support** | lint:images-of-text | images-of-text=128; figures-judged-for-text=200 |
+| 1.4.5 | Images of Text | AA | **Does Not Support** | lint:images-of-text | images-of-text=145; figures-judged-for-text=227 |
 | 1.1.1 | Non-text Content | A | **Partially Supports** | lint:alt-text, verapdf:verapdf, pa11y:pa11y | Lint checks pass; external validators (verapdf, pa11y) not run in this audit. |
 | 1.2.1 | Audio-only and Video-only (Prerecorded) | A | **Not Evaluated** | — | No machine check bears on this criterion. |
 | 1.2.2 | Captions (Prerecorded) | A | **Not Evaluated** | — | No machine check bears on this criterion. |

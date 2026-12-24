@@ -12,6 +12,7 @@ volume-title: Writing Spaces 2
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 4
+images-of-text: []
 start-page-locked: true
 ---
 The main character in the movie *Misery* is a writer named Paul Sheldon, who after a serious car accident is “res cued” by his self- pro claimed “number one fan,” Annie Wilkes.[^licence] Annie holds him captive, withholding pain medications and torturing him mentally and physically while demanding that he write a novel that brings her favorite character, Misery Chastaine, back to life. The movie trailer for *Misery* reads, “Now Paul Sheldon must write as if his life depended on it . . . because it does.” This is no one’s ideal writing scenario, nor is it a common one, but the direct association of writing and suffering will not seem farfetched to anyone who writes. Based on a Stephen King novella of the same name, *Misery* suggests that even a prolific writer like King, who has written screenplays, novels, short stories, and essays for the past thirty-five years, finds writing difficult, even painful.

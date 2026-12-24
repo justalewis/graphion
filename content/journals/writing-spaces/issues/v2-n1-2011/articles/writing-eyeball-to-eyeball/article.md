@@ -12,6 +12,8 @@ volume-title: Writing Spaces 2
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 8
+images-of-text:
+- figure-p012-1.png
 start-page-locked: true
 ---
 # Introduction

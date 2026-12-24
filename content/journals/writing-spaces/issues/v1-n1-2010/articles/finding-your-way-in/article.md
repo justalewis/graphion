@@ -13,6 +13,8 @@ volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivs 3.0 United States License (CC BY-NC-ND 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-nd/3.0/us/
 chapter-number: 9
+images-of-text:
+- figure-p014-1.png
 start-page-locked: true
 ---
 Imagine the initial meeting of your first year writing course.[^licence] After welcoming you to the course and going over the basics, your writing instructor prompts you and the other students to reflect on how you typically begin to think about approaching a writing assignment. Several hands raise and you listen as students begin answering. One student hesitantly states that he normally waits until the last minute to think about it and stays up all night before it’s due, working away. Another student asserts that she often has trouble choosing and then narrowing down a topic. Disagreeing about this shared response, a student sitting near you asserts that he has trouble generating more supporting ideas once he has chosen a topic to explore. Still someone else states that she tries to get ideas from the readings she is supposed to write about in essays---often without success. After hearing from these students, your writing instructor tells the class that this is a good time to start talking about invention and helpful activities to use when approaching and starting a writing assignment.

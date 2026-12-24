@@ -1,6 +1,12 @@
 ---
 title: Acknowledgments
+author:
+- name: Trace Daniels-Lerberg
+- name: Dana Driscoll
+- name: Mary K. Stewart
+- name: Matthew Vetter
 short-title: Acknowledgments
+short-authors: Daniels-Lerberg, Driscoll, Stewart, and Vetter
 volume: 5
 year: 2023
 start-page: 399

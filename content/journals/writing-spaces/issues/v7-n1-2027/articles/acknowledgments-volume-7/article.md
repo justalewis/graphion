@@ -1,6 +1,11 @@
 ---
 title: Acknowledgments
+author:
+- name: Bryna Siegel Finer
+- name: Mary K. Stewart
+- name: Matthew Vetter
 short-title: Acknowledgments
+short-authors: Bryna Siegel Finer, Mary K. Stewart, and Matthew Vetter
 volume: 7
 year: 2027
 start-page: 428
