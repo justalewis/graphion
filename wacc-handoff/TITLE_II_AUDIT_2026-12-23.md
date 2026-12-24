@@ -5,7 +5,7 @@
 **Articles:** 152 across 8 volumes  
 **Figures:** 227  
 **Lint crashes:** 0  
-**Audit runtime:** 1.9s  
+**Audit runtime:** 0.9s  
 
 ## Per-volume article counts
 
@@ -38,9 +38,9 @@
 | citation-coverage | 28 | 124 | 0 |  |
 | cleanup-artifacts | 144 | 8 | 0 |  |
 | doi-format | 152 | 0 | 0 |  |
-| figure-coverage | 150 | 2 | 0 | figures-referred-absent=2; figures-referred-to=198 |
+| figure-coverage | 152 | 0 | 0 | figures-referred-to=196 |
 | figure-references | 152 | 0 | 0 |  |
-| hyperlink-format | 151 | 1 | 0 |  |
+| hyperlink-format | 152 | 0 | 0 |  |
 | images-of-text | 97 | 55 | 0 | figures-judged-for-text=227; images-of-text=145 |
 | lang-parts | 152 | 0 | 0 |  |
 | long-descriptions | 152 | 0 | 0 | figures-long-described=6 |
@@ -48,7 +48,7 @@
 | orcid-format | 152 | 0 | 0 |  |
 | reading-order | 149 | 3 | 0 | chapters-order-checked=8; order-descents=66 |
 | required-fields | 152 | 0 | 0 |  |
-| short-authors-length | 150 | 2 | 0 |  |
+| short-authors-length | 152 | 0 | 0 |  |
 | short-title-length | 140 | 12 | 0 |  |
 | short-title-matches | 148 | 4 | 0 |  |
 | unreadable-characters | 152 | 0 | 0 |  |
