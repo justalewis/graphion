@@ -430,6 +430,69 @@ def test_a_figure_on_the_list_is_marked_on_the_figure(tmp_path):
     assert describe.figures_in(article, fm, body)[0].of_text is True
 
 
+def test_an_essential_subset_is_recorded_alongside_the_text_image_list(tmp_path):
+    """Essential-presentation names a subset: the editor's second judgement
+    on a figure the first judgement already covers."""
+    article = _article(tmp_path, f"{DESCRIBED}\n\n{MISSING_ALT}\n")
+    apath = Path(article["project_path"])
+
+    kept = describe.record_images_of_text(
+        apath,
+        ["figure-p013-1.png", "figure-p001-1.png"],
+        essential=["figure-p013-1.png"],
+    )
+
+    assert kept == ["figure-p013-1.png", "figure-p001-1.png"]
+    fm, _ = _read(article)
+    assert fm["images-of-text-essential"] == ["figure-p013-1.png"]
+
+
+def test_an_essential_flag_outside_the_text_image_list_is_dropped(tmp_path):
+    """The lint hook refuses an essential name that is not itself a
+    text-image; the writer drops it before it reaches disk so a stale
+    flag cannot linger."""
+    article = _article(tmp_path, f"{DESCRIBED}\n\n{MISSING_ALT}\n")
+    apath = Path(article["project_path"])
+
+    describe.record_images_of_text(
+        apath,
+        ["figure-p013-1.png"],
+        essential=["figure-p013-1.png", "figure-p001-1.png"],
+    )
+
+    fm, _ = _read(article)
+    assert fm["images-of-text-essential"] == ["figure-p013-1.png"]
+
+
+def test_essential_defaults_to_leaving_the_field_alone(tmp_path):
+    """Passing None keeps whatever answer is on record; passing []
+    overwrites it with the empty answer. The former is how the one-list
+    callers stay unchanged."""
+    article = _article(tmp_path, f"{DESCRIBED}\n",
+                       fm={"title": "A",
+                           "images-of-text": ["figure-p013-1.png"],
+                           "images-of-text-essential": ["figure-p013-1.png"]})
+    apath = Path(article["project_path"])
+
+    describe.record_images_of_text(apath, ["figure-p013-1.png"])
+
+    fm, _ = _read(article)
+    assert fm["images-of-text-essential"] == ["figure-p013-1.png"]
+
+
+def test_an_essential_figure_is_marked_essential_on_the_figure(tmp_path):
+    article = _article(
+        tmp_path, f"Prose.\n\n{DESCRIBED}\n",
+        fm={"title": "A",
+            "images-of-text": ["figure-p013-1.png"],
+            "images-of-text-essential": ["figure-p013-1.png"]})
+    fm, body = _read(article)
+
+    figure = describe.figures_in(article, fm, body)[0]
+    assert figure.of_text is True
+    assert figure.essential is True
+
+
 # ---------- the routes ----------
 
 @pytest.fixture
@@ -547,12 +610,27 @@ def test_the_lane_records_which_figures_carry_text(client, journal):
     assert fm["images-of-text"] == ["figure-p004-1.png"]
 
 
+def test_the_lane_records_the_essential_subset_in_the_same_post(client, journal):
+    """The second question lives on the same page so one save answers both.
+    A figure ticked as essential-presentation without also being ticked as
+    a text-image is dropped on write; the form enforces the same rule."""
+    client.post("/accessibility/a-journal/images-of-text/%d"
+                % journal["article_id"],
+                data={"of-text": "figure-p004-1.png",
+                      "essential": "figure-p004-1.png"})
+
+    fm, _ = conversion.read_article_metadata(journal["path"])
+    assert fm["images-of-text"] == ["figure-p004-1.png"]
+    assert fm["images-of-text-essential"] == ["figure-p004-1.png"]
+
+
 def test_the_lane_page_answers(client, journal):
     body = _text(client.get("/accessibility/a-journal/images-of-text/%d"
                             % journal["article_id"]))
 
     assert "figure-p004-1.png" in body
     assert "1.4.5" in body
+    assert "essential-presentation" in body.lower()
 
 
 # ---------- the page this queue replaced ----------

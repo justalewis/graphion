@@ -4063,10 +4063,18 @@ def register_routes(app: Flask):
 
         if request.method == "POST":
             kept = describe.record_images_of_text(
-                Path(row["project_path"]), request.form.getlist("of-text"))
+                Path(row["project_path"]),
+                request.form.getlist("of-text"),
+                essential=request.form.getlist("essential"),
+            )
+            essential_kept = [n for n in kept
+                              if n in set(request.form.getlist("essential"))]
             if kept:
+                tail = (f"; {len(essential_kept)} of them under the "
+                        "essential-presentation exception"
+                        if essential_kept else "")
                 flash(f"Recorded {len(kept)} of {len(figures)} figure(s) as "
-                      f"carrying text as a picture.", "success")
+                      f"carrying text as a picture{tail}.", "success")
             else:
                 flash("Recorded that none of these figures carries text as a "
                       "picture.", "success")
