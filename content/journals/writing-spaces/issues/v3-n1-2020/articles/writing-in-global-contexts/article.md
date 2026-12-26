@@ -78,9 +78,7 @@ Writers who do not understand such differences in use might fail to address the 
 
 Should you discover a cultural audience associates a different purpose and use with a genre, you need to ask certain follow-up questions (see questions 5-7 here).
 
-## Question 5: What kinds of information does a cultural
-
-# audience expect to encounter in that genre?
+## Question 5: What kinds of information does a cultural audience expect to encounter in that genre?
 
 The purpose for which individuals use a genre affects another factor: the kinds of information one needs to present to meet the audience’s expectations for that genre. If, for example, I associate the purpose of an instruction manual with providing information on how to complete a process, that manual needs to present information on that topic for me to use that genre as expected. If, however, I associate that genre with determining the quality of the related product, the manual needs to contain information demonstrating the product’s quality (e.g., specifications on the abilities of the properties of the product) so I can use it to achieve that objective.
 

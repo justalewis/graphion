@@ -7,7 +7,7 @@ author:
 - name: Alison Overcash
 abstract: 'Many college students write for one reason and one reason only: to complete a class assignment.[^1] But students who subscribe to this view of writing---writing as merely a means to an end, a tool to achieve a grade---are seriously limiting themselves. In this chapter, a writing teacher and three recently graduated writers argue that writing can be used as a tool to build personal agency, develop resilience, and achieve social goals. In doing so, we introduce you to a variety of concepts that you can use to construct your writerly identity. Ultimately, we ask you to reconsider the role of writing in your life, and invite you to take that first, radical step of calling yourself a “real” writer.'
 short-title: We Write Because We Care
-short-authors: Glenn Lester, Sydney Doyle, Taylor Lucas, and Alison Overcash
+short-authors: Lester, Doyle, Lucas, and Overcash
 volume: 5
 year: 2023
 start-page: 1

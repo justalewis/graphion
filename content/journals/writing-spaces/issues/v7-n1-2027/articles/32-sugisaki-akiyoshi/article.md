@@ -133,7 +133,7 @@ Firdaus, Aliyyah Nuha Faiqah Azman. “Humanizing Writing Support and Maintainin
 
 Gardener, Clint. “Our Students Can Do That: Peer Writers at the Two Year College.” *Praxis,* vol. 15, no. 1, 2017, pp. 1-26. [https://www.praxisuwc.com/gardner-151]{color="#3474ba" cmyk="81 52 0 0"}.
 
-Govender, Nereshnee, and Tafadzwa Ndadziyira. “Transforming Learning: Reimagining Writing Centre Tutor Training in a University Context.” *African Journal of Inter/Multidisciplinary Studies*, vol. 5, no. 1, 2023, pp. 1-10. [https://doi:10.51415/ajims.v5i1.1319.]{color="#3474ba" cmyk="81 52 0 0"}
+Govender, Nereshnee, and Tafadzwa Ndadziyira. “Transforming Learning: Reimagining Writing Centre Tutor Training in a University Context.” *African Journal of Inter/Multidisciplinary Studies*, vol. 5, no. 1, 2023, pp. 1-10. [https://doi.org/10.51415/ajims.v5i1.1319]{color="#3474ba" cmyk="81 52 0 0"}
 
 Hargreaves, Kate, and Lindsey Jaber. ““We Need a Tissue Budget”: Trauma-Informed Practice in University Writing Centers.” *Praxis: A Writing Center Journal*, vol. 22, no. 1, 2024, pp. 22--33.
 

@@ -12,6 +12,8 @@ volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 7
+images-of-text:
+- figure-p004-1.png
 start-page-locked: true
 ---
 One of the toughest challenges beginning writers face is figuring out what to write about.[^licence] Connecting personal identity and purpose to more public contexts and subjects can play a significant role in helping people to write confidently. Also, since writing anxiety is a common cause of difficulty getting started, strategies for reducing anxiety including movement, sound, intentional distraction, role playing, journaling, and prayer and meditation can help the invention process to unfold more smoothly. Electronic media such as email, messaging or texting, and presentation software also provide avenues for generating ideas. By exploring these methods, you can also increase your satisfaction with writing, and you can find new ways to build bridges between the ideas and purposes that are meaningful to you and the writing you produce for others.

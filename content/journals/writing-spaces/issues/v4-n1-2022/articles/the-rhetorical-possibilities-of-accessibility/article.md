@@ -28,11 +28,7 @@ In this essay, I’ll provide you with some tools and strategies---alt text for 
 
 # Alt Text: A Picture Is Worth at Least Ten or So Words
 
-*Scenario: You’re assigned an online news article to read as a part of your History class homework. As someone with low vision, you rely on text-to-speech software programs to help you read through digital documents. Every few*
-
-## *paragraphs, the software randomly and annoyingly announces, “Blank!” You can infer by reading that the article contains relevant graphs and images, but you have no idea what “Blank!” is or how crucial it is to*
-
-# *understand “Blank!” for your assignment.*
+*Scenario: You’re assigned an online news article to read as a part of your History class homework. As someone with low vision, you rely on text-to-speech software programs to help you read through digital documents. Every few paragraphs, the software randomly and annoyingly announces, “Blank!” You can infer by reading that the article contains relevant graphs and images, but you have no idea what “Blank!” is or how crucial it is to understand “Blank!” for your assignment.*
 
 Why do we put pictures into our PowerPoints, Prezis, and research papers? To take up space? To add interest? To offer a deeper connection to the ideas? These are the questions that good alt text tries to answer for low or no vision readers. Alt text refers to a description that is “hidden” in the formatting of a picture or a graphic, whether it is on a website or in some other kind of digital document. The text itself consists of a short caption (generally no more than one or two sentences) that describes what the image is and contains. It’s the kind of access feature that you would only notice if you needed it, and its absence would cause lots of problems. If a reader or viewer uses JAWS (Job Access With Speech) or another screen reader program, they can use the program to “listen” to web pages, PDFs, Microsoft Word files, and other digital documents. The program methodically runs through the document or website and “reads” the text it comes across aloud.
 

@@ -277,6 +277,160 @@ def test_an_indent_never_splits_an_escape_from_its_character():
     assert "\\#h(" not in out
 
 
+TEMPLATE = (Path(__file__).resolve().parent.parent
+            / "content" / "journals" / "writing-spaces" / "template" / "article.typ")
+# The 2020 design's page and body text, as the template sets them.
+WS_PAGE = ('#set document(title: "A held page break")\n#set text(lang: "en")\n'
+           "#set page(width: 432pt, height: 648pt,\n"
+           "          margin: (top: 58.25pt, bottom: 55.65pt, left: 58.5pt, right: 58.5pt))\n"
+           "#set text(size: 11pt, top-edge: 0.75em, bottom-edge: -0.25em, costs: (widow: 0%, orphan: 0%))\n"
+           "#set par(justify: true, leading: 2.2pt, spacing: 2.2pt, first-line-indent: 14.4pt)\n")
+# the measure's right edge: 58.5pt in, 315pt across
+RIGHT = 373.5
+
+
+def _held_breaks():
+    """The template's own held line and page breaks."""
+    tpl = TEMPLATE.read_text(encoding="utf-8")
+    start = tpl.index("#let lockbreak")
+    return tpl[start:tpl.index("\n", tpl.index("#let pagelock-ragged")) + 1]
+
+
+def _compile_ua(tmp_path, source, name="t"):
+    """Compile under PDF/UA as galleys are (config.PDF_UA_STANDARD)."""
+    typst = pytest.importorskip("typst")
+    import config
+    src = tmp_path / f"{name}.typ"
+    src.write_text(source, encoding="utf-8")
+    out = tmp_path / f"{name}.pdf"
+    kw = {"pdf_standards": config.PDF_UA_STANDARD} if config.PDF_UA_STANDARD else {}
+    typst.compile(str(src), output=str(out), **kw)
+    return out
+
+
+def _structure(pdf):
+    """Each structure element in reading order: (type, pages its content is on)."""
+    pikepdf = pytest.importorskip("pikepdf")
+    doc = pikepdf.open(str(pdf))
+    page_no = {p.objgen: i + 1 for i, p in enumerate(doc.pages)}
+    out = []
+
+    def kids(node):
+        k = node.get("/K")
+        return list(k) if isinstance(k, pikepdf.Array) else ([] if k is None else [k])
+
+    def pages(node):
+        found = set()
+        for k in kids(node):
+            if isinstance(k, pikepdf.Dictionary) and "/S" in k:
+                found |= pages(k)
+            elif isinstance(k, pikepdf.Dictionary) and "/MCID" in k:
+                pg = k.get("/Pg") or node.get("/Pg")
+                found.add(page_no[pg.objgen])
+            elif isinstance(k, int) and node.get("/Pg") is not None:
+                found.add(page_no[node.get("/Pg").objgen])
+        return found
+
+    def walk(node):
+        for k in kids(node):
+            if isinstance(k, pikepdf.Dictionary) and "/S" in k:
+                out.append((str(k["/S"])[1:], tuple(sorted(pages(k)))))
+                walk(k)
+
+    walk(doc.Root.StructTreeRoot)
+    return out
+
+
+def _page_lines(pdf):
+    """Each page's text lines, top to bottom: (foot, x0, x1, words). PyMuPDF
+    takes each word of a justified line for a line of its own, so words are
+    gathered by the foot of their boxes; a note's raised number sits within
+    a few points of its line's."""
+    fitz = pytest.importorskip("fitz")
+    out = []
+    for page in fitz.open(str(pdf)):
+        lines = []
+        for w in sorted(page.get_text("words"), key=lambda w: w[3]):
+            if lines and w[3] - lines[-1][0][3] < 6:
+                lines[-1].append(w)
+            else:
+                lines.append([w])
+        out.append([(round(max(w[3] for w in l), 1), min(w[0] for w in l),
+                     max(w[2] for w in l), [w[4] for w in sorted(l)]) for l in lines])
+    return out
+
+
+def test_a_page_break_held_inside_a_paragraph_keeps_it_one_paragraph(tmp_path):
+    """Print turns the page after a paragraph's third line, with room for many
+    more on the rebuild's page. The rebuild turns its page there too, and the
+    paragraph is tagged as one P across both pages, so a screen reader does not
+    announce a new paragraph at the turn. Spacing a page tall would end the
+    paragraph, and it was tagged as two."""
+    lines = ["When the printed page turns in the middle of a",
+             "paragraph, the rebuild holds that turn as well, and",
+             "breaks its own page after the same line of it,",
+             "however much room is left below that line on",
+             "the page. A reader who listens to the chapter hears",
+             "one paragraph, not two, because the paragraph goes",
+             "on as one paragraph across the turn of the page."]
+    rec = _record(lines)
+    rec["fit"] = {"page": [rec["line_starts"][3]]}
+    out, _ = line_lock.apply(WS_PAGE + _held_breaks() + MARK + "\n" + " ".join(lines) + "\n", rec)
+    assert "it, #pagelock;however" in out
+    pdf = _compile_ua(tmp_path, out)
+
+    assert [t for t in _structure(pdf) if t[0] == "P"] == [("P", (1, 2))]
+    one, two = _page_lines(pdf)
+    # the page breaks at the held line, well above the frame's foot
+    assert [l[3] for l in one] == [l.split() for l in lines[:3]]
+    assert one[-1][0] < 120
+    assert two[0][3] == lines[3].split()
+    # the line before the break is justified; the one after it is flush
+    assert one[-1][2] == pytest.approx(RIGHT, abs=0.5)
+    assert two[0][1] == pytest.approx(58.5, abs=0.3)
+
+
+@pytest.mark.parametrize("container", ["quotation", "list item"])
+def test_a_page_break_held_in_a_quotation_or_list_item_breaks_above_the_notes(tmp_path, container):
+    """Inside a quotation or list item, with a note called on the held line,
+    the page still turns after that line and the note stays below it on the
+    same page, and the tags are those a plain line break gives: the
+    quotation or item reads on as one. The held line is justified as the
+    line above it is (Typst sets a list item's text to the width of its
+    widest line, so that is the measure here); a short line print leaves
+    before the turn (`pagelock-ragged`) is not."""
+    held = {"quotation": "#pagelock-ragged;", "list item": "#pagelock;"}[container]
+    text = ("held where the printed lines are broken, the first #lockbreak;and second lines "
+            "of it#footnote[A note at the foot of the first page, long enough to run over two "
+            "of its lines there.] " + held + "set on the page above the note, #lockbreak;and "
+            "the rest on the next page, after the turn.")
+    body = {"quotation": "#quote(block: true)[" + text + "]\n",
+            "list item": "- " + text + "\n- A second item.\n"}[container]
+    page = (WS_PAGE + _held_breaks()
+            + "#show footnote.entry: it => { note-start; it; note-end }\n"
+            + "An opening paragraph before the " + container + ".\n\n")
+    pdf = _compile_ua(tmp_path, page + body)
+
+    one, two = _page_lines(pdf)
+    body_one = [l for l in one if l[0] < 300]
+    # the page turns after the held line, with the note under it
+    assert body_one[-1][3][:3] == ["and", "second", "lines"]
+    assert two[0][3] == "set on the page above the note,".split()
+    assert any("foot" in l[3] and "first" in l[3] for l in one)
+    assert all("foot" not in l[3] for l in two)
+    if container == "quotation":
+        assert body_one[-1][2] < body_one[-2][2] - 20
+    else:
+        assert body_one[-1][2] == pytest.approx(body_one[-2][2], abs=0.3)
+
+    tags = _structure(pdf)
+    plain = _structure(_compile_ua(tmp_path, (page + body).replace(held, "#linebreak();"), "plain"))
+    assert [t[0] for t in tags] == [t[0] for t in plain]
+    # the quotation's or the item's text runs on across the turn in one element
+    whole = {"quotation": "BlockQuote", "list item": "LBody"}[container]
+    assert (whole, (1, 2)) in tags
+
+
 def test_a_page_break_goes_before_the_indent_a_paragraph_opens_with():
     typ = MARK + "\n#let pagelock = none\nOne two.\n\n#h(14.4pt)#emph[Looking More Closely] at it.\n"
     rec = _record(["One two.", "Looking More Closely at it."])
@@ -542,3 +696,30 @@ def test_a_page_break_at_a_caption_goes_before_it():
     at = typ.index("#caption-para[")
     assert at in inserts and "break" in inserts[at]
     assert pos not in inserts
+
+
+def test_a_figure_correction_is_written_only_before_a_figure():
+    # Only the template's figure rule reads `figure-fit`. Written before a
+    # picture set inline (a `#box`), it did nothing there and waited for the
+    # next figure.
+    typ = ('#let figure-fit = state("figure-fit", none)\n' + line_lock.LOCK_MARKER + "\n"
+           'Text.\n\n#box(image("a.png", width: 100pt))\n\nMore.\n\n'
+           '#figure(image("b.png", width: 100pt))\n')
+    start = typ.find(line_lock.LOCK_MARKER)
+    inserts: dict = {}
+    line_lock._fit_inserts(typ, {"figure": {"0": {"dx": 31.5}, "1": {"dx": -38.7}}}, {}, inserts,
+                           start, line_lock.BREAK)
+    written = "".join(inserts.values())
+    assert "#figure-fit.update((dx: -38.70pt,))" in written
+    assert "31.50pt" not in written
+    assert line_lock.inline_pictures(typ, {}) == {0}
+
+
+def test_a_quotation_that_opens_on_an_escaped_bracket_takes_its_style():
+    # Nora-Wrench's quotation opens "(1) autism", escaped so Pandoc does not
+    # read a list. The lock places its first word at the 1; the style the
+    # fitter records for it (`quote-fit`) still goes before the quotation.
+    typ = 'Text.\n\n#quote(block: true)[\n\\(1) autism, (2) deafness.\n]\n'
+    q = typ.index("#quote")
+    assert line_lock._container_start(typ, typ.index("1) autism")) == q
+    assert line_lock._container_start(typ.replace("\\(1)", "(1)"), typ.index("1) autism") - 1) == q

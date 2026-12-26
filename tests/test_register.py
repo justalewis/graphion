@@ -334,6 +334,80 @@ def test_pa11y_errors_read_as_a_failure(article):
     assert "1 error(s)" in st.findings[0].summary
 
 
+# ---------- reflow + text-spacing (WCAG 1.4.10 and 1.4.12) ----------
+
+def test_reflow_pass_records_both_criteria_separately(article):
+    """record_reflow writes two findings per run so acr.CRITERIA can
+    read 1.4.10 and 1.4.12 by name."""
+    register.record_reflow(article["id"], article["project_path"], True, {
+        "findings": [
+            {"check": "reflow-320px", "passed": True, "overflow_px": 0,
+             "scroll_width": 320, "viewport_width": 320},
+            {"check": "text-spacing-override", "passed": True,
+             "clipped_elements": 0, "scroll_width_after": 328},
+        ],
+    })
+
+    runs = register.latest_run(article["id"], "reflow")
+    names = {r.check_name: r.level for r in runs}
+
+    assert names == {"reflow-320px": "pass", "text-spacing-override": "pass"}
+
+
+def test_reflow_overflow_fails_1410_but_not_1412(article):
+    """A galley that overflows 320px fails 1.4.10 without touching 1.4.12,
+    which is about content loss under a text-spacing override."""
+    register.record_reflow(article["id"], article["project_path"], False, {
+        "findings": [
+            {"check": "reflow-320px", "passed": False, "overflow_px": 48,
+             "scroll_width": 368, "viewport_width": 320},
+            {"check": "text-spacing-override", "passed": True,
+             "clipped_elements": 0, "scroll_width_after": 376},
+        ],
+    })
+
+    runs = register.latest_run(article["id"], "reflow")
+    by_name = {r.check_name: r for r in runs}
+
+    assert by_name["reflow-320px"].level == "fail"
+    assert "48 px" in by_name["reflow-320px"].summary
+    assert by_name["text-spacing-override"].level == "pass"
+
+
+def test_reflow_that_could_not_launch_the_browser_reads_as_unrun(article):
+    """A Playwright launch failure is the browser not speaking, not the
+    galley failing. Same rule as verapdf missing from PATH."""
+    register.record_reflow(article["id"], article["project_path"], False, {
+        "error": "BrowserType.launch: Executable doesn't exist",
+        "findings": [],
+    })
+
+    st = register.standing(article["id"], article["project_path"])["reflow"]
+
+    assert st.level == register.UNRUN
+    assert st.settled is False
+
+
+def test_text_spacing_clipping_fails_1412_but_not_1410(article):
+    """A galley that fits 320px but loses content under the spacing
+    override fails 1.4.12 while 1.4.10 stays green."""
+    register.record_reflow(article["id"], article["project_path"], False, {
+        "findings": [
+            {"check": "reflow-320px", "passed": True, "overflow_px": 0,
+             "scroll_width": 320, "viewport_width": 320},
+            {"check": "text-spacing-override", "passed": False,
+             "clipped_elements": 3, "scroll_width_after": 336},
+        ],
+    })
+
+    runs = register.latest_run(article["id"], "reflow")
+    by_name = {r.check_name: r for r in runs}
+
+    assert by_name["reflow-320px"].level == "pass"
+    assert by_name["text-spacing-override"].level == "fail"
+    assert "3 element(s)" in by_name["text-spacing-override"].summary
+
+
 # ---------- each kind is dated to its own file ----------
 
 def test_each_kind_hashes_the_file_its_check_reads(article):

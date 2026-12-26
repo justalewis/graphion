@@ -38,6 +38,25 @@ def test_space_the_original_has_before_a_head_is_recorded_for_it(tmp_path):
     assert set(fit["v"]) == {str(head)}
 
 
+
+def test_no_space_is_put_before_a_block_that_opens_its_page(tmp_path):
+    # Print sets each page's first line 15pt lower than the rebuild does.
+    # Space before a block that opens a page cannot move it (Typst ends the
+    # page before with it), so none is recorded. Each round used to add the
+    # 15pt again, and a refit grew it without end.
+    body = f"{TEXT_A}\n\n#pagebreak()\n\n{TEXT_B}\n"
+    orig = _pdf(tmp_path, "orig", body.replace(TEXT_A, "#v(15pt)\n" + TEXT_A, 1)
+                .replace("#pagebreak()\n\n", "#pagebreak()\n\n#v(15pt)\n", 1))
+    typ = PAGE + MARK + "\n" + body
+    rebuild = _pdf(tmp_path, "rebuild", body)
+    o_pages = vd.read_pdf(orig)
+    layout = line_lock._record(o_pages)
+    assert len(o_pages) == 2
+    fit, report = layout_fit.measure(layout, typ, o_pages, orig, vd.read_pdf(rebuild), rebuild,
+                                     "ws5", {})
+    assert fit["v"] == {}
+    assert report["page_starts"] == 2
+
 def test_an_original_page_the_rebuild_runs_past_gets_a_held_break(tmp_path):
     lines = " ".join(f"word{i}" for i in range(900))
     orig = _pdf(tmp_path, "orig", f"{lines}\n")
@@ -230,6 +249,50 @@ def test_a_caption_is_moved_to_the_original_distance_under_its_picture(tmp_path)
     assert fit["figure"]["0"]["cap"] == pytest.approx(6.0, abs=0.5)
 
 
+
+def test_a_picture_set_inline_gets_no_figure_correction(tmp_path):
+    # Print centres the picture; the rebuild sets it inline, in a box of its
+    # own paragraph, where the figure rule (and its `dx`) never reaches. The
+    # 56pt measured came back every round and grew by itself; an old record
+    # of it is dropped.
+    from PIL import Image
+    Image.new("RGB", (400, 200), (90, 90, 90)).save(tmp_path / "pic.png")
+    pic = '#box(image("pic.png", width: 200pt))'
+    orig = _pdf(tmp_path, "orig", f"{TEXT_A}\n\n#align(center, {pic[1:]})\n\n{TEXT_B}\n")
+    body = f"{TEXT_A}\n\n{pic}\n\n{TEXT_B}\n"
+    rebuild = _pdf(tmp_path, "rebuild", body)
+    o_pages = vd.read_pdf(orig)
+    layout = line_lock._record(o_pages)
+    typ = PAGE + MARK + "\n" + body
+    assert line_lock.inline_pictures(typ, layout) == {0}
+    fit, _ = layout_fit.measure(layout, typ, o_pages, orig, vd.read_pdf(rebuild, drop_over_images=True),
+                                rebuild, "ws5", {"figure": {"0": {"dx": 56.0}}})
+    assert fit["figure"] == {}
+    # the same picture as a figure is moved to where print has it
+    fig_body = body.replace(pic, '#figure(image("pic.png", width: 200pt))')
+    fig_rebuild = _pdf(tmp_path, "fig", "#show figure: it => align(left, it.body)\n" + fig_body)
+    fit, _ = layout_fit.measure(layout, PAGE + MARK + "\n" + fig_body, o_pages, orig,
+                                vd.read_pdf(fig_rebuild, drop_over_images=True), fig_rebuild, "ws5", {})
+    assert fit["figure"]["0"]["dx"] == pytest.approx(56, abs=1)
+
+
+def test_a_quotation_once_a_list_item_gets_its_insets(tmp_path):
+    # Nora-Wrench's quotation opens "(1) autism", which Pandoc read as a list
+    # until the source escaped it. The list position recorded then is still
+    # written before the block, between the quotation's opener and its text,
+    # and it kept the measure from recording the quotation's insets.
+    quote = " ".join(f"quoted{i}" for i in range(40))
+    orig = _pdf(tmp_path, "orig", f"{TEXT_A}\n\n#pad(left: 36pt, right: 36pt)[{quote}]\n\n{TEXT_B}\n")
+    stale = "#set enum(indent: 3.6pt)"
+    body = f"{TEXT_A}\n\n#quote(block: true)[\n{stale}\n{quote}\n]\n\n{TEXT_B}\n"
+    rebuild = _pdf(tmp_path, "rebuild", body)
+    o_pages = vd.read_pdf(orig)
+    layout = line_lock._record(o_pages)
+    key = str(layout["tokens"].index("quoted"))
+    fit, _ = layout_fit.measure(layout, PAGE + MARK + "\n" + body, o_pages, orig, vd.read_pdf(rebuild),
+                                rebuild, "ws5", {"pre": {key: stale}})
+    assert fit["pre"][key].startswith("#quote-fit.update((left: ")
+
 def test_a_nested_list_is_set_where_the_original_sets_it(tmp_path):
     style = "#set list(indent: 23.4pt, body-indent: 0pt, marker: box(width: 9pt, [•]))\n"
     items = (f"{TEXT_A}\n\n- Parent item words\n  #set list(indent: {{nest}}, marker: box(width: 18pt, [•]))\n"
@@ -331,9 +394,89 @@ def test_head_styles_that_cost_a_page_start_are_not_kept(tmp_path, monkeypatch):
     assert layout["fit_report"]["page_starts"] == 3
 
 
+
+def test_a_refit_that_does_no_better_leaves_the_record_as_it_was(tmp_path, monkeypatch):
+    # Every round scores the same while a correction that moves nothing grows
+    # (the stub's measure adds to it each round). The earlier round stands on
+    # a tie, so refitting a fitted chapter changes nothing.
+    layout = {"fit": {"v": {"1": 0.5}}}
+    _stub_fit(monkeypatch, layout, lambda *a, **k: None)
+    (tmp_path / "article.typ").write_text("x", encoding="utf-8")
+    layout_fit.fit_article(tmp_path, tmp_path / "o.pdf", rounds=5, log=lambda s: None)
+    assert layout["fit"] == {"v": {"1": 0.5}}
+
+
+def test_a_refit_drops_a_figure_correction_no_render_reads(tmp_path, monkeypatch):
+    # Recorded before line_lock stopped writing one for a picture set inline.
+    # A tie keeps the first round, so the fit drops it before measuring.
+    layout = {"fit": {"v": {"1": 0.5}, "figure": {"0": {"dx": -266.04}, "1": {"dx": 3.0}}}}
+    _stub_fit(monkeypatch, layout, lambda *a, **k: None)
+    (tmp_path / "article.typ").write_text(
+        f'{MARK}\nText.\n\n#box(image("a.png"))\n\n#figure(image("b.png"))\n', encoding="utf-8")
+    layout_fit.fit_article(tmp_path, tmp_path / "o.pdf", rounds=3, log=lambda s: None)
+    assert layout["fit"] == {"v": {"1": 0.5}, "figure": {"1": {"dx": 3.0}}}
+
 def test_a_fit_that_finishes_records_its_result(tmp_path, monkeypatch):
     layout = {"fit": {}}
     _stub_fit(monkeypatch, layout, lambda *a, **k: None)
     (tmp_path / "article.typ").write_text("x", encoding="utf-8")
     layout_fit.fit_article(tmp_path, tmp_path / "o.pdf", rounds=3, log=lambda s: None)
     assert "error" not in layout["fit_report"] and layout["fit_report"]["lines_placed"] == 5
+
+
+
+# A paragraph held at print's breaks as line_lock holds one: a justified break
+# after a word, or after a split word's hyphen. Each line ends on another glyph.
+HELD_LINES = [
+    "Rhetoric, as most first-year writing courses introduce it, is the study",
+    "of how writers and speakers choose their words for an audience, a pur-",
+    "pose, and an occasion. Students meet it through the appeals, through ethos,",
+    "pathos, and logos, and through the rhetorical situation of every text.",
+    "It asks who is writing, to whom, and why. Instructors often begin here:",
+    "with advertisements, speeches, and editorials, since these texts make",
+    "their persuasive intentions plain. Yet rhetoric is also at work in labo-",
+    "ratory reports, grant applications, and institutional policies, where its",
+    "operations are harder to notice.",
+]
+
+
+def test_the_template_hangs_no_hyphen_or_stop_past_the_measure(tmp_path, monkeypatch):
+    """Print ends a line on a hyphen, stop, comma or colon where it ends one on
+    a letter, in every volume; Typst by default hangs those glyphs 0.8-2.2pt
+    past the measure in justified text. Rendered through the template, every
+    justified line ends at the same x, whatever its last glyph."""
+    import shutil
+
+    import conversion
+    fitz = pytest.importorskip("fitz")
+    pytest.importorskip("pypandoc")
+    if shutil.which("pandoc") is None:
+        pytest.skip("Pandoc is not on PATH")
+    monkeypatch.setattr(conversion, "CONTENT_DIR", tmp_path)
+    shutil.copytree(TEMPLATE.parent, tmp_path / "journals" / "writing-spaces" / "template")
+    issue = tmp_path / "journals" / "writing-spaces" / "issues" / "v5"
+    art = issue / "articles" / "a"
+    art.mkdir(parents=True)
+    (issue / "_issue.yaml").write_text("design: ws5\n", encoding="utf-8")
+    brk = "`#linebreak(justify: true)`{=typst}"
+    held = "".join(l + (brk if l.endswith("-") else " " + brk) for l in HELD_LINES[:-1]) + HELD_LINES[-1]
+    (art / "article.md").write_text(
+        "---\ntitle: Line Ends\nauthor:\n- name: A. Writer\n---\n\n"
+        "An opening paragraph, which takes the chapter's initial.\n\n" + held + "\n",
+        encoding="utf-8")
+    pdf = conversion.render_pdf(art, "writing-spaces")
+
+    lines = {}
+    for w in fitz.open(str(pdf))[0].get_text("words"):
+        lines.setdefault(round(w[3]), []).append(w)
+    held_lines = []
+    for y in sorted(lines):
+        ws = sorted(lines[y])
+        text = " ".join(w[4] for w in ws)
+        if any(text == l for l in HELD_LINES[:-1]):
+            held_lines.append((text, max(w[2] for w in ws)))
+    assert [t for t, _ in held_lines] == HELD_LINES[:-1]
+    right = held_lines[0][1]
+    assert {t[-1] for t, _ in held_lines} >= {"-", ",", ".", ":", "y"}
+    for text, x1 in held_lines:
+        assert x1 == pytest.approx(right, abs=0.3), text

@@ -61,9 +61,10 @@ CHECKED_FILE = {
     "verapdf": "article.pdf",
     "pa11y": "article.html",
     "epubcheck": "article.epub",
+    "reflow": "article.html",
 }
 
-KINDS = ("lint", "pdfua", "verapdf", "pa11y", "epubcheck")
+KINDS = ("lint", "pdfua", "verapdf", "pa11y", "epubcheck", "reflow")
 
 KIND_LABELS = {
     "lint": "Lint",
@@ -71,6 +72,7 @@ KIND_LABELS = {
     "verapdf": "PDF/UA audited (verapdf)",
     "pa11y": "HTML audit (pa11y)",
     "epubcheck": "EPUB audit (epubcheck)",
+    "reflow": "HTML reflow + text-spacing (WCAG 1.4.10, 1.4.12)",
 }
 
 # What ISO 14289-1 requires a conforming file to say about itself, read off
@@ -389,6 +391,67 @@ def record_pa11y(article_id: int, project_path, passed: bool,
             [str(i.get("message", ""))[:300] for i in issues[:20]],
         )
     return record(article_id, "pa11y", [finding], content_hash)
+
+
+def record_reflow(article_id: int, project_path, passed: bool,
+                  report: dict,
+                  content_hash: Optional[str] = None) -> Optional[str]:
+    """Record a `validators.run_reflow` result.
+
+    Two findings per run: one for WCAG 1.4.10 (`reflow-320px`) and one
+    for WCAG 1.4.12 (`text-spacing-override`), because `acr.CRITERIA`
+    reads each by name. A run that could not launch the browser is
+    `UNRUN` under both names: same reason verapdf's missing-tool path
+    writes `UNRUN` rather than `fail`.
+    """
+    content_hash = content_hash or hash_for(project_path, "reflow")
+    if content_hash is None:
+        return None
+    report = report or {}
+    error = report.get("error")
+    if error:
+        # The browser could not speak. Both checks go UNRUN so the rollup
+        # keeps them out of the answered count.
+        findings = [
+            Finding("reflow-320px", UNRUN, f"Not checked: {error}"),
+            Finding("text-spacing-override", UNRUN, f"Not checked: {error}"),
+        ]
+        return record(article_id, "reflow", findings, content_hash)
+
+    findings = []
+    for f in report.get("findings") or []:
+        name = f.get("check") or ""
+        ok = bool(f.get("passed"))
+        if name == "reflow-320px":
+            if ok:
+                findings.append(Finding(
+                    name, "pass",
+                    "Fits a 320 CSS pixel viewport without horizontal scroll."))
+            else:
+                overflow = f.get("overflow_px", 0)
+                findings.append(Finding(
+                    name, "fail",
+                    f"Overflows a 320 CSS pixel viewport by {overflow} px.",
+                    units={"reflow-overflow-px": int(overflow)}))
+        elif name == "text-spacing-override":
+            clipped = f.get("clipped_elements", 0)
+            if ok:
+                findings.append(Finding(
+                    name, "pass",
+                    "Text-spacing override (WCAG 1.4.12) does not clip content."))
+            else:
+                findings.append(Finding(
+                    name, "fail",
+                    f"Text-spacing override clips {clipped} element(s).",
+                    units={"text-spacing-clipped": int(clipped)}))
+    if not findings:
+        # A run with no findings fell through both branches, which means
+        # the report shape was wrong; `UNRUN` is the honest answer.
+        findings = [
+            Finding("reflow-320px", UNRUN, "No measurement recorded."),
+            Finding("text-spacing-override", UNRUN, "No measurement recorded."),
+        ]
+    return record(article_id, "reflow", findings, content_hash)
 
 
 # ---------- reading ----------
@@ -735,6 +798,6 @@ __all__ = [
     "Finding", "Recorded", "Standing", "KindRollup", "Rollup",
     "WorkRow", "WORK_ROWS", "Work",
     "hash_bytes", "hash_file", "hash_for",
-    "record", "record_lint", "record_pdfua", "record_verapdf", "record_pa11y", "record_epubcheck",
+    "record", "record_lint", "record_pdfua", "record_verapdf", "record_pa11y", "record_epubcheck", "record_reflow",
     "latest_run", "standing", "rollup",
 ]

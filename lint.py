@@ -1060,6 +1060,48 @@ def check_reading_order(article: dict, fm: dict, body: str) -> LintResult:
     )
 
 
+def check_lang_parts(article: dict, fm: dict, body: str) -> LintResult:
+    """Flag paragraphs in a language other than the document's primary,
+    for WCAG 3.1.2 (Language of Parts).
+
+    Reads the primary language off the article's front-matter `lang` key,
+    defaulting to "en" where none is set — the same assumption the
+    document-level language work in `remediate.py` makes. The detector
+    lives in `lang_parts.py`; where it isn't installed the check reports
+    "pass" with a note rather than blocking the lint, so a working
+    install stays the only thing needed to turn the check on.
+    """
+    import lang_parts
+
+    primary = str(fm.get("lang") or "en").strip().lower() or "en"
+    if not lang_parts.available():
+        return _ok(
+            "lang-parts",
+            "Not checked: the lingua language detector is not installed "
+            "(pip install lingua-language-detector).",
+            {"foreign-passages": 0},
+        )
+    finding = lang_parts.check_article(body, primary=primary)
+    if finding.level == "pass":
+        return _ok(
+            "lang-parts",
+            finding.summary,
+            {"foreign-passages": 0},
+        )
+    details = [
+        f"{span.lang}: {span.snippet}"
+        for span in finding.spans[:10]
+    ]
+    if len(finding.spans) > 10:
+        details.append(f"... and {len(finding.spans) - 10} more.")
+    return _fail(
+        "lang-parts",
+        finding.summary,
+        details,
+        {"foreign-passages": len(finding.spans)},
+    )
+
+
 DEFAULT_CHECKS: list[Callable] = [
     check_required_fields,
     check_orcid_format,
@@ -1079,6 +1121,7 @@ DEFAULT_CHECKS: list[Callable] = [
     check_figure_coverage,
     check_figure_references,
     check_reading_order,
+    check_lang_parts,
 ]
 
 

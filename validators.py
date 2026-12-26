@@ -145,6 +145,167 @@ def run_pa11y(html_path: Path) -> Tuple[bool, List[Dict]]:
     return len(issues) == 0, issues
 
 
+# ---------- reflow + text-spacing (WCAG 1.4.10 and 1.4.12) ----------
+
+# The two criteria the register could not see before this. 1.4.10 asks that
+# content fit a 320 CSS pixel viewport without horizontal scroll — a reading
+# phone held upright, roughly — and 1.4.12 asks that text spacing can be
+# loosened without content breaking. Both are rendering-time properties:
+# nothing in the Markdown source or the tagged PDF can tell you whether the
+# browser box overflows. A real browser has to render the page and measure.
+#
+# One Playwright run, two findings. Running the reflow check and the text-
+# spacing override in separate processes would cost two browser launches per
+# article and give the register two kinds that always travel together.
+REFLOW_VIEWPORT = (320, 256)  # the WCAG 1.4.10 minima
+
+
+def reflow_available() -> bool:
+    """Whether Playwright plus a browser can be reached from here.
+
+    Importing Playwright is cheap; launching the browser is where the
+    install shows. The probe asks for both because an installed library
+    with no browsers behind it is the same unavailability as no library
+    at all: nothing can be checked. `run_reflow` still handles a launch
+    failure, so this is an advance-notice probe rather than a gate.
+    """
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        return False
+    try:
+        with sync_playwright() as p:
+            browser = p.chromium.launch()
+            browser.close()
+    except Exception:
+        return False
+    return True
+
+
+# WCAG 1.4.12 says the test is applied with no other style property changed.
+# Everything else about the page — font, colours, break rules — stays, and
+# `!important` is on each declaration so the sheet overrides anything the
+# galley set at the same specificity.
+_TEXT_SPACING_CSS = """
+* {
+  line-height: 1.5 !important;
+  letter-spacing: 0.12em !important;
+  word-spacing: 0.16em !important;
+}
+p, li, h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 2em !important;
+}
+"""
+
+
+def run_reflow(html_path: Path) -> Tuple[bool, Dict]:
+    """Render the HTML galley at 320 CSS pixels and apply the WCAG
+    text-spacing override. Returns (no_issues, report_dict).
+
+    The report carries two findings so `register.record_reflow` can split
+    them onto 1.4.10 and 1.4.12:
+      - reflow-320px: fails when the body's `scrollWidth` exceeds 320 by
+        more than a one-pixel rounding margin. Two-dimensional scroll on a
+        320 px viewport is what the criterion fails.
+      - text-spacing-override: fails when applying the four spacing rules
+        clips content off screen. The criterion asks that no content or
+        functionality be lost; the proxy here is `scrollHeight` growing
+        (which is fine) without content ending up outside a parent that
+        clips it (which is not). An element whose `scrollHeight` exceeds
+        its `clientHeight` after the override and whose computed `overflow`
+        is `hidden` is where content disappears, so that is the thing
+        counted.
+    """
+    if not html_path.exists():
+        return False, {
+            "error": f"HTML not found: {html_path}",
+            "findings": [],
+        }
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        return False, {
+            "error": "playwright not installed (pip install playwright + playwright install chromium)",
+            "findings": [],
+        }
+    url = Path(html_path).absolute().as_uri()
+    findings = []
+    try:
+        with sync_playwright() as p:
+            browser = p.chromium.launch()
+            context = browser.new_context(
+                viewport={"width": REFLOW_VIEWPORT[0],
+                          "height": REFLOW_VIEWPORT[1]},
+            )
+            page = context.new_page()
+            # `networkidle` rather than `domcontentloaded`: a Pandoc
+            # galley links `article.css` from its head, and an
+            # `<img style="width:315pt">` whose rule-based clamp arrives
+            # in that stylesheet measures at the inline width if the
+            # stylesheet has not finished loading. Waiting for the
+            # network to settle guarantees the CSS is applied before
+            # the measurement.
+            page.goto(url, wait_until="networkidle")
+
+            reflow_metrics = page.evaluate(
+                "() => ({"
+                "  scrollWidth: document.documentElement.scrollWidth,"
+                "  clientWidth: document.documentElement.clientWidth,"
+                "  bodyScrollWidth: document.body ? document.body.scrollWidth : 0"
+                "})"
+            )
+            overflow = max(reflow_metrics["scrollWidth"],
+                           reflow_metrics["bodyScrollWidth"])
+            # One pixel of slack: layout rounding in Chromium occasionally
+            # reports 321 for a 320-wide page that fits on screen. More than
+            # a pixel is content the viewport cannot hold.
+            reflow_passed = overflow <= REFLOW_VIEWPORT[0] + 1
+            findings.append({
+                "check": "reflow-320px",
+                "passed": reflow_passed,
+                "overflow_px": overflow - REFLOW_VIEWPORT[0],
+                "scroll_width": overflow,
+                "viewport_width": REFLOW_VIEWPORT[0],
+            })
+
+            # Apply the WCAG 1.4.12 override and count elements that clip.
+            page.add_style_tag(content=_TEXT_SPACING_CSS)
+            page.wait_for_timeout(100)
+            spacing_metrics = page.evaluate(
+                "() => {"
+                "  const out = {clipped: 0, grown_scroll_width: 0};"
+                "  out.grown_scroll_width = Math.max("
+                "    document.documentElement.scrollWidth,"
+                "    document.body ? document.body.scrollWidth : 0);"
+                "  for (const el of document.querySelectorAll('*')) {"
+                "    const s = getComputedStyle(el);"
+                "    if ((s.overflow === 'hidden' || s.overflowY === 'hidden') &&"
+                "        el.scrollHeight > el.clientHeight + 1) { out.clipped++; }"
+                "  }"
+                "  return out;"
+                "}"
+            )
+            # Growing beyond 320 after the override is not a 1.4.12 failure
+            # on its own — horizontal scroll is 1.4.10's business — so it is
+            # not counted here. Clipping is.
+            spacing_passed = spacing_metrics["clipped"] == 0
+            findings.append({
+                "check": "text-spacing-override",
+                "passed": spacing_passed,
+                "clipped_elements": spacing_metrics["clipped"],
+                "scroll_width_after": spacing_metrics["grown_scroll_width"],
+            })
+
+            browser.close()
+    except Exception as exc:
+        return False, {
+            "error": f"{type(exc).__name__}: {exc}",
+            "findings": findings,
+        }
+    all_passed = all(f["passed"] for f in findings)
+    return all_passed, {"findings": findings, "passed": all_passed}
+
+
 __all__ = [
     "verapdf_available",
     "run_verapdf",
@@ -152,6 +313,9 @@ __all__ = [
     "pa11y_needs_no_sandbox",
     "pa11y_launch_config",
     "run_pa11y",
+    "reflow_available",
+    "run_reflow",
+    "REFLOW_VIEWPORT",
 ]
 
 

@@ -1,5 +1,10 @@
 ---
 title: Contributors
+author:
+- name: Trace Daniels-Lerberg
+- name: Dana Driscoll
+- name: Mary K. Stewart
+- name: Matthew Vetter
 short-title: Contributors
 volume: 5
 year: 2023

@@ -97,7 +97,7 @@ You may interpret the word discuss in one way, while your instructor may have a 
 
 6. Figure out what you know.
 
-When deciphering an assignment’s purpose is particularly challenging, make a list. Think about what you know, what you think you know, and what you do not know about what the assignment is asking you to do. Putting this list into a table makes the information easier to handle. For example, if you were given an assignment that asked you to analyze presentations in your business ethics class, like the assignment in Figure 2, your table might look like Table 2 below:
+When deciphering an assignment’s purpose is particularly challenging, make a list. Think about what you know, what you think you know, and what you do not know about what the assignment is asking you to do. Putting this list into a table makes the information easier to handle. For example, if you were given an assignment that asked you to analyze presentations in your business ethics class, your table might look like Table 2 below:
 
 ## Business Writing Assignment Presentation Analysis
 

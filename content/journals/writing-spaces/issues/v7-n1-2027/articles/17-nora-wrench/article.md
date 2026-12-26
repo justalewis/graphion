@@ -26,7 +26,7 @@ Imagine trying to pass freshman college English twenty-four times, as one studen
 
 About twenty percent of the population have reading and writing disabilities (Kim 447; “Dyslexia FAQ”), in addition to other conditions that may affect writing classroom success. The lines are blurry between one disability and another, as well as with what is considered normal (Brueggemann, “An Enabling Pedagogy” 318). Nevertheless, disabilities are placed into categories to assist with therapies and mitigation (Babcock). The Individuals with Disabilities Education Act (IDEA) of 1975 (updated in 2004) guides K-12 accommodations (“About IDEA”) and identifies fourteen categories that can affect a student in a classroom:
 
-> (1) autism, (2) deaf-blindness, (3) deafness, (4) emotional disturbance, (5) hearing impairment, (6) intellectual disability, (7) multiple disabilities, (8) orthopedic impairment, (9) other health impairment, (10) specific learning disability, (11) speech or language impairment, (12) traumatic brain injury, (13) visual impairment, and (14) developmental delay. (Dragoo 1)
+> \(1) autism, (2) deaf-blindness, (3) deafness, (4) emotional disturbance, (5) hearing impairment, (6) intellectual disability, (7) multiple disabilities, (8) orthopedic impairment, (9) other health impairment, (10) specific learning disability, (11) speech or language impairment, (12) traumatic brain injury, (13) visual impairment, and (14) developmental delay. (Dragoo 1)
 
 Writers may have one or any combination of these. David shares how he navigates several disabilities as a student writer after returning to school following his military career.
 

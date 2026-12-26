@@ -2418,6 +2418,20 @@ and styling come out as meant.
       sets differently from print (a first line indented where print is
       flush) no longer fit. The spaces now go down to 50% and the letters
       keep a 2.5% reserve, so a tight line closes mostly in its spaces.
+    - Print hangs nothing past the measure. In every volume, a justified
+      line ending on a hyphen, stop, comma, colon or dash ends within 0.05pt
+      of a line ending on a letter, and no line starts left of the rest.
+      Typst hangs those glyphs by default: a hyphen 1.94pt, a stop, comma
+      or dash 2.2pt, a colon 0.83pt, which is about one line in three.
+      `overhang: false` in the body's `set text`. Compiled with and without
+      it, 247 galleys keep every line break, page and baseline; 17,845 lines
+      move only sideways, by up to 2.3pt. Rendered and audited against the
+      run before: no page start or critical finding changed, and there are
+      11 fewer major findings (spacing 7, the tile check 5). A line that
+      ends on punctuation now has those 2pt less room, as print's does: a
+      handful of tight lines read a few tenths of a percent tighter, and two
+      crossed `letter fit`'s 4%. `tests/test_layout_fit.py` renders a
+      paragraph held to end on each glyph through the template.
     - InDesign's underline is one unbroken rule 0.1em under the baseline;
       Typst's evaded descenders by default, so an underlined "danger" came
       out as two rules, neither under 60% of the word, and the audit
@@ -2474,12 +2488,12 @@ and styling come out as meant.
       page was not their only cause (Cicchino's next page hangs a figure's
       caption below the frame; DePiero's seventh page comes out nearly
       empty).
-    - Found along the way, not yet fixed: a held page break inside a
-      paragraph (`pagelock`) is spacing, and spacing in a Typst paragraph
-      ends it, so each such paragraph is tagged as two `P` elements, the
-      second opening on the next page (714 of them across the seven
-      volumes). PDF/UA does not catch it; a screen reader announces a new
-      paragraph there.
+    - Found along the way: a held page break inside a paragraph
+      (`pagelock`) was spacing, and spacing in a Typst paragraph ends it, so
+      each such paragraph was tagged as two `P` elements, the second opening
+      on the next page (714 of them across the seven volumes). PDF/UA does
+      not catch it; a screen reader announced a new paragraph there. Fixed
+      since: "A page break held inside a paragraph", under `layout_fit.py`.
     - Not causes, though they looked likely: the 198 passages tracked +20
       hold 924 characters in all, and the stretched lines fall in body
       text, not the Works Cited (which the layout sets ragged at 10pt).
@@ -2490,8 +2504,9 @@ matrix, not the font descriptor's bounding boxes, which two embeddings of one
 face disagree on) and records corrections under `fit` in `layout.json`:
 space before a block (`v`) or picture (`image`), a paragraph's indent
 (`indent`), a page break held before a line (`page`; `#pagelock;` inside a
-paragraph, `#blockbreak` before a block, both spacing a page tall, which
-unlike a column break is allowed inside quotations and list items), and
+paragraph, a line made too deep for the next to fit, and `#blockbreak`
+before a block, spacing a page tall; unlike a column break, both work inside
+quotations and list items), and
 styles written before a block (`pre`: a head's face, size, weight, small
 caps, alignment and `track`, the tracking that sets it to the original's
 width; a quotation's insets; a list's marker and text positions). A head's
@@ -2529,6 +2544,125 @@ it. A chapter whose original prints its title with no byline (contributors,
 editors, acknowledgments) is recorded with `byline: false` in its opener,
 and the template drops the byline and runs the title in both running heads,
 as those printed pages do.
+
+**A page break held inside a paragraph** (`pagelock`, `pagelock-ragged`)
+leaves the paragraph one paragraph. It used to be a line break and then weak
+spacing a page tall. But spacing in a Typst paragraph ends the paragraph, so
+each one was tagged as two `P` elements and a screen reader announced a new
+paragraph mid-sentence. PDF/UA does not catch that. Inside an explicit
+`par(...)` body Typst ignores the spacing altogether (with a warning that `v`
+may not occur in a paragraph), and the page did not turn at all. That was
+the drop cap's paragraph, given to `par` for its flush rest: ten chapters'
+held breaks there did nothing, and volume 7's Paz turned its first page a line late.
+The rest now takes `set par(first-line-indent: 0pt)`.
+
+The break now ends its line with an empty box hung below the baseline, as
+deep as the room left under that line. The next line no longer fits and
+opens the next page, inside the same paragraph. The room is read from the
+layout before:
+- The frame's foot is the bottom margin, or, on a page with notes, the top
+  of the first note, less the entries' gap, the separator and its clearance
+  (`frame-foot`). The template marks where each footnote entry begins and
+  ends (`note-start`, `note-end`, in the entry's show rule). Metadata inside
+  the separator gets one location for the whole document, not one per page.
+- The line keeps 6pt to spare.
+- A box too deep pushes the line itself onto the next page, and that
+  layout is self-consistent: Typst settles on it. So the box is used only
+  once the line has stood in the same place in two layouts running. A
+  metadata mark, `<graphion-pagelock>`, carries where it stood in the layout
+  before.
+- Until then, and where the foot cannot be told (a note run on from the
+  page before, whose part on this page starts no one knows where), the break
+  is the old weak spacing. The page still turns, but the paragraph is tagged
+  as two.
+- The empty box ends the line in both cases, so its words sit the same either
+  way and the layout settles.
+
+It costs a layout more than the spacing did, and Typst allows five. Two
+things in the template took a layout each besides, and now take none:
+- `outer-list` updated its depth only where it read 0, so each level of a
+  nest of lists settled a layout later. Volume 7's VanScooter did not settle
+  at all. Every list now counts itself in and out.
+- Content measured off the page (a held table's, to scale it) reads the
+  depth as 0, and its lists are outer ones, as they always were.
+
+Across 155 galleys, 714 held breaks now each leave one paragraph. The `P`
+count fell by 748, counting the empty paragraphs the spacing left where a
+break fell at a paragraph's end, and no page count changed. Lines move where
+the old break was wrong:
+- Paz's first page now turns where print's does.
+- A Works Cited entry turned over a page keeps its hanging indent on the next
+  page, as print does: the split had set its continuation flush (volume 4's
+  Effectively and Efficiently, 5's DeRise, 7's Nora-Wrench).
+- Hyphens and stops on held lines no longer hang past the measure (the
+  trailing box stopped it; the template no longer hangs them anywhere, see
+  `overhang` above).
+
+Refit and audited against the run before (`--compare`):
+- Page starts: volumes 1-5 stay at 1,423 of 1,555, volume 6 at 297, and
+  volume 7 goes from 378 to 379 (Paz).
+- No critical finding changed, and there are 10 fewer major ones. Most are
+  the ten drop-cap chapters, whose held breaks now turn the page.
+- All 254 PDFs pass veraPDF.
+
+`tests/test_line_lock.py` compiles held breaks under PDF/UA: in a paragraph,
+and in a quotation and a list item with a note on the held line.
+
+**Refitting a fitted chapter leaves it as it was** unless a round does
+better. It used to drift. Each round subtracts the offset it measures from a
+block's correction. Space before a line or picture that opens its page in
+the rebuild cannot move it, because Typst ends the page before with that
+space. So the offset came back every round, and the correction grew by it
+each time. A round with a tied score replaced the best one
+(`score >= best[0]`), so the record kept the largest value. One refit took
+Backpacks' `v.3164` from 92.19 to 210.72 and doubled other values, while no
+page start moved. The committed template did the same, so the held page
+break was not the cause. Now:
+- `measure` corrects no block or picture that opens its rebuild page
+  (`opens_page`).
+- On a tie the earlier round stands (`score > best[0]`), so a refit's first
+  round, the record as it was, is kept unless a later one does better.
+
+Two full refits of all seven volumes in a row: the first changed 3 of 211
+fits, and the second 1 (a head's tracking, 0.32 to 0.34pt, converging).
+Lanius-Weber placed 23 more lines in the first. The fits' page starts stayed
+at 2,093, and the audit and veraPDF were unchanged. Values grown before the
+fix stay in the records and no longer change. Backpacks' 210.72pt does
+nothing while its block opens a page, but would if an edit moved it.
+
+A picture's `dx` grew the same way where the picture is not a `#figure`.
+Three pictures in the corpus are a bare `#box(image(...))`:
+- Complexity of Simplicity's (-133pt, then -266pt);
+- the two halves of Molloy's meme: 13.5pt, then 31.5pt, and 2.25pt. The
+  second starts no line, so nothing was written for it.
+
+`line_lock` wrote `figure-fit` before them, and only the figure show rule
+reads it, so the state did nothing there and waited for the next figure.
+None reached one: there is none after Complexity's, and Molloy's next
+figure sets its own. Now:
+- `line_lock._picture_anchors` says which pictures are set inline
+  (`inline_pictures`), and `_fit_inserts` writes no `figure-fit` before
+  them.
+- `measure` records no `figure` correction for them.
+- `fit_article` drops an old record of one before its first round. A tie
+  keeps that round, so the record would otherwise keep it.
+
+Their vertical correction (`image`, a `#v` before the line) still applies.
+Volumes 2 and 6 were refit twice in a row:
+- The first refit dropped those three records and changed nothing else.
+- The second changed none of the 211 fits.
+- The audit against the run before matched exactly: v2 has 315 page
+  starts, 4 critical and 387 major findings; v6 has 297, 11 and 200.
+- All 254 PDFs pass veraPDF.
+
+Tests:
+- `tests/test_layout_fit.py`:
+  - `test_no_space_is_put_before_a_block_that_opens_its_page`;
+  - `test_a_refit_that_does_no_better_leaves_the_record_as_it_was`;
+  - `test_a_picture_set_inline_gets_no_figure_correction`;
+  - `test_a_refit_drops_a_figure_correction_no_render_reads`.
+- `tests/test_line_lock.py`:
+  `test_a_figure_correction_is_written_only_before_a_figure`.
 
 **Long pages: `long`.** InDesign's frames are drawn by hand, and now and
 then the designer pulled one page's frame down a line or so to keep a
@@ -3071,6 +3205,57 @@ What the audit does not count as a fault, and why:
   drawn where print has it, it takes no room, so space before its mark moved
   only the text after it, and the fitter, never seeing the picture move,
   pulled the text 66pt up over the page.
+- Five sources set print's structure wrong, and each first wrong page
+  pushed every later one (44 page starts in all). Found by comparing
+  print with the rebuild line by line at each worst chapter's first wrong
+  page. All five are fixed in `article.md`:
+  - Writing Toward Racial Literacy: a paragraph's last sentence ("examine
+    the effects of race …") was a bullet item.
+  - Rhetorical Possibilities: the italic scenario paragraph was split into
+    a paragraph, an H2 and an H1. Print sets its last four lines at 12pt
+    on 14.4pt (its own slip), which is why ingest took them for heads. The
+    rebuild sets one 11pt paragraph, and the audit reports print's 12pt
+    lines as "a head set as body text".
+  - Nora-Wrench: a quotation that opens "(1) autism, (2) …" was a numbered
+    list (Pandoc's `fancy_lists`); the source escapes it, `\(1)`.
+  - Wilkes: Duffy's two questions, inside a paragraph in print, were two
+    bullets.
+  - Clinnin-Huffman-Keating, three fixes:
+    - "… reading filters in" / "Table 1. You can apply …" was two
+      paragraphs and is now one;
+    - Table 1's caption followed the table and now precedes it;
+    - the "What Works Well" table sat under Table 1, five pages before
+      print's, and now follows "the table structure below".
+  - Nora-Wrench's refit needed two more fixes before its quotation took
+    print's insets (36pt left, 0 right, where the default is 32.4pt each
+    side and lines broke short):
+    - `layout_fit._horizontal` measured a quotation's insets only with
+      nothing between `#quote(block: true)[` and its first line. The
+      chapter's `#set enum` from its list days stood there, so it kept
+      itself. The block's own `pre` line no longer counts.
+    - `line_lock._container_start` wrote no style for a quotation whose
+      first word follows anything but quote marks. The lock places
+      `\(1) autism`'s first word at the 1, so the `quote-fit` was never
+      written. It now also passes over an opening bracket, escaped or not.
+  - Page starts, refit twice (the second changed no fit):
+    - Writing Toward Racial Literacy 2 → 14, Rhetorical Possibilities
+      2 → 12, Clinnin 8 → 14, Wilkes 11 → 16, Nora-Wrench 2 → 12.
+    - The bracket fix reached quotations that had never been refit:
+      Composition as a Write of Passage 9 → 12, Jimenez-Salonga 11 → 12.
+    - The corpus went from 2,099 to 2,146 of 2,320 page starts, 79 to 77
+      critical findings and 1,308 to 1,250 major. No galley lost a page
+      start, and all 254 PDFs pass veraPDF.
+    - HTML and EPUB were rendered again from the fixed sources.
+- Three more heads were a two-line head split in two, with the second
+  line made an H1. Each is one head again, at its first line's level:
+  - writing-in-global-contexts' "Question 5: …" (H2);
+  - effectively-and-efficiently's "Recognizing the Difference Between
+    Primary Sources and Secondary Sources While Reading Laterally" (H2);
+  - writing-with-your-peers' teacher "Reflection guidelines: …" (H4).
+
+  A scan for a head followed straight by a higher one finds no others.
+  Each galley loses one false H1. No page start or finding changed, and
+  the second refit changed no fit.
 
 **Boxes and callouts: `::: {.tip}` and `::: {.callout}`.** A ruled box
 ("Useful tip:" in Technical Writing Spaces) is a `{.tip}` div; a comment

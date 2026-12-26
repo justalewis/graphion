@@ -172,9 +172,7 @@ All the students are asked to write reflections on their required coauthoring ex
 
 In my experience, coauthors find the best way, without any help from me, to work together successfully. My main concerns are that you contribute equally to the project, that all your voices are heard in the text as a voice you create together, that you appreciate each other’s strengths and learn from each other, and that you have a positive and productive experience. I’m as interested in your process as in the text you produce, so I’m going to ask you to write some individual (each person will write their own) reflections on that process. I hope you’ll be honest about your experience and your roles, and that you’ll describe your experience in detail.
 
-#### Reflection guidelines: Choose from the prompts below to develop a
-
-# reflection about your coauthoring experience.
+#### Reflection guidelines: Choose from the prompts below to develop a reflection about your coauthoring experience.
 
 1. Why did you decide to coauthor the essay?
 2. How did you all do the research together?

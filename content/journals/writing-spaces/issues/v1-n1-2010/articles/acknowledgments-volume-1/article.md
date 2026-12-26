@@ -1,6 +1,10 @@
 ---
 title: Acknowledgments
+author:
+- name: Charles Lowe
+- name: Pavel Zemliansky
 short-title: Acknowledgments
+short-authors: Charles Lowe and Pavel Zemliansky
 volume: 1
 year: 2010
 start-page: 263

@@ -1,5 +1,9 @@
 ---
 title: Contributors
+author:
+- name: Dana Driscoll
+- name: Mary Stewart
+- name: Matthew Vetter
 short-title: Contributors
 volume: 3
 year: 2020

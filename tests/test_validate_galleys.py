@@ -53,15 +53,16 @@ def _add_article(store, slug, galleys=("article.pdf", "article.html")):
     return {"id": article_id, "slug": slug, "project_path": str(apath)}
 
 
-def _tools(monkeypatch, verapdf=True, pa11y=True, epubcheck=False):
-    """All three are stubbed. Stubbing two left epubcheck to whatever the
-    machine had, so on one with epubcheck installed a run told that both
-    other tools were missing went ahead with epubcheck alone and the
-    missing-tool test failed. It defaults to absent, which is what every
-    test here was written against."""
+def _tools(monkeypatch, verapdf=True, pa11y=True, epubcheck=False,
+           reflow=False):
+    """All four are stubbed. Stubbing three left reflow to whatever the
+    machine had, so a run on a machine with Playwright installed went
+    ahead with reflow alone and the missing-tool test failed. It defaults
+    to absent, matching what the tests here were written against."""
     monkeypatch.setattr(validators, "verapdf_available", lambda: verapdf)
     monkeypatch.setattr(validators, "pa11y_available", lambda: pa11y)
     monkeypatch.setattr(validators, "epubcheck_available", lambda: epubcheck)
+    monkeypatch.setattr(validators, "reflow_available", lambda: reflow)
 
 
 def _run(monkeypatch, *argv):
@@ -168,7 +169,13 @@ def test_the_limit_counts_articles_and_stops(store, monkeypatch, capsys):
 
     _run(monkeypatch, "a-journal", "--limit", "2", "--dry-run")
 
-    assert "4 check(s) to run" in capsys.readouterr().out
+    # Two articles times the three kinds the article's files can be
+    # checked against: verapdf reads article.pdf, pa11y and reflow read
+    # article.html. epubcheck has no article.epub to read, so it queues
+    # nothing even where it is installed. The tools `_tools()` stubs
+    # missing are still listed in the plan — the refusal to run them is
+    # at run time rather than at planning.
+    assert "6 check(s) to run" in capsys.readouterr().out
 
 
 # ---------- the verdict is dated to the bytes the tool read ----------
@@ -245,16 +252,50 @@ def test_epubcheck_is_one_of_them():
 def test_a_missing_tool_takes_its_own_kind_out_and_not_the_pass(
         monkeypatch, capsys):
     """It used to refuse outright, which was right while there were two
-    tools from the same download and wrong at three: epubcheck is a
-    separate install and verapdf and pa11y should not wait on it. The
-    reason for refusing is about one kind's rows, so writing none of them
-    answers it.
+    tools from the same download and wrong at four: epubcheck and reflow
+    are separate installs and the other tools should not wait on them.
+    The reason for refusing is about one kind's rows, so writing none of
+    them answers it.
     """
-    monkeypatch.setattr(validators, "verapdf_available", lambda: True)
-    monkeypatch.setattr(validators, "pa11y_available", lambda: True)
-    monkeypatch.setattr(validators, "epubcheck_available", lambda: False)
+    _tools(monkeypatch, verapdf=True, pa11y=True, epubcheck=False,
+           reflow=False)
 
     kinds = [k for k in validate_galleys.KINDS if validate_galleys.TOOLS[k]["available"]()]
 
     assert kinds == ["verapdf", "pa11y"]
     assert "epubcheck" not in kinds
+    assert "reflow" not in kinds
+
+
+def test_reflow_is_one_of_them():
+    """Reflow and text-spacing (WCAG 1.4.10, 1.4.12) are rendering-time
+    properties: nothing in the Markdown source or the tagged PDF tells
+    you whether the browser box overflows. A real browser has to render
+    the page and measure."""
+    assert "reflow" in validate_galleys.KINDS
+    assert validate_galleys.TOOLS["reflow"]["reads"] == "article.html"
+
+
+def test_run_one_dispatches_reflow_and_records_its_findings(store, monkeypatch):
+    """`run_one` has to pick the right validator and the right recorder
+    per kind. The run writes two findings into the register (one per
+    criterion), and `acr.CRITERIA` reads them by name."""
+    art = _add_article(store, "a-reflowable-page")
+    _tools(monkeypatch, verapdf=False, pa11y=False, reflow=True)
+    stub_report = {
+        "findings": [
+            {"check": "reflow-320px", "passed": True, "overflow_px": 0,
+             "scroll_width": 320, "viewport_width": 320},
+            {"check": "text-spacing-override", "passed": True,
+             "clipped_elements": 0, "scroll_width_after": 328},
+        ],
+    }
+    monkeypatch.setattr(validators, "run_reflow",
+                        lambda path: (True, stub_report))
+
+    assert _run(monkeypatch, "a-journal", "--only", "reflow") == 0
+
+    recorded = register.latest_run(art["id"], "reflow")
+    by_name = {r.check_name: r.level for r in recorded}
+    assert by_name == {"reflow-320px": "pass",
+                       "text-spacing-override": "pass"}

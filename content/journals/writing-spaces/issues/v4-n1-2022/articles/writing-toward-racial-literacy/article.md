@@ -26,9 +26,7 @@ At a dinner party a couple of years ago, I was seated across from a married coup
 
 This happens to me a lot, actually, and I’m not the only one who has had this experience. Education professor Yolanda Sealey-Ruiz also writes about someone she met who did everything possible to avoid talking about race: “Each time I tried to center race in our conversation, she would smile and politely change the subject” (385).
 
-Talking about race often makes people uncomfortable, and people who are uncomfortable talking about race generally avoid it, especially cross-racially. Talking about race, however, can actually help people develop *racial literacy*, a set of skills, behaviors, and literacy practices with which to
-
-- “examine the effects of race and institutionalized systems on their experiences and representation” (Sealey-Ruiz 386).
+Talking about race often makes people uncomfortable, and people who are uncomfortable talking about race generally avoid it, especially cross-racially. Talking about race, however, can actually help people develop *racial literacy*, a set of skills, behaviors, and literacy practices with which to “examine the effects of race and institutionalized systems on their experiences and representation” (Sealey-Ruiz 386).
 
 At this point, you might be wondering what this has to do with you and your writing. Well, you’re probably reading this because your teacher assigned it as part of a writing class you’re taking, which means that, at some point in your writing class, you’re probably going to be writing about race and racism. Like talking about race, writing about race, even when guided by an experienced instructor, isn’t easy. Writing about race requires a toolbox full of *cognitive* (mental), *discursive* (communicative), and *affective* (emotional) capacities. I’ll share some of those with you in this chapter.
 

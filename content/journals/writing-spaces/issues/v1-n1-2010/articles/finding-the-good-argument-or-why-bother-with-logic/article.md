@@ -12,6 +12,12 @@ volume-title: Writing Spaces 1
 license: This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 United States License (CC BY-NC-SA 3.0 US).
 license-url: https://creativecommons.org/licenses/by-nc-sa/3.0/us/
 chapter-number: 11
+images-of-text:
+- figure-p002-1.png
+- figure-p005-1.jpg
+- figure-p009-1.png
+- figure-p011-1.png
+- figure-p017-1.png
 start-page-locked: true
 ---
 

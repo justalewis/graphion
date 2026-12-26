@@ -1,6 +1,11 @@
 ---
 title: About the Editors
+author:
+- name: Dana Driscoll
+- name: Mary Stewart
+- name: Matthew Vetter
 short-title: About the Editors
+short-authors: Dana Driscoll, Mary Stewart, and Matthew Vetter
 volume: 3
 year: 2020
 start-page: 209

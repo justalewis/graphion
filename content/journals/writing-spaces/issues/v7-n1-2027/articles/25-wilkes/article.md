@@ -37,10 +37,7 @@ In the next sections, I discuss writing as involving ethical choices and digital
 
 # Writing, Ethical Choices, and Digital Damage
 
-Let’s start with ethical choices about writing. Composition scholar John Duffy, who’s written extensively about writing and ethics, states that when we write, we address other people, and doing so creates a relationship with them (31). Duffy notes that human relationships always involve ethical questions:
-
-- “What kind of person do I want to be? How should I treat others? How should I live my life?” (31). He revises these questions for writers:
-- “What kind of writer do I wish to be? What are my obligations to my readers? What effects will my words have upon others, upon my community?” (31). Although writing may not have explicitly ethical content, a relationship with a reader is always present, even if you never meet your readers. For this reason, writing always “involves making ethical choices” (31).
+Let’s start with ethical choices about writing. Composition scholar John Duffy, who’s written extensively about writing and ethics, states that when we write, we address other people, and doing so creates a relationship with them (31). Duffy notes that human relationships always involve ethical questions: “What kind of person do I want to be? How should I treat others? How should I live my life?” (31). He revises these questions for writers: “What kind of writer do I wish to be? What are my obligations to my readers? What effects will my words have upon others, upon my community?” (31). Although writing may not have explicitly ethical content, a relationship with a reader is always present, even if you never meet your readers. For this reason, writing always “involves making ethical choices” (31).
 
 We can extend Duffy’s ideas to include the place of writing. Writing in digital environments often feels placeless, but you and I always write from somewhere. I’m drafting this chapter in the Mountain West where springlike temperatures are melting the snow in February. Where are you reading and writing from right now?
 
