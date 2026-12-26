@@ -19,6 +19,15 @@
     into the chapter, which is why the shortfall is counted rather than closed
     over by the alt text.
   </p>
+  <p style="max-width: 62ch;">
+    The second box names a figure that sits under WCAG 1.4.5's
+    <strong>essential-presentation exception</strong>: the rendered text
+    <em>is</em> the subject matter, so transcribing it would misrepresent what
+    the figure is of. A photograph of handwriting, a reproduction of a
+    historical page, a specimen of a typeface. Tick it only on a figure the
+    first box already covers; an essential flag on a figure that is not a
+    text-image is dropped on save.
+  </p>
   <p class="dim" style="max-width: 62ch; font-size: var(--text-sm);">
     {% if judged %}
     This chapter has an answer on record. Saving replaces it.
@@ -44,8 +53,16 @@
         {% endif %}
         <label>
           <input type="checkbox" name="of-text" value="{{ f.name }}"
+                 data-of-text data-name="{{ f.name }}"
                  {% if f.of_text %}checked{% endif %} />
           Carries text as a picture
+        </label>
+        <label>
+          <input type="checkbox" name="essential" value="{{ f.name }}"
+                 data-essential
+                 {% if not f.of_text %}disabled{% endif %}
+                 {% if f.essential %}checked{% endif %} />
+          Essential-presentation exception (WCAG 1.4.5)
         </label>
         <p class="dim" style="margin: var(--space-2) 0 0;">
           <code>{{ f.name }}</code><br />
@@ -63,6 +80,26 @@
       <button type="submit" class="button">Save this chapter's answer</button>
     </p>
   </form>
+  <script>
+    // Essential flag only applies to figures that are text-images. When
+    // the first box flips, mirror it on the second: enabled where it has
+    // been ticked, disabled and cleared where it has not. The server-side
+    // check in record_images_of_text drops a stale essential-flag either
+    // way; this just keeps the form honest about what can be ticked.
+    document.querySelectorAll("[data-of-text]").forEach((box) => {
+      const row = box.closest(".of-text-item");
+      const essential = row && row.querySelector("[data-essential]");
+      if (!essential) return;
+      box.addEventListener("change", () => {
+        if (box.checked) {
+          essential.disabled = false;
+        } else {
+          essential.checked = false;
+          essential.disabled = true;
+        }
+      });
+    });
+  </script>
   {% else %}
   <p class="dim">This chapter places no figures, so there is nothing to judge.</p>
   {% endif %}
