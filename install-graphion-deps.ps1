@@ -162,6 +162,22 @@ if (Have-Command npm) {
   Write-Host "npm not on PATH yet. Open a NEW PowerShell window and run: npm install -g pa11y" -ForegroundColor Yellow
 }
 
+# ---------- Playwright's bundled Chromium ----------
+#
+# `pip install -r requirements.txt` above installed the `playwright` package;
+# the browser is a separate download (~140 MB) fetched into the user's
+# cache. Needed by `validators.run_reflow` for the WCAG 1.4.10 reflow and
+# 1.4.12 text-spacing-override checks.
+Section "Installing Playwright's bundled Chromium"
+if (Have-Command python) {
+  python -m playwright install chromium
+  if ($LASTEXITCODE -ne 0) {
+    Write-Host ("   (playwright returned " + $LASTEXITCODE + " - check whether `pip install playwright` succeeded above)") -ForegroundColor DarkYellow
+  }
+} else {
+  Write-Host "python not on PATH. Install Python, then run: python -m playwright install chromium" -ForegroundColor Yellow
+}
+
 # ---------- Done ----------
 
 Section "Done"
@@ -169,7 +185,7 @@ Write-Host ""
 Write-Host "Open a NEW PowerShell window (so PATH refreshes), then verify with:"
 Write-Host ""
 Write-Host '   cd C:\Users\Justin\Desktop\LiCS-Pipeline'
-Write-Host '   python -c "import preprocessors, validators, llm_cleanup, ocr, conversion; print(preprocessors.mammoth_available(), preprocessors.libreoffice_available(), conversion.weasyprint_available(), validators.verapdf_available(), validators.epubcheck_available(), validators.pa11y_available(), llm_cleanup.available(), ocr.available())"'
+Write-Host '   python -c "import preprocessors, validators, llm_cleanup, ocr, conversion; print(preprocessors.mammoth_available(), preprocessors.libreoffice_available(), conversion.weasyprint_available(), validators.verapdf_available(), validators.epubcheck_available(), validators.pa11y_available(), validators.reflow_available(), llm_cleanup.available(), ocr.available())"'
 Write-Host ""
-Write-Host "Eight Trues expected (claude needs ANTHROPIC_API_KEY set first)."
+Write-Host "Nine Trues expected (claude needs ANTHROPIC_API_KEY set first)."
 Write-Host ""
