@@ -425,8 +425,8 @@ def with_description(alt: str, src: str, attrs: str, description: str) -> str:
 # `ingest_volume.py` stamps those, and it stamps them after cleaning for
 # exactly this reason, so carrying them here would make a stale value look
 # like a recovered one.
-CARRIED_FIELDS = ("images-of-text", "teacher-resources", "math-alt",
-                  "long-descriptions")
+CARRIED_FIELDS = ("images-of-text", "images-of-text-essential",
+                  "teacher-resources", "math-alt", "long-descriptions")
 
 # A field whose emptiness is a record rather than nothing. An absent
 # `images-of-text` means nobody has looked at the figures; an empty one means
@@ -436,7 +436,10 @@ CARRIED_FIELDS = ("images-of-text", "teacher-resources", "math-alt",
 # difference and the lane in `describe.py` is what writes it; without it a
 # chapter whose honest answer is none can never be finished, and its zero
 # cannot be told from the zero of a chapter nobody has opened.
-_KEEP_WHEN_EMPTY = ("images-of-text",)
+# `images-of-text-essential` keeps the same distinction: an empty list is an
+# editor's decision that no figure here qualifies under WCAG 1.4.5's
+# essential-presentation exception, not nobody looking.
+_KEEP_WHEN_EMPTY = ("images-of-text", "images-of-text-essential")
 
 
 def _worth_keeping(name: str, value) -> bool:

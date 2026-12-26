@@ -821,11 +821,45 @@ def check_images_of_text(article: dict, fm: dict, body: str) -> LintResult:
     listed = fm.get("images-of-text") or []
     if isinstance(listed, str):
         listed = [listed]
+    # The second list carries the WCAG 1.4.5 essential-presentation
+    # exception by name. A handwriting sample where handwriting is the
+    # subject, a historical document shown as a historical artifact, a
+    # screenshot whose point is what the software looked like — the
+    # words are still a picture, but a redrawing would not say the same
+    # thing. Named here one by one, because the exception is a reading
+    # and not a rule a check can run. Membership is a subset of
+    # `images-of-text`: a figure is first judged text and then judged
+    # essential, two decisions kept apart so a page can show them apart.
+    essential = fm.get("images-of-text-essential") or []
+    if isinstance(essential, str):
+        essential = [essential]
+    listed_set = {str(x) for x in listed}
+    essential_set = {str(x) for x in essential}
+    mislabeled = sorted(essential_set - listed_set)
+    non_essential = [x for x in listed if str(x) not in essential_set]
     images = len(_IMAGE_RE.findall(body))
     # The figure count belongs to `check_alt_text`, which reads the same
     # images; reporting it here too would double every figure in the rollup.
-    units = {"images-of-text": len(listed),
+    units = {"images-of-text": len(non_essential),
+             "images-of-text-essential": len(essential_set & listed_set),
              "figures-judged-for-text": images if judged else 0}
+    if mislabeled:
+        # An essential flag on a figure not declared as text-of-image is
+        # an inconsistency rather than a pass: the editor has claimed the
+        # exception for a figure nobody judged a picture of text in the
+        # first place. Reported so the declaration can be made explicit
+        # or the flag removed.
+        return _warn(
+            "images-of-text",
+            f"{len(mislabeled)} essential-flag(s) name a figure not in "
+            f"images-of-text.",
+            [
+                "Essential presentation is an exception to the images-of-"
+                "text rule, so a figure has to be declared text first.",
+                "Mislabeled: " + ", ".join(mislabeled[:12]),
+            ],
+            units,
+        )
     if not listed:
         if not images:
             return _ok("images-of-text", "No images in the article.", units)
@@ -838,14 +872,36 @@ def check_images_of_text(article: dict, fm: dict, body: str) -> LintResult:
                    [f"Nobody has judged these {images} figure(s) for text as "
                     f"a picture, so the zero is an open question and not a "
                     f"finding."])
+    if not non_essential:
+        # Every image of text in the article qualifies under the WCAG
+        # 1.4.5 essential-presentation exception. A pass, with the
+        # count kept visible so a reader can see what was decided.
+        return _ok(
+            "images-of-text",
+            f"{len(listed)} figure(s) carry text as a picture, all under "
+            f"the essential-presentation exception.",
+            units,
+            [
+                "Essential presentation is WCAG 1.4.5's named exception "
+                "(handwriting samples, historical documents, software "
+                "screenshots whose subject is their rendered text).",
+                "Essential: " + ", ".join(str(x) for x in essential[:12]),
+            ],
+        )
+    details = [
+        "Described, but the words themselves are still only a picture "
+        "(WCAG 1.4.5); transcribing them into the chapter is the fix.",
+        "Figures: " + ", ".join(str(x) for x in non_essential[:12]),
+    ]
+    if essential_set & listed_set:
+        details.append(
+            f"{len(essential_set & listed_set)} other(s) carry text "
+            f"as a picture but are flagged essential-presentation.")
     return _warn(
         "images-of-text",
-        f"{len(listed)} of {images} figure(s) carry text as a picture.",
-        [
-            "Described, but the words themselves are still only a picture "
-            "(WCAG 1.4.5); transcribing them into the chapter is the fix.",
-            "Figures: " + ", ".join(str(x) for x in listed[:12]),
-        ],
+        f"{len(non_essential)} of {images} figure(s) carry text as a "
+        f"picture.",
+        details,
         units,
     )
 
