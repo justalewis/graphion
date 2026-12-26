@@ -497,12 +497,12 @@ def galleys(workspace, journal):
 def every_tool_installed(monkeypatch):
     import validators
     for probe in ("verapdf_available", "pa11y_available",
-                  "epubcheck_available"):
+                  "epubcheck_available", "reflow_available"):
         monkeypatch.setattr(validators, probe, lambda: True)
 
 
 def _verdicts(monkeypatch, level="pass"):
-    """Stand in for the three subprocesses, recording what was asked."""
+    """Stand in for the per-kind subprocesses, recording what was asked."""
     import validate_galleys
     asked = []
 
@@ -517,18 +517,18 @@ def _verdicts(monkeypatch, level="pass"):
 def test_a_validate_pass_runs_each_checker_over_each_galley(
         workspace, journal, galleys, every_tool_installed, monkeypatch):
     asked = _verdicts(monkeypatch)
-    job_id = jobs.create("validate", "all three", {"skip_current": False},
+    job_id = jobs.create("validate", "all four", {"skip_current": False},
                          journal["id"], stage=False)
     jobs.release(job_id)
 
     assert jobs.run_job(job_id) == jobs.DONE
 
     job = jobs.get(job_id)
-    assert job["total"] == 6
-    assert job["done"] == 6
+    assert job["total"] == 8
+    assert job["done"] == 8
     assert sorted(asked) == sorted(
         [(kind, slug) for slug in ("alpha", "beta")
-         for kind in ("verapdf", "pa11y", "epubcheck")])
+         for kind in ("verapdf", "pa11y", "epubcheck", "reflow")])
     assert {i["state"] for i in jobs.items(job)} == {"pass"}
 
 
@@ -542,8 +542,10 @@ def test_a_tool_that_is_not_installed_is_left_out_and_named(
     monkeypatch.setattr(validators, "verapdf_available", lambda: True)
     monkeypatch.setattr(validators, "pa11y_available", lambda: True)
     monkeypatch.setattr(validators, "epubcheck_available", lambda: False)
+    monkeypatch.setattr(validators, "reflow_available", lambda: True)
     asked = _verdicts(monkeypatch)
-    job_id = jobs.create("validate", "two of three", {"skip_current": False},
+    job_id = jobs.create("validate", "three of four",
+                         {"skip_current": False},
                          journal["id"], stage=False)
     jobs.release(job_id)
 
@@ -554,8 +556,8 @@ def test_a_tool_that_is_not_installed_is_left_out_and_named(
     assert len(unrun) == 1
     assert "not installed" in unrun[0]["detail"]
     assert "none was overwritten" in unrun[0]["detail"]
-    assert {kind for kind, _slug in asked} == {"verapdf", "pa11y"}
-    assert jobs.get(job_id)["total"] == 5
+    assert {kind for kind, _slug in asked} == {"verapdf", "pa11y", "reflow"}
+    assert jobs.get(job_id)["total"] == 7
 
 
 def test_a_pass_with_no_tool_at_all_fails_rather_than_recording_nothing(
@@ -566,7 +568,7 @@ def test_a_pass_with_no_tool_at_all_fails_rather_than_recording_nothing(
     level up."""
     import validators
     for probe in ("verapdf_available", "pa11y_available",
-                  "epubcheck_available"):
+                  "epubcheck_available", "reflow_available"):
         monkeypatch.setattr(validators, probe, lambda: False)
     job_id = jobs.create("validate", "none", {}, journal["id"], stage=False)
     jobs.release(job_id)
@@ -627,7 +629,7 @@ def test_one_checker_raising_does_not_stop_the_pass(
 
     states = [i["state"] for i in jobs.items(jobs.get(job_id))]
     assert states.count("failed") == 2
-    assert states.count("pass") == 4
+    assert states.count("pass") == 6
 
 
 def test_a_validation_pass_can_be_stopped_partway(

@@ -29,6 +29,7 @@ content/**/conversion.log
 content/**/verapdf-report.json
 content/**/pa11y-report.json
 content/**/epubcheck-report.json
+content/**/reflow-report.json
 content/**/.versions/
 content/**/source.docx
 content/**/source.pdf

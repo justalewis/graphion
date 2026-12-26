@@ -191,12 +191,23 @@ CRITERIA: Tuple[Criterion, ...] = (
                    "the rendered text qualifies for WCAG 1.4.5's named "
                    "essential-presentation exception."),
     Criterion("1.4.10", "Reflow", "AA",
-              note="A reflowable galley, not verified at 320 CSS pixels."),
+              basis=(("reflow", "reflow-320px"),),
+              note="The HTML galley is rendered in headless Chromium at a "
+                   "320 CSS pixel viewport, and the page's scrollWidth is "
+                   "measured against it. Two-dimensional scroll is what the "
+                   "criterion fails; the galley fitting the viewport is what "
+                   "it passes."),
     Criterion("1.4.11", "Non-text Contrast", "AA",
               note="Contrast inside a figure is a property of the picture."),
     Criterion("1.4.12", "Text Spacing", "AA",
-              note="Nothing here applies a spacing override and measures "
-                   "what happens."),
+              basis=(("reflow", "text-spacing-override"),),
+              note="The WCAG text-spacing stylesheet (line-height 1.5, "
+                   "paragraph spacing 2em, letter-spacing 0.12em, word-"
+                   "spacing 0.16em) is injected into the rendered galley and "
+                   "the page is re-measured. An element whose scrollHeight "
+                   "exceeds its clientHeight with overflow:hidden is where "
+                   "content has been clipped off screen, which is the thing "
+                   "the criterion asks does not happen."),
     Criterion("1.4.13", "Content on Hover or Focus", "AA", needs=SCRIPTS),
     Criterion("2.4.5", "Multiple Ways", "AA",
               note="A property of the journal's site, not of a galley."),

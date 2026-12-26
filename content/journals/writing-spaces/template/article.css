@@ -108,6 +108,12 @@ article {
   max-width: var(--measure);
   margin: 0 auto;
   padding: 3.5rem 1.5rem 5rem;
+  /* A Works Cited entry carries URLs that hyphenation and the usual word
+   * breaking will not touch. Without this a long URL pushes the container
+   * past a 320 CSS pixel viewport and the whole chapter fails WCAG 1.4.10
+   * (Reflow). `break-word` only breaks when there is no other choice, so
+   * a prose paragraph still wraps at spaces. */
+  overflow-wrap: break-word;
 }
 
 /* ---------- chapter opening ---------- */
@@ -382,7 +388,20 @@ footer.licence p { margin: 0; text-indent: 0; }
 /* ---------- figures and tables ---------- */
 
 figure { margin: 2rem 0; }
-figure img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+/* The source Markdown often writes bare `![alt](asset){width=315pt}`, which
+ * Pandoc wraps in a paragraph rather than a figure. A rule scoped to
+ * `figure img` leaves those alone, and the inline print width overflows a
+ * 320 CSS pixel viewport (WCAG 1.4.10). Scoping to every image inside the
+ * article clamps them whether or not a caption gave Pandoc a figure to
+ * build; the print-time width is preserved where there is room for it,
+ * because `max-width` takes effect only when the viewport is narrower than
+ * the declared width. */
+article img, figure img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
 figcaption {
   margin-top: 0.7rem;
   font-size: 0.9rem;
@@ -394,6 +413,22 @@ figcaption {
  * region has to be reachable by keyboard, which is what tabindex="0" on
  * the wrapper is for. The journal filter adds that wrapper. */
 .table-wrapper { overflow-x: auto; }
+
+/* Pandoc does not wrap tables, so the fallback handles that: a `display:
+ * block` table with its own horizontal scroll satisfies WCAG 1.4.10 for
+ * tables wider than 320 CSS pixels. Scroll inside the table is a
+ * one-dimensional scroll on one element, not the two-dimensional scroll
+ * the criterion forbids on the whole page. */
+article table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+article table thead, article table tbody, article table tr {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
 
 table {
   width: 100%;

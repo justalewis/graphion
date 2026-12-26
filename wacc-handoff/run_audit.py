@@ -126,6 +126,7 @@ def criterion_status(crit, per_check, content):
     has_pdfua = any(kind == "pdfua" for kind, _ in crit.basis)
     has_verapdf = any(kind == "verapdf" for kind, _ in crit.basis)
     has_pa11y = any(kind == "pa11y" for kind, _ in crit.basis)
+    has_reflow = any(kind == "reflow" for kind, _ in crit.basis)
 
     # Sum lint results across the named checks.
     checks_evaluated = 0
@@ -155,6 +156,8 @@ def criterion_status(crit, per_check, content):
         external_bits.append("verapdf")
     if has_pa11y:
         external_bits.append("pa11y")
+    if has_reflow:
+        external_bits.append("reflow")
 
     if checks_evaluated == 0 and external_bits:
         return ("Not Evaluated",

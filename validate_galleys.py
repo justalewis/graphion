@@ -52,7 +52,7 @@ import db
 import register
 import validators
 
-KINDS = ("verapdf", "pa11y", "epubcheck")
+KINDS = ("verapdf", "pa11y", "epubcheck", "reflow")
 
 # The tool behind each kind, how to ask whether it is there, and what to say
 # when it is not. The install lines are the ones in `validators.py`; they are
@@ -82,6 +82,14 @@ TOOLS = {
                     "at it"),
         "reads": "article.epub",
         "report": "epubcheck-report.json",
+    },
+    "reflow": {
+        "label": "reflow",
+        "available": lambda: validators.reflow_available(),
+        "install": ("pip install playwright, then `playwright install "
+                    "chromium`"),
+        "reads": "article.html",
+        "report": "reflow-report.json",
     },
 }
 
@@ -138,6 +146,8 @@ def run_one(article: dict, kind: str) -> tuple:
         passed, payload = validators.run_verapdf(target)
     elif kind == "epubcheck":
         passed, payload = validators.run_epubcheck(target)
+    elif kind == "reflow":
+        passed, payload = validators.run_reflow(target)
     else:
         passed, payload = validators.run_pa11y(target)
     elapsed = time.time() - started
@@ -151,6 +161,9 @@ def run_one(article: dict, kind: str) -> tuple:
     elif kind == "epubcheck":
         register.record_epubcheck(article["id"], project, passed, payload,
                                   content_hash=content_hash)
+    elif kind == "reflow":
+        register.record_reflow(article["id"], project, passed, payload,
+                               content_hash=content_hash)
     else:
         register.record_pa11y(article["id"], project, passed, payload,
                               content_hash=content_hash)
