@@ -2,7 +2,7 @@
 title: 'Basic Approaches to Creating Accessible Documentation Projects: What Is Accessibility, and What Does It Have to do with Documentation Projects?'
 author:
 - name: Cathryn Molloy
-short-title: Basic Approaches to Creating Accessible Documentation Projects
+short-title: Creating Accessible Documentation Projects
 short-authors: Cathryn Molloy
 volume: 6
 year: 2024

@@ -3,7 +3,7 @@ title: 'Getting the Job You Want: How to Write an Amazing Application Letter'
 author:
 - name: Laura Vernon
 abstract: This chapter helps undergraduate students write a persuasive job application letter that moves them closer to getting the job they want.[^1] An application letter (also known as a cover letter or statement of interest) is often required by a hiring organization to accompany a résumé and is also often read first to help the hiring decision-maker determine the candidate’s viability. Writing an effective application letter requires skillful rhetorical (or persuasive) moves that many students do not typically learn in their courses. Therefore, this chapter strives to teach students in all disciplines recommended rhetorical moves they can make in their application letter to get that all-important interview. It also provides examples of how undergraduate students have made these moves in their own application letters.
-short-title: 'Getting the Job You Want: How to Write an Amazing Application Letter'
+short-title: How to Write an Application Letter
 short-authors: Laura Vernon
 volume: 7
 year: 2027

@@ -6,7 +6,7 @@ author:
 - name: Cynthia Johnson
 - name: Bridget Gelms
 abstract: This chapter treats professionalism as an area of critique and rhetorical navigation.[^1] When you begin college, you might be navigating new professional contexts for the first time on your own. Writing classrooms become particularly critical spaces because they so intimately address issues of language and identity. You might feel pressure to speak, write, dress, and behave in ways that are uncomfortable to you or counter to your cultures or identities. This chapter offers perspectives from two writing studies students currently navigating professional expectations that are challenging and oftentimes discriminatory, identifying the specific tensions they encounter and the rhetorical strategies they employ to navigate those situations. Our aim is to provide you the opportunity to reflect on common experiences and strategies as you navigate (and resist!) pressures related to professional expectations.
-short-title: Reflections on Rhetorically Navigating (and Resisting!) Professional Expectations
+short-title: Rhetorically Navigating Professional Expectations
 short-authors: Brandon Westfall, Skye McMullen, Cynthia Johnson, and Bridget Gelms
 volume: 7
 year: 2027

@@ -2,7 +2,7 @@
 title: Social Media as a Space for Today’s Technical Communication Work
 author:
 - name: Clinton R. Lanier
-short-title: Social Media as a Space for Today’s Technical Communication Work
+short-title: Social Media and Technical Communication Work
 short-authors: Clinton R. Lanier
 volume: 6
 year: 2024

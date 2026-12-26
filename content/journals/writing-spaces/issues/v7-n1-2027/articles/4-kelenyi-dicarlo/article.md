@@ -4,7 +4,7 @@ author:
 - name: Gabrielle Isabel Kelenyi
 - name: Aidan DiCarlo
 abstract: Sometimes receiving feedback from peers and professors can feel uncomfortable and exasperating for students.[^1] However, interacting with audiences and collaborating with community partners on professional and community-engaged writing can help students develop a more positive and empowering orientation to feedback on their writing. In this chapter, a writing teacher and an undergraduate writer discuss “community listening” (Jackson & DeLaune; Rowan & Cavallaro) as a strategy for collecting and productively incorporating feedback on writing that helps students continuously raise their audience awareness---whether that audience is real or imagined.
-short-title: Community Listening as a Different Orientation to Audience and Feedback
+short-title: Community Listening to Audience and Feedback
 short-authors: Gabrielle Isabel Kelenyi and Aidan DiCarlo
 volume: 7
 year: 2027

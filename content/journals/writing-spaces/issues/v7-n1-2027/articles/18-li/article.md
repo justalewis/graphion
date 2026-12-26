@@ -3,7 +3,7 @@ title: Reflecting on Literacy Identities Through Writing Personal Narratives
 author:
 - name: Ruth Li
 abstract: In this chapter, I offer an approach to teaching literacy narratives, which encourage students to reflect critically on their diverse linguistic and cultural backgrounds.[^1] I interweave examples from literacy narratives written by three of my first-year writing students in Saudi Arabia. By examining the ways students’ stories reverberate across multicultural dimensions, I recontextualize Stewart’s essay “Weaving Personal Experience into Academic Writings” and Chaudhuri and Bhowmik’s “Literacy Autobiography” assignment for a global, multilingual context. I conclude by sharing guidance for writing a literacy narrative that examines the complex ways literacy becomes interwoven with identity.
-short-title: Reflecting on Literacy Identities Through Writing Personal Narratives
+short-title: Literacy Identities and Personal Narratives
 short-authors: Ruth Li
 volume: 7
 year: 2027
