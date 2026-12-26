@@ -73,6 +73,7 @@ class Figure:
     description: str
     state: str
     of_text: bool
+    essential: bool
     exists: bool
 
     @property
@@ -233,6 +234,15 @@ def listed_of_text(fm: dict) -> List[str]:
     return [str(x).rsplit("/", 1)[-1] for x in listed]
 
 
+def listed_essential(fm: dict) -> List[str]:
+    """Which of this article's text-images sit under the essential-presentation
+    exception to WCAG 1.4.5. A subset of `listed_of_text`."""
+    listed = fm.get("images-of-text-essential") or []
+    if isinstance(listed, str):
+        listed = [listed]
+    return [str(x).rsplit("/", 1)[-1] for x in listed]
+
+
 def judged(fm: dict) -> bool:
     """Whether somebody has answered the images-of-text question here.
 
@@ -271,6 +281,7 @@ def caption_of(match, body: str) -> str:
 def figures_in(article: dict, fm: dict, body: str) -> List[Figure]:
     """Every figure in one article, with what it is owed."""
     listed = set(listed_of_text(fm))
+    essential = set(listed_essential(fm))
     apath = Path(article["project_path"]) if article.get("project_path") else None
     out = []
     for n, m in enumerate(lint._IMAGE_RE.finditer(body), 1):
@@ -290,6 +301,7 @@ def figures_in(article: dict, fm: dict, body: str) -> List[Figure]:
             description=conversion._carried_description(m),
             state=lint.figure_state(m, body),
             of_text=name in listed,
+            essential=name in essential,
             exists=bool(apath) and (apath / src).exists(),
         ))
     return out
@@ -398,7 +410,11 @@ def _rewritten(body: str, name: str, description: str):
     return lint._IMAGE_RE.sub(swap, body), changed
 
 
-def record_images_of_text(article_path: Path, names: Iterable[str]) -> List[str]:
+def record_images_of_text(
+    article_path: Path,
+    names: Iterable[str],
+    essential: Optional[Iterable[str]] = None,
+) -> List[str]:
     """Record which of this article's figures carry text as a picture.
 
     The list is filtered against the images the body actually places and
@@ -411,12 +427,32 @@ def record_images_of_text(article_path: Path, names: Iterable[str]) -> List[str]
     the difference between a chapter somebody judged and found clear and a
     chapter nobody has opened, and it is the only reason
     `conversion.write_article_metadata` keeps an empty field.
+
+    ``essential`` names the subset of text-images that sit under the WCAG
+    1.4.5 essential-presentation exception (a screenshot of handwriting,
+    a reproduced historical page). It is filtered against the text-image
+    list the same way, so an essential-flag naming a figure that is not
+    itself a text-image is dropped rather than carried forward. Passing
+    None leaves `images-of-text-essential` alone; passing an iterable
+    (even empty) records that answer.
     """
     fm, body = conversion.read_article_metadata(article_path)
     wanted = {str(n).rsplit("/", 1)[-1] for n in names}
     kept = [n for n in image_names(body) if n in wanted]
-    if judged(fm) and listed_of_text(fm) == kept:
-        return kept
-    fm["images-of-text"] = kept
-    conversion.write_article_metadata(article_path, fm, body)
+    changed = not (judged(fm) and listed_of_text(fm) == kept)
+    if changed:
+        fm["images-of-text"] = kept
+
+    if essential is not None:
+        wanted_essential = {str(n).rsplit("/", 1)[-1] for n in essential}
+        kept_essential = [n for n in kept if n in wanted_essential]
+        current = listed_essential(fm)
+        if ("images-of-text-essential" in fm) and current == kept_essential:
+            pass
+        else:
+            fm["images-of-text-essential"] = kept_essential
+            changed = True
+
+    if changed:
+        conversion.write_article_metadata(article_path, fm, body)
     return kept
