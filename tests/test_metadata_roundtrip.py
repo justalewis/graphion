@@ -512,11 +512,37 @@ def test_an_empty_images_of_text_list_is_carried_because_it_is_an_answer():
 
 
 def test_an_empty_list_is_not_carried_for_a_field_that_cannot_answer():
-    """The exception is `images-of-text` and only it. For the other carried
-    fields an empty value says nothing a missing one does not, so it is
-    dropped as every other empty field is."""
+    """The two exceptions are `images-of-text` and
+    `images-of-text-essential`; for the other carried fields an empty
+    value says nothing a missing one does not, so it is dropped as every
+    other empty field is."""
     fm, carried = conversion.carry_editor_fields(
         {}, "---\ntitle: T\nmath-alt: {}\nteacher-resources: ''\n---\n\nP.\n")
     assert "math-alt" not in fm
     assert "teacher-resources" not in fm
     assert carried == ()
+
+
+def test_an_empty_essential_list_is_carried_because_it_is_a_second_answer():
+    """An editor who looked at the article's images-of-text and decided
+    none qualifies under WCAG 1.4.5's essential-presentation exception
+    has answered the second half of the question; the empty list is
+    that answer. Dropping it leaves future readings of the same chapter
+    seeing an open question.
+    """
+    source = ("---\ntitle: T\nimages-of-text: [a.png]\n"
+              "images-of-text-essential: []\n---\n\nProse.\n")
+    fm, carried = conversion.carry_editor_fields({}, source)
+    assert fm["images-of-text-essential"] == []
+    assert "images-of-text-essential" in carried
+
+
+def test_an_essential_flag_rides_along_through_re_ingest():
+    """`CARRIED_FIELDS` is what survives a re-ingest, and a flag an
+    editor set would otherwise be lost every time the source file
+    changed upstream."""
+    source = ("---\ntitle: T\nimages-of-text: [a.png, b.png]\n"
+              "images-of-text-essential: [a.png]\n---\n\nProse.\n")
+    fm, carried = conversion.carry_editor_fields({}, source)
+    assert fm["images-of-text-essential"] == ["a.png"]
+    assert "images-of-text-essential" in carried

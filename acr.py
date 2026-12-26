@@ -184,7 +184,12 @@ CRITERIA: Tuple[Criterion, ...] = (
               note="Kept by hand in each article's images-of-text field, "
                    "because nothing can tell a photograph of a document from "
                    "a photograph of anything else. A figure on that list "
-                   "fails this criterion however well it is described."),
+                   "fails this criterion however well it is described, "
+                   "except where the article's images-of-text-essential "
+                   "field names it: a handwriting sample, a historical "
+                   "document, or a software screenshot whose subject is "
+                   "the rendered text qualifies for WCAG 1.4.5's named "
+                   "essential-presentation exception."),
     Criterion("1.4.10", "Reflow", "AA",
               note="A reflowable galley, not verified at 320 CSS pixels."),
     Criterion("1.4.11", "Non-text Contrast", "AA",

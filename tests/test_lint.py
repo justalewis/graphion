@@ -272,6 +272,64 @@ def test_a_single_image_of_text_may_be_given_as_a_string():
     assert "1 of 1" in result.summary
 
 
+def test_an_essential_flag_lifts_the_warning_on_that_figure():
+    """WCAG 1.4.5's named exception: a handwriting sample, a historical
+    document, a screenshot whose subject is the rendered text — a
+    redrawing would not say the same thing. Flagged by name in the
+    article's images-of-text-essential front matter, and counted
+    separately so the decision stays on the record."""
+    fm = {"images-of-text": ["figure-handwriting.png"],
+          "images-of-text-essential": ["figure-handwriting.png"]}
+    body = "![A page of cursive handwriting](assets/figure-handwriting.png)"
+    result = lint.check_images_of_text({}, fm, body)
+    assert result.level == "pass"
+    assert "essential-presentation" in result.summary
+    assert result.units["images-of-text"] == 0
+    assert result.units["images-of-text-essential"] == 1
+
+
+def test_essential_and_non_essential_figures_coexist_in_one_article():
+    """A chart (not essential) and a historical document (essential) in
+    the same chapter: the warning counts the one that needs
+    remediation and names the other separately."""
+    fm = {"images-of-text": ["figure-chart.png", "figure-document.png"],
+          "images-of-text-essential": ["figure-document.png"]}
+    body = ("![A bar chart](assets/figure-chart.png)\n\n"
+            "![A 1920s broadside](assets/figure-document.png)")
+    result = lint.check_images_of_text({}, fm, body)
+    assert result.level == "warn"
+    assert "1 of 2" in result.summary
+    assert "figure-chart.png" in result.details[1]
+    assert any("flagged essential" in d for d in result.details)
+    assert result.units["images-of-text"] == 1
+    assert result.units["images-of-text-essential"] == 1
+
+
+def test_an_essential_flag_on_an_undeclared_figure_is_called_out():
+    """Essential is an exception to the images-of-text rule, so a figure
+    has to be declared text before it can be flagged essential. A flag
+    naming a figure not in the broader list reads as a declaration
+    error rather than a pass."""
+    fm = {"images-of-text": ["figure-chart.png"],
+          "images-of-text-essential": ["figure-photo.png"]}
+    body = ("![A chart](assets/figure-chart.png)\n\n"
+            "![A photo](assets/figure-photo.png)")
+    result = lint.check_images_of_text({}, fm, body)
+    assert result.level == "warn"
+    assert "essential-flag" in result.summary
+    assert "figure-photo.png" in result.details[1]
+
+
+def test_a_single_essential_flag_may_be_given_as_a_string():
+    """Same ergonomics as the broader list: one figure can be named as
+    a bare string rather than a one-item list."""
+    fm = {"images-of-text": "figure-handwriting.png",
+          "images-of-text-essential": "figure-handwriting.png"}
+    body = "![Handwriting sample](assets/figure-handwriting.png)"
+    result = lint.check_images_of_text({}, fm, body)
+    assert result.level == "pass"
+
+
 def test_an_undescribed_equation_is_reported():
     """Before math_alt.py this article linted clean and shipped without
     the PDF/UA-1 conformance identifier: check_alt_text reads Markdown
