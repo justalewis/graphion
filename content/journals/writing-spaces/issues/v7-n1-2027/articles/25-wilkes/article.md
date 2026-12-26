@@ -3,7 +3,7 @@ title: Writing Wisely with Water in a Time of Generative AI and Digital Damage
 author:
 - name: Lydia Wilkes
 abstract: Based on the idea that writing involves making ethical choices, this chapter provides a way to make wise, ethically sound decisions about writing with generative AI considering its enormous consumption of water and power on a warming planet with finite resources.[^1] This chapter explains digital damage---the environmental harm done by digital technologies---at the scale of AI and invites readers to grapple with the efficiency gains and environmental costs of using generative AI as a writing assistant. Offering both individual and collective action as responses to generative AI’s digital damage, this chapter gives readers options as they weigh difficult questions about what sort of relationship they want to have with communities and the planet when they write with water.
-short-title: Writing Wisely with Water in a Time of Generative AI and Digital Damage
+short-title: Writing Wisely with Water
 short-authors: Lydia Wilkes
 volume: 7
 year: 2027

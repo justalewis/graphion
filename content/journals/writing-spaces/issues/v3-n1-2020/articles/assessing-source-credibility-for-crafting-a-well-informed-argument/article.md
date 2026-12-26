@@ -5,7 +5,7 @@ author:
 - name: Natasha Kovalyova
 - name: Cindy King
 abstract: This article walks students through how to use critical reading strategies to help them select credible sources for their research papers and helps them understand how critical reading assignments they may have completed earlier in the semester have prepared them for the difficult task of selecting sources. Through analysis of how logos, ethos, and pathos are used in potential sources, students will understand that these persuasive techniques can influence the overall credibility of a source. Seven questions are presented that aid in critical reading, and examples of student writing are provided that demonstrate the connection between the use of persuasive techniques and their effect on the credibility of a particular source. The chapter concludes with a brief evaluation of two Internet sources on the topic of animal shelters, providing students with an anchor for evaluating sources as they prepare their own research papers.
-short-title: Assessing Source Credibility for Crafting a Well-Informed Argument
+short-title: Assessing Source Credibility
 short-authors: Kate Warrington, Natasha Kovalyova, and Cindy King
 volume: 3
 year: 2020

@@ -1,5 +1,5 @@
 ---
-title: '“I Passed First-Year Writing---What Now?”: Adapting Strategies from First-Year Writing to Writing in the Disciplines'
+title: '“I Passed First-Year Writing—What Now?”: Adapting Strategies from First-Year Writing to Writing in the Disciplines'
 author:
 - name: Amy Cicchino
 abstract: This chapter foreshadows challenges you can experience as you adapt your writing beyond your first-year writing course to become a writer in your discipline.[^1] The essay contains a student scenario, defines key rhetorical concepts within discipline-specific writing situations, and gives you strategies for adapting these rhetorical concepts to new writing situations. After reading this chapter, you will better understand how the concepts introduced in first-year writing connect to the writing you will encounter in your upper-level, disciplinary courses and identify strategies that will help you intentionally adapt writing knowledge to new discipline-specific contexts.

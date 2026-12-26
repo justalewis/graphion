@@ -2,7 +2,7 @@
 title: The Role of Translation in the Pedagogy of English Composition
 author:
 - name: Massimo Verzella
-short-title: The Role of Translation in the Pedagogy of English Composition
+short-title: Translation in English Composition
 short-authors: Massimo Verzella
 volume: 7
 year: 2027

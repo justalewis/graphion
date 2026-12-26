@@ -3,7 +3,7 @@ title: 'Everything’s Biased: A Guide to Determining When Bias Matters'
 author:
 - name: Danielle DeRise
 abstract: The polarization of American society means almost every topic is ripe for controversy.[^1] Students in first year writing classes reflect this noisy information ecosystem, commonly, by focusing on the degree of bias an author displays. In some cases, these observations result in savvy choices about source credibility, but in other instances, a focus on bias can lead students astray, even steering them away from reputable information. This chapter provides four classroom strategies---context awareness, genre awareness, classifying opinions, and evaluating counterarguments---to encourage students toward a more nuanced understanding of bias, which also can be applied to real-world situations.
-short-title: What’s That Supposed to Mean?
+short-title: Everything’s Biased
 short-authors: Danielle DeRise
 volume: 5
 year: 2023

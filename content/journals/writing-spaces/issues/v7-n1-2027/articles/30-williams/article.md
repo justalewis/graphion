@@ -3,7 +3,7 @@ title: 'Between Information and Entertainment: Writing a Compelling Script for Y
 author:
 - name: David Williams
 abstract: Podcasts are an incredibly popular source of both information and entertainment, and learning how to create them can be a valuable and marketable skill for students.[^1] However, while podcasts have been shown to have educational value, scriptwriting is one element of podcasting that remains underexamined in classrooms. Drawing from my own experiences teaching podcasting to writing students and using several examples, this chapter offers practical advice on how to write a podcast script, including citation practices when writing for audio, writing to match human speech, and using carefully crafted word choices to create narrative pull. In offering this advice, this chapter draws parallels between scriptwriting and formal academic writing to illustrate how the former can help students become better overall writers.
-short-title: David Williams
+short-title: Writing a Compelling Podcast Script
 short-authors: Between Information and Entertainment
 volume: 7
 year: 2027

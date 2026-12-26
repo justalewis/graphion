@@ -2,7 +2,7 @@
 title: Designing Multimodal Technical Instructions for Cross-Cultural Resonance Using a Culturally Inclusive Approach
 author:
 - name: Audrey G. Bennett
-short-title: Designing Multimodal Technical Instructions for Cross-Cultural Resonance
+short-title: Designing Multimodal Technical Instructions
 short-authors: Audrey G. Bennett
 volume: 6
 year: 2024
