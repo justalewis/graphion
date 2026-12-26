@@ -117,8 +117,13 @@ RUN curl -fsSL -o /tmp/epubcheck.zip \
 # run, so the cost is paid per check rather than at boot.
 ENV PUPPETEER_SKIP_DOWNLOAD=1 \
     PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium
+# libatomic1 is here rather than in the Python layer because Playwright's
+# Node-based `playwright` CLI links against it: slim-bookworm does not ship
+# it by default, and `apt install chromium` below does not pull it in.
+# Without it, `playwright install chromium` dies on `libatomic.so.1`
+# before the browser is downloaded. nodejs is here for pa11y anyway.
 RUN apt-get update && apt-get install -y --no-install-recommends \
-        nodejs npm chromium \
+        nodejs npm chromium libatomic1 \
  && npm install -g pa11y \
  && npm cache clean --force \
  && rm -rf /var/lib/apt/lists/* \
@@ -131,6 +136,18 @@ WORKDIR /app
 # Windows development installs stay clean.
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt gunicorn
+
+# Playwright's bundled Chromium. `validators.run_reflow` drives it to
+# render the HTML galley at 320 CSS pixels (WCAG 1.4.10) and again under
+# a text-spacing override stylesheet (1.4.12); pa11y's puppeteer-driven
+# Chromium cannot host those because the measurement needs a different
+# viewport and a stylesheet injected per article. `--with-deps` is a
+# no-op here — the apt libs chromium needs are already on the box from
+# the pa11y layer above — but keeping the flag means a future base-image
+# bump with slimmer defaults still produces a working browser. The
+# download is cached at /root/.cache/ms-playwright; keep this layer late
+# enough that an app-source edit does not reinstall the browser.
+RUN playwright install --with-deps chromium
 
 COPY . .
 

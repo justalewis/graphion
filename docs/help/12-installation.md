@@ -122,7 +122,7 @@ cd C:\path\to\graphion
 powershell -ExecutionPolicy Bypass -File .\install-graphion-deps.ps1
 ```
 
-Run it in an **Administrator** PowerShell window. It auto-installs Chocolatey if absent, then installs LibreOffice, Tesseract OCR, Node.js, Java 21 (for verapdf and epubcheck), GTK3 Runtime (for WeasyPrint), verapdf, epubcheck, and pa11y. **Close PowerShell and open a new one after it finishes** — PATH and the `EPUBCHECK_PATH` user env var only apply to new shells.
+Run it in an **Administrator** PowerShell window. It auto-installs Chocolatey if absent, then installs LibreOffice, Tesseract OCR, Node.js, Java 21 (for verapdf and epubcheck), GTK3 Runtime (for WeasyPrint), verapdf, epubcheck, pa11y, and Playwright's bundled Chromium (for the reflow check). **Close PowerShell and open a new one after it finishes** — PATH and the `EPUBCHECK_PATH` user env var only apply to new shells.
 
 ### Manual per-tool install (macOS / Linux / piecemeal Windows)
 
@@ -203,6 +203,20 @@ npm install -g pa11y
 ```
 
 After install: **Article page → Tools → Advanced → Audit HTML accessibility**.
+
+#### Playwright — reflow + text-spacing checks (WCAG 1.4.10, 1.4.12)
+
+Playwright drives a bundled headless Chromium to render each HTML galley at 320 CSS pixels and again with the WCAG text-spacing override applied, and measures whether the layout survives. pa11y's own Chromium cannot host this because the measurement wants a different viewport and a stylesheet injected per article.
+
+```bash
+# Python (already in requirements.txt)
+pip install playwright
+
+# One-time: download the bundled Chromium (~140 MB)
+playwright install chromium
+```
+
+After install, `validators.reflow_available()` returns True and the `/accessibility/<slug>/validate` pass runs the reflow + text-spacing checks alongside verapdf, epubcheck, and pa11y.
 
 #### Anthropic Claude API — AI editorial assistance
 
@@ -429,5 +443,6 @@ There is no built-in multi-user authentication or role-based access control. If 
 | `verapdf` command not found | Java not installed or verapdf not on PATH | Install Java 21 Temurin + add `verapdf` to PATH |
 | `epubcheck is not on PATH` in a sweep | Java missing, or `EPUBCHECK_PATH` not set | Install Java 21 Temurin + download epubcheck + `setx EPUBCHECK_PATH <jar>` |
 | `pa11y` not installed | Node.js missing | Install Node.js, then `npm install -g pa11y` |
+| Reflow check greyed out, or `playwright not installed` in a sweep | Playwright not installed, or its browser not downloaded | `pip install playwright` + `playwright install chromium` |
 
 See [Troubleshooting](troubleshooting) for runtime errors beyond setup.

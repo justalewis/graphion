@@ -43,3 +43,11 @@ anthropic>=0.40
 # Windows installer from UB-Mannheim). See ocr.py.
 pytesseract>=0.3
 Pillow>=10
+
+# Playwright: drives a real headless Chromium for the WCAG 1.4.10 reflow
+# and 1.4.12 text-spacing-override checks (validators.run_reflow). pa11y's
+# puppeteer-driven Chromium cannot measure reflow at 320 CSS pixels with
+# a stylesheet override applied, so a second browser driver is needed
+# rather than reusable. After `pip install playwright`, run
+# `playwright install chromium` once to fetch the bundled browser (~140 MB).
+playwright>=1.47
