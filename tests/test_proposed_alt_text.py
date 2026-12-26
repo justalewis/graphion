@@ -217,7 +217,7 @@ def test_figure_proposed_property_matches_has_proposal(tmp_path):
         issue_id=None, issue_label="",
         position=1, src="assets/x.png", name="x.png",
         caption="", description="",
-        state="missing", of_text=False, exists=False,
+        state="missing", of_text=False, essential=False, exists=False,
         has_proposal=True,
     )
     assert f.proposed is True

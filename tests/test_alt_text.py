@@ -63,6 +63,7 @@ def _make_figure(article_dir: Path, name: str = "figure-1.png",
         description="",
         state="missing",
         of_text=False,
+        essential=False,
         exists=True,
     )
 
@@ -135,7 +136,7 @@ def test_dry_run_converts_tiff_via_format_bridge(tmp_path):
         project_path=str(article_dir), issue_id=None, issue_label="",
         position=1, src="assets/figure-1.tif", name="figure-1.tif",
         caption="", description="", state="missing",
-        of_text=False, exists=True,
+        of_text=False, essential=False, exists=True,
     )
     result = alt_text.describe_figure(figure, dry_run=True)
     assert result.status == "dry-run"
