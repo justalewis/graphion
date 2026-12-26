@@ -122,7 +122,7 @@ cd C:\path\to\graphion
 powershell -ExecutionPolicy Bypass -File .\install-graphion-deps.ps1
 ```
 
-Run it in an **Administrator** PowerShell window. It auto-installs Chocolatey if absent, then installs LibreOffice, Tesseract OCR, Node.js, Java 21 (for verapdf), GTK3 Runtime (for WeasyPrint), verapdf, and pa11y. **Close PowerShell and open a new one after it finishes** — PATH updates only apply to new shells.
+Run it in an **Administrator** PowerShell window. It auto-installs Chocolatey if absent, then installs LibreOffice, Tesseract OCR, Node.js, Java 21 (for verapdf and epubcheck), GTK3 Runtime (for WeasyPrint), verapdf, epubcheck, and pa11y. **Close PowerShell and open a new one after it finishes** — PATH and the `EPUBCHECK_PATH` user env var only apply to new shells.
 
 ### Manual per-tool install (macOS / Linux / piecemeal Windows)
 
@@ -176,6 +176,24 @@ After install: **Article page → Tools → Advanced → Render PDF (WeasyPrint)
 verapdf is a Java tool. Install [Java 21 (Temurin)](https://adoptium.net/temurin/releases/?version=21) first, then download verapdf from <https://verapdf.org/software/> and add it to PATH.
 
 After install: **Article page → Tools → Advanced → Validate PDF/UA**.
+
+#### epubcheck — EPUB conformance validator
+
+epubcheck is also Java. It uses the same `default-jre-headless` as verapdf, so once Java 21 is installed you only need the tool itself. Download the current release from <https://www.w3.org/publishing/epubcheck/>, unzip it (the archive contains `epubcheck.jar` with a `lib/` folder beside it; keep them together), and point `EPUBCHECK_PATH` at the jar.
+
+```powershell
+# Windows PowerShell, user scope so it persists across shells:
+setx EPUBCHECK_PATH "C:\Tools\epubcheck-5.4.0\epubcheck.jar"
+```
+
+```bash
+# macOS / Linux, in ~/.zshrc or ~/.bashrc:
+export EPUBCHECK_PATH="$HOME/tools/epubcheck-5.4.0/epubcheck.jar"
+```
+
+`validators.epubcheck_binary()` also accepts an `epubcheck` launcher on PATH if your distribution provides one; set either, not both. The production Docker image installs epubcheck 5.4.0 at `/opt/epubcheck-5.4.0/epubcheck.jar`, so matching that version locally keeps a corpus sweep here recording the same answers a prod sweep would.
+
+After install: **Article page → Tools → Advanced → Validate EPUB**.
 
 #### pa11y — HTML accessibility audit
 
@@ -409,6 +427,7 @@ There is no built-in multi-user authentication or role-based access control. If 
 | `Stylize ★` button greyed out | `ANTHROPIC_API_KEY` not set or `anthropic` not installed | Set the env var in the SAME shell where `python app.py` runs |
 | `Tools → OCR images` greyed out | Tesseract CLI not on PATH | Install Tesseract binary AND `pip install pytesseract` |
 | `verapdf` command not found | Java not installed or verapdf not on PATH | Install Java 21 Temurin + add `verapdf` to PATH |
+| `epubcheck is not on PATH` in a sweep | Java missing, or `EPUBCHECK_PATH` not set | Install Java 21 Temurin + download epubcheck + `setx EPUBCHECK_PATH <jar>` |
 | `pa11y` not installed | Node.js missing | Install Node.js, then `npm install -g pa11y` |
 
 See [Troubleshooting](troubleshooting) for runtime errors beyond setup.

@@ -86,6 +86,47 @@ if (Test-Path "$verapdfDir\verapdf.bat") {
   }
 }
 
+# ---------- epubcheck (no Chocolatey package - direct download) ----------
+#
+# Prod ships epubcheck 5.4.0 in the Docker image; keep the local install at
+# the same version so a sweep here records the same answers a prod sweep
+# would. Unzipping drops a `lib/` beside `epubcheck.jar`, which is what
+# `validators.epubcheck_argv` expects when EPUBCHECK_PATH names the jar.
+$epubcheckVersion = "5.4.0"
+$epubcheckDir = "C:\Tools\epubcheck-$epubcheckVersion"
+$epubcheckJar = "$epubcheckDir\epubcheck.jar"
+Section "Installing epubcheck $epubcheckVersion to $epubcheckDir"
+if (Test-Path $epubcheckJar) {
+  Write-Host "epubcheck already at $epubcheckDir - skipping"
+} else {
+  New-Item -ItemType Directory -Force -Path "C:\Tools" | Out-Null
+  $zipUrl = "https://github.com/w3c/epubcheck/releases/download/v$epubcheckVersion/epubcheck-$epubcheckVersion.zip"
+  $zipOut = "$env:TEMP\epubcheck.zip"
+  Write-Host "Downloading $zipUrl ..."
+  try {
+    Invoke-WebRequest -Uri $zipUrl -OutFile $zipOut -UseBasicParsing
+    Expand-Archive -Path $zipOut -DestinationPath "C:\Tools" -Force
+    Remove-Item $zipOut -Force
+    if (Test-Path $epubcheckJar) {
+      Write-Host "epubcheck extracted to $epubcheckDir"
+    } else {
+      Write-Host "epubcheck extraction completed but $epubcheckJar is missing" -ForegroundColor Red
+    }
+  } catch {
+    Write-Host "epubcheck download failed: $_" -ForegroundColor Red
+    Write-Host "Get it manually from https://www.w3.org/publishing/epubcheck/ and unzip under C:\Tools"
+  }
+}
+if (Test-Path $epubcheckJar) {
+  $existingEnv = [Environment]::GetEnvironmentVariable("EPUBCHECK_PATH", "User")
+  if ($existingEnv -ne $epubcheckJar) {
+    Write-Host "Setting user EPUBCHECK_PATH = $epubcheckJar"
+    [Environment]::SetEnvironmentVariable("EPUBCHECK_PATH", $epubcheckJar, "User")
+  } else {
+    Write-Host "EPUBCHECK_PATH already points at $epubcheckJar"
+  }
+}
+
 # ---------- PATH (verapdf only - Chocolatey handles the others) ----------
 
 Section "Updating PATH (persistent, user-level)"
@@ -128,7 +169,7 @@ Write-Host ""
 Write-Host "Open a NEW PowerShell window (so PATH refreshes), then verify with:"
 Write-Host ""
 Write-Host '   cd C:\Users\Justin\Desktop\LiCS-Pipeline'
-Write-Host '   python -c "import preprocessors, validators, llm_cleanup, ocr, conversion; print(preprocessors.mammoth_available(), preprocessors.libreoffice_available(), conversion.weasyprint_available(), validators.verapdf_available(), validators.pa11y_available(), llm_cleanup.available(), ocr.available())"'
+Write-Host '   python -c "import preprocessors, validators, llm_cleanup, ocr, conversion; print(preprocessors.mammoth_available(), preprocessors.libreoffice_available(), conversion.weasyprint_available(), validators.verapdf_available(), validators.epubcheck_available(), validators.pa11y_available(), llm_cleanup.available(), ocr.available())"'
 Write-Host ""
-Write-Host "Seven Trues expected (claude needs ANTHROPIC_API_KEY set first)."
+Write-Host "Eight Trues expected (claude needs ANTHROPIC_API_KEY set first)."
 Write-Host ""
